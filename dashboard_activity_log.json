@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1795699339696-u4nkyc",
-    "source": "x",
-    "ts": "2026-11-26T13:22:19.696Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 6,
-    "originTimestamp": "2026-11-26T13:15:16.000Z",
-    "reason": "Unauthorized access to sensitive user information through malware.",
-    "text": "⚠️ALERT: A food delivery app is reportedly scanning camera rolls for crypto wallet seed phrases.\n\nApple reportedly flagged Wukong, a Chinese food delivery app also known as Gokoo, as malware on iOS. \n\nThe app allegedly used text recognition to search customers’ screenshots for",
-    "url": "https://x.com/coinbureau/status/2125941459019002021",
-    "images": [
-      "https://pbs.twimg.com/media/HYDca3tbEAAPfEN.jpg",
-      "https://pbs.twimg.com/media/HYDcb65bUAAqFUb.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795699344555-o8yknl",
     "source": "x",
     "ts": "2026-11-26T13:22:24.555Z",
@@ -7609,5 +7590,18 @@
     "reason": "No notable crypto-related content.",
     "text": "🇺🇸 INTERESTING: Americans are hunting for holiday discounts as household budgets tighten, but still plan to spend heavily on gifts this season, per Bloomberg.\n\nDo you think this is financially smart? What’s your budget for holiday gifts this year?",
     "url": "https://x.com/Cointelegraph/status/2126677674160480460"
+  },
+  {
+    "id": "x-1795875135032-im5uqi",
+    "source": "x",
+    "ts": "2026-11-28T14:12:15.032Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-11-28T14:04:33.000Z",
+    "reason": "Meme tweet unrelated to crypto or blockchain technology.",
+    "text": "Russia Is Turning Pigeons Into Cyborg Drones—and You Can Now Hire Them",
+    "url": "https://x.com/DecryptMedia/status/2126678638569414879"
   }
 ]
