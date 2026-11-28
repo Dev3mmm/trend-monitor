@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1795706566091-0ipl3v",
-    "source": "x",
-    "ts": "2026-11-26T15:22:46.091Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 10,
-    "originTimestamp": "2026-11-26T15:12:30.000Z",
-    "reason": "No notable move in ETH price, within its recent range.",
-    "text": "OpenAI Fixes ChatGPT Billing Error, Promises to Make it 40% Worse",
-    "url": "https://x.com/DecryptMedia/status/2125970961841136011"
-  },
-  {
     "id": "x-1795707775418-juo5az",
     "source": "x",
     "ts": "2026-11-26T15:42:55.418Z",
@@ -7599,5 +7586,26 @@
     "reason": "No notable move in cryptocurrency prices or events.",
     "text": "🇺🇸 BIG: Trump calls for renaming artificial intelligence (AI) to “Super Intelligence,” saying SEC Chair Paul Atkins will soon make the term mandatory.",
     "url": "https://x.com/Cointelegraph/status/2126760619550323087"
+  },
+  {
+    "id": "x-1795894930689-i3covi",
+    "source": "x",
+    "ts": "2026-11-28T19:42:10.689Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-11-28T19:37:16.000Z",
+    "reason": "Swiss central bank cites Chainlink in their study on confidential transactions.",
+    "text": "In case you missed it: the Swiss central bank just name-checked Chainlink (@chainlink) 👀\n\nA 51-page Swiss National Bank study on wholesale CBDC on public blockchains cites Chainlink's Confidential Compute as a possible way to keep transactions confidential. We explain what it",
+    "url": "https://x.com/BSCNews/status/2126763350109417848",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2126762276627595264/vid/avc1/1280x720/nbtl7gAe3RAXKT-J.mp4?tag=29",
+      "duration": 69,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126762276627595264/img/fkjL4M6hqLZZa4Xn.jpg"
+    }
   }
 ]
