@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1795702380119-kj805q",
-    "source": "x",
-    "ts": "2026-11-26T14:13:00.119Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-26T14:08:59.000Z",
-    "reason": "Notable adoption by Coinbase, a major player in the crypto space.",
-    "text": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-    "url": "https://x.com/DecryptMedia/status/2125954975272423686",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1795702384075-ccvb5i",
-    "source": "x",
-    "ts": "2026-11-26T14:13:04.075Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-26T14:05:43.000Z",
-    "reason": "No notable move, the tweet is vague and lacks specific details.",
-    "text": "“Why don’t you come down for Thanksgiving and update us on your investment strategy?”",
-    "url": "https://x.com/coinbase/status/2125954156280103197"
-  },
-  {
     "id": "x-1795702388202-zbfqqt",
     "source": "x",
     "ts": "2026-11-26T14:13:08.202Z",
@@ -7602,6 +7573,35 @@
     "images": [
       "https://pbs.twimg.com/media/HYNEcRcXYAACQQU.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1795885929525-08w5qf",
+    "source": "x",
+    "ts": "2026-11-28T17:12:09.525Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-11-28T17:10:00.000Z",
+    "reason": "Vague opinion without factual claim or verification.",
+    "text": "JUST IN: Leopold Aschenbrenner predicts AI progress will TRIPLE in 2027, with Anthropic and OpenAI making over $1 TRILLION a year.\n\nThe former OpenAI researcher's 167-page letter says 2027 will bring \"about three years of progress in one,\" as AI starts speeding up its own",
+    "url": "https://x.com/coinbureau/status/2126725306119495931"
+  },
+  {
+    "id": "x-1795885934667-a8dnqu",
+    "source": "x",
+    "ts": "2026-11-28T17:12:14.667Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-11-28T17:07:57.000Z",
+    "reason": "Bank of Japan exploring integration with stablecoins and tokenized finance, a notable regulatory and technological move.",
+    "text": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+    "url": "https://x.com/DecryptMedia/status/2126724790576619712",
+    "images": [],
     "video": null
   }
 ]
