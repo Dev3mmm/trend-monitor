@@ -3852,5 +3852,19 @@
     "fetchedAt": "2026-11-28T20:22:21.840Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-a74ec31239caeec9",
+    "title": "Missing ADA After a Cardano Wallet Restore? Here’s what to check first",
+    "url": "https://forum.cardano.org/t/missing-ada-after-a-cardano-wallet-restore-here-s-what-to-check-first/158575",
+    "description": "If your Cardano wallet shows 0 ADA after a restore, start with something you already know belongs to the old wallet: a previous receiving address or transaction ID . You can often find one in an exchange withdrawal receipt or in your old wallet’s transaction history. Look it up on a Cardano explorer. Use the public address or transaction ID only. Check that the transaction reached the expected add",
+    "publishedAt": "2026-11-28T20:21:46.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-11-28T20:32:56.288Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
