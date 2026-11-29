@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1795723031719-m05hay",
-    "source": "x",
-    "ts": "2026-11-26T19:57:11.719Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 14,
-    "originTimestamp": "2026-11-26T19:43:05.000Z",
-    "reason": "Notable exploit involving Bitcoin addresses and node tracking IP addresses.",
-    "text": "JUST IN: Lab tests by a Bitcoin Core contributor show that a planted payment costing under $0.35 can tie a Bitcoin address to the IP address of the node tracking it.",
-    "url": "https://x.com/BSCNews/status/2126039057687835001",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1795723331479-vhol00",
     "source": "x",
     "ts": "2026-11-26T20:02:11.479Z",
@@ -7657,5 +7641,26 @@
     "reason": "No notable crypto-related event or movement described.",
     "text": "🚨 ALERT: US long-term unemployment rose to 1.96 million in October, accounting for 27.6% of all unemployed Americans, the highest share since December 2021.",
     "url": "https://x.com/Cointelegraph/status/2126911625894510743"
+  },
+  {
+    "id": "x-1795931554193-pff73w",
+    "source": "x",
+    "ts": "2026-11-29T05:52:34.193Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Binance",
+    "ageMin": 3,
+    "originTimestamp": "2026-11-29T05:49:36.000Z",
+    "reason": "Specific mention of expanding crypto offerings and access.",
+    "text": "Markets change. #Binance stays focused on what matters.\n\nAs a global financial platform, All Finance on Binance will continue expanding access across asset classes, from stocks and ETFs to commodities and crypto.",
+    "url": "https://x.com/binance/status/2126916465412522408",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2126912536171724800/vid/avc1/1280x720/W5TSnKW0zT6YAbAN.mp4?tag=29",
+      "duration": 99,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126912536171724800/img/TUVrzItzRLE7C4hh.jpg"
+    }
   }
 ]
