@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1795723935778-v9nh57",
-    "source": "x",
-    "ts": "2026-11-26T20:12:15.778Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-26T20:07:10.000Z",
-    "reason": "No notable move or event described.",
-    "text": "❤️❤️ Happy Thanksgiving! ❤️❤️",
-    "url": "https://x.com/elonmusk/status/2126045116624216127"
-  },
-  {
-    "id": "x-1795724586576-rjcuv9",
-    "source": "x",
-    "ts": "2026-11-26T20:23:06.576Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-26T20:20:47.000Z",
-    "reason": "No notable move in XRP lending upgrade status.",
-    "text": "The @XRP Ledger's lending upgrade sits at 28 of 35 validator votes, exactly 80%. So why hasn't the $XRP lending countdown started? ⬇️",
-    "url": "https://x.com/BSCNews/status/2126048543114739970",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1795724589778-ifde5c",
     "source": "x",
     "ts": "2026-11-26T20:23:09.778Z",
@@ -7667,5 +7638,34 @@
     "reason": "Noise: vague opinion with no factual claim.",
     "text": "Money-laundering",
     "url": "https://x.com/elonmusk/status/2126924681093554195"
+  },
+  {
+    "id": "x-1795933930477-03wupc",
+    "source": "x",
+    "ts": "2026-11-29T06:32:10.477Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-11-29T06:31:00.000Z",
+    "reason": "Possible geopolitical impact on AI server market.",
+    "text": "🗞️ @nvidia has reportedly halted AI server shipments to four Southeast Asian countries as the U.S. tightens controls on chips reaching China.",
+    "url": "https://x.com/BSCNews/status/2126926884189429881",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1795933933003-lsrzk1",
+    "source": "x",
+    "ts": "2026-11-29T06:32:13.003Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-11-29T06:30:24.000Z",
+    "reason": "No notable crypto-related event mentioned.",
+    "text": "🇺🇸 LATEST: Trump’s crackdown on legal immigration and work visas is disrupting the US white-collar talent pipeline, raising concerns across major businesses, WSJ reports.",
+    "url": "https://x.com/Cointelegraph/status/2126926734339576027"
   }
 ]
