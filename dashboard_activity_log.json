@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1795717931111-xdx6v8",
-    "source": "x",
-    "ts": "2026-11-26T18:32:11.111Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-11-26T18:27:58.000Z",
-    "reason": "No notable crypto-related event or movement.",
-    "text": "🇷🇺TODAY: The Kremlin says Ukraine, not Russia, is widening the war, after Trump and NATO chief Rutte warned Moscow not to expand it.",
-    "url": "https://x.com/BSCNews/status/2126020151351087306"
-  },
-  {
-    "id": "x-1795717934898-rhy3ze",
-    "source": "x",
-    "ts": "2026-11-26T18:32:14.898Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Eric",
-    "ageMin": 4,
-    "originTimestamp": "2026-11-26T18:27:28.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "If laughter is the best medicine, then your face is healing the world.",
-    "url": "https://x.com/amerix/status/2126020026469597255"
-  },
-  {
     "id": "x-1795717938708-dyuswd",
     "source": "x",
     "ts": "2026-11-26T18:32:18.708Z",
@@ -7643,6 +7617,43 @@
     "images": [
       "https://pbs.twimg.com/media/HYQX7WGWEAAsmxL.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1795917779010-dhvcf7",
+    "source": "x",
+    "ts": "2026-11-29T02:02:59.010Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-11-29T02:01:13.000Z",
+    "reason": "Concrete price speculation and analysis of key BTC price levels.",
+    "text": "Could Bitcoin drop to $49K?\n\nIn conversation with @itsciaranlyons, Brian Jung (@thebrianjung) breaks down the key BTC price levels he’s watching and reveals when he plans to go big on buying.\n\n#TRADESECRETS",
+    "url": "https://x.com/Cointelegraph/status/2126858992588660969",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2126858955754196992/vid/avc1/1280x720/k6nGxR4Yy1GrhtmF.mp4?tag=16",
+      "duration": 59,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126858955754196992/img/clpPnLNVSp0qJdGG.jpg"
+    }
+  },
+  {
+    "id": "x-1795917784186-or9nra",
+    "source": "x",
+    "ts": "2026-11-29T02:03:04.186Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-11-29T01:55:39.000Z",
+    "reason": "Binance's actions are significant regulatory and user protection moves.",
+    "text": "🚨 @binance is moving 7,500 $BTC from its SAFU user-protection fund back to its treasury and routing $500 million in @circle's USDC into the reserve, the exchange said in a November 28 update.",
+    "url": "https://x.com/BSCNews/status/2126857592941203729",
+    "images": [],
     "video": null
   }
 ]
