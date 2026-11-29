@@ -1,41 +1,5 @@
 [
   {
-    "id": "x-1795716137937-3i1pd1",
-    "source": "x",
-    "ts": "2026-11-26T18:02:17.937Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-26T17:56:37.000Z",
-    "reason": "New privacy weakness discovered in Bitcoin Core addresses potentially linking to node IPs.",
-    "text": "Bitcoin Core Contributor Finds $0.35 Attack Could Link Bitcoin Addresses to Node IPs\n\nBitcoin Core contributor Abubakar Sadiq Ismail disclosed on Delving Bitcoin that a long-known privacy weakness in Bitcoin Core’s wallet rebroadcast mechanism could allow attackers to link",
-    "url": "https://x.com/WuBlockchain/status/2126012263601787189",
-    "images": [
-      "https://pbs.twimg.com/media/HYEc4WnbsAAT1a9.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1795717307950-aqs3p2",
-    "source": "x",
-    "ts": "2026-11-26T18:21:47.950Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-11-26T18:20:41.000Z",
-    "reason": "Bank analyst signals capitulation in Bitcoin market.",
-    "text": "⚡️️ LATEST: JPMorgan says Strategy’s record-low NAV multiple of 0.88x signals “capitulation” in the Bitcoin market. \n\nThe bank also noted that BlackRock’s spot Bitcoin ETF continued to see outflows despite BTC’s brief price recovery.",
-    "url": "https://x.com/Cointelegraph/status/2126018317651440085",
-    "images": [
-      "https://pbs.twimg.com/media/HYEiY-cXAAAQsFI.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795717310621-861nx1",
     "source": "x",
     "ts": "2026-11-26T18:21:50.621Z",
@@ -7645,5 +7609,31 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126724266163163136/img/jcGHza_TukiXklqI.jpg"
     }
+  },
+  {
+    "id": "x-1795912398043-p7dmdf",
+    "source": "x",
+    "ts": "2026-11-29T00:33:18.043Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-11-29T00:30:24.000Z",
+    "reason": "No notable move in crypto price.",
+    "text": "🚨 INSIGHT: Bloomberg strategist Mike McGlone warns that copper’s decline could signal a broader correction in metals and the S&amp;P 500 amid rising interest rates and weakening AI trade momentum.",
+    "url": "https://x.com/Cointelegraph/status/2126836138576879897"
+  },
+  {
+    "id": "x-1795912404382-7p380a",
+    "source": "x",
+    "ts": "2026-11-29T00:33:24.382Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-11-29T00:30:00.000Z",
+    "reason": "No notable crypto news related to the S&P 500 correction.",
+    "text": "Does the S&amp;P 500 need a 15% drop first? 🔥\n\nNovember’s rebound started before the index hit that mark.\n\nIts worst close came on Nov. 20, when it finished 11.6% below its Oct. 6 record of 7,819. \n\nThat put it in correction territory. A week later, it closed at 7,297, just 6.7%",
+    "url": "https://x.com/coinbureau/status/2126836036269711713"
   }
 ]
