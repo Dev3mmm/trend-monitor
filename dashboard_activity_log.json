@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1795753980521-ol8ddu",
-    "source": "x",
-    "ts": "2026-11-27T04:33:00.521Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 6,
-    "originTimestamp": "2026-11-27T04:26:37.000Z",
-    "reason": "No notable move in crypto markets mentioned.",
-    "text": "🇺🇸 BREAKING: US stock futures extend their Thanksgiving rally as the Nasdaq 100 surges 2.5% and the S&amp;P 500 breaks above 7,300 for the first time since November 19.\n\nThe S&amp;P 500 is now up 6% from Friday's low, extending Wednesday's sharp late-day rebound from deep intraday",
-    "url": "https://x.com/coinbureau/status/2126170806535573964"
-  },
-  {
-    "id": "x-1795755121349-8fuj2v",
-    "source": "x",
-    "ts": "2026-11-27T04:52:01.349Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-27T04:47:00.000Z",
-    "reason": "Specific regulatory move impacting crypto withdrawals.",
-    "text": "Crypto Withdrawals in Japan Could Soon Come With a Waiting Period\n\nJapan's Financial Services Agency is considering cooling-off periods for crypto withdrawals from newly opened exchange accounts.\n\nThe proposal targets transfers to personal wallets, aiming to give users time to",
-    "url": "https://x.com/BSCNews/status/2126175936374612383",
-    "images": [
-      "https://pbs.twimg.com/media/HYGr9s-bAAAM9gk.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795755125045-ftq00f",
     "source": "x",
     "ts": "2026-11-27T04:52:05.045Z",
@@ -7600,5 +7569,42 @@
     "reason": "No notable move in a price or event described.",
     "text": "1,000 NFTs, 0.2% of the value. In Elan Insights' demo wallet (Vitalik Buterin's public address), 74 tokens make up 81.6% of $417K, 20 DeFi positions 18.2%. Another 4,553 dust items stay hidden by default.\n\nSplit a wallet: \nData only, not financial advice.",
     "url": "https://x.com/BSCNews/status/2127040038609555660"
+  },
+  {
+    "id": "x-1795961525713-wbvju5",
+    "source": "x",
+    "ts": "2026-11-29T14:12:05.713Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-11-29T14:09:00.000Z",
+    "reason": "MSCI's removal of major Bitcoin holders is a significant regulatory move affecting institutional investment in the cryptocurrency.",
+    "text": "🚨TOMORROW: MSCI will officially remove the world's two biggest corporate Bitcoin holders, Michael Saylor's Strategy and Metaplanet, from its indexes.\n\nTogether, they hold about 895,000 BTC, worth about $53 BILLION.\n\nMSCI's new rules treat companies like Strategy as",
+    "url": "https://x.com/coinbureau/status/2127042143638499565",
+    "images": [
+      "https://pbs.twimg.com/media/HYTD_PDaAAACVUj.png",
+      "https://pbs.twimg.com/media/HYTD_T2aoAAO5Lz.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1795961531477-t2io2m",
+    "source": "x",
+    "ts": "2026-11-29T14:12:11.477Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-11-29T14:09:00.000Z",
+    "reason": "Notable increase in TVL for a DeFi protocol.",
+    "text": "Bucket Protocol is gaining traction on Sui Network... \n\nAccording to DefiLlama, @bucket_protocol has seen its TVL surge +21.2% in the past week, rising to nearly $30M.\n\nThe protocol, which allows the borrowing of its own USD-pegged stablecoin, has seen greater TVL growth in the",
+    "url": "https://x.com/BSCNews/status/2127042143634309574",
+    "images": [
+      "https://pbs.twimg.com/media/HYR7NUXWcAAlzfg.jpg"
+    ],
+    "video": null
   }
 ]
