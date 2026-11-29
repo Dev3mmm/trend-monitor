@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1795723331479-vhol00",
-    "source": "x",
-    "ts": "2026-11-26T20:02:11.479Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-26T19:59:41.000Z",
-    "reason": "No notable move in crypto related to the tweet.",
-    "text": "⚡️ LATEST: Huawei is set to unveil an HBM chip design with twice the data-pin density of Samsung and SK Hynix’s existing chips, per Bloomberg.",
-    "url": "https://x.com/Cointelegraph/status/2126043235139109087"
-  },
-  {
     "id": "x-1795723933443-ik7f8u",
     "source": "x",
     "ts": "2026-11-26T20:12:13.443Z",
@@ -7662,5 +7649,23 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2126912536171724800/img/TUVrzItzRLE7C4hh.jpg"
     }
+  },
+  {
+    "id": "x-1795932112500-eemdk8",
+    "source": "x",
+    "ts": "2026-11-29T06:01:52.500Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-11-29T05:55:00.000Z",
+    "reason": "Notable institutional adoption and user access for a new token.",
+    "text": "Bitget Wallet brings $INJ to 100M+ users.\n\n@injective has announced that @BitgetWallet has just added support for its native asset on @Base. \n\nSome 100M+ users of @bitget's own self-custody wallet will now have access to $INJ, able to hold, send, receive, and trade the token,",
+    "url": "https://x.com/BSCNews/status/2126917824442413163",
+    "images": [
+      "https://pbs.twimg.com/media/HYNFLttWgAAtRwM.jpg"
+    ],
+    "video": null
   }
 ]
