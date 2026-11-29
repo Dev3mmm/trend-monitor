@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1795747040137-w8aysu",
-    "source": "x",
-    "ts": "2026-11-27T02:37:20.137Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "CZ 🔶 BNB",
-    "ageMin": 4,
-    "originTimestamp": "2026-11-27T02:32:26.000Z",
-    "reason": "Generic Thanksgiving sentiment without a specific crypto-related event or price.",
-    "text": "Happy Thanksgiving! 🦃",
-    "url": "https://x.com/cz_binance/status/2126142072491245817"
-  },
-  {
-    "id": "x-1795748545023-nvzm4a",
-    "source": "x",
-    "ts": "2026-11-27T03:02:25.023Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-27T03:00:14.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🗞️ Need to catch up on the news? Here's our top 10 from today:\n\n🔸 President Trump says Jensen Huang is a very important part of Nvidia. “I think it's a great thing that he's going back.”\n\n🔹 Arthur Hayes says crypto could get dumped this weekend ahead of Monday's open if the Fed",
-    "url": "https://x.com/Cointelegraph/status/2126149066459381917"
-  },
-  {
     "id": "x-1795748550844-8xj8ip",
     "source": "x",
     "ts": "2026-11-27T03:02:30.844Z",
@@ -7605,5 +7579,36 @@
       "https://pbs.twimg.com/media/HYSntsOWwAAFLcz.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1795955599462-k22on1",
+    "source": "x",
+    "ts": "2026-11-29T12:33:19.462Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-11-29T12:30:32.000Z",
+    "reason": "Weak U.S. investor demand signaled by Bitcoin trading at a discount on Coinbase",
+    "text": "🚨 INSIGHT: Bitcoin has traded at a discount on Coinbase relative to Binance in 50 of the past 57 weeks, signaling weak U.S. investor demand, per CryptoQuant analyst.",
+    "url": "https://x.com/Cointelegraph/status/2127017365032358005",
+    "images": [
+      "https://pbs.twimg.com/media/HYSvBJ3W4AEngNf.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1795955605092-wt3q36",
+    "source": "x",
+    "ts": "2026-11-29T12:33:25.092Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 11,
+    "originTimestamp": "2026-11-29T12:22:13.000Z",
+    "reason": "No notable move in token value or use case is mentioned.",
+    "text": "YZi Labs Deployed $905M Across 134 Investments, With Robotics Receiving More Capital Than Crypto\n\nYZi Labs managing partner Ella Zhang said the firm deployed $905 million across 134 investments in 2025 and 2026, with an overall book MOIC of about 1.83x. Crypto and blockchain",
+    "url": "https://x.com/WuBlockchain/status/2127015273916150047"
   }
 ]
