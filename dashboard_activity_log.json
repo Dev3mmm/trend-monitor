@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1795851117617-rcz6q7",
-    "source": "x",
-    "ts": "2026-11-28T07:31:57.617Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 113,
-    "originTimestamp": "2026-11-28T05:38:16.000Z",
-    "reason": "Stablecoin depegging and significant price drop.",
-    "text": "🚨 HUGE: World Liberty Financial's stablecoin USD1 depegs 6% below $1.\n\n$WLFI has crashed -60% over the past month and is now down nearly 90% year-to-date.\n\nAdding to the concerns, Ryan Fang, the project's growth lead and advisor, has reportedly deactivated his account.",
-    "url": "https://x.com/coinbureau/status/2126578320871710999",
-    "images": [
-      "https://pbs.twimg.com/media/HYMeF1sbUAAV4XD.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1795851719649-k7io8l",
-    "source": "x",
-    "ts": "2026-11-28T07:41:59.649Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-11-28T07:33:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Is $TRX quietly crypto's best performing asset...?!\n\n@Grayscale published a list of the three best performing major crypto assets for each quarter, starting in Q1 2025.\n\n@trondao's native token made the list in 6 out of the 8 quarters detailed. The only other asset to appear so",
-    "url": "https://x.com/BSCNews/status/2126580099311194557",
-    "images": [
-      "https://pbs.twimg.com/media/HYI7A-WW4AApa98.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1795852333565-2wde7s",
-    "source": "x",
-    "ts": "2026-11-28T07:52:13.565Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-28T07:50:03.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "As AI reshapes the cybersecurity landscape, protecting the digital asset industry takes more than individual efforts.\n\nAt #BinanceBlockchainWeek, Binance CMO @EowynChen brought together security leaders from Binance, @elliptic , @Mandiant , @Microsoft , and @awscloud to discuss",
-    "url": "https://x.com/binance/status/2126584391732212101"
-  },
-  {
     "id": "x-1795852974995-ujpnsq",
     "source": "x",
     "ts": "2026-11-28T08:02:54.995Z",
@@ -7652,5 +7603,56 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/media/HYZFTJzWwAA6o87.jpg"
     }
+  },
+  {
+    "id": "x-1796062953385-yxtx72",
+    "source": "x",
+    "ts": "2026-11-30T18:22:33.385Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-11-30T18:20:48.000Z",
+    "reason": "Regulatory action on crypto wallets linked to child abuse material.",
+    "text": "⚡️ NEW: Binance joins the UK’s Internet Watch Foundation to flag crypto wallets linked to child abuse material.\n\nThe IWF found 15,031 commercial CSAM sites in 2025, more than double the 7,028 in 2024, per Binance.\n\nFlagged accounts can be suspended and reported to police.",
+    "url": "https://x.com/Cointelegraph/status/2127467902190174291",
+    "images": [
+      "https://pbs.twimg.com/media/HYZIx1xW0AE2vT-.jpg",
+      "https://pbs.twimg.com/media/HYZIyEHWMAAJPwY.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796062958427-jn8col",
+    "source": "x",
+    "ts": "2026-11-30T18:22:38.427Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-11-30T18:16:54.000Z",
+    "reason": "Specific event with clear timing and quantity of tokens involved",
+    "text": "TONIGHT: @Ripple unlocks 1 billion $XRP from escrow at 7 p.m. ET, its last scheduled release of 2026.",
+    "url": "https://x.com/BSCNews/status/2127466917246181714",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796062964332-nldab9",
+    "source": "x",
+    "ts": "2026-11-30T18:22:44.332Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-11-30T18:13:10.000Z",
+    "reason": "Notable institutional AI and crypto regulatory developments.",
+    "text": "Today's BSCN Debrief: Elon Musk says he has heard claims that an AI lab broke RSA-2048 encryption 🔐\n\nAlso inside: Senate votes on @CFTC and @SECGov nominees, $1 billion of tokenized funds on the $XRP Ledger.\n\nRead here:",
+    "url": "https://x.com/BSCNews/status/2127466443289616532",
+    "images": [],
+    "video": null
   }
 ]
