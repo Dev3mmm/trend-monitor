@@ -3960,5 +3960,53 @@
     "fetchedAt": "2026-11-30T03:22:43.952Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-f72d0416d26eb493",
+    "title": "Five Client Joint Block Creation Means for Cardano",
+    "url": "https://forum.cardano.org/t/cardano/158591",
+    "description": "In late November 2026, Cardano-based infrastructure achieved a significant breakthrough that is expected to be recorded in the history of public chain development. As reported in the 138th weekly report released by Intersect on November 22, five independent node clients successfully generated blocks on the Cardano mainnet. These clients include the existing Haskell client cardano-node, the Rust client Amaru, the Go language client Dingo, the cardano-bean client, and the Zig language client TSUNAGI. Prior to this, the Amaru team held the second Node Diversity Workshop in London from November 12 to 13 to guide each independent development team in sustaining deep collaboration centered on protocol consistency.",
+    "publishedAt": "2026-11-30T03:25:47.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": true,
+    "originalTitle": "다섯 가지 클라이언트의 공동 블록 생성이 Cardano에 의미하는 바",
+    "originalDescription": "2026년 11월 하순, Cardano 기반 인프라는 퍼블릭 체인 발전사에 기록될 만한 중대한 돌파구를 맞이했습니다. Intersect가 11월 22일 발표한 제138호 주간 보고서에 따르면, 현재 서로 독립적인 5종의 노드 클라이언트가 Cardano 메인넷에서 성공적으로 블록을 생성했습니다. 해당 클라이언트는 기존 Haskell 클라이언트인 cardano-node, Rust 클라이언트 Amaru, Go 언어 클라이언트 Dingo, cardano-bean, 그리고 Zig 언어 클라이언트 TSUNAGI입니다. 이에 앞서 Amaru 팀은 11월 12일부터 13일까지 런던에서 제2회 노드 다양성 워크숍을 주최하여 각 독립 개발 팀이 프로토콜 일관성을 중심으로 심도 있는 협력을 이어갈 수 있도록 이끌었습니다. 20",
+    "fetchedAt": "2026-11-30T03:34:00.145Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-57065a90d823ceea",
+    "title": "IOG 핵심 팀의 전면 분사가 Cardano에 미치는 영향",
+    "url": "https://forum.cardano.org/t/iog-cardano/158592",
+    "description": "Over the past decade, the evolution of Cardano's foundational technology has been essentially driven by a single engine. Whether it's the Ouroboros consensus protocol, the state architecture, or the smart contract engine, the core code research and development has been heavily concentrated on the founding engineering team of IOG. This approach ensured strict implementation of academic research initially, but also fostered long-standing concerns among external parties about the potential centralization of the network, with it being controlled by a single entity. In the autumn of 2026, this phase transitioned into a historic turning point. On October 1, the Plutus team officially transferred to Midgard Labs, followed by successive announcements in November, where IOG transferred the consensus layer to Serokell and the developer experience team to AlwaysTrue. On November 18,",
+    "publishedAt": "2026-11-30T03:29:12.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": true,
+    "originalTitle": "IOG 핵심 팀의 전면 분사가 Cardano에 미치는 영향",
+    "originalDescription": "지난 10여 년간 Cardano의 기반 기술 진화는 사실상 단일 엔진에 의해 주도되어 왔습니다. Ouroboros 합의 프로토콜이든, 원장 아키텍처든, 스마트 컨트랙트 엔진이든 핵심 코드 연구 개발은 창립 엔지니어링 기업인 IOG에 고도로 집중되어 있었습니다. 이러한 방식은 초기에 학술 연구의 엄격한 구현을 보장했으나, 동시에 네트워크에 '단일 주체가 코드를 통제한다’는 중앙화 우려가 존재한다는 외부의 오랜 의구심을 낳기도 했습니다. 2026년 가을, 이러한 국면은 역사적인 전환점을 맞이했습니다. 10월 1일 Plutus 팀이 Midgard Labs로 공식 이전한 데 이어, IOG는 11월에 합의 계층을 Serokell로, 개발자 경험 팀을 AlwaysTrue로 이관한다고 연이어 발표했으며, 11월 18일에",
+    "fetchedAt": "2026-11-30T03:33:38.256Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-e0e066476a626c21",
+    "title": "Cardano's Algorithmic Stablecoin DJED Ends Year-End Services",
+    "url": "https://forum.cardano.org/t/cardano-djed/158593",
+    "description": "COTI Foundation officially announced the complete cessation of services for Cardano's first decentralized over-collateralized algorithmic stablecoin, DJED, and its utility token, SHEN, at 23:59 UTC on December 31, 2026. Launched with significant attention in 2023 alongside its precursor, SHEN, DJED had managed to operate for about four years before experiencing a steep decline in utilization, leading to its retirement in a rather melancholic manner. This comes at a time when ADA's price has hovered around $0.14-$0.15, the lowest point in years, and Cardano's on-chain DeFi total locked-up value is at around $44 million, reflecting a downturn period. For users holding DJED or SHEN, the priority remains to safely liquidate their assets before the year-end deadline. For developers and investors watching Cardano, this marks an orderly end to DJED and SHEN services.",
+    "publishedAt": "2026-11-30T03:30:10.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": true,
+    "originalTitle": "Cardano의 알고리즘 스테이블코인 DJED 연말 서비스 종료",
+    "originalDescription": "COTI 재단은 Cardano 생태계 최초의 탈중앙화 초과 담보 알고리즘 스테이블코인 DJED와 준비금 토큰 SHEN의 서비스를 2026년 12월 31일 23시 59분 UTC부로 전면 종료한다고 공식 발표했습니다. 2023년 1월 메인넷 출시 당시 큰 주목을 받았으나 약 4년간의 운영 끝에 저조한 이용률로 쓸쓸히 퇴장하게 된 DJED의 마무리는, 공교롭게도 ADA 가격이 0.14달러에서 0.15달러 사이의 다년간 최저점 부근을 맴돌고 Cardano 온체인 DeFi 총예치액이 4,400만 달러 수준으로 위축된 침체기와 맞물려 있습니다. 여전히 DJED나 SHEN을 보유한 사용자에게는 연말 마감 시한 전 안전하게 자산을 회수하는 것이 최우선 과제이며, Cardano를 주목하는 개발자와 투자자에게는 이번 질서 있",
+    "fetchedAt": "2026-11-30T03:33:12.781Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
