@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1795833611960-ozj74a",
-    "source": "x",
-    "ts": "2026-11-28T02:40:11.960Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 48,
-    "originTimestamp": "2026-11-28T01:51:40.000Z",
-    "reason": "Noise: generic meaningless tweet.",
-    "text": "❤️",
-    "url": "https://x.com/elonmusk/status/2126505770988548516"
-  },
-  {
-    "id": "x-1795833816066-nmv492",
-    "source": "x",
-    "ts": "2026-11-28T02:43:36.067Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-28T02:40:06.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "First look inside #BinanceBlockchainWeek. \n\nIt's quiet now… it won't be for long 👀",
-    "url": "https://x.com/binance/status/2126506388427813229"
-  },
-  {
     "id": "x-1795833817485-lciggw",
     "source": "x",
     "ts": "2026-11-28T02:43:37.485Z",
@@ -7626,5 +7600,37 @@
     "reason": "No notable move in crypto markets.",
     "text": "🚨 LATEST: Anthropic delays training its next AI model by at least six weeks over safety concerns.\n\nCEO Dario Amodei proposes a 60–90-day speed limit on AI self-improvement to keep humans in control.",
     "url": "https://x.com/Cointelegraph/status/2127423744628977896"
+  },
+  {
+    "id": "x-1796053342441-c2idga",
+    "source": "x",
+    "ts": "2026-11-30T15:42:22.441Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-11-30T15:41:45.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨ALERT: Hacking group Whitearmor is demanding $15 MILLION in Bitcoin after claiming it stole 12 GB of data from Foxconn, HackRisk reports.\n\nFoxconn is a Taiwanese electronics manufacturer that assembles iPhones for Apple and builds AI servers.\n\nHowever, the breach claim remains",
+    "url": "https://x.com/coinbureau/status/2127427872696779076",
+    "images": [
+      "https://pbs.twimg.com/media/HYYhVNVbEAAGD7z.png",
+      "https://pbs.twimg.com/media/HYYixgBbkAAS9g3.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796053346619-3r2nno",
+    "source": "x",
+    "ts": "2026-11-30T15:42:26.619Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-11-30T15:37:19.000Z",
+    "reason": "No notable crypto-related news or move.",
+    "text": "🔥 JUST IN: Tesla passes Meta to become the world's 9th largest company, at ~$1.61T.\n\nThe jump follows reports that Tesla is moving toward a merger with SpaceX, which already ranks 7th.",
+    "url": "https://x.com/Cointelegraph/status/2127426758454423632"
   }
 ]
