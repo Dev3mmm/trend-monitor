@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1795795921751-rzlnub",
-    "source": "x",
-    "ts": "2026-11-27T16:12:01.751Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 11,
-    "originTimestamp": "2026-11-27T16:01:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "I asked Eric Weiss his favorite memory of Michael Saylor. \n\nHis answer:",
-    "url": "https://x.com/saylor/status/2126347862472872252"
-  },
-  {
-    "id": "x-1795795924501-2fhx0j",
-    "source": "x",
-    "ts": "2026-11-27T16:12:04.501Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-27T16:10:00.000Z",
-    "reason": "Notable move from a major player in the crypto space addressing regulatory body.",
-    "text": "Injective sends an open letter to the SEC.\n\n@injective has submitted a 22-page letter open letter to the @SECGov, urging the regulator to make \"changes to accelerate the adoption of tokenized equities and RWAs in the United States\".\n\nMore specifically, the letter urges the SEC to",
-    "url": "https://x.com/BSCNews/status/2126347818545942782",
-    "images": [
-      "https://pbs.twimg.com/media/HYImaUkWIAABAQ0.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795795926951-bfvfya",
     "source": "x",
     "ts": "2026-11-27T16:12:06.951Z",
@@ -7544,6 +7513,37 @@
     "text": "JUST IN: Bank of Japan Governor Kazuo Ueda warns core inflation could exceed 3% by March 2027, its highest level since November 2025.",
     "url": "https://x.com/BSCNews/status/2127283735460499885",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796020402516-pqem4g",
+    "source": "x",
+    "ts": "2026-11-30T06:33:22.516Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-11-30T06:30:19.000Z",
+    "reason": "No notable move or specific actionable information provided.",
+    "text": "⚡ INSIGHT: Rumors that AI models are on the verge of breaking Lattice or RSA cryptography reach fever pitch. Ethereum makes upgraded defenses against AI and quantum threats its top priority.\n\nThis week in Hodler's Digest:",
+    "url": "https://x.com/Cointelegraph/status/2127289100201849117"
+  },
+  {
+    "id": "x-1796020406725-wrtxiq",
+    "source": "x",
+    "ts": "2026-11-30T06:33:26.725Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-11-30T06:29:00.000Z",
+    "reason": "The tweet mentions AI progress affecting Bitcoin security concerns, which could be noteworthy.",
+    "text": "Satoshi's Original Bitcoin Security Design Faces a New AI Test\n\nAI's progress in mathematics has revived concerns about Bitcoin's $BTC cryptographic security.\n\nResearch firm K33 says recent breakthroughs have not demonstrated a way to crack it. \n\nThe analysts point to the Riemann",
+    "url": "https://x.com/BSCNews/status/2127288768717623501",
+    "images": [
+      "https://pbs.twimg.com/media/HYWZmhAbgAAcTwQ.png"
+    ],
     "video": null
   }
 ]
