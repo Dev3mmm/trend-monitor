@@ -1,62 +1,5 @@
 [
   {
-    "id": "x-1795887173713-gt473o",
-    "source": "x",
-    "ts": "2026-11-28T17:32:53.713Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-28T17:30:19.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "⚡️ INSIGHT: Arthur Hayes says money will rotate back to crypto as investors get “torched” in AI.",
-    "url": "https://x.com/Cointelegraph/status/2126730420796403772"
-  },
-  {
-    "id": "x-1795887176270-l0o44m",
-    "source": "x",
-    "ts": "2026-11-28T17:32:56.270Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-28T17:29:41.000Z",
-    "reason": "Generic hype without factual claim.",
-    "text": "₿reak Free",
-    "url": "https://x.com/saylor/status/2126730262054883547"
-  },
-  {
-    "id": "x-1795888917598-c3y0g0",
-    "source": "x",
-    "ts": "2026-11-28T18:01:57.598Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-11-28T18:00:39.000Z",
-    "reason": "The tweet is a discussion about AI availability and does not provide concrete, specific information.",
-    "text": "🌍 Despite its global popularity, ChatGPT remains officially unavailable in these eight countries:\n\n🇨🇳 China \n🇷🇺 Russia \n🇮🇷 Iran \n🇰🇵 North Korea \n🇧🇾 Belarus \n🇸🇾 Syria \n🇨🇺 Cuba \n🇻🇪 Venezuela\n\nShould AI be accessible to everyone, regardless of where they live?",
-    "url": "https://x.com/Cointelegraph/status/2126738053813166520"
-  },
-  {
-    "id": "x-1795888920220-tejr7c",
-    "source": "x",
-    "ts": "2026-11-28T18:02:00.220Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 14,
-    "originTimestamp": "2026-11-28T17:47:57.000Z",
-    "reason": "Notable regulatory move by a major country in the crypto space.",
-    "text": "Russia has cleared licensed exchanges to trade $BTC, $ETH and $USDT 🇷🇺\n\nThe new rules keep that trading under central bank control.\n\nThe full breakdown ⬇️\nFull story:",
-    "url": "https://x.com/BSCNews/status/2126737158752923987",
-    "images": [
-      "https://pbs.twimg.com/media/HYOuEzUWsAAFEg0.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795889510234-ft76af",
     "source": "x",
     "ts": "2026-11-28T18:11:50.234Z",
@@ -7663,5 +7606,57 @@
       "https://pbs.twimg.com/media/HYZ03PeXMAA6Fpy.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796077336609-eh0cqd",
+    "source": "x",
+    "ts": "2026-11-30T22:22:16.609Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-11-30T22:20:45.000Z",
+    "reason": "No notable move in token price or relevant news.",
+    "text": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
+    "url": "https://x.com/DecryptMedia/status/2127528285701648791"
+  },
+  {
+    "id": "x-1796077340529-dpb1gg",
+    "source": "x",
+    "ts": "2026-11-30T22:22:20.529Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-11-30T22:11:36.000Z",
+    "reason": "No notable move in crypto related to the tweet.",
+    "text": "NEW: Netflix is rolling out a dedicated anime hub to more than 190 countries, saying nearly half of its subscribers watched anime in the past year.",
+    "url": "https://x.com/BSCNews/status/2127525982605025309"
+  },
+  {
+    "id": "x-1796077345513-qi5b1u",
+    "source": "x",
+    "ts": "2026-11-30T22:22:25.514Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coinbase 🛡️",
+    "ageMin": 18,
+    "originTimestamp": "2026-11-30T22:03:32.000Z",
+    "reason": "No notable financial move or event is mentioned.",
+    "text": "Today was a huge day across financial markets.     \n\nHere are the 8 headlines you need to know ↓\n\n1. The Nasdaq 100 closes +1.27% \n\n2. Anthropic to announce it has cracked a major quantum-resistant encryption per The Guardian.\n\n3. Strategy Chairman Michael Saylor says he intends",
+    "url": "https://x.com/coinbase/status/2127524696946282783"
+  },
+  {
+    "id": "x-1796077350365-xrcr5i",
+    "source": "x",
+    "ts": "2026-11-30T22:22:30.365Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 17,
+    "originTimestamp": "2026-11-30T22:04:25.000Z",
+    "reason": "No notable move or specific event is clearly described.",
+    "text": "Internet Computer founder says the rush to \"quantum-safe\" crypto is about to backfire\n\n@dominic_w, founder of the Internet Computer ($ICP), expects research out shortly showing AI-found flaws in post-quantum schemes that blockchains use or plan to adopt. He wants chains to stick",
+    "url": "https://x.com/BSCNews/status/2127524175955013966"
   }
 ]
