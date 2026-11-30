@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1795788128128-dmkel8",
-    "source": "x",
-    "ts": "2026-11-27T14:02:08.128Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-11-27T14:00:54.000Z",
-    "reason": "Potential price-sensitive leverage position at risk.",
-    "text": "🐋 ALERT:  AguilaTrades holds a $150M $BTC long at 40x leverage on Hyperliquid, facing liquidation at $59,673.\n\nA 3.15% Bitcoin drop could wipe the entire position without additional margin.",
-    "url": "https://x.com/Cointelegraph/status/2126315330859385087",
-    "images": [
-      "https://pbs.twimg.com/media/HYIwhZXW0AAhHzi.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795788800262-19a1iv",
     "source": "x",
     "ts": "2026-11-27T14:13:20.262Z",
@@ -7570,5 +7552,18 @@
     "url": "https://x.com/BSCNews/status/2127235920474877996",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796008925566-nf44ps",
+    "source": "x",
+    "ts": "2026-11-30T03:22:05.566Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 34,
+    "originTimestamp": "2026-11-30T02:47:27.000Z",
+    "reason": "Tweet is unrelated to crypto or blockchain technology.",
+    "text": "🏡 Brookwood Village Townhomes in Blue Springs, MO earns 7.3% APR, paid out monthly on ASX Capital.\n\nIt is a large-scale townhome development in a high-growth Kansas City suburb.\n\nBuy BVT:",
+    "url": "https://x.com/BSCNews/status/2127240264762671369"
   }
 ]
