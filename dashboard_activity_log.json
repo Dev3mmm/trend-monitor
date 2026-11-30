@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1795883583265-xfdu4x",
-    "source": "x",
-    "ts": "2026-11-28T16:33:03.265Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 115,
-    "originTimestamp": "2026-11-28T14:38:00.000Z",
-    "reason": "Noise: Generic statement without any factual claim.",
-    "text": "True",
-    "url": "https://x.com/elonmusk/status/2126714764394967153"
-  },
-  {
-    "id": "x-1795885333534-7ul1k5",
-    "source": "x",
-    "ts": "2026-11-28T17:02:13.534Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-11-28T17:00:48.000Z",
-    "reason": "Potential legal and regulatory fallout from controversial Netflix series.",
-    "text": "🚨 JUST IN: Binance founder CZ is considering legal action against Netflix over his portrayal in “The Altruists,” calling it defamatory.\n\nHe also suggested the series could be an attempt to shape public opinion ahead of a potential pardon for Sam Bankman-Fried.",
-    "url": "https://x.com/Cointelegraph/status/2126722993342595108",
-    "images": [
-      "https://pbs.twimg.com/media/HYOjSXrWsAAShx0.jpg",
-      "https://pbs.twimg.com/media/HYOjSmJXAAABz2R.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795885339812-vfhef2",
     "source": "x",
     "ts": "2026-11-28T17:02:19.812Z",
@@ -7656,6 +7624,41 @@
     "images": [
       "https://pbs.twimg.com/media/HYZ0zJcbcAA3YNK.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796075561153-g1j3pg",
+    "source": "x",
+    "ts": "2026-11-30T21:52:41.153Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-11-30T21:50:48.000Z",
+    "reason": "Notable institutional Bitcoin activity from a major player.",
+    "text": "🚨️️️️️️ BIG: Trump Media has repurchased all $883.5 million in outstanding convertible notes due in May 2028. \n\nThe company funded the repurchase using cash reserves, approximately $450 million in new Bitcoin-secured financing and proceeds from selling Bitcoin-related",
+    "url": "https://x.com/Cointelegraph/status/2127520749963387009",
+    "images": [
+      "https://pbs.twimg.com/media/HYZ415_WoAA1UAr.jpg",
+      "https://pbs.twimg.com/media/HYZ42JoWcAAD0v2.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796075565852-0dg9k4",
+    "source": "x",
+    "ts": "2026-11-30T21:52:45.852Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-11-30T21:46:53.000Z",
+    "reason": "Potential regulatory change impacting digital identity in China.",
+    "text": "Digital identity on a state-run blockchain: China has finalized the rules, and they start in March. What the rules allow and what they ban ⬇️",
+    "url": "https://x.com/BSCNews/status/2127519761726636413",
+    "images": [],
     "video": null
   }
 ]
