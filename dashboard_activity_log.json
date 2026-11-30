@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1795893705474-5b2gbs",
-    "source": "x",
-    "ts": "2026-11-28T19:21:45.474Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-28T19:18:21.000Z",
-    "reason": "No notable move in crypto markets, focuses on job market data.",
-    "text": "🚨 BREAKING: Nearly 2 million Americans have now been out of work for 6+ months.\n\nThat's up 901,000 since early 2023.\n\nThe job market is weaker than it looks.",
-    "url": "https://x.com/BSCNews/status/2126757608149455281"
-  },
-  {
-    "id": "x-1795893707835-5xmhot",
-    "source": "x",
-    "ts": "2026-11-28T19:21:47.835Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-11-28T19:18:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "So what is @Zebec_HQ's ZBCN token actually used for...? We've got you covered ⬇️",
-    "url": "https://x.com/BSCNews/status/2126757518152204469",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1795894348279-y7eivo",
     "source": "x",
     "ts": "2026-11-28T19:32:28.279Z",
@@ -7667,6 +7638,43 @@
     "url": "https://x.com/BSCNews/status/2127536816421270015",
     "images": [
       "https://pbs.twimg.com/media/HYaHOG8WgAAh-t8.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796080949619-2qjp18",
+    "source": "x",
+    "ts": "2026-11-30T23:22:29.619Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-11-30T23:17:38.000Z",
+    "reason": "The tweet contains serious technical information but lacks context to verify its significance.",
+    "text": "🚨 NOW: The Cryptography Incident Review Group says Anthropic found a quantum attack on the lattice cryptography behind NIST's post-quantum standards.\n\nThe group says the attack needs a \"galactic\" amount of computation and recommends the PQC transition continue.",
+    "url": "https://x.com/Cointelegraph/status/2127542599657365521",
+    "images": [
+      "https://pbs.twimg.com/media/HYaMt1FWQAEt5av.jpg",
+      "https://pbs.twimg.com/media/HYaMuADXMAA_8Vo.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796080955303-3rzbd2",
+    "source": "x",
+    "ts": "2026-11-30T23:22:35.303Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-11-30T23:17:00.000Z",
+    "reason": "New functionality and features for a self-custody wallet.",
+    "text": "Supra's top wallet gets a glow-up.\n\n@Starkey_wallet, the official self-custody wallet of the @SUPRA_Labs blockchain, has just gone live with a \"double upgrade\".\n\nThe update sees the implementation of...\n\n- In-app cross-chain swaps.\n- Push notifications on both desktop and mobile.",
+    "url": "https://x.com/BSCNews/status/2127542440454189149",
+    "images": [
+      "https://pbs.twimg.com/media/HYXvqTPWwAAcnlu.jpg"
     ],
     "video": null
   }
