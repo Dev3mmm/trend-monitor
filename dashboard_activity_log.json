@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1795833817485-lciggw",
-    "source": "x",
-    "ts": "2026-11-28T02:43:37.485Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 52,
-    "originTimestamp": "2026-11-28T01:51:40.000Z",
-    "reason": "Noise: generic tweet without content.",
-    "text": "❤️",
-    "url": "https://x.com/elonmusk/status/2126505770988548516"
-  },
-  {
-    "id": "x-1795834337616-o07l7u",
-    "source": "x",
-    "ts": "2026-11-28T02:52:17.616Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-28T02:50:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Anybody can build on Pi Network... \n\nPi Network's (@PiCoreTeam) Hackathon was launched to create apps people will actually use. Pi has more than 60 million users but lacks practical applications.\n\nWhile the rewards are enticing, $PI  revealed that the program is meant for",
-    "url": "https://x.com/BSCNews/status/2126508879915938088",
-    "images": [
-      "https://pbs.twimg.com/media/HYI64lYW8AAiHGw.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795834986309-ts3k8s",
     "source": "x",
     "ts": "2026-11-28T03:03:06.309Z",
@@ -7632,5 +7601,42 @@
     "reason": "No notable crypto-related news or move.",
     "text": "🔥 JUST IN: Tesla passes Meta to become the world's 9th largest company, at ~$1.61T.\n\nThe jump follows reports that Tesla is moving toward a merger with SpaceX, which already ranks 7th.",
     "url": "https://x.com/Cointelegraph/status/2127426758454423632"
+  },
+  {
+    "id": "x-1796053910771-rtqzh9",
+    "source": "x",
+    "ts": "2026-11-30T15:51:50.771Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-11-30T15:47:12.000Z",
+    "reason": "DeFi TVL increased significantly on the TON blockchain.",
+    "text": "Symbiosis Surged 420% and Lifted TON's TVL With It\n\nDeFi TVL on TON (@TON_Blockchain) rose about 19% in 24 hours to $45.4 million, according to DeFiLlama data from November 30.\n\nMost of the increase came from a single protocol. The cross-chain bridge @symbiosis_fi saw its TON TVL",
+    "url": "https://x.com/BSCNews/status/2127429244951101813",
+    "images": [
+      "https://pbs.twimg.com/media/HYYlVw_WMAAM4ts.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796053912922-bwpbok",
+    "source": "x",
+    "ts": "2026-11-30T15:51:52.922Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-11-30T15:45:21.000Z",
+    "reason": "LayerZero introducing Tether liquidity to the network at launch",
+    "text": "🔥 JUST IN: LayerZero's new Zero blockchain goes live today with USDT, bringing Tether's liquidity to the network from launch.",
+    "url": "https://x.com/Cointelegraph/status/2127428779903459351",
+    "images": [
+      "https://pbs.twimg.com/media/HYYlMcKXAAAuwu2.png",
+      "https://pbs.twimg.com/media/HYYlMxjWgAA7DKD.jpg"
+    ],
+    "video": null
   }
 ]
