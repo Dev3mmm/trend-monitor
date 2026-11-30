@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1795885339812-vfhef2",
-    "source": "x",
-    "ts": "2026-11-28T17:02:19.812Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-11-28T16:58:00.000Z",
-    "reason": "On-chain data point showing significant TVL decline for Stellar.",
-    "text": "What is happening to Stellar's TVL?!\n\n@StellarOrg's TVL has fallen $94.87M since reaching an all-time high of $272.84 on October 1.\n\nThis works out to a -34.8% collapse in the space of less than two months.\n\nThe exact reason behind the fall is not yet clear, but it reflects a",
-    "url": "https://x.com/BSCNews/status/2126722285952450590",
-    "images": [
-      "https://pbs.twimg.com/media/HYNEcRcXYAACQQU.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1795885929525-08w5qf",
-    "source": "x",
-    "ts": "2026-11-28T17:12:09.525Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-28T17:10:00.000Z",
-    "reason": "Vague opinion without factual claim or verification.",
-    "text": "JUST IN: Leopold Aschenbrenner predicts AI progress will TRIPLE in 2027, with Anthropic and OpenAI making over $1 TRILLION a year.\n\nThe former OpenAI researcher's 167-page letter says 2027 will bring \"about three years of progress in one,\" as AI starts speeding up its own",
-    "url": "https://x.com/coinbureau/status/2126725306119495931"
-  },
-  {
-    "id": "x-1795885934667-a8dnqu",
-    "source": "x",
-    "ts": "2026-11-28T17:12:14.667Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-11-28T17:07:57.000Z",
-    "reason": "Bank of Japan exploring integration with stablecoins and tokenized finance, a notable regulatory and technological move.",
-    "text": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
-    "url": "https://x.com/DecryptMedia/status/2126724790576619712",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1795887173713-gt473o",
     "source": "x",
     "ts": "2026-11-28T17:32:53.713Z",
@@ -7659,6 +7612,56 @@
     "text": "Digital identity on a state-run blockchain: China has finalized the rules, and they start in March. What the rules allow and what they ban ⬇️",
     "url": "https://x.com/BSCNews/status/2127519761726636413",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796076128858-me3nya",
+    "source": "x",
+    "ts": "2026-11-30T22:02:08.858Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-11-30T22:01:03.000Z",
+    "reason": "Potential regulatory investigation impacting a crypto company.",
+    "text": "🇺🇸 LATEST: TD Cowen said Democrats are expected to investigate the finances of Trump-backed World Liberty Financial ($WLFI).",
+    "url": "https://x.com/Cointelegraph/status/2127523327132549398",
+    "images": [
+      "https://pbs.twimg.com/media/HYZ7L-CWsAAZulg.jpg",
+      "https://pbs.twimg.com/media/HYZ7MMxWgAAgp7c.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796076131187-y14ypl",
+    "source": "x",
+    "ts": "2026-11-30T22:02:11.187Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-11-30T22:00:00.000Z",
+    "reason": "The tweet is about a setting change for Google services, not a crypto-related event.",
+    "text": "Google to Let Users Keep Search Services History On While Opting Out of Generative AI Training.\n\nGoogle said the new setting covers future activity in Search services, including Google Search, Maps, and Shopping, and will roll out globally over the coming months.",
+    "url": "https://x.com/DecryptMedia/status/2127523063298457939"
+  },
+  {
+    "id": "x-1796076134706-9v78n3",
+    "source": "x",
+    "ts": "2026-11-30T22:02:14.706Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 99,
+    "originTimestamp": "2026-11-30T20:22:55.000Z",
+    "reason": "Binance's failure to activate new Binance wallets before the LUNC burn date could impact user trust in the Terra Classic ecosystem.",
+    "text": "Terra Classic upgrade brings in new Binance wallets a day before the LUNC burn date\n\nTerra Classic's v4.2.0 upgrade, approved with about 91% support, was set to activate today and adds two more @binance addresses to the list exempt from the chain's burn tax.\n\nBinance missed its",
+    "url": "https://x.com/BSCNews/status/2127521804365463590",
+    "images": [
+      "https://pbs.twimg.com/media/HYZ03PeXMAA6Fpy.jpg"
+    ],
     "video": null
   }
 ]
