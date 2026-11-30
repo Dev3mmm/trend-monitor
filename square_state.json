@@ -1,9 +1,5 @@
 {
   "seen": [
-    "x-1794587562122-43hhmk",
-    "x-1794588131026-7dwxca",
-    "x-1794588138270-35vony",
-    "x-1794588737250-491s83",
     "x-1794590528342-56obqr",
     "x-1794590534162-mijeq0",
     "x-1794590539112-537tqm",
@@ -1999,19 +1995,13 @@
     "x-1796056355173-9tu8yz",
     "x-1796056358502-c7q52w",
     "x-1796056997041-0wp9ri",
-    "x-1796057608942-gviswl"
+    "x-1796057608942-gviswl",
+    "x-1796058248330-pvsmu6",
+    "x-1796058254934-4yd19g",
+    "x-1796058257448-422ac7",
+    "x-1796058259505-bancp3"
   ],
   "queue": [
-    {
-      "text": "🔥 NEW: Anthropic brings Claude Mythos 5.2 to US govt. cyber defenders through AWS GovCloud to find and fix security flaws.",
-      "url": "https://x.com/Cointelegraph/status/2127417675261337619",
-      "images": [
-        "https://pbs.twimg.com/media/HYYbEV6WsAAWcyM.jpg",
-        "https://pbs.twimg.com/media/HYYbEqcWMAArLDi.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796050957323
-    },
     {
       "text": "🔥LATEST: Anthropic has delayed training its next AI model by at least 6 WEEKS, from November to January.\n\nIn We Must Pace the Frontier, Part 2, CEO Dario Amodei said Anthropic could push training back again if it misses its January safety goals. \n\nHe wants Congress to require",
       "url": "https://x.com/coinbureau/status/2127422301658567158",
@@ -2070,20 +2060,31 @@
       ],
       "video": null,
       "enqueuedAt": 1796055156948
+    },
+    {
+      "text": "Hyperliquid to Add Bitfinex as Spot Oracle Source and Update Pricing Mechanism\n\nHyperliquid co-founder Jeff Yan said on Discord that the next network upgrade will add Bitfinex as a spot oracle source with a weight of 1. Spot oracles with fewer than three price sources will also",
+      "url": "https://x.com/WuBlockchain/status/2127447142348501192",
+      "images": [
+        "https://pbs.twimg.com/media/HYY15A5a0AAQV_v.jpg",
+        "https://pbs.twimg.com/media/HYY15QqaUAAhv0K.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1796058260572
+    },
+    {
+      "text": "🚨 JUST IN: UK PM Andy Burnham confirms the creation of a cabinet committee on AI.",
+      "url": "https://x.com/Cointelegraph/status/2127446541908484436",
+      "images": [],
+      "video": {
+        "url": "https://video.twimg.com/amplify_video/2127446515350167552/vid/avc1/1280x720/Wla65w0Di6vvDd_S.mp4?tag=16",
+        "duration": 24,
+        "gif": false,
+        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127446515350167552/img/dxbYm1FjmESvgfyr.jpg"
+      },
+      "enqueuedAt": 1796058260572
     }
   ],
   "posted": [
-    {
-      "text": "🚨 JUST IN: Binance founder CZ is considering legal action against Netflix over his portrayal in “The Altruists,” calling it defamatory.\n\nHe also suggested the series could be an attempt to shape public opinion ahead of a potential pardon for Sam Bankman-Fried.",
-      "final": "🚨 JUST IN: Binance founder CZ is considering legal action against Netflix over his portrayal in “The Altruists,” calling it defamatory.\n\nHe also suggested the series could be an attempt to shape public opinion ahead of a potential pardon for Sam Bankman-Fried.\n\n#Crypto #Binance",
-      "images": [
-        "https://pbs.twimg.com/media/HYOjSXrWsAAShx0.jpg",
-        "https://pbs.twimg.com/media/HYOjSmJXAAABz2R.jpg"
-      ],
-      "at": 1795885341959,
-      "status": "posted",
-      "link": "https://app.binance.com/uni-qr/cpos/393192080496939?r=XAQZ06ZX&l=en"
-    },
     {
       "text": "BREAKING: US stocks will begin trading 23 hours a day from December 6, but previous overnight trading systems once CANCELED $435 MILLION worth of trades.\n\nBack in 2024, US stocks traded overnight on private venues like Blue Ocean, which generated 65% of its business from South",
       "final": "BREAKING: US stocks will begin trading 23 hours a day from December 6, but previous overnight trading systems once CANCELED $435 MILLION worth of trades.\n\nBack in 2024, US stocks traded overnight on private venues like Blue Ocean, which generated 65% of its business from South\n\n#Crypto",
@@ -2649,7 +2650,17 @@
       "at": 1796056362774,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/393892585441897?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🔥 NEW: Anthropic brings Claude Mythos 5.2 to US govt. cyber defenders through AWS GovCloud to find and fix security flaws.",
+      "final": "🔥 NEW: Anthropic brings Claude Mythos 5.2 to US govt. cyber defenders through AWS GovCloud to find and fix security flaws.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HYYbEV6WsAAWcyM.jpg",
+        "https://pbs.twimg.com/media/HYYbEqcWMAArLDi.jpg"
+      ],
+      "at": 1796058260572,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796056362774
+  "lastPostAt": 1796058260572
 }
