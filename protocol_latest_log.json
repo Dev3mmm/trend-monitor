@@ -4036,5 +4036,19 @@
     "fetchedAt": "2026-11-30T08:33:06.331Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-8947268143dc63fd",
+    "title": "Exploring grouping storage slots in the database layer",
+    "url": "https://forum.bnbchain.org/t/exploring-grouping-storage-slots-in-the-database-layer/5782",
+    "description": "Exploring grouping storage slots in the database layer TL;DR We rebuilt the complete contract storage of BSC, 7.21 billion slots, in three layouts: one record per slot, one record per 16 neighbouring slots, and one record per 32. Grouping made the table 20% to 22% smaller. It did not make reads or writes faster. The per-slot layout was fastest or tied in every synthetic workload we ran. The state ",
+    "publishedAt": "2026-11-30T09:27:16.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-11-30T09:32:15.715Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
