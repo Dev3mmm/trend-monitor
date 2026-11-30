@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1795818757567-dves0c",
-    "source": "x",
-    "ts": "2026-11-27T22:32:37.567Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-27T22:30:19.000Z",
-    "reason": "Telegram urging iPhone users to update due to security vulnerabilities.",
-    "text": "🚨 TODAY: Telegram is urging iPhone users to update their iOS immediately, warning that security vulnerabilities in outdated versions put their data and accounts at risk.",
-    "url": "https://x.com/Cointelegraph/status/2126443531178840416",
-    "images": [
-      "https://pbs.twimg.com/media/HYKlHn0XYAAOOdi.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1795818759746-q79asn",
-    "source": "x",
-    "ts": "2026-11-27T22:32:39.746Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 43,
-    "originTimestamp": "2026-11-27T21:49:31.000Z",
-    "reason": "No notable crypto-related event or price movement mentioned.",
-    "text": "I've had Grok @Bot find the best Black Friday deals for me all day, and it's actually working really well. Already saved $445 on a few kitchen stools and $200 on a TV.\n\nHaving useful agents is really going to change the way we shop.",
-    "url": "https://x.com/elonmusk/status/2126443050394435854"
-  },
-  {
     "id": "x-1795818761814-wq8tpm",
     "source": "x",
     "ts": "2026-11-27T22:32:41.814Z",
@@ -7618,5 +7587,37 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "8. 8. 8.\n\nTurn any one of them on its side. That's our holding period.\n\n8 more BTC for the $SLE treasury.",
     "url": "https://x.com/saylor/status/2127403285011419600"
+  },
+  {
+    "id": "x-1796048529679-eqg26s",
+    "source": "x",
+    "ts": "2026-11-30T14:22:09.679Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-11-30T14:18:52.000Z",
+    "reason": "Notable institutional move involving a major tech company and security audits.",
+    "text": "🇺🇸 JUST IN: Nvidia expands security oversight, requiring overseas cloud providers to verify GPU locations for US audits.",
+    "url": "https://x.com/Cointelegraph/status/2127407016125833324",
+    "images": [
+      "https://pbs.twimg.com/media/HYYRUmkacAE8lE6.png",
+      "https://pbs.twimg.com/media/HYYRVEEaMAEV9i1.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796048532920-saumin",
+    "source": "x",
+    "ts": "2026-11-30T14:22:12.920Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coinbase 🛡️",
+    "ageMin": 6,
+    "originTimestamp": "2026-11-30T14:15:46.000Z",
+    "reason": "No notable move or newsworthy information provided.",
+    "text": "As we expected - very interesting news about Anthropic’s upcoming result - but not an emergency.\n\nWhat’s reportedly coming is a quantum algorithm on module lattices, the type of lattices used in NIST’s ML-DSA and ML-KEM.  It’s very important to understand that it has no practical",
+    "url": "https://x.com/coinbase/status/2127406424871346598"
   }
 ]
