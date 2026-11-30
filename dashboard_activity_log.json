@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1795802602434-6wkdpr",
-    "source": "x",
-    "ts": "2026-11-27T18:03:22.434Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 6,
-    "originTimestamp": "2026-11-27T17:56:57.000Z",
-    "reason": "No notable move or specific event is mentioned.",
-    "text": "Tonight, we’re delighted to welcome our special guests to #BinanceBlockchainWeek alongside @heyibinance.\n\nWe’re excited for what’s ahead and can’t wait for the weekend to begin!",
-    "url": "https://x.com/binance/status/2126374733050679568"
-  },
-  {
-    "id": "x-1795802606695-fzc1kw",
-    "source": "x",
-    "ts": "2026-11-27T18:03:26.695Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-11-27T17:54:07.000Z",
-    "reason": "No notable crypto-related event or price movement mentioned.",
-    "text": "🇩🇪JUST IN: Germany's parliament approves a €556 billion budget for 2027, funded with €210 billion in new borrowing to lift defense and infrastructure spending",
-    "url": "https://x.com/BSCNews/status/2126374023378399674"
-  },
-  {
     "id": "x-1795803135017-9n339w",
     "source": "x",
     "ts": "2026-11-27T18:12:15.017Z",
@@ -7534,6 +7508,43 @@
     "url": "https://x.com/BSCNews/status/2127330040937693673",
     "images": [
       "https://pbs.twimg.com/media/HYXEK8MbMAA8WqA.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796031741099-yaixj4",
+    "source": "x",
+    "ts": "2026-11-30T09:42:21.099Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-11-30T09:40:21.000Z",
+    "reason": "Confirms a potential exploit and addresses rumors, providing clarity on Cardano's security.",
+    "text": "⚡️ UPDATE: Cardano founder Charles Hoskinson addresses rumors of a potential AI-assisted cryptographic attack, confirming that neither Cardano nor Midnight was hacked.",
+    "url": "https://x.com/Cointelegraph/status/2127336923580543404",
+    "images": [
+      "https://pbs.twimg.com/media/HYXRpq8WkAAQVP6.jpg",
+      "https://pbs.twimg.com/media/HYXRqERXcAAij8W.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796031743604-63asat",
+    "source": "x",
+    "ts": "2026-11-30T09:42:23.604Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 110,
+    "originTimestamp": "2026-11-30T07:52:00.000Z",
+    "reason": "Data breach involving user information in the Latin American crypto exchange.",
+    "text": "‼️190k Latin American Crypto Users Hit By Buda(.)com Data Breach\n\nLatin American crypto exchange  says an attacker accessed its external accounting system on November 19.\n\nThe breach exposed names, national ID numbers and billing records of users across",
+    "url": "https://x.com/BSCNews/status/2127336584240398377",
+    "images": [
+      "https://pbs.twimg.com/media/HYXHhHXbQAEEnY3.png"
     ],
     "video": null
   }
