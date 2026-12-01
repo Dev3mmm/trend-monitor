@@ -1,9 +1,5 @@
 {
   "seen": [
-    "x-1794760977126-ed0eti",
-    "x-1794762234831-x7axk3",
-    "x-1794762725906-gpecfc",
-    "x-1794763307017-cpv8cv",
     "x-1794763947692-sn37ka",
     "x-1794764524960-4uhuvo",
     "x-1794764529564-xgog5t",
@@ -1999,19 +1995,13 @@
     "x-1796138544470-ifweuz",
     "x-1796138548156-p4lyv5",
     "x-1796138553862-yew2oc",
-    "x-1796139162469-40ims5"
+    "x-1796139162469-40ims5",
+    "x-1796140028803-savxxt",
+    "x-1796140032812-gaigu6",
+    "x-1796140041554-x45kgn",
+    "x-1796140045582-gd5luj"
   ],
   "queue": [
-    {
-      "text": "🇫🇷 NEW: French President Macron says Jensen Huang poses no security risk to France but awaits clarification from the US.",
-      "url": "https://x.com/Cointelegraph/status/2127757360550613273",
-      "images": [
-        "https://pbs.twimg.com/media/HYdQCUhWQAAgOyV.png",
-        "https://pbs.twimg.com/media/HYdQCrlXsAEpoR7.png"
-      ],
-      "video": null,
-      "enqueuedAt": 1796131925353
-    },
     {
       "text": "🇦🇪 JUST IN: Abu Dhabi Securities Exchange will list Grayscale's Bitcoin and Ether ETFs from Dec. 9",
       "url": "https://x.com/Cointelegraph/status/2127759836754424106",
@@ -2796,7 +2786,17 @@
       "at": 1796137925920,
       "status": "failed",
       "error": "Publishing text post...\n\n\nFailed: API error [20022]: Detected sensitive words"
+    },
+    {
+      "text": "🇫🇷 NEW: French President Macron says Jensen Huang poses no security risk to France but awaits clarification from the US.",
+      "final": "🇫🇷 NEW: French President Macron says Jensen Huang poses no security risk to France but awaits clarification from the US.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HYdQCUhWQAAgOyV.png",
+        "https://pbs.twimg.com/media/HYdQCrlXsAEpoR7.png"
+      ],
+      "at": 1796140047030,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796137925920
+  "lastPostAt": 1796140047030
 }
