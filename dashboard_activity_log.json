@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1795992228585-bhu2lr",
-    "source": "x",
-    "ts": "2026-11-29T22:43:48.585Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-11-29T22:34:38.000Z",
-    "reason": "Political event impacting crypto markets and institutions.",
-    "text": "🚨 BREAKING: Spanish Prime Minister @sanchezcastejon has conceded defeat in Sunday's general election after the conservative People's Party and Vox won a combined absolute majority.\n\nWith about 92% of votes counted, the PP had 134 seats and Vox 53, for a combined 187 in the",
-    "url": "https://x.com/BSCNews/status/2127169393327006080",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1795993347629-f8w2wb",
     "source": "x",
     "ts": "2026-11-29T23:02:27.629Z",
@@ -7788,6 +7772,24 @@
     "url": "https://x.com/Cointelegraph/status/2127830287337800180",
     "images": [
       "https://pbs.twimg.com/media/HYeSXfrW0AEr0Ub.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796149936914-mipjhr",
+    "source": "x",
+    "ts": "2026-12-01T18:32:16.914Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-01T18:25:25.000Z",
+    "reason": "Notable new use of a token in a public challenge.",
+    "text": "Midnight puts its zero-knowledge code up for a public challenge\n\nzkGolf, a contest run by @zksecurityXYZ, has added a challenge built on @MidnightNtwrk (midnight-3:native) code. The goal is a cheaper version of Midnight's SHA-256 circuit, a building block for proofs that show",
+    "url": "https://x.com/BSCNews/status/2127831448849633323",
+    "images": [
+      "https://pbs.twimg.com/media/HYeTC9qXsAAK-eA.jpg"
     ],
     "video": null
   }
