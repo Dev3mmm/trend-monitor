@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1794672129948-ao6ym2",
-    "x-1794672133834-3veo0k",
     "x-1794672698562-z2lxg3",
     "x-1794673904642-0eyaqn",
     "x-1794674532266-1yf58y",
@@ -1999,19 +1997,11 @@
     "x-1796101307049-hih6jb",
     "x-1796101312890-1z2b7v",
     "x-1796101496243-wt0y6y",
-    "x-1796102638553-ynvz74"
+    "x-1796102638553-ynvz74",
+    "x-1796103125301-csw7i1",
+    "x-1796103136454-zy8qe8"
   ],
   "queue": [
-    {
-      "text": "🚨 NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.",
-      "url": "https://x.com/Cointelegraph/status/2127591225452531992",
-      "images": [
-        "https://pbs.twimg.com/media/HYa4735WsAALYaJ.jpg",
-        "https://pbs.twimg.com/media/HYa48XRXMAAgnhG.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796092352601
-    },
     {
       "text": "⚡️  JUST IN: Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.\n\nHe shares his thoughts on the direction those could take, with obfuscation as the end goal and AI to speed up the work.",
       "url": "https://x.com/Cointelegraph/status/2127588585578656006",
@@ -2060,6 +2050,15 @@
       ],
       "video": null,
       "enqueuedAt": 1796102642351
+    },
+    {
+      "text": "🚨 UPDATE: 55% of Bitcoin supply now sits at a loss, the highest share since the last bear market bottom and a level where the past three bottoms formed, per @glassnode.",
+      "url": "https://x.com/Cointelegraph/status/2127636527454793922",
+      "images": [
+        "https://pbs.twimg.com/media/HYbiJAfXYAApSJ4.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1796103136974
     }
   ],
   "posted": [
@@ -2721,7 +2720,17 @@
       "at": 1796101317951,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/394076716704342?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.",
+      "final": "🚨 NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HYa4735WsAALYaJ.jpg",
+        "https://pbs.twimg.com/media/HYa48XRXMAAgnhG.jpg"
+      ],
+      "at": 1796103136974,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796101317951
+  "lastPostAt": 1796103136974
 }
