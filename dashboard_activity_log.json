@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1795905108155-csbsra",
-    "source": "x",
-    "ts": "2026-11-28T22:31:48.155Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-28T22:30:01.000Z",
-    "reason": "High-profile figure reacts to controversial TV series with legal implications.",
-    "text": "🚨 Binance founder @cz_binance called Netflix's The Altruists \"basically defamation\" and said he is talking to lawyers. The @netflix series about FTX's collapse casts him as a villain.\n\nZhao suggested the show may be laying groundwork for a pardon push for Sam Bankman-Fried, who",
-    "url": "https://x.com/BSCNews/status/2126805841454272765",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1795905785427-1q78pj",
-    "source": "x",
-    "ts": "2026-11-28T22:43:05.427Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 32,
-    "originTimestamp": "2026-11-28T22:10:25.000Z",
-    "reason": "Noise: generic social commentary.",
-    "text": "The horrifying plight of actual women and girls in Afghanistan. Meanwhile 'UN Free and Equal' is busy defending the right of Western men to identify as lesbians. @free_equal",
-    "url": "https://x.com/elonmusk/status/2126806430523027576"
-  },
-  {
     "id": "x-1795906310514-ihmf68",
     "source": "x",
     "ts": "2026-11-28T22:51:50.514Z",
@@ -7702,5 +7673,45 @@
     "url": "https://x.com/BSCNews/status/2127579685475303889",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796090528647-q2gqoc",
+    "source": "x",
+    "ts": "2026-12-01T02:02:08.647Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-01T02:00:56.000Z",
+    "reason": "Notable criminal penalty for a crypto-related fraud",
+    "text": "🇺🇸 NOW: A Las Vegas business owner got 12 years in prison for a $24 million crypto Ponzi scheme that posed as a profitable AI crypto-mining company to defraud over 400 investors, per US DOJ.",
+    "url": "https://x.com/Cointelegraph/status/2127583695376732377",
+    "images": [
+      "https://pbs.twimg.com/media/HYayFd5WIAE4JLE.jpg",
+      "https://pbs.twimg.com/media/HYayF-ZWwAAEiwV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796090531099-1d1tv4",
+    "source": "x",
+    "ts": "2026-12-01T02:02:11.099Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-01T02:00:00.000Z",
+    "reason": "Montra's ranking indicates significant growth in Elysium's liquidity.",
+    "text": "Is Elysium making a comeback?\n@Tyler_Did_It says Montra, the top launchpad on Hyperliquid L2 Elysium, is now the No. 2 launchpad in crypto. DefiLlama ranks it second by daily volume, behind only Pumpfun.",
+    "url": "https://x.com/DecryptMedia/status/2127583463645548599",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2127468659656245249/vid/avc1/1280x720/pr-8aqw63HxHroEl.mp4?tag=29",
+      "duration": 38,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127468659656245249/img/8JCKn8B55VeT7adx.jpg"
+    }
   }
 ]
