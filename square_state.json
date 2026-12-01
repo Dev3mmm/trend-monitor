@@ -2782,7 +2782,8 @@
       "final": "🔥 NEW: Russians have invested an estimated 3.7 trillion rubles in digital currencies, says President Vladimir Putin.\n\n\"Digital currencies are becoming an important element of the modern financial market\"\n\n#Crypto",
       "images": [],
       "at": 1796137925920,
-      "status": "posting"
+      "status": "failed",
+      "error": "Publishing text post...\n\n\nFailed: API error [20022]: Detected sensitive words"
     }
   ],
   "lastPostAt": 1796137925920
