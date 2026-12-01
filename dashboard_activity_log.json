@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1795906947905-v7qncz",
-    "source": "x",
-    "ts": "2026-11-28T23:02:27.905Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 78,
-    "originTimestamp": "2026-11-28T21:44:11.000Z",
-    "reason": "No factual claim or crypto-related content.",
-    "text": "LinkedIn is unbearably cringe.",
-    "url": "https://x.com/elonmusk/status/2126813600233017626"
-  },
-  {
     "id": "x-1795906950971-gesboh",
     "source": "x",
     "ts": "2026-11-28T23:02:30.971Z",
@@ -7727,6 +7714,22 @@
     "images": [
       "https://pbs.twimg.com/media/HYXwTsWWkAAxtGA.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796093538120-pn6trg",
+    "source": "x",
+    "ts": "2026-12-01T02:52:18.120Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-01T02:50:00.000Z",
+    "reason": "Exploit involving an extremely old Bitcoin wallet.",
+    "text": "RARE: A Bitcoin wallet untouched since July 2010 moved coins on Saturday, its first transaction in 16 years.",
+    "url": "https://x.com/BSCNews/status/2127596043542175860",
+    "images": [],
     "video": null
   }
 ]
