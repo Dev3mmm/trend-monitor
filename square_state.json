@@ -1,8 +1,5 @@
 {
   "seen": [
-    "x-1794645125390-9eyif7",
-    "x-1794648725135-nujck9",
-    "x-1794652322039-2v3zid",
     "x-1794654139240-h42b67",
     "x-1794654737195-op38ar",
     "x-1794655308424-kzky9u",
@@ -1999,18 +1996,12 @@
     "x-1796088765980-jbrfvo",
     "x-1796089940633-ik6zw0",
     "x-1796090528647-q2gqoc",
-    "x-1796090531099-1d1tv4"
+    "x-1796090531099-1d1tv4",
+    "x-1796092342499-3cgiwq",
+    "x-1796092348034-4xt3my",
+    "x-1796092352032-aefyty"
   ],
   "queue": [
-    {
-      "text": "🚨 ALERT: Cosmos Hub validators have paused the chain to patch a vulnerability that hasn't been exploited, and the team says all user funds are safe.",
-      "url": "https://x.com/Cointelegraph/status/2127568594934362309",
-      "images": [
-        "https://pbs.twimg.com/media/HYakXKrW4AAviwv.png"
-      ],
-      "video": null,
-      "enqueuedAt": 1796086954295
-    },
     {
       "text": "JUST IN: YZi Labs, formerly Binance Labs, put more money into 6 ROBOTICS companies than 87 crypto companies combined.\n\nRobotics got $242 MILLION and crypto $224 MILLION, out of $905 MILLION across 134 deals in 2025 and 2026.\n\nYet YZi Labs says crypto is its strongest-performing",
       "url": "https://x.com/coinbureau/status/2127573394384392207",
@@ -2061,20 +2052,29 @@
         "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127468659656245249/img/8JCKn8B55VeT7adx.jpg"
       },
       "enqueuedAt": 1796090531761
+    },
+    {
+      "text": "🚨 NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.",
+      "url": "https://x.com/Cointelegraph/status/2127591225452531992",
+      "images": [
+        "https://pbs.twimg.com/media/HYa4735WsAALYaJ.jpg",
+        "https://pbs.twimg.com/media/HYa48XRXMAAgnhG.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1796092352601
+    },
+    {
+      "text": "⚡️  JUST IN: Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.\n\nHe shares his thoughts on the direction those could take, with obfuscation as the end goal and AI to speed up the work.",
+      "url": "https://x.com/Cointelegraph/status/2127588585578656006",
+      "images": [
+        "https://pbs.twimg.com/media/HYa2iepWoAAaJ10.png",
+        "https://pbs.twimg.com/media/HYa2ismXQAA8ddQ.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1796092352601
     }
   ],
   "posted": [
-    {
-      "text": "🚨ALERT: Crypto Fear &amp; Greed just hit 9 in \"Extreme Fear\".\n\nThe last time fear ran this deep, $BTC gained 27.5% over the next 90 days.\n\nThat was in June. \n\nOne detail matters for investors looking for a repeat. \n\nBitcoin is already trading below its June low.\n\nIn early June, the",
-      "final": "🚨ALERT: Crypto Fear &amp; Greed just hit 9 in \"Extreme Fear\".\n\nThe last time fear ran this deep, $BTC gained 27.5% over the next 90 days.\n\nThat was in June. \n\nOne detail matters for investors looking for a repeat. \n\nBitcoin is already trading below its June low.\n\nIn early June, the\n\n#Bitcoin $BTC",
-      "images": [
-        "https://pbs.twimg.com/media/HYQIQAUaIAASfxD.jpg",
-        "https://pbs.twimg.com/media/HYQIStebQAAF0dn.jpg"
-      ],
-      "at": 1795919541147,
-      "status": "posted",
-      "link": "https://app.binance.com/uni-qr/cpos/393332228038961?r=XAQZ06ZX&l=en"
-    },
     {
       "text": "🚨With 23/5 trading, TIMING could change everything.\n\nNasdaq and NYSE Arca are aiming to launch overnight U.S. stock trading on Sunday, Dec. 6, pending system readiness and any required rule changes.\n\nThe new session would run from 9 p.m. to 4 a.m. ET. \n\nThat would give investors",
       "final": "🚨With 23/5 trading, TIMING could change everything.\n\nNasdaq and NYSE Arca are aiming to launch overnight U.S. stock trading on Sunday, Dec. 6, pending system readiness and any required rule changes.\n\nThe new session would run from 9 p.m. to 4 a.m. ET. \n\nThat would give investors\n\n#Crypto",
@@ -2683,7 +2683,16 @@
       "at": 1796090531761,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/394032526887471?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 ALERT: Cosmos Hub validators have paused the chain to patch a vulnerability that hasn't been exploited, and the team says all user funds are safe.",
+      "final": "🚨 ALERT: Cosmos Hub validators have paused the chain to patch a vulnerability that hasn't been exploited, and the team says all user funds are safe.\n\n#Crypto #Hack",
+      "images": [
+        "https://pbs.twimg.com/media/HYakXKrW4AAviwv.png"
+      ],
+      "at": 1796092352601,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796090531761
+  "lastPostAt": 1796092352601
 }
