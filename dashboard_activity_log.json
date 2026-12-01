@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1795914147634-hr4ase",
-    "source": "x",
-    "ts": "2026-11-29T01:02:27.634Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-29T01:00:00.000Z",
-    "reason": "No notable move in the token's value or functionality.",
-    "text": "⚡UPGRADE: X is testing an “Undo Refresh” feature that lets you get back to the post you were reading if your feed refreshes.\n\nWith this new button, you’ll be able to undo the refresh and pick up where you left off.",
-    "url": "https://x.com/coinbureau/status/2126843585140068633"
-  },
-  {
-    "id": "x-1795915378825-xo9box",
-    "source": "x",
-    "ts": "2026-11-29T01:22:58.825Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-11-29T01:12:00.000Z",
-    "reason": "ETF loss is significant and unusual for a crypto ETF.",
-    "text": "A tough month for Canary's spot $LTC ETF.\n\nThe one spot @litecoin ETF in the US has seen only three days of activity in November so far, all of which saw the product lose investor capital.\n\nAs a result of the three outflow days, the ETF is down -$679K on the month.\n\nThe poor",
-    "url": "https://x.com/BSCNews/status/2126846605190111372",
-    "images": [
-      "https://pbs.twimg.com/media/HYNE6AUXkAASQRd.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795915946601-f8tyx8",
     "source": "x",
     "ts": "2026-11-29T01:32:26.602Z",
@@ -7702,5 +7671,36 @@
     "reason": "No real content related to crypto or blockchain technology.",
     "text": "BREAKING: Canada warns government services could go dark after suspected AI cyberattack.",
     "url": "https://x.com/BSCNews/status/2127611685146116591"
+  },
+  {
+    "id": "x-1796098927525-bcg3fg",
+    "source": "x",
+    "ts": "2026-12-01T04:22:07.525Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-01T04:18:09.000Z",
+    "reason": "Noteworthy security incident affecting blockchain infrastructure.",
+    "text": "Cosmos Hub's Emergency Shutdown Now Has a Deadline\n\nCosmos (@cosmos) Hub validators have stopped block production to patch a newly discovered vulnerability.\n\nThe team says the flaw has not been exploited and user funds remain safe. Meanwhile, Gemini (@Gemini) has suspended",
+    "url": "https://x.com/BSCNews/status/2127618230256828854",
+    "images": [
+      "https://pbs.twimg.com/media/HYbRaSaacAAGZoO.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796098931280-fm6koe",
+    "source": "x",
+    "ts": "2026-12-01T04:22:11.280Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "PeckShieldAlert",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-01T04:12:42.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "#PeckShieldAlert In November 2026, the crypto industry experienced 64 major hacks, resulting in total losses of $268.8M, a ~95.9% month-over-month decrease from October’s $6.48B.\n\nThe Crédit Mutuel Arkéa incident (~$133M) has jumped to #6 among the largest crypto thefts of the",
+    "url": "https://x.com/PeckShieldAlert/status/2127616857666683302"
   }
 ]
