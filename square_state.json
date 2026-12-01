@@ -2744,7 +2744,8 @@
         "https://pbs.twimg.com/media/HYc_-04akAEKYiI.jpg"
       ],
       "at": 1796131344462,
-      "status": "posting"
+      "status": "failed",
+      "error": "20261201/cbfa1e6176454bcbacfea982cc6f8de5.jpg\nUploading: sq_1796131344462_1.jpg\n  Uploaded to S3, polling status...\n  Processing... (1/10)\n  Ready: https://public.bnbstatic.com/image/pgc/20261201/dc2b84cf4fbf4f578fea4c86fb806041.jpg\nPublishing...\n\n\nFailed: API error [20022]: Detected sensitive words"
     }
   ],
   "lastPostAt": 1796131344462
