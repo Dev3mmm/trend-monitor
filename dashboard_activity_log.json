@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1795936912771-47ly1l",
-    "source": "x",
-    "ts": "2026-11-29T07:21:52.771Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "PeckShieldAlert",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-29T07:14:19.000Z",
-    "reason": "Exploit resulting in loss of USDT.",
-    "text": "#PeckShieldAlert @pots_money suffered an exploit on #BNBChain, resulting in a loss of $5.7M USDT. The stolen funds are sitting in 0x25D21c...ccceD2. ibs-3:native has dropped 100%.",
-    "url": "https://x.com/PeckShieldAlert/status/2126937785773039745",
-    "images": [
-      "https://pbs.twimg.com/media/HYRmnPDbAAAMHD5.jpg",
-      "https://pbs.twimg.com/media/HYRmogcbEAAWY4c.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795937519817-64h0kv",
     "source": "x",
     "ts": "2026-11-29T07:31:59.817Z",
@@ -7720,5 +7701,21 @@
     "reason": "No notable price or movement information provided, only percentage changes for companies.",
     "text": "Major Assets DOWN In November:\n\n1.  Marvell Technology, $MRVL: -26%\n2.  Western Digital, $WDC: -13%\n3.  Super Micro, $SMCI: -28%\n4.  CoreWeave, $CRWV: -13%\n5.  Broadcom, $AVGO: -0.5%\n6.  SanDisk, $SNDK: -38%\n7.   Microsoft, $MSFT: -7%\n8.  Nebius, $NBIS: -38%\n9.   Palantir, $PLTR:",
     "url": "https://x.com/coinbureau/status/2127672549928837179"
+  },
+  {
+    "id": "x-1796112721700-6js6q1",
+    "source": "x",
+    "ts": "2026-12-01T08:12:01.700Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-01T08:09:58.000Z",
+    "reason": "Memecoin price surge without context or recent range reference is suspicious.",
+    "text": "NOW: $WOJAK memecoin surges 70% in 24 hours, pushing its weekly gains to 200%, per CoinGecko.",
+    "url": "https://x.com/BSCNews/status/2127676568466239695",
+    "images": [],
+    "video": null
   }
 ]
