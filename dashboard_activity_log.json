@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796017917341-0ycnne",
-    "source": "x",
-    "ts": "2026-11-30T05:51:57.341Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-11-30T05:42:17.000Z",
-    "reason": "No notable move or specific crypto-related news.",
-    "text": "NEW: Donald Trump calls himself a “big Modi fan” and praises India's economic performance, reversing his previous description of the economy as “dead.”",
-    "url": "https://x.com/BSCNews/status/2127277011244921102"
-  },
-  {
-    "id": "x-1796018544078-gmhkd1",
-    "source": "x",
-    "ts": "2026-11-30T06:02:24.078Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T06:00:28.000Z",
-    "reason": "No notable move in crypto prices or events.",
-    "text": "🚨 BIG: Emerging economies are set to account for more than half of global output by 2034, according to a BRICS+ Thinking report cited by Reuters. \n\nThe shift would move economic power away from developed nations and toward Asia.",
-    "url": "https://x.com/Cointelegraph/status/2127281589096755568"
-  },
-  {
     "id": "x-1796018546199-g8xplz",
     "source": "x",
     "ts": "2026-11-30T06:02:26.199Z",
@@ -7837,5 +7811,42 @@
       "https://pbs.twimg.com/media/HYe6HYVbcAAz1hs.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796161311476-aban4c",
+    "source": "x",
+    "ts": "2026-12-01T21:41:51.476Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-01T21:40:00.000Z",
+    "reason": "Notable regulatory request impacting stablecoin usage by banks.",
+    "text": "🇺🇸TODAY: The Bank Policy Institute, a lobby group for big US banks, asks the Federal Reserve for clear rules on how banks can hold and use stablecoins.",
+    "url": "https://x.com/BSCNews/status/2127880417252688260",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796161316860-oo2nlc",
+    "source": "x",
+    "ts": "2026-12-01T21:41:56.860Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-01T21:36:06.000Z",
+    "reason": "Warning from an institutional investor on quantum computing risks to Bitcoin",
+    "text": "🔥 INSIGHT: @Stacks co-founder @Muneeb Ali warns that quantum computing concerns are already causing some institutional investors to pull back from Bitcoin.\n\nHe urges Bitcoin developers to act now and accelerate upgrades to address quantum risks by 2029. #CHAINREACTION",
+    "url": "https://x.com/Cointelegraph/status/2127879437291053157",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2127879359218200577/vid/avc1/1280x720/GYzjPFqjzzTrvehP.mp4?tag=16",
+      "duration": 61,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127879359218200577/img/EYviLwaghdAZQuIX.jpg"
+    }
   }
 ]
