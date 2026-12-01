@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1795921346255-y9whum",
-    "source": "x",
-    "ts": "2026-11-29T03:02:26.255Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 8,
-    "originTimestamp": "2026-11-29T02:53:34.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "The countdown is on! Day 2 of #BinanceBlockchainWeek starts in 10 minutes. \n\nJoin the livestream on Binance Square 👉",
-    "url": "https://x.com/binance/status/2126872165069078628"
-  },
-  {
-    "id": "x-1795921351516-opduqm",
-    "source": "x",
-    "ts": "2026-11-29T03:02:31.516Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 10,
-    "originTimestamp": "2026-11-29T02:51:34.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "WLFI Sold Treasury ETH and mETH to Repay Debt, Says No WLFI Tokens Were Sold\n\nTrump family-backed World Liberty Financial (WLFI) said it sold treasury-held ETH and mETH over the past 24 hours to repay debt, consolidating three lending positions into two and significantly reducing",
-    "url": "https://x.com/WuBlockchain/status/2126871663488987320"
-  },
-  {
     "id": "x-1795923127898-mgn6gb",
     "source": "x",
     "ts": "2026-11-29T03:32:07.898Z",
@@ -7691,5 +7665,36 @@
     "reason": "No notable move or specific event described.",
     "text": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features\n\nA new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the",
     "url": "https://x.com/DecryptMedia/status/2127628759662800907"
+  },
+  {
+    "id": "x-1796102638553-ynvz74",
+    "source": "x",
+    "ts": "2026-12-01T05:23:58.553Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-01T05:17:58.000Z",
+    "reason": "Notable regulatory move involving Bitcoin and a new jurisdiction.",
+    "text": "🇰🇳 JUST IN: Bitcoin investor Olivier Janssens' Caribbean enclave \"Destiny\" is set to get its own court system and tax exemptions on Nevis, per FT.",
+    "url": "https://x.com/Cointelegraph/status/2127633279956258849",
+    "images": [
+      "https://pbs.twimg.com/media/HYbfMGbWMAAv6Ys.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796102641474-dn3y77",
+    "source": "x",
+    "ts": "2026-12-01T05:24:01.474Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-01T05:14:51.000Z",
+    "reason": "No practical threat mentioned, doesn't qualify as a noteworthy news event.",
+    "text": "BREAKING: Anthropic finds a theoretical quantum weakness in post-quantum encryption, with no practical threat today.",
+    "url": "https://x.com/BSCNews/status/2127632496062087646"
   }
 ]
