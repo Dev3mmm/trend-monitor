@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1795991519613-si5vq5",
-    "source": "x",
-    "ts": "2026-11-29T22:31:59.613Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-11-29T22:30:21.000Z",
-    "reason": "Not a notable or breaking news as the amount deployed is within typical investment ranges for such announcements.",
-    "text": "🔥 BIG: YZi Labs has deployed $242M to robotics startups across 2025 and 2026, exceeding its crypto investment.",
-    "url": "https://x.com/Cointelegraph/status/2127168315059577282",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1795991521624-llfklh",
-    "source": "x",
-    "ts": "2026-11-29T22:32:01.624Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-11-29T22:24:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Despite a massive retail community, @quantnetwork's focus remains heavily institutional - We break down why this makes sense for $QNT ... ⬇️",
-    "url": "https://x.com/BSCNews/status/2127166714358227258",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1795991656212-lahd3m",
     "source": "x",
     "ts": "2026-11-29T22:34:16.212Z",
@@ -7793,6 +7761,35 @@
       "https://pbs.twimg.com/media/HYeLgSBa0AAoj6U.png",
       "https://pbs.twimg.com/media/HYeLiRYbEAAdx_T.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796148743988-5aoz16",
+    "source": "x",
+    "ts": "2026-12-01T18:12:23.988Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-01T18:09:21.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
+    "url": "https://x.com/DecryptMedia/status/2127827405582598643"
+  },
+  {
+    "id": "x-1796148747414-0qi3qj",
+    "source": "x",
+    "ts": "2026-12-01T18:12:27.414Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-01T18:08:31.000Z",
+    "reason": "Specific institutional move with potential impact on Ripple and its ecosystem.",
+    "text": "JUST IN: ripple:native Ledger lending is delayed after a final code check found issues to fix before launch, per @XRPLOperations.",
+    "url": "https://x.com/BSCNews/status/2127827196441993421",
+    "images": [],
     "video": null
   }
 ]
