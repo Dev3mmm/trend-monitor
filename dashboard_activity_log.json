@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1795906314201-jakirb",
-    "source": "x",
-    "ts": "2026-11-28T22:51:54.201Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-28T22:45:00.000Z",
-    "reason": "Generic hype with no real content",
-    "text": "🚨 You would have made MORE money this year investing in these than in Nvidia, Bitcoin or Gold:\n\n• Rice futures +96.0%\n• Crocs $CROX +89.5%\n• Target $TGT +75.9%\n• Best Buy $BBY +55.7%\n• Brent crude futures +51.8%\n• WTI crude futures +49.4%\n• Walmart $WMT +19.5%",
-    "url": "https://x.com/coinbureau/status/2126809611323773051"
-  },
-  {
-    "id": "x-1795906316691-tz46qz",
-    "source": "x",
-    "ts": "2026-11-28T22:51:56.691Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 93,
-    "originTimestamp": "2026-11-28T21:18:23.000Z",
-    "reason": "No notable move in price.",
-    "text": "“USAID? The nice sounding agency that helps people?”\n\nreality:",
-    "url": "https://x.com/elonmusk/status/2126809382759583940"
-  },
-  {
-    "id": "x-1795906942780-6sm0fb",
-    "source": "x",
-    "ts": "2026-11-28T23:02:22.780Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 90,
-    "originTimestamp": "2026-11-28T21:31:50.000Z",
-    "reason": "No notable crypto-related move or news.",
-    "text": "Starlink helps connect schools",
-    "url": "https://x.com/elonmusk/status/2126813848846123230"
-  },
-  {
     "id": "x-1795906945667-54eh4y",
     "source": "x",
     "ts": "2026-11-28T23:02:25.667Z",
@@ -7708,5 +7669,59 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Market bottom is \"pretty close\" says CZ.\n\nSpeaking in an interview at @Binance Blockchain Week, founder @cz_binance provided hopeful comments to the crypto community.\n\nHighlighting that $BTC's cycle lows have increased significantly every cycle, he added that market bottoms only",
     "url": "https://x.com/BSCNews/status/2127583964194033703"
+  },
+  {
+    "id": "x-1796092342499-3cgiwq",
+    "source": "x",
+    "ts": "2026-12-01T02:32:22.499Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-01T02:30:51.000Z",
+    "reason": "Notable investor losses and token price drop.",
+    "text": "🚨 NOW: Trump-backed WLFI token has dropped over 60% in three days and now trades just above a penny, with investor losses at $1.84 billion, per Reuters estimates.",
+    "url": "https://x.com/Cointelegraph/status/2127591225452531992",
+    "images": [
+      "https://pbs.twimg.com/media/HYa4735WsAALYaJ.jpg",
+      "https://pbs.twimg.com/media/HYa48XRXMAAgnhG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796092348034-4xt3my",
+    "source": "x",
+    "ts": "2026-12-01T02:32:28.034Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-01T02:20:22.000Z",
+    "reason": "Ethereum researcher Vitalik Buterin discusses potential cryptographic primitives for blockchain security.",
+    "text": "⚡️  JUST IN: Vitalik Buterin says new quantum attacks on lattice cryptography show the need for backup cryptographic primitives.\n\nHe shares his thoughts on the direction those could take, with obfuscation as the end goal and AI to speed up the work.",
+    "url": "https://x.com/Cointelegraph/status/2127588585578656006",
+    "images": [
+      "https://pbs.twimg.com/media/HYa2iepWoAAaJ10.png",
+      "https://pbs.twimg.com/media/HYa2ismXQAA8ddQ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796092352032-aefyty",
+    "source": "x",
+    "ts": "2026-12-01T02:32:32.032Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-01T02:20:00.000Z",
+    "reason": "Specific institutional backing for a stablecoin.",
+    "text": "NEW: @Metaplanet and @bitFlyer have backed JPYC, Japan's first yen stablecoin issuer, in a new funding round.",
+    "url": "https://x.com/BSCNews/status/2127588493656195332",
+    "images": [],
+    "video": null
   }
 ]
