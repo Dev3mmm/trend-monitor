@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1795977759425-h22fah",
-    "source": "x",
-    "ts": "2026-11-29T18:42:39.425Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Elon Musk",
-    "ageMin": 27,
-    "originTimestamp": "2026-11-29T18:15:35.000Z",
-    "reason": "Sarcasm and conspiracy theories are not verifiable or newsworthy.",
-    "text": "USAID funded COVID research that killed millions of people!",
-    "url": "https://x.com/elonmusk/status/2127108781956087910",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1795977763172-dx6xnm",
-    "source": "x",
-    "ts": "2026-11-29T18:42:43.172Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 10,
-    "originTimestamp": "2026-11-29T18:32:41.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️\n\nThis will provide almost a gigawatt of additional power.",
-    "url": "https://x.com/elonmusk/status/2127108500866126131"
-  },
-  {
-    "id": "x-1795978349021-ppephx",
-    "source": "x",
-    "ts": "2026-11-29T18:52:29.021Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-29T18:45:00.000Z",
-    "reason": "No notable move in traditional stock markets unrelated to crypto.",
-    "text": "🚨Is the ‘Non-AI trade’ the next BIG BUY?\n\nWall Street analysts see stocks that doesn't depend on technology as the \"next buy\" across three sectors that could hold up if the selloff continues, CNBC reports.\n\nIn February, investors were looking for businesses less vulnerable to AI",
-    "url": "https://x.com/coinbureau/status/2127111601899909331"
-  },
-  {
     "id": "x-1795978960847-cwyqb7",
     "source": "x",
     "ts": "2026-11-29T19:02:40.847Z",
@@ -7770,5 +7728,58 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "Is AI The Next Phase of Crypto Trading? [Ft. Toobit] #AMA",
     "url": "https://x.com/Cointelegraph/status/2127796550105502182"
+  },
+  {
+    "id": "x-1796142207333-jnn8ta",
+    "source": "x",
+    "ts": "2026-12-01T16:23:27.333Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-01T16:19:33.000Z",
+    "reason": "Release of a new research-grade Bitcoin solution.",
+    "text": "JUST IN: PQB: Efficient Post-Quantum Bitcoin Transactions Without Softforks released today by Oren Yomtov 👀\n\n\"This is still a research-grade solution, ready for the brave advanced users with a higher risk tolerance who like to explore the boundaries of Bitcoin's abilities.\"",
+    "url": "https://x.com/BitcoinMagazine/status/2127799776175665600",
+    "images": [
+      "https://pbs.twimg.com/media/HYd2niTWAAAGrkH.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796142211032-p424hh",
+    "source": "x",
+    "ts": "2026-12-01T16:23:31.032Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-01T16:15:00.000Z",
+    "reason": "Putin calls for crypto tax rules to launch digital currency products.",
+    "text": "Putin Asks Russia's Government and Parliament to Adopt Crypto Tax Rules to Take Effect From the New Year.\n\nHe said crypto taxation and some other regulatory requirements must be settled to launch a wide range of digital currency products, at a VTB forum in Moscow on Dec. 1.",
+    "url": "https://x.com/DecryptMedia/status/2127798629134119403",
+    "images": [
+      "https://pbs.twimg.com/media/HYdLml9WIAEwe6O.jpg",
+      "https://pbs.twimg.com/media/HYdLn5dX0AAcsBX.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796142213804-n6xndc",
+    "source": "x",
+    "ts": "2026-12-01T16:23:33.804Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Cointelegraph",
+    "ageMin": 105,
+    "originTimestamp": "2026-12-01T14:38:29.000Z",
+    "reason": "Binance confirmed resolution of withdrawal issues.",
+    "text": "⚡️ UPDATE: Binance has resolved the technical issue affecting withdrawals and confirmed that all pending withdrawal requests have been cleared.",
+    "url": "https://x.com/Cointelegraph/status/2127798044355956849",
+    "images": [],
+    "video": null
   }
 ]
