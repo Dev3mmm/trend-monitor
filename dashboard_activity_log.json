@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1795923127898-mgn6gb",
-    "source": "x",
-    "ts": "2026-11-29T03:32:07.898Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-11-29T03:30:25.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "⚡️ INSIGHT: Eric Balchunas says 2.5x more people in the US own Bitcoin than an ETF, 50 million versus 20 million.",
-    "url": "https://x.com/Cointelegraph/status/2126881440482648142"
-  },
-  {
-    "id": "x-1795923134582-mfryu5",
-    "source": "x",
-    "ts": "2026-11-29T03:32:14.582Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-29T03:30:00.000Z",
-    "reason": "Nasdaq and NYSE Arca's announcement of potential overnight trading session change.",
-    "text": "🚨With 23/5 trading, TIMING could change everything.\n\nNasdaq and NYSE Arca are aiming to launch overnight U.S. stock trading on Sunday, Dec. 6, pending system readiness and any required rule changes.\n\nThe new session would run from 9 p.m. to 4 a.m. ET. \n\nThat would give investors",
-    "url": "https://x.com/coinbureau/status/2126881336485196193",
-    "images": [
-      "https://pbs.twimg.com/media/HYQUdNtagAAjpPn.jpg",
-      "https://pbs.twimg.com/media/HYQUtf0bQAAd-9g.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1795923138160-8z5ktb",
-    "source": "x",
-    "ts": "2026-11-29T03:32:18.160Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-29T03:30:00.000Z",
-    "reason": "Noise: Generic statement without any concrete information.",
-    "text": "But first, coffee.",
-    "url": "https://x.com/binance/status/2126881333867687957"
-  },
-  {
     "id": "x-1795923142984-qnt47b",
     "source": "x",
     "ts": "2026-11-29T03:32:22.984Z",
@@ -7696,5 +7651,54 @@
     "reason": "No practical threat mentioned, doesn't qualify as a noteworthy news event.",
     "text": "BREAKING: Anthropic finds a theoretical quantum weakness in post-quantum encryption, with no practical threat today.",
     "url": "https://x.com/BSCNews/status/2127632496062087646"
+  },
+  {
+    "id": "x-1796103125301-csw7i1",
+    "source": "x",
+    "ts": "2026-12-01T05:32:05.301Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-01T05:30:52.000Z",
+    "reason": "Update on Bitcoin supply loss rate reaching historically high levels.",
+    "text": "🚨 UPDATE: 55% of Bitcoin supply now sits at a loss, the highest share since the last bear market bottom and a level where the past three bottoms formed, per @glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2127636527454793922",
+    "images": [
+      "https://pbs.twimg.com/media/HYbiJAfXYAApSJ4.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796103131050-gpavhs",
+    "source": "x",
+    "ts": "2026-12-01T05:32:11.050Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-01T05:30:30.000Z",
+    "reason": "No notable move or specific event is indicated.",
+    "text": "LATEST: Michael Burry is now betting AGAINST 10 of the market's \"safest\" stocks, including Apple, Costco and JPMorgan.\n\n'Big short' Burry has bought well-out-of-the-money put options expiring in summer 2027, warning that even the market's safest stocks are vulnerable to a",
+    "url": "https://x.com/coinbureau/status/2127636436824531002"
+  },
+  {
+    "id": "x-1796103136454-zy8qe8",
+    "source": "x",
+    "ts": "2026-12-01T05:32:16.454Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-01T05:27:22.000Z",
+    "reason": "Trump Media uses Bitcoin financing to repurchase debt.",
+    "text": "Trump Media Puts its Bitcoin Stash to Work to Wipe Out Debt\n\nTrump Media has secured about $450 million in Bitcoin-backed financing.\n\nThe company used the proceeds, alongside cash, to repurchase all $883.5 million in remaining convertible notes.\n\nThe debt was originally issued to",
+    "url": "https://x.com/BSCNews/status/2127635645934039524",
+    "images": [
+      "https://pbs.twimg.com/media/HYbeCFHaMAABBA1.png"
+    ],
+    "video": null
   }
 ]
