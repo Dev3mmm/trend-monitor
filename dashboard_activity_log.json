@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1795917784186-or9nra",
-    "source": "x",
-    "ts": "2026-11-29T02:03:04.186Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-29T01:55:39.000Z",
-    "reason": "Binance's actions are significant regulatory and user protection moves.",
-    "text": "🚨 @binance is moving 7,500 $BTC from its SAFU user-protection fund back to its treasury and routing $500 million in @circle's USDC into the reserve, the exchange said in a November 28 update.",
-    "url": "https://x.com/BSCNews/status/2126857592941203729",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1795919528592-q9hx7h",
-    "source": "x",
-    "ts": "2026-11-29T02:32:08.592Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-11-29T02:30:27.000Z",
-    "reason": "No notable move related to crypto.",
-    "text": "🇺🇸 LATEST: Bernie Sanders warns that extreme wealth inequality is threatening democracy, saying the richest 1% now owns more wealth than the bottom 95% of humanity.\n\nHe claims Elon Musk alone holds more wealth than the bottom 53% of American households.\n\nSanders is calling for a",
-    "url": "https://x.com/Cointelegraph/status/2126866348428956038"
-  },
-  {
-    "id": "x-1795919534954-df1lxl",
-    "source": "x",
-    "ts": "2026-11-29T02:32:14.954Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-29T02:30:00.000Z",
-    "reason": "The tweet references a price level that is below a historical low, suggesting a potential reversal.",
-    "text": "🚨ALERT: Crypto Fear &amp; Greed just hit 9 in \"Extreme Fear\".\n\nThe last time fear ran this deep, $BTC gained 27.5% over the next 90 days.\n\nThat was in June. \n\nOne detail matters for investors looking for a repeat. \n\nBitcoin is already trading below its June low.\n\nIn early June, the",
-    "url": "https://x.com/coinbureau/status/2126866236315152668",
-    "images": [
-      "https://pbs.twimg.com/media/HYQIQAUaIAASfxD.jpg",
-      "https://pbs.twimg.com/media/HYQIStebQAAF0dn.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1795919540648-m8fgi9",
     "source": "x",
     "ts": "2026-11-29T02:32:20.648Z",
@@ -7692,5 +7644,55 @@
     "url": "https://x.com/BSCNews/status/2127623890046472257",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796101307049-hih6jb",
+    "source": "x",
+    "ts": "2026-12-01T05:01:47.049Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-01T05:00:53.000Z",
+    "reason": "The tweet doesn't provide specific, concrete information that could be verified.",
+    "text": "🚨 TODAY: Apple claims OpenAI stole at least 481 trade secrets through a talent raid, and says OpenAI's hardware chief played a key role.",
+    "url": "https://x.com/Cointelegraph/status/2127628983290241530",
+    "images": [
+      "https://pbs.twimg.com/media/HYbbSBOXYAAzSGK.jpg",
+      "https://pbs.twimg.com/media/HYbbSOOXkAAEmBU.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796101312890-1z2b7v",
+    "source": "x",
+    "ts": "2026-12-01T05:01:52.890Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-01T05:00:20.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Satoshi Era Bitcoin Wallet Wakes Up After 16 Years\n\nA Bitcoin wallet untouched since July 2010 has suddenly moved 0.05 $BTC.\n\nThe coins were worth less than half a cent when received. Today, they are worth roughly $3,000.\n\nThe transaction sparked speculation about AI and quantum",
+    "url": "https://x.com/BSCNews/status/2127628843540426829",
+    "images": [
+      "https://pbs.twimg.com/media/HYbSweKbUAAV-nw.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796101317348-xaa7os",
+    "source": "x",
+    "ts": "2026-12-01T05:01:57.348Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-01T05:00:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features\n\nA new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the",
+    "url": "https://x.com/DecryptMedia/status/2127628759662800907"
   }
 ]
