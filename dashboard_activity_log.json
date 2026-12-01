@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1795973533541-6t6h36",
-    "source": "x",
-    "ts": "2026-11-29T17:32:13.541Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 0,
-    "originTimestamp": "2026-11-29T17:31:32.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "⚡NEW: Democrats are targeting a 'tax loophole' after an investigation into Jensen Huang’s stock holdings showed how he and his wife, Lori, shielded $16 BILLION in Nvidia stock from federal gift and estate taxes, per FT.\n\nIn 2016, the Huangs put $100 MILLION in Nvidia shares into",
-    "url": "https://x.com/coinbureau/status/2127093113500168228"
-  },
-  {
-    "id": "x-1795973537403-af0xcg",
-    "source": "x",
-    "ts": "2026-11-29T17:32:17.403Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-11-29T17:30:41.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "🤖 INSIGHT: Google DeepMind’s chief says AI’s recent leap in capabilities is being driven by its ability to improve itself, according to the Financial Times.",
-    "url": "https://x.com/Cointelegraph/status/2127092898722131969"
-  },
-  {
-    "id": "x-1795973541894-8941jq",
-    "source": "x",
-    "ts": "2026-11-29T17:32:21.894Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 38,
-    "originTimestamp": "2026-11-29T16:53:34.000Z",
-    "reason": "No concrete news or move mentioned.",
-    "text": "This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. \n \nTo be clear, we have no evidence either internally or from the Pentagon that",
-    "url": "https://x.com/elonmusk/status/2127092817872695657"
-  },
-  {
     "id": "x-1795973544855-8nzqwq",
     "source": "x",
     "ts": "2026-11-29T17:32:24.855Z",
@@ -7753,5 +7714,60 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "Going LIVE in 60 minutes! Catch our AMA with @YasserXbt as we look at how @Toobit_official is approaching AI-assisted trading and multi-asset markets heading into 2027. \n\n🕜 4PM UTC",
     "url": "https://x.com/Cointelegraph/status/2127779763485893069"
+  },
+  {
+    "id": "x-1796138544470-ifweuz",
+    "source": "x",
+    "ts": "2026-12-01T15:22:24.470Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-01T15:20:01.000Z",
+    "reason": "Specific institutional move with real-world impact on Bitcoin ETFs.",
+    "text": "JUST IN: 🇦🇪 Grayscale’s Bitcoin Trust ETF GBTC will start trading in Abu Dhabi on December 9 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2127784793626513549",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2127784756909576192/vid/avc1/1280x720/Ptl708zHkKN7kQxA.mp4?tag=29",
+      "duration": 21,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HYdpFMvWAAEDbfE.jpg"
+    }
+  },
+  {
+    "id": "x-1796138548156-p4lyv5",
+    "source": "x",
+    "ts": "2026-12-01T15:22:28.156Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-01T15:18:00.000Z",
+    "reason": "New interest rate increase for USDY token",
+    "text": "NEW: @Ondo Finance increases USDY's APY from 3.75% to 3.85% starting today.",
+    "url": "https://x.com/BSCNews/status/2127784285172285843",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796138553862-yew2oc",
+    "source": "x",
+    "ts": "2026-12-01T15:22:33.862Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-01T15:14:00.000Z",
+    "reason": "Major upgrade to OpenZeppelin's Defender with increased transaction execution and monitoring capabilities.",
+    "text": "OpenZeppelin Just Got a Major Chainlink Upgrade\n\nWorkflows from @OpenZeppelin’s Defender can now run on the @Chainlink Runtime Environment (CRE).\n\nOver 97 million transactions have been executed through OpenZeppelin Defender on 100+ networks. \n\nMonitoring-triggered responses,",
+    "url": "https://x.com/BSCNews/status/2127783277742239924",
+    "images": [
+      "https://pbs.twimg.com/media/HYdg9hhWsAEJXAx.jpg"
+    ],
+    "video": null
   }
 ]
