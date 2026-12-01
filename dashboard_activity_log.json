@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796016145038-m9b4f2",
-    "source": "x",
-    "ts": "2026-11-30T05:22:25.038Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-30T05:15:19.000Z",
-    "reason": "Notable data breach affecting a significant number of users.",
-    "text": "🚨 NOW: Latin American crypto exchange Buda says a breach exposed billing data of nearly 190,000 people, but user funds were not affected.",
-    "url": "https://x.com/Cointelegraph/status/2127270228555952235",
-    "images": [
-      "https://pbs.twimg.com/media/HYWU_4fWIAAgMFE.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796016771386-czdhta",
-    "source": "x",
-    "ts": "2026-11-30T05:32:51.386Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T05:30:23.000Z",
-    "reason": "Potential interest rate hike by the Bank of Japan could affect crypto markets.",
-    "text": "🇯🇵 NEW: Bank of Japan Governor Kazuo Ueda hints at a possible interest rate hike at the December meeting, using the same language he used before past rate increases.",
-    "url": "https://x.com/Cointelegraph/status/2127274018315063603",
-    "images": [
-      "https://pbs.twimg.com/media/HYWYcRNXQAEFZpx.jpg",
-      "https://pbs.twimg.com/media/HYWYciGXkAA7U2n.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796017917341-0ycnne",
     "source": "x",
     "ts": "2026-11-30T05:51:57.341Z",
@@ -7837,5 +7800,42 @@
     "reason": "No notable move in crypto related to the tweet content.",
     "text": "🇺🇸TODAY: @JeffBezos announces Ergo, a new open AI model from @amazon that anyone can download, change, and use in their products.",
     "url": "https://x.com/BSCNews/status/2127875055145124074"
+  },
+  {
+    "id": "x-1796160960729-3584x1",
+    "source": "x",
+    "ts": "2026-12-01T21:36:00.729Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-01T21:31:00.000Z",
+    "reason": "Notable institutional use of a private transaction protocol.",
+    "text": "Monad starts testing private transactions for institutions\n\nMonad Private Settlement is now live on the @monad ($MON) testnet. Built by @category_xyz, it lets a bank or company run a private space on the network.\n\nTransactions are encrypted before they reach the public chain.",
+    "url": "https://x.com/BSCNews/status/2127878152613670946",
+    "images": [
+      "https://pbs.twimg.com/media/HYeyc_CWsAAsgxd.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796160964651-54lbb6",
+    "source": "x",
+    "ts": "2026-12-01T21:36:04.651Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-01T21:28:00.000Z",
+    "reason": "Specific institutional adoption of high-value payment system.",
+    "text": "🇺🇸 JUST IN: The Fed's FedNow, now moving $4 BILLION a day, will officially be available for use in cross-border payments.\n\nFedNow is the Fed's instant payments system, letting banks move money in seconds, 24/7.\n\nUnder the new rule:\n\n- Banks and credit unions will be able to use",
+    "url": "https://x.com/coinbureau/status/2127877399555813411",
+    "images": [
+      "https://pbs.twimg.com/media/HYe5_sUbwAAcjw0.jpg",
+      "https://pbs.twimg.com/media/HYe6HYVbcAAz1hs.png"
+    ],
+    "video": null
   }
 ]
