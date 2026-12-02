@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796059906515-siwaun",
-    "source": "x",
-    "ts": "2026-11-30T17:31:46.515Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T17:30:00.000Z",
-    "reason": "No notable move in ETH price within its recent range.",
-    "text": "Anthropic Has Delayed Pretraining of Its Next Model by at Least Six Weeks, CEO Dario Amodei Says.\n\nAmodei's new essay lays out five principles for AI legislation, including a speed limit on recursive self-improvement \"to make sure humans stay in the loop of AI development.\"",
-    "url": "https://x.com/DecryptMedia/status/2127455114848067837"
-  },
-  {
-    "id": "x-1796059909328-szihip",
-    "source": "x",
-    "ts": "2026-11-30T17:31:49.328Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T17:29:37.000Z",
-    "reason": "Significant institutional failure and price impact revealed.",
-    "text": "🚨 JUST IN: World Liberty Financial's turmoil deepens as its treasury wallets dump $8.4 MILLION more in ETH and SOL to defend it’s leveraged loan.\n\n$WLFI has plunged -70% in just four days, including a -21% drop in the past 24 hours.\n\nThe wallets sold 4,350 ETH and 18,392 SOL for",
-    "url": "https://x.com/coinbureau/status/2127455020992057495",
-    "images": [
-      "https://pbs.twimg.com/media/HYY85FibIAApIBE.jpg",
-      "https://pbs.twimg.com/media/HYY88L8aYAADg6l.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796059911572-rbtwg5",
-    "source": "x",
-    "ts": "2026-11-30T17:31:51.572Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-30T17:26:58.000Z",
-    "reason": "Notable bank adoption of crypto with major Russian financial institution.",
-    "text": "🇷🇺JUST IN: Sberbank, Russia's largest bank, now lets customers open a crypto wallet in its mobile app, with $BTC, $ETH and $USDT trading opening in phases from December 1.",
-    "url": "https://x.com/BSCNews/status/2127454353175064587",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796060544072-xpymgs",
     "source": "x",
     "ts": "2026-11-30T17:42:24.072Z",
@@ -7837,5 +7789,53 @@
     "reason": "Generic promotion without a specific event or move.",
     "text": "Season 13 of the Binance Spot Trading Tournament is here.\n\nTrade eligible Spot pairs for your chance to share up to 1,000,000 $MMT in token vouchers.\n\nJoin now →",
     "url": "https://x.com/binance/status/2128104978371805297"
+  },
+  {
+    "id": "x-1796216547277-zxmw4p",
+    "source": "x",
+    "ts": "2026-12-02T13:02:27.277Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T13:01:08.000Z",
+    "reason": "Notable SEC submission for tokenized stock trading on-chain.",
+    "text": "🇺🇸 NEW: Injective submits its third policy letter to the SEC, urging the regulator to allow onchain orderbooks for tokenized stock trading in the US.",
+    "url": "https://x.com/Cointelegraph/status/2128112229765554449",
+    "images": [
+      "https://pbs.twimg.com/media/HYiSyDfWkAA8gTV.png",
+      "https://pbs.twimg.com/media/HYiSycdXIAE5NGf.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796216550360-c0ywvl",
+    "source": "x",
+    "ts": "2026-12-02T13:02:30.360Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-02T12:53:56.000Z",
+    "reason": "Whale withdrawal of significant amount of BTC from a regulated German exchange.",
+    "text": "🇩🇪BREAKING: Whale withdraws 26,630 $BTC, valued at $1.6B, from Germany's Börse Stuttgart Exchange.",
+    "url": "https://x.com/BSCNews/status/2128110418577027215",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796216553687-ruy84j",
+    "source": "x",
+    "ts": "2026-12-02T13:02:33.687Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-02T12:53:00.000Z",
+    "reason": "No notable move or newsworthy development.",
+    "text": "Kaskad Resumes Development of Kaspa L1... \n\nAfter going live on Igra Labs, Robinhood, and Hemi, Kaskad (@AppKaskad) reveals that it will resume development on Kaspa L1.\n\nKaskad’s next objective is native KAS lending, a major milestone for Kaspa. \n\nIn the meantime, no release date",
+    "url": "https://x.com/BSCNews/status/2128110181527535999"
   }
 ]
