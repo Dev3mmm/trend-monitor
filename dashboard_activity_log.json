@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1796043098919-pplxkj",
-    "source": "x",
-    "ts": "2026-11-30T12:51:38.919Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-30T12:43:45.000Z",
-    "reason": "The statement lacks concrete evidence or data to verify the claim that Bitcoin has \"probably\" bottomed.",
-    "text": "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
-    "url": "https://x.com/DecryptMedia/status/2127383078163075559",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796043772394-y22zxz",
-    "source": "x",
-    "ts": "2026-11-30T13:02:52.394Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "CertiK Alert",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T13:00:02.000Z",
-    "reason": "Exploits and phishing losses highlighted by CertiK, providing concrete data on security issues.",
-    "text": "#CertiKStatsAlert 🚨\n\nIn November we've confirmed ~$265.8M lost to exploits and phishing.\n\nFrench bank Crédit Mutuel Arkéa alone accounted for ~$133M, about half of November's losses.\n\nMore details below 👇\n\nCertiK Report Security Dashboard 👇",
-    "url": "https://x.com/CertiKAlert/status/2127387176216285540",
-    "images": [
-      "https://pbs.twimg.com/media/HYX1lZaWEAAilDg.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796043775609-hl5295",
-    "source": "x",
-    "ts": "2026-11-30T13:02:55.609Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-30T13:00:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "That’s a wrap on #BinanceBlockchainWeek Bangkok 🇹🇭\n\nTwo days of ideas, conversations, and momentum around what’s next for finance.\n\nThank you to everyone who showed up, shared, and built with us.\n\nMore than memories. Momentum.\n\nSee you next year. 💛",
-    "url": "https://x.com/binance/status/2127387167966236886"
-  },
-  {
     "id": "x-1796043777903-tsg7ax",
     "source": "x",
     "ts": "2026-11-30T13:02:57.903Z",
@@ -7784,5 +7737,57 @@
     "reason": "No notable move in crypto indicated.",
     "text": "🇺🇸 NOW: Nvidia CEO Jensen Huang left lawmakers unsatisfied after over 11 hours of closed-door testimony, per CNN. \n\nHe repeatedly said he didn't know or recall details about his ties to a suspected Chinese spy and a chip smuggling network.",
     "url": "https://x.com/Cointelegraph/status/2127968711281696868"
+  },
+  {
+    "id": "x-1796184151206-25jks8",
+    "source": "x",
+    "ts": "2026-12-02T04:02:31.206Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T04:00:51.000Z",
+    "reason": "No notable crypto-related event mentioned.",
+    "text": "🇺🇸 BIG: The Congress passed the Bipartisan American Affordability and Jobs Act in a 249-176 House vote. \n\nThe major permitting reform bill, which cuts red tape on energy, infrastructure and factory projects, now heads to President Trump's desk.",
+    "url": "https://x.com/Cointelegraph/status/2127976262794666108"
+  },
+  {
+    "id": "x-1796184156654-dluy1h",
+    "source": "x",
+    "ts": "2026-12-02T04:02:36.654Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T04:00:01.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Quantus CEO: Should Satoshi's Bitcoin Be Frozen?\n\nChristopher Smith @YuviLightman  , founder and CEO of the post-quantum blockchain Quantus, said in an interview with Wu Blockchain that the public keys of Satoshi's early Bitcoin addresses sit directly on-chain, making those coins",
+    "url": "https://x.com/WuBlockchain/status/2127976053830230259",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2127771381614215168/vid/avc1/1280x720/t4HEQm20ZiftHFmI.mp4?tag=29",
+      "duration": 111,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127771381614215168/img/Q5vOSvAV8YWCwdRj.jpg"
+    }
+  },
+  {
+    "id": "x-1796184162306-b635yv",
+    "source": "x",
+    "ts": "2026-12-02T04:02:42.306Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-02T03:52:25.000Z",
+    "reason": "No notable move, price is well within the recent trading range.",
+    "text": "Is Satoshi's $66B Bitcoin Really Safe? Cardano Founder Sounds Alarm\n\nCardano (@Cardano) $ADA founder Charles Hoskinson (@IOHK_Charles) warned that powerful quantum computers could eventually expose Satoshi's dormant 1.1 million $BTC. \n\nHe said there may be no way to protect those",
+    "url": "https://x.com/BSCNews/status/2127974140577788075",
+    "images": [
+      "https://pbs.twimg.com/media/HYgU6X_aQAAqZgc.png"
+    ],
+    "video": null
   }
 ]
