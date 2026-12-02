@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796071397276-1d3j5t",
-    "source": "x",
-    "ts": "2026-11-30T20:43:17.276Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 8,
-    "originTimestamp": "2026-11-30T20:34:28.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "Years where people declared Bitcoin dead:\n\n2008\n2009\n2010\n2011\n2012\n2013\n2014\n2015\n2016\n2017\n2018\n2019\n2020\n2021\n2022\n2023\n2024\n2025\n2026",
-    "url": "https://x.com/coinbase/status/2127501538142928998"
-  },
-  {
-    "id": "x-1796072519237-ppcj9e",
-    "source": "x",
-    "ts": "2026-11-30T21:01:59.237Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-11-30T21:01:00.000Z",
-    "reason": "Notable regulatory move impacting token projects.",
-    "text": "Cardano Foundation releases a free editor for MiCA whitepapers\n\n@Cardano_CF has launched a web-based tool that walks token projects through the disclosures Europe's crypto rulebook requires. It exports the document in the machine-readable format EU regulators have demanded since",
-    "url": "https://x.com/BSCNews/status/2127508215126753706",
-    "images": [
-      "https://pbs.twimg.com/media/HYZlgMVXwAAmqyx.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796072523676-3mq3x8",
     "source": "x",
     "ts": "2026-11-30T21:02:03.676Z",
@@ -7825,5 +7794,41 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Apple beat Stretch. The rest of the Magnificent Seven didn’t. Our Digital Credit, $STRC, returned 14.4% over the past year.",
     "url": "https://x.com/saylor/status/2128152886727397534"
+  },
+  {
+    "id": "x-1796227369223-43pp24",
+    "source": "x",
+    "ts": "2026-12-02T16:02:49.223Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T16:00:09.000Z",
+    "reason": "Regulatory warning about Binance's red flags",
+    "text": "Binance will never contact you out of the blue to offer investment advice, promise guaranteed returns, or ask you to send us money.\n\nIf someone claiming to represent Binance does ANY of these things, it's a red flag.\n\nRead more tips in our security blog:",
+    "url": "https://x.com/binance/status/2128157280520540287",
+    "images": [
+      "https://pbs.twimg.com/media/HYi7w59XEAA6Ik6.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796227372725-nh8ae1",
+    "source": "x",
+    "ts": "2026-12-02T16:02:52.725Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-02T15:56:19.000Z",
+    "reason": "Stellar is the first on-chain sovereign bond to receive SEC recognition.",
+    "text": "Stellar Powers the First SEC-Registered Onchain Sovereign Bond\n\nMarshall Islands' USDM1 bond has been made effective under US SEC Schedule B of the Securities Act of 1933, making it the first on-chain sovereign bond to receive such recognition. \n\nThis treasury-backed and",
+    "url": "https://x.com/BSCNews/status/2128156314496807408",
+    "images": [
+      "https://pbs.twimg.com/media/HYi6ueyX0AAhkKc.jpg"
+    ],
+    "video": null
   }
 ]
