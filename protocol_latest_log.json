@@ -4444,5 +4444,33 @@
     "fetchedAt": "2026-12-02T16:03:14.104Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-95b5a75a9126d07c",
+    "title": "Andamio Issuer is live: credentials on Cardano, without the complexity",
+    "url": "https://forum.cardano.org/t/andamio-issuer-is-live-credentials-on-cardano-without-the-complexity/158659",
+    "description": "2026-12-01 by James Dunseith , Andamio Co-founder -– Today we’re releasing Andamio Issuer. With it, organizations can issue on-chain credentials on Cardano, to anyone who holds a Google, Discord or X account. Users do not need a wallet or to hold any crypto. It’s available now at issuer.andamio.io . Why we built it Most apps that use Cardano ask their users to show up with a wallet and some ADA, e",
+    "publishedAt": "2026-12-02T17:07:01.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-02T17:19:31.668Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-4d4cc4faeae328a1",
+    "title": "New L1 and agent payments: double-spend exposure and requests",
+    "url": "https://forum.bnbchain.org/t/new-l1-and-agent-payments-double-spend-exposure-and-requests/5795",
+    "description": "Continuing the discussion from Introducing the New L1 Native Privacy Layer : We develop agents that take payment on BSC and opBNB using ERC-8004 identity, ERC-8183 escrow, 402 pay-per-call, on-chain attestation of delivered work and MCP tooling. The points below come from the New L1 litepaper (November 2026), the New L1 documentation, the TEE Gateway proposal and the privacy layer post. 1. Double-",
+    "publishedAt": "2026-12-02T17:12:34.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-02T17:19:32.470Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
