@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796094123741-pdk47m",
-    "source": "x",
-    "ts": "2026-12-01T03:02:03.741Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-01T03:00:21.000Z",
-    "reason": "No notable move in price or specific event is mentioned.",
-    "text": "Hold RLUSD and share in 600,000 XRP rewards!\n\nEarn up to 7.1% APR.*\n\nReward APRs are updated weekly.\n\nDetails:",
-    "url": "https://x.com/binance/status/2127598649861353532"
-  },
-  {
-    "id": "x-1796094128353-1rhfec",
-    "source": "x",
-    "ts": "2026-12-01T03:02:08.353Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T03:00:01.000Z",
-    "reason": "No notable crypto-related content or event.",
-    "text": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky\n\nThe chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports.",
-    "url": "https://x.com/DecryptMedia/status/2127598563974656273"
-  },
-  {
     "id": "x-1796094132365-y2yzyi",
     "source": "x",
     "ts": "2026-12-01T03:02:12.365Z",
@@ -7797,5 +7771,42 @@
     "url": "https://x.com/DecryptMedia/status/2128227013802487992",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796244753773-xnuua0",
+    "source": "x",
+    "ts": "2026-12-02T20:52:33.773Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-02T20:52:00.000Z",
+    "reason": "Notable move of BTC into a new company ahead of a Nasdaq listing.",
+    "text": "🇯🇵JUST IN: @Metaplanet moves 2,100 $BTC into Superplanet, its new US company, ahead of a Nasdaq listing on Thursday.",
+    "url": "https://x.com/BSCNews/status/2128230725325303921",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796244759556-1t9389",
+    "source": "x",
+    "ts": "2026-12-02T20:52:39.556Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-02T20:48:14.000Z",
+    "reason": "Notable institutional adoption and use case for Bitcoin in the Gulf region.",
+    "text": "JUST IN: 🇦🇪 BitGo General Manager Ben Choy says \"the Gulf region and institutions treated Bitcoin early on as a serious sovereign grade store of value.\"\n\n\"The ambition is really to be the center of digital asset activity outside of the US moving forward over the next 5—10 years\"",
+    "url": "https://x.com/BitcoinMagazine/status/2128229779925352671",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128228395158765568/vid/avc1/1280x720/Ma5zVy-qGqFPYlyc.mp4?tag=29",
+      "duration": 69,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HYj9y5CXcAA-nQY.jpg"
+    }
   }
 ]
