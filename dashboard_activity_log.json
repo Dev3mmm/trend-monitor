@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796043781416-g9gir6",
-    "source": "x",
-    "ts": "2026-11-30T13:03:01.416Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-30T12:59:43.000Z",
-    "reason": "Michael Saylor, CEO of MicroStrategy, has made a significant purchase of Bitcoin.",
-    "text": "🔥 JUST IN: Michael Saylor's Strategy buys another 1,195 $BTC over the past week.",
-    "url": "https://x.com/Cointelegraph/status/2127387096373670109",
-    "images": [
-      "https://pbs.twimg.com/media/HYX_QYOagAApjH5.jpg",
-      "https://pbs.twimg.com/media/HYX_SG-bEAA2xvx.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796044383305-xtps35",
-    "source": "x",
-    "ts": "2026-11-30T13:13:03.305Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-30T13:07:06.000Z",
-    "reason": "No notable move or concrete information provided.",
-    "text": "Morning Minute: AI Encryption Panic—Real or FUD?",
-    "url": "https://x.com/DecryptMedia/status/2127388954290745451"
-  },
-  {
-    "id": "x-1796044388609-tm9ba4",
-    "source": "x",
-    "ts": "2026-11-30T13:13:08.609Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-30T13:05:25.000Z",
-    "reason": "Michael Saylor's purchase is significant but not necessarily breaking news without more context or details.",
-    "text": "JUST IN: Michael Saylor bought 1,195 $BTC for $71 Million, its largest purchase in November.",
-    "url": "https://x.com/BSCNews/status/2127388529420304666",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796044395031-656uq7",
     "source": "x",
     "ts": "2026-11-30T13:13:15.031Z",
@@ -7789,5 +7741,61 @@
     "reason": "Warren Buffett is not known to make crypto related announcements.",
     "text": "BREAKING: Legendary investor Warren Buffett has died at 96.",
     "url": "https://x.com/BSCNews/status/2127978675224424551"
+  },
+  {
+    "id": "x-1796185924041-mbsmev",
+    "source": "x",
+    "ts": "2026-12-02T04:32:04.041Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T04:30:38.000Z",
+    "reason": "Stablecoin regulatory compliance issue revealed",
+    "text": "🚨 LATEST: Trump-linked World Liberty Financial's $USD1 stablecoin lags rivals in meeting the requirements of the GENIUS Act, per Bloomberg. \n\nMost of its reserves sit in a money-market fund with assets the law doesn't allow.",
+    "url": "https://x.com/Cointelegraph/status/2127983757017702824",
+    "images": [
+      "https://pbs.twimg.com/media/HYgd8ZyXMAAlukZ.jpg",
+      "https://pbs.twimg.com/media/HYgd8w0WgAAlTcM.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796185927650-5qibme",
+    "source": "x",
+    "ts": "2026-12-02T04:32:07.650Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T04:30:00.000Z",
+    "reason": "Notable institutional move with specific monetary values.",
+    "text": "American Bitcoin Can Get Up to About $460.7 Million From Hut 8 to Vacate Four Mining Sites.\n\nHut 8, its majority shareholder, issued a removal notice covering about 14.9 EH/s that would bring about $243.4 million, while American Bitcoin keeps its fleet, an SEC filing shows.",
+    "url": "https://x.com/DecryptMedia/status/2127983597705732326",
+    "images": [
+      "https://pbs.twimg.com/media/HYfpI5zWsAAG0yj.png",
+      "https://pbs.twimg.com/media/HYfpXrUXwAA1kXB.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796185931640-btkafn",
+    "source": "x",
+    "ts": "2026-12-02T04:32:11.640Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-02T04:25:08.000Z",
+    "reason": "ETF outflows indicate XRP's declining popularity in the US market.",
+    "text": "XRP ETF Outflows End a Seven Month Winning Streak\n\nUS spot $XRP (@XRP) ETFs recorded $21.53 million in net outflows in November, ending seven straight months of inflows, per SoSoValue data. \n\nThe funds had attracted nearly $600 million since April. The reversal came as XRP",
+    "url": "https://x.com/BSCNews/status/2127982374751519191",
+    "images": [
+      "https://pbs.twimg.com/media/HYgah9ebsAACO5_.png"
+    ],
+    "video": null
   }
 ]
