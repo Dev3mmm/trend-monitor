@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796052748963-wkttfl",
-    "source": "x",
-    "ts": "2026-11-30T15:32:28.963Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-11-30T15:25:20.000Z",
-    "reason": "No notable move in crypto markets.",
-    "text": "🚨 LATEST: Anthropic delays training its next AI model by at least six weeks over safety concerns.\n\nCEO Dario Amodei proposes a 60–90-day speed limit on AI self-improvement to keep humans in control.",
-    "url": "https://x.com/Cointelegraph/status/2127423744628977896"
-  },
-  {
-    "id": "x-1796053342441-c2idga",
-    "source": "x",
-    "ts": "2026-11-30T15:42:22.441Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 0,
-    "originTimestamp": "2026-11-30T15:41:45.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨ALERT: Hacking group Whitearmor is demanding $15 MILLION in Bitcoin after claiming it stole 12 GB of data from Foxconn, HackRisk reports.\n\nFoxconn is a Taiwanese electronics manufacturer that assembles iPhones for Apple and builds AI servers.\n\nHowever, the breach claim remains",
-    "url": "https://x.com/coinbureau/status/2127427872696779076",
-    "images": [
-      "https://pbs.twimg.com/media/HYYhVNVbEAAGD7z.png",
-      "https://pbs.twimg.com/media/HYYixgBbkAAS9g3.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796053346619-3r2nno",
     "source": "x",
     "ts": "2026-11-30T15:42:26.619Z",
@@ -7812,5 +7780,44 @@
       "https://pbs.twimg.com/media/HYhk2ypb0AAtQRz.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796205729235-1c9lr7",
+    "source": "x",
+    "ts": "2026-12-02T10:02:09.235Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T10:01:00.000Z",
+    "reason": "Security issues lead to withdrawal of validator votes.",
+    "text": "Ripple Pulls Back XRP Ledger Lending Plans After Security Issues\n\nRipple (@Ripple) has withdrawn its validator votes on two major XRP Ledger (@XRP) $XRP amendments.\n\nThe Lending Protocol and Single Asset Vault both face further review after issues emerged during formal",
+    "url": "https://x.com/BSCNews/status/2128066896889008183",
+    "images": [
+      "https://pbs.twimg.com/media/HYguwZ2aQAAO7xl.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796205731796-p6xg1v",
+    "source": "x",
+    "ts": "2026-12-02T10:02:11.796Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T10:00:02.000Z",
+    "reason": "Notable quote from an institutional perspective on the cautious approach to crypto investments.",
+    "text": "@MidChains_ CEO Basil Al Askari says big investors are still interested in crypto but are taking it slowly.\n\n\"My view is is that institutions are looking at this opportunistically but approaching with caution because there's still so much uncertainty uncertainty in the world.\"",
+    "url": "https://x.com/Cointelegraph/status/2128066655406497961",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128058921512497152/vid/avc1/1280x720/W6_gZ0JMnDZ5POwy.mp4?tag=29",
+      "duration": 1508,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128058921512497152/img/zDfU_Xz8BRqcFp21.jpg"
+    }
   }
 ]
