@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796047970868-qzknk6",
-    "source": "x",
-    "ts": "2026-11-30T14:12:50.868Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 72,
-    "originTimestamp": "2026-11-30T13:00:03.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "8. 8. 8.\n\nTurn any one of them on its side. That's our holding period.\n\n8 more BTC for the $SLE treasury.",
-    "url": "https://x.com/saylor/status/2127403285011419600"
-  },
-  {
-    "id": "x-1796048529679-eqg26s",
-    "source": "x",
-    "ts": "2026-11-30T14:22:09.679Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-30T14:18:52.000Z",
-    "reason": "Notable institutional move involving a major tech company and security audits.",
-    "text": "🇺🇸 JUST IN: Nvidia expands security oversight, requiring overseas cloud providers to verify GPU locations for US audits.",
-    "url": "https://x.com/Cointelegraph/status/2127407016125833324",
-    "images": [
-      "https://pbs.twimg.com/media/HYYRUmkacAE8lE6.png",
-      "https://pbs.twimg.com/media/HYYRVEEaMAEV9i1.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796048532920-saumin",
-    "source": "x",
-    "ts": "2026-11-30T14:22:12.920Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 6,
-    "originTimestamp": "2026-11-30T14:15:46.000Z",
-    "reason": "No notable move or newsworthy information provided.",
-    "text": "As we expected - very interesting news about Anthropic’s upcoming result - but not an emergency.\n\nWhat’s reportedly coming is a quantum algorithm on module lattices, the type of lattices used in NIST’s ML-DSA and ML-KEM.  It’s very important to understand that it has no practical",
-    "url": "https://x.com/coinbase/status/2127406424871346598"
-  },
-  {
     "id": "x-1796049146934-isfb85",
     "source": "x",
     "ts": "2026-11-30T14:32:26.934Z",
@@ -7788,5 +7743,63 @@
     "reason": "No notable move or specific event is reported.",
     "text": "NEW: Jensen Huang's marathon testimony leaves lawmakers across party lines unsatisfied, with several questioning the national security risks tied to his leadership, per CNN.",
     "url": "https://x.com/BSCNews/status/2128009599777468763"
+  },
+  {
+    "id": "x-1796193131168-35p22q",
+    "source": "x",
+    "ts": "2026-12-02T06:32:11.168Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T06:30:37.000Z",
+    "reason": "Notable regulatory move affecting a crypto sports betting platform.",
+    "text": "🇺🇸 NOW: Kalshi will stop accepting sports bets from New York users under 21 after a judge approved the company's proposal amid its legal fight with the state's attorney general.",
+    "url": "https://x.com/Cointelegraph/status/2128013954152587403",
+    "images": [
+      "https://pbs.twimg.com/media/HYg5aDAWoAAnhxb.jpg",
+      "https://pbs.twimg.com/media/HYg5aRaWoAAv9ku.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796193134065-1e3rbm",
+    "source": "x",
+    "ts": "2026-12-02T06:32:14.065Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T06:30:00.000Z",
+    "reason": "Regulatory attention on a depeg event",
+    "text": "🇺🇸 LATEST: US Comptroller Jonathan Gould said the OCC plans to look into this weekend's $USD1 depeg, since the agency oversees the stablecoin's issuer.",
+    "url": "https://x.com/Cointelegraph/status/2128013797315203221",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2127881772876619777/vid/avc1/1316x736/vPZeiFbyrAqP_pI7.mp4?tag=29",
+      "duration": 88,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2127881772876619777/img/0n4Q38ZF05qftrer.jpg"
+    }
+  },
+  {
+    "id": "x-1796193137494-y1bb9f",
+    "source": "x",
+    "ts": "2026-12-02T06:32:17.494Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-02T06:27:45.000Z",
+    "reason": "Finance Minister confirms Russia will not include Bitcoin in state reserves.",
+    "text": "Russia Makes a Big Revelation About Its Bitcoin Reserve Plans\n\nRussia has no plans to add Bitcoin $BTC or other cryptocurrencies to its national reserves.\n\nFinance Minister, Anton Siluanov, stated that crypto is too volatile for the state reserves, which he considers to be a",
+    "url": "https://x.com/BSCNews/status/2128013232724177199",
+    "images": [
+      "https://pbs.twimg.com/media/HYgwWUGa0AAu2Ei.png"
+    ],
+    "video": null
   }
 ]
