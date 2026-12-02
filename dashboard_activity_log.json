@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796069017022-v1bi6u",
-    "source": "x",
-    "ts": "2026-11-30T20:03:37.022Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-30T20:00:02.000Z",
-    "reason": "Vague opinion without factual claim or basis.",
-    "text": "🔥BULLISH: Fundstrat’s Tom Lee says the S&amp;P 500 could rally 20% in 2027, with the best odds of a double-digit gain since 2023.\n\nHe sees the best odds of a double-digit gain since 2023.\n\nLee dates the current bull market to 2022. He says businesses have yet to overinvest, leaving",
-    "url": "https://x.com/coinbureau/status/2127492874095013984"
-  },
-  {
-    "id": "x-1796069020801-f0xn47",
-    "source": "x",
-    "ts": "2026-11-30T20:03:40.801Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-30T19:59:59.000Z",
-    "reason": "Noise: generic observation without factual claim or concrete price information.",
-    "text": "临睡前突然发现，一个是 Brent 和 WTI 的价差超过了 8 美元，其次是 BZUSDT 的价格高于 UKOIL 的价格，空一下试试。\n\n目前做空油价都是做短期的，赚点就跑，最多就是留一点底仓，资金费率高的时候底仓我都不留。\n\n目前觉得能在圣诞节前解决美国和伊朗的战争可能并不容易。\n\n一个 @Gate ，交易更多市场",
-    "url": "https://x.com/PhyrexNi/status/2127492861499519472"
-  },
-  {
-    "id": "x-1796069024765-i9hrx5",
-    "source": "x",
-    "ts": "2026-11-30T20:03:44.765Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-30T19:58:47.000Z",
-    "reason": "Potential regulatory or legal scrutiny for a major tech company.",
-    "text": "🔥 NEW: Amazon Prime Video premieres its new docuseries “The Boy Who Stole Billions?”. It explores the rise and fall of FTX founder Sam Bankman-Fried.",
-    "url": "https://x.com/Cointelegraph/status/2127492560063013143",
-    "images": [
-      "https://pbs.twimg.com/media/HYZfNVJX0AAL7NN.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796069028363-1vxovt",
     "source": "x",
     "ts": "2026-11-30T20:03:48.363Z",
@@ -7831,5 +7787,58 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "🐐 WHY WARREN BUFFETT WAS THE GOAT OF INVESTING\n\nWarren Buffett bought American Express after a salad oil scandal, backed Goldman Sachs in a financial crisis and built one of his biggest positions in his 80s.\n\nHere are five investments that show how the Oracle of Omaha earned his",
     "url": "https://x.com/coinbureau/status/2128142142271029753"
+  },
+  {
+    "id": "x-1796224929551-fm5fkn",
+    "source": "x",
+    "ts": "2026-12-02T15:22:09.551Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-02T15:18:13.000Z",
+    "reason": "Japanese crypto exchange planning crypto-backed loans, potentially significant for institutional adoption.",
+    "text": "🇯🇵UPDATE: Japanese crypto exchange SBI VC Trade planning to launch $BTC-backed Yen loans next year.",
+    "url": "https://x.com/BSCNews/status/2128146726389235946",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796224933476-1vzko3",
+    "source": "x",
+    "ts": "2026-12-02T15:22:13.476Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-02T15:13:57.000Z",
+    "reason": "Specific institutional move with tangible product launch.",
+    "text": "JUST IN: 🇯🇵 Japanese crypto exchange SBI VC Trade plans to launch Bitcoin-backed yen loans in 2027 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2128145651485573164",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128145621110394881/vid/avc1/1280x720/mfe3fwlpvsIdUqT0.mp4?tag=29",
+      "duration": 18,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HYixPx7XAAENarS.jpg"
+    }
+  },
+  {
+    "id": "x-1796224938968-1631lk",
+    "source": "x",
+    "ts": "2026-12-02T15:22:18.968Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-02T15:13:40.000Z",
+    "reason": "THORChain nodes controlled by potential hackers voted to reopen ETH swaps.",
+    "text": "🚨 EXCLUSIVE: THORChain nodes registered to just two wallets cast 11 of 19 votes to reopen ETH swaps after the $1.5B Bybit hack.\n\nCointelegraph linked one wallet responsible for 6 votes to co-founder Chad Barraford.",
+    "url": "https://x.com/Cointelegraph/status/2128145584288891349",
+    "images": [],
+    "video": null
   }
 ]
