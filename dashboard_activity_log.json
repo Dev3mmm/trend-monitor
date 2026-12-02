@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796073736691-pah3ui",
-    "source": "x",
-    "ts": "2026-11-30T21:22:16.691Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-30T21:16:59.000Z",
-    "reason": "No notable crypto-related information provided.",
-    "text": "November's scoreboard: Nvidia lost over $1.2 TRILLION in market value, while Amazon added about $200 BILLION.\n\nHow the best-known names in tech, AI and chips did in November:\n\nMost UP:\n1. Anthropic $ANT: +28% (from its $83 IPO price)\n2. Amazon $AMZN: +8%\n3. Google $GOOGL: +5%\n4.",
-    "url": "https://x.com/coinbureau/status/2127512237648843165"
-  },
-  {
-    "id": "x-1796073738886-iq854x",
-    "source": "x",
-    "ts": "2026-11-30T21:22:18.886Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 9,
-    "originTimestamp": "2026-11-30T21:13:24.000Z",
-    "reason": "No notable move or specific information provided.",
-    "text": "终于可以睡觉了 😂",
-    "url": "https://x.com/PhyrexNi/status/2127511336360030419"
-  },
-  {
-    "id": "x-1796073742270-ir2sbi",
-    "source": "x",
-    "ts": "2026-11-30T21:22:22.270Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-11-30T21:12:08.000Z",
-    "reason": "Notable financial institution collaboration with stablecoin issuance.",
-    "text": "🇧🇷BRAZIL: The country's stock exchange and six major financial firms plan to launch a stablecoin backed by the Brazilian real in early 2027.",
-    "url": "https://x.com/BSCNews/status/2127511016661475339",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796074383931-jv87j2",
     "source": "x",
     "ts": "2026-11-30T21:33:03.931Z",
@@ -7835,5 +7793,58 @@
     "reason": "No notable move in ETH price within its recent range.",
     "text": "AI agents will seek modernized financial rails and high yields. Digital Credit is built for this. $MSTR $STRC",
     "url": "https://x.com/saylor/status/2128157963538075655"
+  },
+  {
+    "id": "x-1796229128343-npkcri",
+    "source": "x",
+    "ts": "2026-12-02T16:32:08.343Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T16:30:51.000Z",
+    "reason": "Stablecoin value significantly deviated from its peg and experienced a large percentage drop.",
+    "text": "🚨 NEW: Trump-backed World Liberty Financial’s USD1 stablecoin fell to $0.94 over the weekend, while its WLFI token lost 50% of its value and traded 94–97% below its all-time high.\n\nThe stablecoin has since recovered to approximately $1.",
+    "url": "https://x.com/Cointelegraph/status/2128165005862281680",
+    "images": [
+      "https://pbs.twimg.com/media/HYjCymgXYAEdvX_.jpg",
+      "https://pbs.twimg.com/media/HYjCyy8XgAAB_ix.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796229131289-lkazrs",
+    "source": "x",
+    "ts": "2026-12-02T16:32:11.289Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T16:29:33.000Z",
+    "reason": "No notable crypto-related news or use of a token/stablecoin mentioned.",
+    "text": "12月2日 X 推荐算法调整\n\n之前就说过，我一直在监控 X 推荐的代码，一旦有更新我就能从底层知道更改了什么。\n\n这次做出的修改主要在“不感兴趣”的标签中，这个标签可能很多小伙伴都不会注意，可以看到的截图中。\n\n这次的更新之一就是把“不感兴趣”的权重从 -53.07 调到了 -55.72。",
+    "url": "https://x.com/PhyrexNi/status/2128164677511528737"
+  },
+  {
+    "id": "x-1796229133596-lwps0r",
+    "source": "x",
+    "ts": "2026-12-02T16:32:13.596Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-02T16:22:49.000Z",
+    "reason": "Specific new use of Bitcoin technology",
+    "text": "JUST IN: Fireblocks introduces a Post-Quantum Bitcoin framework that protects transactions from a quantum attack without the need of a network softfork 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2128162985181098408",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128162951433531392/vid/avc1/1280x720/5TailJ8eD2uG60R2.mp4?tag=29",
+      "duration": 26,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HYjBBq4XIAA8VCS.jpg"
+    }
   }
 ]
