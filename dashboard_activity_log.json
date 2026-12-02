@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796079768564-7ixcpk",
-    "source": "x",
-    "ts": "2026-11-30T23:02:48.564Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T23:00:03.000Z",
-    "reason": "No notable move in token prices or significant events related to the mentioned technologies.",
-    "text": "Nvidia Announces \"Massive\" Israel AI Buildout With More Than 200,000 GPUs.\n\nCrusoe, Highrise AI, Nebius and SDS AI are deploying AI factories coming online in phases through 2030, Nvidia said, with SDS AI adding 30,240 Rubin GPUs to meet demand throughout 2027.",
-    "url": "https://x.com/DecryptMedia/status/2127538177594249290"
-  },
-  {
-    "id": "x-1796079772736-h4n1hz",
-    "source": "x",
-    "ts": "2026-11-30T23:02:52.736Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-11-30T22:54:39.000Z",
-    "reason": "ZEC price outside its recent range with a significant percentage increase.",
-    "text": "Zcash jumps 13% in a day while Bitcoin slides\n\n@Zcash's $ZEC trades around $818, up about 13% in 24 hours. Over the same period, $BTC fell about 2% and $ETH about 1%, CoinGecko data shows.\n\nThe latest leg up came as short positions were forced to close, with TokenPost counting",
-    "url": "https://x.com/BSCNews/status/2127536816421270015",
-    "images": [
-      "https://pbs.twimg.com/media/HYaHOG8WgAAh-t8.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796080949619-2qjp18",
-    "source": "x",
-    "ts": "2026-11-30T23:22:29.619Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-11-30T23:17:38.000Z",
-    "reason": "The tweet contains serious technical information but lacks context to verify its significance.",
-    "text": "🚨 NOW: The Cryptography Incident Review Group says Anthropic found a quantum attack on the lattice cryptography behind NIST's post-quantum standards.\n\nThe group says the attack needs a \"galactic\" amount of computation and recommends the PQC transition continue.",
-    "url": "https://x.com/Cointelegraph/status/2127542599657365521",
-    "images": [
-      "https://pbs.twimg.com/media/HYaMt1FWQAEt5av.jpg",
-      "https://pbs.twimg.com/media/HYaMuADXMAA_8Vo.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796080955303-3rzbd2",
     "source": "x",
     "ts": "2026-11-30T23:22:35.303Z",
@@ -7821,6 +7771,53 @@
     "status": "rejected",
     "author": "Michael Saylor",
     "ageMin": 6,
+    "originTimestamp": "2026-12-02T18:23:25.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Stretch went seven for seven against these income ETFs. $STRC returned 14.4% over the past year, nearly 11 percentage points ahead of the closest fund, $SGOV.",
+    "url": "https://x.com/saylor/status/2128193333956870296"
+  },
+  {
+    "id": "x-1796236476696-44v65g",
+    "source": "x",
+    "ts": "2026-12-02T18:34:36.696Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-02T18:30:43.000Z",
+    "reason": "Specific, verifiable investment news involving a major tech company.",
+    "text": "🔥 BIG: Google announces a $17 billion investment to develop a new data center campus in Columbia County, Georgia.",
+    "url": "https://x.com/Cointelegraph/status/2128195171913171397",
+    "images": [
+      "https://pbs.twimg.com/media/HYjeOdUWoAA_L6h.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796236481133-hrfov6",
+    "source": "x",
+    "ts": "2026-12-02T18:34:41.133Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-02T18:24:21.000Z",
+    "reason": "Specific institutional action with potential geopolitical implications",
+    "text": "JUST IN: Early $BTC and $ETH investor @olivierjanss wants to build a tax-free, self-governing zone on the Caribbean island of Nevis.",
+    "url": "https://x.com/BSCNews/status/2128193568988930133",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796236485227-9n71qj",
+    "source": "x",
+    "ts": "2026-12-02T18:34:45.227Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 11,
     "originTimestamp": "2026-12-02T18:23:25.000Z",
     "reason": "No notable move in ETH price.",
     "text": "Stretch went seven for seven against these income ETFs. $STRC returned 14.4% over the past year, nearly 11 percentage points ahead of the closest fund, $SGOV.",
