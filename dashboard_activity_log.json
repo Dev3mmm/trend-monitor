@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1796086322443-buv5nm",
-    "source": "x",
-    "ts": "2026-12-01T00:52:02.443Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 108,
-    "originTimestamp": "2026-11-30T23:03:29.000Z",
-    "reason": "Meme-coin shill with no factual claim.",
-    "text": "Follow the USAID money and you’ll see why so many people never wanted the aid industry to end.",
-    "url": "https://x.com/elonmusk/status/2127563986463785095"
-  },
-  {
-    "id": "x-1796086942472-l0tb82",
-    "source": "x",
-    "ts": "2026-12-01T01:02:22.472Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-01T01:00:56.000Z",
-    "reason": "Notable exploit disclosure with potential impact on user funds.",
-    "text": "🚨 ALERT: Cosmos Hub validators have paused the chain to patch a vulnerability that hasn't been exploited, and the team says all user funds are safe.",
-    "url": "https://x.com/Cointelegraph/status/2127568594934362309",
-    "images": [
-      "https://pbs.twimg.com/media/HYakXKrW4AAviwv.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796086948073-fc2oiy",
-    "source": "x",
-    "ts": "2026-12-01T01:02:28.073Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T01:00:01.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November\n\nBitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency's slide into December.",
-    "url": "https://x.com/DecryptMedia/status/2127568366932267493",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796086953674-ua2zfw",
     "source": "x",
     "ts": "2026-12-01T01:02:33.674Z",
@@ -7811,6 +7764,56 @@
     "url": "https://x.com/BSCNews/status/2128206063031959627",
     "images": [
       "https://pbs.twimg.com/media/HYiox-KWUAAhMEJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796239973410-earrtj",
+    "source": "x",
+    "ts": "2026-12-02T19:32:53.410Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T19:32:00.000Z",
+    "reason": "Notable decrease in gas use and drop in transactions on Avalanche.",
+    "text": "Avalanche priced out its spam bots\n\nAn @AvalancheFDN report tracks the C-Chain since September's Helicon upgrade, which lets validators set a minimum gas price.\n\nDaily gas use fell from about 346 billion to about 80 billion, and transactions dropped by two-thirds as bulk-minting",
+    "url": "https://x.com/BSCNews/status/2128210593131741401",
+    "images": [
+      "https://pbs.twimg.com/media/HYjbYZBWMAA19MJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796239976250-hnuplz",
+    "source": "x",
+    "ts": "2026-12-02T19:32:56.250Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T19:30:46.000Z",
+    "reason": "No notable move or specific factual claim.",
+    "text": "⚡️ INSIGHT: Nvidia CEO Jensen Huang says government-industry partnerships are crucial to creating a “new future.”",
+    "url": "https://x.com/Cointelegraph/status/2128210285521469631"
+  },
+  {
+    "id": "x-1796239980615-yb47sf",
+    "source": "x",
+    "ts": "2026-12-02T19:33:00.615Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-02T19:29:21.000Z",
+    "reason": "Exploit involving a significant loss of value for stakeholders.",
+    "text": "🚨JUST IN: Blockaid just flagged an ongoing ApeChain exploit. \n\nThe attacker started with just 1 APE on ApeChain and unlocked roughly 138M APE worth $9.87M on Ethereum.\n\nThe attacker artificially inflated their ApeChain balance to about 268M APE, then bridged 138M through the",
+    "url": "https://x.com/coinbureau/status/2128209928427069835",
+    "images": [
+      "https://pbs.twimg.com/media/HYjrjsYbMAAGKoz.png",
+      "https://pbs.twimg.com/media/HYjrmEjboAAF0x6.png"
     ],
     "video": null
   }
