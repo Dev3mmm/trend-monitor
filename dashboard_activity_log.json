@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796040146127-a1xjyh",
-    "source": "x",
-    "ts": "2026-11-30T12:02:26.127Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T12:00:23.000Z",
-    "reason": "Price move well outside recent range suggests significant news.",
-    "text": "🚨 ALERT: Bitcoin is on track for its worst November since 2018, down 23% ahead of the monthly close.",
-    "url": "https://x.com/Cointelegraph/status/2127372164940661064",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796040149805-qls1yu",
-    "source": "x",
-    "ts": "2026-11-30T12:02:29.805Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T12:00:03.000Z",
-    "reason": "No notable move in ETH price within its recent range.",
-    "text": "Alibaba's Qwen-Audio-3.1-Live Can Listen, Reason, Speak, and Act at Once.\n\nQwenCloud lists the Singapore price at $0.00071 per second, with a foreground voice model managing turn-taking while a configurable background model handles complex reasoning and tool invocation.",
-    "url": "https://x.com/DecryptMedia/status/2127372079737524342"
-  },
-  {
     "id": "x-1796040153266-4iovkw",
     "source": "x",
     "ts": "2026-11-30T12:02:33.266Z",
@@ -7795,5 +7766,34 @@
     "reason": "No notable move in crypto prices or significant news related to crypto.",
     "text": "🚨 JUST IN: OpenAI launched GPT-6.2 Cyber, its new cybersecurity-focused model. \n\nThe company will also offer up to $25 million in AWS credits to security teams in essential-services sectors as part of an expanded AWS partnership.",
     "url": "https://x.com/Cointelegraph/status/2127949831297552673"
+  },
+  {
+    "id": "x-1796178704005-0hn4lw",
+    "source": "x",
+    "ts": "2026-12-02T02:31:44.005Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T02:30:50.000Z",
+    "reason": "No notable crypto-related news or use of crypto mentioned.",
+    "text": "🇺🇸 TODAY: The Senate Banking Committee unanimously voted 24-0 to advance Kristin Johnson and Steven Levine's nominations as SEC commissioners. \n\nBoth now head to the full Senate.",
+    "url": "https://x.com/Cointelegraph/status/2127953610583462270"
+  },
+  {
+    "id": "x-1796178706125-dfuev0",
+    "source": "x",
+    "ts": "2026-12-02T02:31:46.125Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-02T02:23:00.000Z",
+    "reason": "Significant growth in stablecoin market cap.",
+    "text": "BULLISH: The total market cap of all blockchain-based stablecoins has grown +1043% in the past six years, still dominated by $USDT and $USDC.",
+    "url": "https://x.com/BSCNews/status/2127951636513579397",
+    "images": [],
+    "video": null
   }
 ]
