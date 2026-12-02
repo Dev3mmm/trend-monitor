@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796053346619-3r2nno",
-    "source": "x",
-    "ts": "2026-11-30T15:42:26.619Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-30T15:37:19.000Z",
-    "reason": "No notable crypto-related news or move.",
-    "text": "🔥 JUST IN: Tesla passes Meta to become the world's 9th largest company, at ~$1.61T.\n\nThe jump follows reports that Tesla is moving toward a merger with SpaceX, which already ranks 7th.",
-    "url": "https://x.com/Cointelegraph/status/2127426758454423632"
-  },
-  {
-    "id": "x-1796053910771-rtqzh9",
-    "source": "x",
-    "ts": "2026-11-30T15:51:50.771Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-11-30T15:47:12.000Z",
-    "reason": "DeFi TVL increased significantly on the TON blockchain.",
-    "text": "Symbiosis Surged 420% and Lifted TON's TVL With It\n\nDeFi TVL on TON (@TON_Blockchain) rose about 19% in 24 hours to $45.4 million, according to DeFiLlama data from November 30.\n\nMost of the increase came from a single protocol. The cross-chain bridge @symbiosis_fi saw its TON TVL",
-    "url": "https://x.com/BSCNews/status/2127429244951101813",
-    "images": [
-      "https://pbs.twimg.com/media/HYYlVw_WMAAM4ts.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796053912922-bwpbok",
     "source": "x",
     "ts": "2026-11-30T15:51:52.922Z",
@@ -7819,5 +7788,40 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128058921512497152/img/zDfU_Xz8BRqcFp21.jpg"
     }
+  },
+  {
+    "id": "x-1796206361402-ltw3nj",
+    "source": "x",
+    "ts": "2026-12-02T10:12:41.402Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T10:10:53.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "TRENDING: @Ritualnet's $RITUAL surged over 700% following its listing on the South Korean Exchange, Upbit. \n\nRITUAL is up over 1300% in the past 24 hours.",
+    "url": "https://x.com/BSCNews/status/2128069382408650798",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796206363875-8xotjs",
+    "source": "x",
+    "ts": "2026-12-02T10:12:43.875Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-02T10:08:28.000Z",
+    "reason": "Exploit of admin privileges transferring stolen funds.",
+    "text": "WLFI Uses Admin Privileges to Transfer 27.82 Million USD1 Back from Binance Hacker Wallet\n\nAccording to EmberCN, roughly ten hours ago, 27.824 million USD1 was transferred from a Binance hacker wallet back to Binance. EmberCN clarified that the transaction was not initiated by",
+    "url": "https://x.com/WuBlockchain/status/2128068775677464805",
+    "images": [
+      "https://pbs.twimg.com/media/HYhrJdzakAAKX5-.jpg",
+      "https://pbs.twimg.com/media/HYhrKUqaMAAT_xL.jpg"
+    ],
+    "video": null
   }
 ]
