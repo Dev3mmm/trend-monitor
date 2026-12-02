@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796065348208-vhqawd",
-    "source": "x",
-    "ts": "2026-11-30T19:02:28.208Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T18:59:51.000Z",
-    "reason": "No notable crypto-related news or impact mentioned.",
-    "text": "🇩🇪 JUST IN: Germany’s federal cyber agency BSI says its experts are “intensively” reviewing claims that RSA-2048 encryption has been broken.\n\nBitcoin doesn’t use RSA. It runs on elliptic-curve signatures.",
-    "url": "https://x.com/Cointelegraph/status/2127477726806241455"
-  },
-  {
-    "id": "x-1796065351160-53som4",
-    "source": "x",
-    "ts": "2026-11-30T19:02:31.160Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-30T18:54:47.000Z",
-    "reason": "No notable move or specific event related to crypto.",
-    "text": "🔥 TODAY: OpenAI is calling for global limits on superintelligence to ensure humanity remains in control of its future. \n\nThe company proposes shared safety standards before AI models advance beyond certain capability thresholds. \n\nOpenAI also revealed that it paused training its",
-    "url": "https://x.com/Cointelegraph/status/2127476452559884510"
-  },
-  {
-    "id": "x-1796065353998-31eqpo",
-    "source": "x",
-    "ts": "2026-11-30T19:02:33.998Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 19,
-    "originTimestamp": "2026-11-30T18:42:53.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🚨JUST IN: Anthropic has reportedly found a way to break ML-KEM, a widely used security standard designed to withstand quantum attacks, The Guardian reports.\n\nSignal and Amazon use ML-KEM to establish secret keys that protect messages and cloud traffic.\n\nThe reported attack would",
-    "url": "https://x.com/coinbureau/status/2127476405571326270"
-  },
-  {
     "id": "x-1796065357703-4ennr0",
     "source": "x",
     "ts": "2026-11-30T19:02:37.703Z",
@@ -7829,6 +7790,53 @@
     "text": "NEW: @Binance begins to retrieve frozen assets as a result of the hack, confirms receiving funds (~$28M worth of $USD1) from @BitGo.",
     "url": "https://x.com/BSCNews/status/2128123473494945870",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796220862305-8qn2ux",
+    "source": "x",
+    "ts": "2026-12-02T14:14:22.305Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T14:12:44.000Z",
+    "reason": "Specific institutional adoption in the crypto data market.",
+    "text": "NOW: @PythNetwork now allows individuals and agents to access market data.",
+    "url": "https://x.com/BSCNews/status/2128130246801318195",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796220864650-8kd2ni",
+    "source": "x",
+    "ts": "2026-12-02T14:14:24.650Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-02T14:05:48.000Z",
+    "reason": "No concrete or specific event mentioned.",
+    "text": "JUST IN: $TSLA is reportedly in talks with $INTC to produce AI chips.",
+    "url": "https://x.com/BSCNews/status/2128128504302907630"
+  },
+  {
+    "id": "x-1796220868505-w4s2vm",
+    "source": "x",
+    "ts": "2026-12-02T14:14:28.505Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-02T14:05:37.000Z",
+    "reason": "Concrete announcement with specific event details.",
+    "text": "🇦🇪 Cointelegraph is heading to Abu Dhabi!\n\nMeet our team at Proof of Talk and Abu Dhabi Finance Week from Dec. 3–10:\n\n• David Shengart, Managing Director\n• Dima White, Head of Video\n• Vimal Patel, Chief of Staff\n• Ciaran Lyons, Head of Multimedia\n• Maria Schaefer, Head of",
+    "url": "https://x.com/Cointelegraph/status/2128128455636070459",
+    "images": [
+      "https://pbs.twimg.com/media/HYihjD_W4AAvO4C.jpg"
+    ],
     "video": null
   }
 ]
