@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796076131187-y14ypl",
-    "source": "x",
-    "ts": "2026-11-30T22:02:11.187Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T22:00:00.000Z",
-    "reason": "The tweet is about a setting change for Google services, not a crypto-related event.",
-    "text": "Google to Let Users Keep Search Services History On While Opting Out of Generative AI Training.\n\nGoogle said the new setting covers future activity in Search services, including Google Search, Maps, and Shopping, and will roll out globally over the coming months.",
-    "url": "https://x.com/DecryptMedia/status/2127523063298457939"
-  },
-  {
-    "id": "x-1796076134706-9v78n3",
-    "source": "x",
-    "ts": "2026-11-30T22:02:14.706Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 99,
-    "originTimestamp": "2026-11-30T20:22:55.000Z",
-    "reason": "Binance's failure to activate new Binance wallets before the LUNC burn date could impact user trust in the Terra Classic ecosystem.",
-    "text": "Terra Classic upgrade brings in new Binance wallets a day before the LUNC burn date\n\nTerra Classic's v4.2.0 upgrade, approved with about 91% support, was set to activate today and adds two more @binance addresses to the list exempt from the chain's burn tax.\n\nBinance missed its",
-    "url": "https://x.com/BSCNews/status/2127521804365463590",
-    "images": [
-      "https://pbs.twimg.com/media/HYZ03PeXMAA6Fpy.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796077336609-eh0cqd",
     "source": "x",
     "ts": "2026-11-30T22:22:16.609Z",
@@ -7817,5 +7786,40 @@
     "reason": "No notable crypto-related news in the tweet.",
     "text": "🇺🇸JUST IN: The US Senate has passed the second Epstein files bill without objection and sent it to President Trump for signature.",
     "url": "https://x.com/BSCNews/status/2128172908514361482"
+  },
+  {
+    "id": "x-1796232117804-65sdhl",
+    "source": "x",
+    "ts": "2026-12-02T17:21:57.804Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-02T17:15:37.000Z",
+    "reason": "Japan's Metaplanet becomes the first country to launch a US Bitcoin treasury subsidiary.",
+    "text": "🇯🇵 NEW: Japan’s Metaplanet launches its U.S. Bitcoin treasury subsidiary Superplanet with 2,155 $BTC on its balance sheet.\n\nSuperplanet will begin trading on Nasdaq under the ticker $SUPA on December 3.",
+    "url": "https://x.com/Cointelegraph/status/2128176270135472128",
+    "images": [
+      "https://pbs.twimg.com/media/HYjNCGbWkAAZsw9.jpg",
+      "https://pbs.twimg.com/media/HYjNCb4XsAE5Qpo.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796232122493-1nzrgi",
+    "source": "x",
+    "ts": "2026-12-02T17:22:02.493Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-02T17:12:54.000Z",
+    "reason": "Bitcoin price well below recent trading range suggests a potential downward trend.",
+    "text": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+    "url": "https://x.com/DecryptMedia/status/2128175586531057686",
+    "images": [],
+    "video": null
   }
 ]
