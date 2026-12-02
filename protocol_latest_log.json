@@ -4316,5 +4316,19 @@
     "fetchedAt": "2026-12-01T23:23:52.240Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-33552532615e2062",
+    "title": "Blockfrost is shutting down: how I moved my Cardano app to Dandelion + Demeter",
+    "url": "https://forum.cardano.org/t/blockfrost-is-shutting-down-how-i-moved-my-cardano-app-to-dandelion-demeter/158636",
+    "description": "Blockfrost went into maintenance mode today. Preview closes Dec 15, preprod Dec 30, and mainnet Jan 31, 2027. My app, Nightlane, saves carrier checks for truckers as label-8420 metadata on mainnet. Here’s what I moved to: • Main: Dandelion, GameChanger’s Cardano GraphQL (MKII) node. It handles reads, protocol params, UTxOs and tx submit. • Backup: Demeter by TxPipe, which has a Blockfrost-compatib",
+    "publishedAt": "2026-12-02T00:50:09.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-02T00:52:50.416Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
