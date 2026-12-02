@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796046119503-zjsavs",
-    "source": "x",
-    "ts": "2026-11-30T13:41:59.503Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T13:39:15.000Z",
-    "reason": "Specific bank action involving Bitcoin.",
-    "text": "Strategy Buys $71.5M in Bitcoin as It Faces Removal From MCSI Stock Indexes",
-    "url": "https://x.com/DecryptMedia/status/2127397045082206447",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796046124761-f7hf4m",
-    "source": "x",
-    "ts": "2026-11-30T13:42:04.761Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-11-30T13:38:43.000Z",
-    "reason": "Tom Lee's Bitmine增持了大量ETH，表明对加密货币的兴趣。",
-    "text": "🔥 JUST IN: Tom Lee’s Bitmine buys another 7,640 ETH over the past week, bringing its total holdings to 6.09M ETH.",
-    "url": "https://x.com/Cointelegraph/status/2127396913146188108",
-    "images": [
-      "https://pbs.twimg.com/media/HYYINtWWwAA_mpJ.jpg",
-      "https://pbs.twimg.com/media/HYYIN8pWcAA_H4T.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796046129083-vhb2ne",
-    "source": "x",
-    "ts": "2026-11-30T13:42:09.083Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-11-30T13:35:11.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: $TSLA stock surges 6% on merger news with $SPCX, effective as soon as year-end.",
-    "url": "https://x.com/BSCNews/status/2127396021533585626"
-  },
-  {
     "id": "x-1796046723322-2zipcl",
     "source": "x",
     "ts": "2026-11-30T13:52:03.322Z",
@@ -7789,5 +7741,55 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "CrowdStrike Expands Nvidia Collaboration to Speed Up AI Agent Security.\n\nCrowdStrike said it is evaluating Nvidia Groq 3 LPX to accelerate inference for the SafeMind security models in Falcon Guardian, citing up to 20x faster input processing in Nvidia testing.",
     "url": "https://x.com/DecryptMedia/status/2127994921835446560"
+  },
+  {
+    "id": "x-1796189519108-h9yasw",
+    "source": "x",
+    "ts": "2026-12-02T05:31:59.108Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T05:30:00.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "🔥 TODAY: SpaceX and Tesla unveiled Groktimus, a real-time computer use model that turns live video into mouse and keyboard actions.\n\nIn a livestream, the model played the new season of Diablo IV with the same controls humans use.",
+    "url": "https://x.com/Cointelegraph/status/2127998698114175210"
+  },
+  {
+    "id": "x-1796189523997-n8me11",
+    "source": "x",
+    "ts": "2026-12-02T05:32:03.997Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-02T05:26:36.000Z",
+    "reason": "Notable regulatory move affecting US financial infrastructure.",
+    "text": "Federal Reserve Clears The Way For More Banks to Join FedNow\n\nThe Federal Reserve has finalized a rule which would allow intermediary banks to become part of the FedNow payments.\n\nThis might assist in linking instant payments in the US with correspondent banks in other countries.",
+    "url": "https://x.com/BSCNews/status/2127997842962944162",
+    "images": [
+      "https://pbs.twimg.com/media/HYgmjVPagAAmQsf.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796189528611-y2z8cf",
+    "source": "x",
+    "ts": "2026-12-02T05:32:08.611Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-02T05:26:31.000Z",
+    "reason": "Specific information on a country's crypto policies.",
+    "text": "🇷🇺 LATEST: Russia's Finance Minister Anton Siluanov says the country has no plans to add crypto to its gold and foreign exchange reserves, as the assets are too volatile, per TASS.",
+    "url": "https://x.com/Cointelegraph/status/2127997820510560360",
+    "images": [
+      "https://pbs.twimg.com/media/HYgqvMbXIAAckxF.jpg",
+      "https://pbs.twimg.com/media/HYgqvXqXEAA1UFJ.jpg"
+    ],
+    "video": null
   }
 ]
