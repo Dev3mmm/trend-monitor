@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1796058252285-2wpfvn",
-    "source": "x",
-    "ts": "2026-11-30T17:04:12.285Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-30T16:59:22.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Lite Loan just got an upgrade.\n\nYour borrowing limit has increased from 1,000 USDT to 3,500 USDT.\n\nAccess short-term funds without selling your crypto.\n\nTry it now 👉",
-    "url": "https://x.com/binance/status/2127447405666697491"
-  },
-  {
-    "id": "x-1796058254934-4yd19g",
-    "source": "x",
-    "ts": "2026-11-30T17:04:14.934Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-11-30T16:59:05.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: 🇺🇸 Public company Strive acquired 48 Bitcoin for $3 million. \n\nThey now hold 43,452 BTC! 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2127447336175403475",
-    "images": [
-      "https://pbs.twimg.com/media/HYY2E8dWAAAjU3F.jpg",
-      "https://pbs.twimg.com/media/HYY2E8YXIAErpIE.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796058257448-422ac7",
-    "source": "x",
-    "ts": "2026-11-30T17:04:17.448Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Wu Blockchain",
-    "ageMin": 6,
-    "originTimestamp": "2026-11-30T16:58:19.000Z",
-    "reason": "Notable institutional integration and price oracle update.",
-    "text": "Hyperliquid to Add Bitfinex as Spot Oracle Source and Update Pricing Mechanism\n\nHyperliquid co-founder Jeff Yan said on Discord that the next network upgrade will add Bitfinex as a spot oracle source with a weight of 1. Spot oracles with fewer than three price sources will also",
-    "url": "https://x.com/WuBlockchain/status/2127447142348501192",
-    "images": [
-      "https://pbs.twimg.com/media/HYY15A5a0AAQV_v.jpg",
-      "https://pbs.twimg.com/media/HYY15QqaUAAhv0K.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796058259505-bancp3",
     "source": "x",
     "ts": "2026-11-30T17:04:19.505Z",
@@ -7838,6 +7787,53 @@
       "https://pbs.twimg.com/media/HYiC73EWcAAN_CQ.jpg",
       "https://pbs.twimg.com/media/HYiC8SDWAAAF756.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796213524899-n08moa",
+    "source": "x",
+    "ts": "2026-12-02T12:12:04.899Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-02T12:05:36.000Z",
+    "reason": "Notable historical crypto donation and current value.",
+    "text": "🔥 INTERESTING: The 1 BTC and 1.93M TRX gifted to Warren Buffett by Justin Sun in 2020 remain unmoved, now worth over $620K, per Arkham data.\n\nBuffett donated the phone containing the crypto wallet to the GLIDE Foundation in 2020, CNBC reported.",
+    "url": "https://x.com/Cointelegraph/status/2128098254143295968",
+    "images": [
+      "https://pbs.twimg.com/media/HYiGEzTWAAABfsy.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796213531965-0yk9d5",
+    "source": "x",
+    "ts": "2026-12-02T12:12:11.965Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-02T12:05:32.000Z",
+    "reason": "No notable crypto-related event or price movement mentioned.",
+    "text": "川普家族去年靠 World Liberty Financial 收了约 7.9 亿美元。\n\n按川普 2025 年的财务申报，其中超过 5.26 亿美元是家族旗下公司卖 ethereum:0xda5e1988097297dcdc1f90d4dfe7909e847cbef6 拿到的分成，另外约 2.63 亿美元来自出售部分股权，买家是阿联酋王室成员牵头的投资团。",
+    "url": "https://x.com/PhyrexNi/status/2128098236451934591"
+  },
+  {
+    "id": "x-1796213536400-l73jvt",
+    "source": "x",
+    "ts": "2026-12-02T12:12:16.400Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-02T12:03:37.000Z",
+    "reason": "Notable regulatory move affecting crypto payments in South Korea",
+    "text": "🇰🇷NEW: From Dec. 3, South Korea will require crypto firms to notify its central bank of any cross-border &amp; self-custody payments.",
+    "url": "https://x.com/BSCNews/status/2128097755373703490",
+    "images": [],
     "video": null
   }
 ]
