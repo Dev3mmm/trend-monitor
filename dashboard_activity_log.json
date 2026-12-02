@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796088149418-fso3g5",
-    "source": "x",
-    "ts": "2026-12-01T01:22:29.418Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-01T01:15:48.000Z",
-    "reason": "Potential impact on crypto and security research.",
-    "text": "🚨 NEW: OpenAI Chief Research Officer Mark Chen has told researchers not to use the company's AI on math problems that could break cryptography, per The Information.",
-    "url": "https://x.com/Cointelegraph/status/2127572339558650158",
-    "images": [
-      "https://pbs.twimg.com/media/HYanxFcWAAAVUMw.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796088759033-isp58n",
-    "source": "x",
-    "ts": "2026-12-01T01:32:39.033Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-01T01:30:51.000Z",
-    "reason": "Regulatory clarification on stablecoin issuers failsafe mechanism",
-    "text": "🇺🇸 LATEST: FDIC Chair Travis Hill has asked Congress to clarify the agency's role if an uninsured stablecoin-issuer bank fails, Eleanor Terrett reports.\n\nHe says the Deposit Insurance Fund should stay off limits, since only insured banks pay into it.",
-    "url": "https://x.com/Cointelegraph/status/2127576124293071016",
-    "images": [
-      "https://pbs.twimg.com/media/HYarM16WIAArCc8.jpg",
-      "https://pbs.twimg.com/media/HYarNUfWQAE5BmD.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796088765980-jbrfvo",
     "source": "x",
     "ts": "2026-12-01T01:32:45.980Z",
@@ -7811,6 +7774,41 @@
     "reason": "Notable exploit reported on a specific token.",
     "text": "BREAKING: @blockaid_ reports a $9.9M exploit on @apecoin as apecoin:native  falls over 18%.",
     "url": "https://x.com/BSCNews/status/2128212613616271627",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796241517566-4acf3j",
+    "source": "x",
+    "ts": "2026-12-02T19:58:37.566Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-02T19:54:17.000Z",
+    "reason": "Exploit involving a significant amount of tokens on a popular NFT platform.",
+    "text": "🚨ALERT: The ApeCoin bridge was reportedly hit by an EXPLOIT that drained 138M APE worth $9.87 MILLION, per Blockaid.\n\nThe attacker started with just 1 APE on ApeChain and artificially inflated their balance to roughly 268M APE.\n\nThey then moved 138M APE through the official",
+    "url": "https://x.com/coinbureau/status/2128216201147130036",
+    "images": [
+      "https://pbs.twimg.com/media/HYjw4fxboAAU1Rx.png",
+      "https://pbs.twimg.com/media/HYjw8SwaEAAZmUG.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796241520191-liaokd",
+    "source": "x",
+    "ts": "2026-12-02T19:58:40.191Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-02T19:53:00.000Z",
+    "reason": "Notable move in stablecoin transactions on the XRP Ledger.",
+    "text": "UPDATE: @RWA_xyz data shows $9.2B in stablecoins moved on the @XRP Ledger ($XRP) in the past 30 days.",
+    "url": "https://x.com/BSCNews/status/2128215877602717752",
     "images": [],
     "video": null
   }
