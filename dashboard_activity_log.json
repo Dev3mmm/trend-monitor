@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796067126351-tznmri",
-    "source": "x",
-    "ts": "2026-11-30T19:32:06.351Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-11-30T19:30:00.000Z",
-    "reason": "No notable move or specific action related to crypto mentioned.",
-    "text": "Nvidia to Require Fleet Intelligence for Non-US Neoclouds.\n\nThe tool lets customers verify product identity and location for US export-control audits. Nvidia is also evaluating external candidates for a chief compliance officer, who will report to the CEO and board.",
-    "url": "https://x.com/DecryptMedia/status/2127485315707453578"
-  },
-  {
     "id": "x-1796067747306-oqdipp",
     "source": "x",
     "ts": "2026-11-30T19:42:27.306Z",
@@ -7829,5 +7816,23 @@
     "reason": "No notable change in Russian crypto attitude is mentioned, only that assets are live on exchanges.",
     "text": "Russia's attitude towards cryptocurrency has changed dramatically in recent weeks, with assets like $BTC, $ETH and $USDT now live on major exchanges.\n\nHere's a timeline, detailing what has actually happened, and when...",
     "url": "https://x.com/BSCNews/status/2128135682124022115"
+  },
+  {
+    "id": "x-1796223163450-1wmafd",
+    "source": "x",
+    "ts": "2026-12-02T14:52:43.450Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-02T14:48:00.000Z",
+    "reason": "Notable action by validators related to security update.",
+    "text": "LUNC Paused its chain... Here's why\n\nTerra Classic blockchain was paused intentionally as a preventive measure to enable validators to update their nodes and deploy a security patch.\n\nMining would only commence when most of the validators deploy the update, and the team thanked",
+    "url": "https://x.com/BSCNews/status/2128139121994731536",
+    "images": [
+      "https://pbs.twimg.com/media/HYioki8XEAAnj49.jpg"
+    ],
+    "video": null
   }
 ]
