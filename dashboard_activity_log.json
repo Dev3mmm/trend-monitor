@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796101490436-dyd5lz",
-    "source": "x",
-    "ts": "2026-12-01T05:04:50.436Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-01T05:00:53.000Z",
-    "reason": "No notable crypto news related to the tweet.",
-    "text": "🚨 TODAY: Apple claims OpenAI stole at least 481 trade secrets through a talent raid, and says OpenAI's hardware chief played a key role.",
-    "url": "https://x.com/Cointelegraph/status/2127628983290241530"
-  },
-  {
-    "id": "x-1796101496243-wt0y6y",
-    "source": "x",
-    "ts": "2026-12-01T05:04:56.243Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-01T05:00:20.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Satoshi Era Bitcoin Wallet Wakes Up After 16 Years\n\nA Bitcoin wallet untouched since July 2010 has suddenly moved 0.05 $BTC.\n\nThe coins were worth less than half a cent when received. Today, they are worth roughly $3,000.\n\nThe transaction sparked speculation about AI and quantum",
-    "url": "https://x.com/BSCNews/status/2127628843540426829",
-    "images": [
-      "https://pbs.twimg.com/media/HYbSweKbUAAV-nw.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796101500406-puwdrq",
-    "source": "x",
-    "ts": "2026-12-01T05:05:00.406Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-01T05:00:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features\n\nA new signature scheme would allow Bitcoin users to monitor funds without exposing spending keys and receive payments more privately, at the cost of significantly larger transactions on the",
-    "url": "https://x.com/DecryptMedia/status/2127628759662800907"
-  },
-  {
     "id": "x-1796102638553-ynvz74",
     "source": "x",
     "ts": "2026-12-01T05:23:58.553Z",
@@ -7800,6 +7756,51 @@
     "reason": "Significant price increase and institutional listing.",
     "text": "Ritual rockets after Korean exchange listings\n\n@ritualnet (ritual:native) trades around $0.26, up more than 1,000% in 24 hours, after Upbit listed the token today and Bithumb announced a listing. Daily volume surpassed $270M, mostly on Upbit's Won market.",
     "url": "https://x.com/BSCNews/status/2128248901547458601",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796250142286-qzql96",
+    "source": "x",
+    "ts": "2026-12-02T22:22:22.286Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T22:20:40.000Z",
+    "reason": "Ad with no factual claim of a significant event.",
+    "text": "🔒 ExpressVPN's Holiday Sale is live: up to 80% off\n\nGet the 2-year plan from $2.99/mo plus 4 months FREE, with a 30-day money-back guarantee for new users.\n\nProtect your browsing, wallets and logins before the deal ends 👇",
+    "url": "https://x.com/BSCNews/status/2128253290211086777"
+  },
+  {
+    "id": "x-1796250146044-g3knoe",
+    "source": "x",
+    "ts": "2026-12-02T22:22:26.044Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-02T22:18:31.000Z",
+    "reason": "Exploit involving a significant change in token supply and bridge operation.",
+    "text": "UPDATE: @apecoin confirms the exploit and has paused ApeChain. A bug in the chain let the attacker turn 1 $APE into 268M, with 138M bridged out to Ethereum.",
+    "url": "https://x.com/BSCNews/status/2128252499585061176",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796250148880-vw8x9h",
+    "source": "x",
+    "ts": "2026-12-02T22:22:28.880Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-02T22:17:15.000Z",
+    "reason": "Potential impact on cryptographic security and cryptography infrastructure adoption.",
+    "text": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+    "url": "https://x.com/DecryptMedia/status/2128252179773341721",
     "images": [],
     "video": null
   }
