@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796050410167-ka6igb",
-    "source": "x",
-    "ts": "2026-11-30T14:53:30.167Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-11-30T14:45:46.000Z",
-    "reason": "No notable crypto-related news provided.",
-    "text": "🇺🇸 JUST IN: President Trump says Nvidia \"wouldn't be the same company\" without Jensen Huang and that two new chips coming \"fairly soon\" will make Blackwell obsolete.\n\n\"We're 10 years ahead of anybody because of that chip.\"",
-    "url": "https://x.com/Cointelegraph/status/2127413784520118463"
-  },
-  {
-    "id": "x-1796050413295-0jnw74",
-    "source": "x",
-    "ts": "2026-11-30T14:53:33.295Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-11-30T14:42:43.000Z",
-    "reason": "No notable move in Bitcoin's price, and the tweet contains fictional price predictions.",
-    "text": "LIVE: Bitcoin’s Fight for $60k + Anthropic Cryptography Disclosures  | BMTV Nov. 30, 2026",
-    "url": "https://x.com/BitcoinMagazine/status/2127413019617456473"
-  },
-  {
     "id": "x-1796050939987-pa2hkk",
     "source": "x",
     "ts": "2026-11-30T15:02:19.987Z",
@@ -7815,5 +7789,37 @@
     "reason": "No notable move in crypto prices or significant crypto-related news mentioned.",
     "text": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding\n\nAmazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
     "url": "https://x.com/DecryptMedia/status/2128028898026008646"
+  },
+  {
+    "id": "x-1796197930805-srrl1y",
+    "source": "x",
+    "ts": "2026-12-02T07:52:10.805Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-02T07:50:48.000Z",
+    "reason": "Binance listing new tokens is a notable institutional move in the crypto space.",
+    "text": "Binance to List Monad (MON); Upbit to List RITUAL and Other Tokens\n\nBinance announced that it will list MON/USDT, MON/USDC, and MON/TRY spot trading pairs at 10:00 UTC on December 2, with the Seed Tag applied. Monad is a high-performance, fully EVM-compatible Layer 1 blockchain.",
+    "url": "https://x.com/WuBlockchain/status/2128034129404989675",
+    "images": [
+      "https://pbs.twimg.com/media/HYhLvxbaEAA5UKU.png",
+      "https://pbs.twimg.com/media/HYhLwWYbQAATZcq.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796197933497-suq82h",
+    "source": "x",
+    "ts": "2026-12-02T07:52:13.497Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-02T07:50:16.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Most memecoins can copy a meme. $TROLL (@Troll_) has something they don't!\n\nDiscover what gives TROLL its legal edge over copycats 👇",
+    "url": "https://x.com/BSCNews/status/2128033997171331304"
   }
 ]
