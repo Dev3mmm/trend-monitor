@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796227930815-hrrrza",
-    "source": "x",
-    "ts": "2026-12-02T16:12:10.815Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-02T16:03:52.000Z",
-    "reason": "Vague opinion with no factual claim or basis.",
-    "text": "What if you invested $10 a day in gold, the S&amp;P 500 or Bitcoin starting Jan. 1, 2026?\n\nBy Nov. 30, your $3,340 would be worth:\nS&amp;P 500 $3,350 (+0.30%)\nGold $2,801 (-16.14%)\nBitcoin $2,750 (-17.65%)\n\nWhich would you keep buying this December?",
-    "url": "https://x.com/Cointelegraph/status/2128158217226039726"
-  },
-  {
-    "id": "x-1796227934933-od3805",
-    "source": "x",
-    "ts": "2026-12-02T16:12:14.933Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-02T15:52:12.000Z",
-    "reason": "No notable move in ETH price within its recent range.",
-    "text": "AI agents will seek modernized financial rails and high yields. Digital Credit is built for this. $MSTR $STRC",
-    "url": "https://x.com/saylor/status/2128157963538075655"
-  },
-  {
-    "id": "x-1796229128343-npkcri",
-    "source": "x",
-    "ts": "2026-12-02T16:32:08.343Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-02T16:30:51.000Z",
-    "reason": "Stablecoin value significantly deviated from its peg and experienced a large percentage drop.",
-    "text": "🚨 NEW: Trump-backed World Liberty Financial’s USD1 stablecoin fell to $0.94 over the weekend, while its WLFI token lost 50% of its value and traded 94–97% below its all-time high.\n\nThe stablecoin has since recovered to approximately $1.",
-    "url": "https://x.com/Cointelegraph/status/2128165005862281680",
-    "images": [
-      "https://pbs.twimg.com/media/HYjCymgXYAEdvX_.jpg",
-      "https://pbs.twimg.com/media/HYjCyy8XgAAB_ix.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796229131289-lkazrs",
     "source": "x",
     "ts": "2026-12-02T16:32:11.289Z",
@@ -7934,5 +7889,57 @@
     "reason": "Noise: generic hype with no real content.",
     "text": "Geez, the news today 😵‍💫🤪\n\nAnyhow, time to catch up on some reading...",
     "url": "https://x.com/BitcoinMagazine/status/2128615997372240076"
+  },
+  {
+    "id": "x-1796337777848-11vnmj",
+    "source": "x",
+    "ts": "2026-12-03T22:42:57.848Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-03T22:42:16.000Z",
+    "reason": "Elon Musk's public statement on Bitcoin's future.",
+    "text": "JUST IN: Elon Musk says \"Bitcoin's long term future is good\" during Tesla’s 2026 annual shareholder meeting. 👀\n\n“My guess is Bitcoin’s long-term future is good. It is an excellent design. It’s engineered scarcity, and Bitcoin is extremely good engineered scarcity.” 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2128620864161693723",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128620245338238976/vid/avc1/1280x720/vbNDw7vnEvTZzu08.mp4?tag=29",
+      "duration": 26,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128620245338238976/img/60uVrC16X_Q8IpwO.jpg"
+    }
+  },
+  {
+    "id": "x-1796337782347-r9kolk",
+    "source": "x",
+    "ts": "2026-12-03T22:43:02.347Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 55,
+    "originTimestamp": "2026-12-03T21:47:20.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Getting things done with your government is harder than it should be. You don't know where to start. You end up on a dozen different websites. And somehow, you always need to find a printer that you probably don’t have.\n\n was built to change that. It",
+    "url": "https://x.com/elonmusk/status/2128619950914818300"
+  },
+  {
+    "id": "x-1796337788826-y4acgo",
+    "source": "x",
+    "ts": "2026-12-03T22:43:08.826Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-03T22:37:00.000Z",
+    "reason": "Not a notable move for XRP Ledger as the key change is internal and not expected to have immediate market impact.",
+    "text": "The XRP Ledger is practicing its move to quantum-resistant keys\n\nXRP Ledger developers began moving all 21 keys that run AlphaNet, a test network, to quantum-resistant signatures today. The goal is to swap every key without stopping the chain, per @XRPLF CTO @angell_denis.\n\nThis",
+    "url": "https://x.com/BSCNews/status/2128619537704825327",
+    "images": [
+      "https://pbs.twimg.com/media/HYpe64tWgAAFr8Z.jpg"
+    ],
+    "video": null
   }
 ]
