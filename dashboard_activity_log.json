@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796186549639-u73gvc",
-    "source": "x",
-    "ts": "2026-12-02T04:42:29.639Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-02T04:39:07.000Z",
-    "reason": "Notable increase in usage and spending for the Ethena $ENA Pay card on Avalanche $AVAX.",
-    "text": "LATEST: Ethena $ENA Pay card spending on Avalanche $AVAX jumps 43% in November, reaching a record $4.46 million.",
-    "url": "https://x.com/BSCNews/status/2127985892862349400",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796187714173-vm73d6",
-    "source": "x",
-    "ts": "2026-12-02T05:01:54.173Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-02T05:00:39.000Z",
-    "reason": "Regulatory move affecting cryptocurrency access.",
-    "text": "🇺🇸 NOW: Coinbase CEO Brian Armstrong says the US should update its accredited investor laws so more people can access the best investment opportunities, not just the wealthy.",
-    "url": "https://x.com/Cointelegraph/status/2127991313584755000",
-    "images": [
-      "https://pbs.twimg.com/media/HYgk0UZXAAAHR1w.png",
-      "https://pbs.twimg.com/media/HYgk0mfWkAA38GE.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796187719041-i4dfy9",
-    "source": "x",
-    "ts": "2026-12-02T05:01:59.041Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-02T04:57:11.000Z",
-    "reason": "No notable move or specific event is mentioned.",
-    "text": "Cardano's Mainnet API Set For January Shutdown\n\nBlockfrost (@blockfrost_io) is shutting down its Cardano (@Cardano) $ADA infrastructure services after entering maintenance mode on December 1.\n\nPreview testnet access ends December 15, followed by Preprod on December 30. Its IPFS",
-    "url": "https://x.com/BSCNews/status/2127990440528126425"
-  },
-  {
     "id": "x-1796188387463-cv7i1b",
     "source": "x",
     "ts": "2026-12-02T05:13:07.463Z",
@@ -7894,6 +7846,54 @@
     "reason": "New use of a token/stablecoin is noteworthy",
     "text": "JUST IN: @NEARProtocol says near:native accounts can switch to quantum-safe keys in one transaction.",
     "url": "https://x.com/BSCNews/status/2128535575959310417",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796318563448-mzu50c",
+    "source": "x",
+    "ts": "2026-12-03T17:22:43.448Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T17:20:12.000Z",
+    "reason": "Notable denial of access claim from a high-profile tech executive.",
+    "text": "🚨 UPDATE: Nvidia CEO Jensen Huang denies giving Alice Huang access to his phone or computer.",
+    "url": "https://x.com/Cointelegraph/status/2128539811283702023",
+    "images": [
+      "https://pbs.twimg.com/media/HYoXrF1WIAAnyOB.jpg",
+      "https://pbs.twimg.com/media/HYoXrYPWQAEs8Hr.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796318566598-fzkrdj",
+    "source": "x",
+    "ts": "2026-12-03T17:22:46.598Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 89,
+    "originTimestamp": "2026-12-03T15:53:52.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "WHICH #BITCOIN COINS ARE ACTUALLY EXPOSED TO QUANTUM ATTACKS❓👀\n\nALEX THORN, ALEX PRUDEN &amp; HUNTER BEAST BROKE IT DOWN AT BITCOIN 2026 ⚡️",
+    "url": "https://x.com/BitcoinMagazine/status/2128539545608352208"
+  },
+  {
+    "id": "x-1796318569716-jhsmpb",
+    "source": "x",
+    "ts": "2026-12-03T17:22:49.716Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-03T17:16:41.000Z",
+    "reason": "@CFTC seeking public comment on new retail trader protection rules.",
+    "text": "🇺🇸JUST IN: @CFTC seeks public comment on new retail trader protection rules.",
+    "url": "https://x.com/BSCNews/status/2128538927783162205",
     "images": [],
     "video": null
   }
