@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796128398128-o8iw0c",
-    "source": "x",
-    "ts": "2026-12-01T12:33:18.128Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-01T12:30:10.000Z",
-    "reason": "Notable regulatory move involving a major world leader.",
-    "text": "🇷🇺TODAY: Putin confirms Russia may launch its own national cryptocurrency.",
-    "url": "https://x.com/BSCNews/status/2127742047859703990",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796129530110-oqfkmi",
-    "source": "x",
-    "ts": "2026-12-01T12:52:10.110Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-01T12:46:18.000Z",
-    "reason": "Notable CEO testimony before US House committees on cryptocurrency regulation.",
-    "text": "🇺🇸 TODAY: Nvidia CEO Jensen Huang is set to testify under oath before US House committees in a closed-door interview.",
-    "url": "https://x.com/Cointelegraph/status/2127746108919091545",
-    "images": [
-      "https://pbs.twimg.com/media/HYdFzJrWcAA110b.jpg",
-      "https://pbs.twimg.com/media/HYdFznSW8AAKyJi.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796130748280-udpgsr",
     "source": "x",
     "ts": "2026-12-01T13:12:28.281Z",
@@ -7842,6 +7807,35 @@
     "reason": "Specific, verifiable institutional crypto move with potential impact.",
     "text": "BREAKING: Japan’s SBI VC Trade plans to let customers borrow yen against $XRP, Bitcoin $BTC and Ether $ETH from 2027.",
     "url": "https://x.com/BSCNews/status/2128349570962968641",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796274213198-sy0hz7",
+    "source": "x",
+    "ts": "2026-12-03T05:03:33.198Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-03T05:00:19.000Z",
+    "reason": "No notable move in cryptocurrency prices or events.",
+    "text": "🇺🇸 JUST IN: Nvidia CEO Jensen Huang will tell senators today that Nvidia did not knowingly sell restricted chips to buyers diverting them to China. \n\n\"I know that export compliance is essential to protecting national security,\" he says in his prepared testimony. \n\nHe also",
+    "url": "https://x.com/Cointelegraph/status/2128353615802671127"
+  },
+  {
+    "id": "x-1796274218687-t1c27p",
+    "source": "x",
+    "ts": "2026-12-03T05:03:38.687Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-03T04:53:01.000Z",
+    "reason": "Notable institutionals backing quantum-resistant encryption guideline.",
+    "text": "JUST IN: Cloudflare, Anthropic $ANT, Microsoft $MSFT, Amazon $AMZN, OpenAI, Google $GOOGL, Oracle and Apple $AAPL back US guidance urging an immediate switch to quantum-resistant encryption.",
+    "url": "https://x.com/BSCNews/status/2128351776407789870",
     "images": [],
     "video": null
   }
