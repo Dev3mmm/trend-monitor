@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796196874629-i2ujvl",
-    "source": "x",
-    "ts": "2026-12-02T07:34:34.629Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-02T07:31:01.000Z",
-    "reason": "Sui Network activity milestone with specific transaction numbers.",
-    "text": "Sui Network Had its Busiest Month in Over Two Years\n\nThe Sui network (@SuiNetwork) $SUI processed more than 429.6 million transactions in November. This marks its busiest month since October 2024.\n\nActivity has climbed for four straight months, rising from 169.3 million",
-    "url": "https://x.com/BSCNews/status/2128029152221827392",
-    "images": [
-      "https://pbs.twimg.com/media/HYhATN-aMAALLji.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796196877971-ienohe",
-    "source": "x",
-    "ts": "2026-12-02T07:34:37.971Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-02T07:30:41.000Z",
-    "reason": "Notable cyber security breach involving sensitive data.",
-    "text": "🇨🇦 ALERT: Canada discloses that hackers with AI-enabled tools stole at least 125,000 military and commercial files from its export control system.",
-    "url": "https://x.com/Cointelegraph/status/2128029068062838787",
-    "images": [
-      "https://pbs.twimg.com/media/HYhHJ8JXUAALfer.jpg",
-      "https://pbs.twimg.com/media/HYhHKJSWAAExRxD.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796196881506-eu2m5i",
-    "source": "x",
-    "ts": "2026-12-02T07:34:41.506Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-02T07:30:00.000Z",
-    "reason": "No notable move in crypto prices or significant crypto-related news mentioned.",
-    "text": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding\n\nAmazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3.",
-    "url": "https://x.com/DecryptMedia/status/2128028898026008646"
-  },
-  {
     "id": "x-1796197930805-srrl1y",
     "source": "x",
     "ts": "2026-12-02T07:52:10.805Z",
@@ -7907,5 +7857,57 @@
     "reason": "No notable move or specific event, price is well within the recent range.",
     "text": "SHOULD #BITCOIN HOLDERS WORRY ABOUT QUANTUM COMPUTING? 👀\n\nAT BITCOIN 2026, ADAM BACK HELPS CUT THROUGH THE FUD ⚡️",
     "url": "https://x.com/BitcoinMagazine/status/2128554063188947088"
+  },
+  {
+    "id": "x-1796322766148-5g3a5m",
+    "source": "x",
+    "ts": "2026-12-03T18:32:46.148Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-03T18:31:00.000Z",
+    "reason": "Starknet's announcement of a quantum-resistant layer 1 mainnet launch is a notable technological development in the crypto space.",
+    "text": "Starknet sets dates for its quantum-resistant layer 1\n\n@Starknet plans to bring Starknet L1 to testnet in 45 days and to mainnet in Q1 2027, per StarkWare CEO @EliBenSasson. The base layer is built to withstand attacks from quantum computers and AI.\n\n$STRK will be the native",
+    "url": "https://x.com/BSCNews/status/2128557629844631952",
+    "images": [
+      "https://pbs.twimg.com/media/HYofjN4WwAEnx73.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796322769437-hmqxn6",
+    "source": "x",
+    "ts": "2026-12-03T18:32:49.437Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T18:30:16.000Z",
+    "reason": "Coinbase CEO declares accelerated security measures due to quantum computing threats.",
+    "text": "🚨 JUST IN: Coinbase CEO Brian Armstrong declares a “Code Red” to accelerate the company’s post-quantum security protections.",
+    "url": "https://x.com/Cointelegraph/status/2128557447857992021",
+    "images": [
+      "https://pbs.twimg.com/media/HYontkRW0AAmJTk.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796322772531-c67v60",
+    "source": "x",
+    "ts": "2026-12-03T18:32:52.531Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-03T18:22:56.000Z",
+    "reason": "Specific technical security claim related to a notable project.",
+    "text": "JUST IN: @FlareNetworks says $FLR's cryptography is safe against all existing computers, both quantum and classical.",
+    "url": "https://x.com/BSCNews/status/2128555602557161650",
+    "images": [],
+    "video": null
   }
 ]
