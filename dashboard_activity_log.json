@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796120654674-a3eeab",
-    "source": "x",
-    "ts": "2026-12-01T10:24:14.674Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-01T10:20:46.000Z",
-    "reason": "Crypto exchanges holding large amounts of BTC outside cold storage is notable regulatory and security concern.",
-    "text": "⚡️ INSIGHT: Crypto exchanges held 230,000 BTC worth $13.9B outside cold storage at the start of November, per CryptoQuant.",
-    "url": "https://x.com/Cointelegraph/status/2127709484839575790",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796120656824-vd90t1",
-    "source": "x",
-    "ts": "2026-12-01T10:24:16.824Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-01T10:15:49.000Z",
-    "reason": "No notable move in ETH price, price is within its recent range.",
-    "text": "🇪🇺 JUST IN: Eurozone inflation falls to 3.7% in November, down from 4.0% in October and below expectations of 3.9%.",
-    "url": "https://x.com/Cointelegraph/status/2127708236409126920"
-  },
-  {
-    "id": "x-1796121124286-bqp7sf",
-    "source": "x",
-    "ts": "2026-12-01T10:32:04.286Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-01T10:30:10.000Z",
-    "reason": "Exploit involving AI crypto mining scam revealed",
-    "text": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-    "url": "https://x.com/DecryptMedia/status/2127711849369997603",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796121129657-qfbreq",
     "source": "x",
     "ts": "2026-12-01T10:32:09.657Z",
@@ -7818,5 +7773,55 @@
     "reason": "No notable crypto-related news in the tweet provided.",
     "text": "🚨 JUST IN: Elon Musk's SpaceX strikes a deal with OpenAI, 3 months after Musk called Sam Altman an \"utterly untrustworthy\" a**hole.\n\nThe deal brings OpenAI's entire GPT-6 family, including Astra, into Grok Build, the coding tool SpaceX bought as Cursor for $60 BILLION.\n\nIn May,",
     "url": "https://x.com/coinbureau/status/2128304449194258936"
+  },
+  {
+    "id": "x-1796263319318-w1icuk",
+    "source": "x",
+    "ts": "2026-12-03T02:01:59.318Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-03T02:00:18.000Z",
+    "reason": "Notable regulatory and institutional endorsement of a new type of token.",
+    "text": "🔥 BIG: Marshall Islands says the SEC has declared its USDM1 registration effective, which makes it the first onchain sovereign bond registered with the US regulator.",
+    "url": "https://x.com/Cointelegraph/status/2128308312487731234",
+    "images": [
+      "https://pbs.twimg.com/media/HYlFH5LXkAAB5rs.jpg",
+      "https://pbs.twimg.com/media/HYlFIU3WEAEkRaG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796263322638-tolvou",
+    "source": "x",
+    "ts": "2026-12-03T02:02:02.638Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-03T01:55:00.000Z",
+    "reason": "On-chain data point with significant transaction volume.",
+    "text": "20,000,000 transactions on $SUI. \n\nAnnounced by @SuiNetwork itself, the scalable L1 chain has crossed the 20 billion transaction milestone.\n\nThe achievement demonstrates the chain's scalability, a public test having demonstrated a staggering 40+ million transactions per second in",
+    "url": "https://x.com/BSCNews/status/2128306978040754604",
+    "images": [
+      "https://pbs.twimg.com/media/HYh9fFvXIAACeMn.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796263325467-sbmg7h",
+    "source": "x",
+    "ts": "2026-12-03T02:02:05.468Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-03T01:52:53.000Z",
+    "reason": "No notable move in the crypto market.",
+    "text": "🇨🇳 JUST IN: China's leading AI experts push back on calls from OpenAI's Sam Altman and Anthropic's Dario Amodei to slow frontier AI research, per SCMP.\n\nThey say Beijing can chart its own path on safety.",
+    "url": "https://x.com/Cointelegraph/status/2128306448232857815"
   }
 ]
