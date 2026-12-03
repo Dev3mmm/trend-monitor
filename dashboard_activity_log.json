@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796131343713-45g9o2",
-    "source": "x",
-    "ts": "2026-12-01T13:22:23.713Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-01T13:15:00.000Z",
-    "reason": "No notable crypto-related event or price movement mentioned.",
-    "text": "Eurozone Inflation Eases to 3.7% in November From 4.0%, Eurostat Flash Estimate Shows.\n\nEuro area energy inflation is expected to be the highest component at 18.1%, down from 21.0% in October, followed by services at 3.1%, down from 3.3%, Eurostat said on Dec. 1.",
-    "url": "https://x.com/DecryptMedia/status/2127753330730442908"
-  },
-  {
     "id": "x-1796131921100-ctvsub",
     "source": "x",
     "ts": "2026-12-01T13:32:01.100Z",
@@ -7825,5 +7812,23 @@
     "reason": "No notable move or specific actionable information provided.",
     "text": "⚡️ ELON MUSK: “Very important to upgrade your cryptography. Older protocols are no longer secure.”",
     "url": "https://x.com/Cointelegraph/status/2128366671874179269"
+  },
+  {
+    "id": "x-1796278302908-wj39y2",
+    "source": "x",
+    "ts": "2026-12-03T06:11:42.908Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-03T06:02:04.000Z",
+    "reason": "Notable financial innovation involving cryptocurrencies as collateral.",
+    "text": "Japan's SBI VC Trade Wants XRP Holders to Borrow Yen Without Selling\n\nJapan's SBI VC Trade plans to let customers borrow yen against $XRP, Bitcoin $BTC and Ether $ETH in 2027.\n\nThis will involve utilizing cryptocurrency in the clients' VCTRADE wallets as collateral. The amount",
+    "url": "https://x.com/BSCNews/status/2128369156638859468",
+    "images": [
+      "https://pbs.twimg.com/media/HYlrDynb0AApQ8G.png"
+    ],
+    "video": null
   }
 ]
