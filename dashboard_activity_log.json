@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796132548503-906eco",
-    "source": "x",
-    "ts": "2026-12-01T13:42:28.503Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-01T13:38:33.000Z",
-    "reason": "Significant transaction involving a high-value bid on a stablecoin.",
-    "text": "NEW: Someone just placed a bid worth ~ $1.07M in $GRAM on Fragment for the Hacker @Telegram username.",
-    "url": "https://x.com/BSCNews/status/2127759255650644431",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796132551847-g9tcps",
-    "source": "x",
-    "ts": "2026-12-01T13:42:31.847Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-01T13:35:00.000Z",
-    "reason": "No notable move in the token or project mentioned.",
-    "text": "CiDi Games Is Eyeing an NFT Launchpad and Marketplace for Pi Creators\n\nCiDi Games (@PlayCiDi), the gaming portal for the Pi ecosystem (@PiCoreTeam), reports that it is continuing to work on providing more games for Pioneers. \n\nThe company is also looking into full-stack solutions",
-    "url": "https://x.com/BSCNews/status/2127758363379507282"
-  },
-  {
-    "id": "x-1796133109159-mgm0ag",
-    "source": "x",
-    "ts": "2026-12-01T13:51:49.159Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-01T13:47:00.000Z",
-    "reason": "BlackRock's significant outflows from BTC and ETH tokens are notable institutional action.",
-    "text": "JUST IN: BlackRock records $535M in $BTC and $ETH outflows ~ Lookonchain.",
-    "url": "https://x.com/BSCNews/status/2127761383198474350",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796133111255-z9y4nd",
     "source": "x",
     "ts": "2026-12-01T13:51:51.255Z",
@@ -7818,5 +7773,53 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "🚨 LATEST: BlackRock's 2027 outlook turns overweight US equities as the AI trade shifts from builders to adopters. \n\nIt also says neither gold nor Bitcoin has protected portfolios in recent risk-asset sell-offs.",
     "url": "https://x.com/Cointelegraph/status/2128372456377159922"
+  },
+  {
+    "id": "x-1796279539284-v71jyg",
+    "source": "x",
+    "ts": "2026-12-03T06:32:19.284Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T06:30:00.000Z",
+    "reason": "Generic hype without specific data or event.",
+    "text": "🚨 Silver stages a MASSIVE comeback, adding $200 BILLION in market value in just one week.\n\nSilver has surged nearly 18% from its November 25 low, following one of the metal's most extreme sell-offs in decades.\n\nSilver plunged nearly -67% from its January 29 peak of $121.30 to",
+    "url": "https://x.com/coinbureau/status/2128376185038000157"
+  },
+  {
+    "id": "x-1796279544948-ayjl7s",
+    "source": "x",
+    "ts": "2026-12-03T06:32:24.948Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-03T06:24:22.000Z",
+    "reason": "Potential cybersecurity impact and regulatory pressure on cryptocurrency and financial systems.",
+    "text": "🚨 JUST IN: Cloudflare CEO Matthew Prince says his team was briefed on a \"big deal\" threat and urges an urgent move to post-quantum encryption. \n\nOn which systems are affected, he said: \"Assume anything that uses RSA or Elliptic Curve cryptography.\"",
+    "url": "https://x.com/Cointelegraph/status/2128374768596348974",
+    "images": [
+      "https://pbs.twimg.com/media/HYmBkd0XYAAxzDn.jpg",
+      "https://pbs.twimg.com/media/HYmBkpdXIAAcLyw.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796279549643-x1b5jk",
+    "source": "x",
+    "ts": "2026-12-03T06:32:29.643Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-03T06:22:20.000Z",
+    "reason": "New use of a token by a notable industry body (GSMA).",
+    "text": "LATEST: Telcoin $TEL Network mainnet launches with exclusive governance for GSMA members.",
+    "url": "https://x.com/BSCNews/status/2128374255893275050",
+    "images": [],
+    "video": null
   }
 ]
