@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796136826482-6awgow",
-    "source": "x",
-    "ts": "2026-12-01T14:53:46.482Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-01T14:43:03.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "LIVE: Bitcoin Faces Longest Bear Market in History — 2027 Outlook | BMTV Dec 1, 2026",
-    "url": "https://x.com/BitcoinMagazine/status/2127775490970653044"
-  },
-  {
-    "id": "x-1796137921721-ixs23k",
-    "source": "x",
-    "ts": "2026-12-01T15:12:01.721Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-01T15:01:24.000Z",
-    "reason": "Multiple significant crypto-related developments mentioned",
-    "text": "Crypto Not Cracked, ANT Soars, Trump Media Sells BTC and Elysium Heats Up Onchain",
-    "url": "https://x.com/DecryptMedia/status/2127780109008470225",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796137924849-76fov0",
-    "source": "x",
-    "ts": "2026-12-01T15:12:04.849Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-01T15:00:02.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Going LIVE in 60 minutes! Catch our AMA with @YasserXbt as we look at how @Toobit_official is approaching AI-assisted trading and multi-asset markets heading into 2027. \n\n🕜 4PM UTC",
-    "url": "https://x.com/Cointelegraph/status/2127779763485893069"
-  },
-  {
     "id": "x-1796138544470-ifweuz",
     "source": "x",
     "ts": "2026-12-01T15:22:24.470Z",
@@ -7843,6 +7801,55 @@
     "text": "'You Did This to Yourself': Four Brits Charged Over LA-Area Crypto Kidnapping",
     "url": "https://x.com/DecryptMedia/status/2128419406652801491",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796290929170-4z0khi",
+    "source": "x",
+    "ts": "2026-12-03T09:42:09.170Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 82,
+    "originTimestamp": "2026-12-03T08:19:27.000Z",
+    "reason": "Noise: vague opinion without factual claim.",
+    "text": "虽然现在还没有动，但我在10月底就说了，准备把我的 bitcoin:native 和 ethereum:native 换成 $IBIT 和 $ETHA ，当时还是因为加密领域被盗太严重了，现在更是觉得还是换成 ETF 更加安全，起码不用担心抗量子的风险了。\n\n其实这次的下跌因为 Anthropic",
+    "url": "https://x.com/PhyrexNi/status/2128423817496383688"
+  },
+  {
+    "id": "x-1796290935121-admxfh",
+    "source": "x",
+    "ts": "2026-12-03T09:42:15.122Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-03T09:35:00.000Z",
+    "reason": "Notable institutional adoption of market data by AI.",
+    "text": "Pyth Makes Market Data Accessible to AI Agents\n\nPyth (@PythNetwork) solana:HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3 is taking its market data to AI assistants and coding assistants. This includes access to its new individual packages that have MCP at all subscription levels.",
+    "url": "https://x.com/BSCNews/status/2128422741208682816",
+    "images": [
+      "https://pbs.twimg.com/media/HYmhTUvaQAA_C-i.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796290941161-0ppgv4",
+    "source": "x",
+    "ts": "2026-12-03T09:42:21.161Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-03T09:33:37.000Z",
+    "reason": "Unusual on-chain activity involving an old Bitcoin block.",
+    "text": "300 Bitcoin Mined Nearly 17 Years Ago Move for the First Time, Likely Due to Quantum Risk Concerns\n\nAccording to on-chain monitoring by MLM, 300 BTC mined between December 17, 2009, and January 9, 2010, moved for the first time after nearly 17 years of dormancy. Analysis by",
+    "url": "https://x.com/WuBlockchain/status/2128422392485826690",
+    "images": [
+      "https://pbs.twimg.com/media/HYms10pboAEQOX6.jpg"
+    ],
     "video": null
   }
 ]
