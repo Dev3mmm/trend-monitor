@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1796126537843-8j0231",
-    "source": "x",
-    "ts": "2026-12-01T12:02:17.843Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-01T11:52:00.000Z",
-    "reason": "Bitcoin price mentioned is well outside its recent trading range.",
-    "text": "Bitcoin 'Looks Like a Market Near a Bottom' as It Reclaims $61K",
-    "url": "https://x.com/DecryptMedia/status/2127732444115702234",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796127781371-jb9lpm",
-    "source": "x",
-    "ts": "2026-12-01T12:23:01.371Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T12:20:57.000Z",
-    "reason": "Notable statement about national cryptocurrency development.",
-    "text": "🇷🇺 JUST IN: Pres. Vladimir Putin says Russia is among the few countries developing a national cryptocurrency, calling it a major achievement.",
-    "url": "https://x.com/Cointelegraph/status/2127739727038357595",
-    "images": [
-      "https://pbs.twimg.com/media/HYc_8VjbcAAZX_I.jpg",
-      "https://pbs.twimg.com/media/HYc_-04akAEKYiI.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796127788225-42xvy2",
-    "source": "x",
-    "ts": "2026-12-01T12:23:08.225Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-01T12:16:02.000Z",
-    "reason": "Early signs of life for a DEX with significant volume growth despite low overall DeFi TVL.",
-    "text": "Core Chain Shows Early Signs of Life as DEX Volume Climbs\n\nThe weekly DEX volume of @Coredao_Org chain has grown by about 66%, according to DefiLlama, despite the overall DeFi TVL remaining low at approximately $342,000.\n\nCore continues to handle about 44,000 transactions per",
-    "url": "https://x.com/BSCNews/status/2127738492226543900",
-    "images": [
-      "https://pbs.twimg.com/media/HYc-2yUWkAAvWgu.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796127792398-4cp7ym",
     "source": "x",
     "ts": "2026-12-01T12:23:12.398Z",
@@ -7859,5 +7806,51 @@
     "url": "https://x.com/BSCNews/status/2128343683598795156",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796272335926-2xs0hr",
+    "source": "x",
+    "ts": "2026-12-03T04:32:15.926Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-03T04:30:20.000Z",
+    "reason": "No notable move or event described.",
+    "text": "Vitalik Buterin Calls Out Cryptography's Growing Culture of Secrecy\n\nEthereum (@ethereum) $ETH co-founder Vitalik Buterin (@VitalikButerin) has criticized vague claims about recent cryptography developments.\n\nAccording to Buterin, scientists should publicize their results through",
+    "url": "https://x.com/BSCNews/status/2128346069167952169"
+  },
+  {
+    "id": "x-1796272341335-fb7dx3",
+    "source": "x",
+    "ts": "2026-12-03T04:32:21.335Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T04:30:19.000Z",
+    "reason": "Trump Media's financial activities involving crypto highlight significant institutional interest.",
+    "text": "🚨 NEW: Trump Media took out $450M in loans from Coinbase and Blockchaincom, backed by its own Bitcoin, to help repay more than $800M owed to bondholders, per The NYT.",
+    "url": "https://x.com/Cointelegraph/status/2128346064511979861",
+    "images": [
+      "https://pbs.twimg.com/media/HYlnc3LWwAA9s4K.jpg",
+      "https://pbs.twimg.com/media/HYlndOdWYAAnc3a.jpg",
+      "https://pbs.twimg.com/media/HYlndxFX0AE2lbE.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796272346181-fs8k7r",
+    "source": "x",
+    "ts": "2026-12-03T04:32:26.181Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 83,
+    "originTimestamp": "2026-12-03T03:08:32.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "The $STRC has been an outstanding performer YTD\n\n- particularly on a volatility and even risk-adjusted basis \n\nCongrats @saylor on creating a unique and durable digital credit instrument \n\n👏👏👏👏",
+    "url": "https://x.com/saylor/status/2128344536145666516"
   }
 ]
