@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796135596120-z91337",
-    "source": "x",
-    "ts": "2026-12-01T14:33:16.120Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 93,
-    "originTimestamp": "2026-12-01T12:59:06.000Z",
-    "reason": "No relevant financial information or notable event.",
-    "text": "Earth is very tiny compared to space",
-    "url": "https://x.com/elonmusk/status/2127769606098219479"
-  },
-  {
-    "id": "x-1796136183785-f6sfx1",
-    "source": "x",
-    "ts": "2026-12-01T14:43:03.785Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-01T14:38:29.000Z",
-    "reason": "Binance experiencing a technical issue affecting withdrawals.",
-    "text": "🚨 JUST IN: Binance is experiencing a technical issue affecting withdrawals, with services expected to resume in approximately 45 minutes.",
-    "url": "https://x.com/Cointelegraph/status/2127774339537711114",
-    "images": [
-      "https://pbs.twimg.com/media/HYdffAnWIAATEsQ.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796136187921-bq8aw8",
     "source": "x",
     "ts": "2026-12-01T14:43:07.921Z",
@@ -7852,6 +7821,42 @@
     "images": [
       "https://pbs.twimg.com/media/HYmSVlPbIAAvzEj.jpg",
       "https://pbs.twimg.com/media/HYmSVkBagAATgoD.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796287356222-x01jd6",
+    "source": "x",
+    "ts": "2026-12-03T08:42:36.222Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-03T08:37:30.000Z",
+    "reason": "Significant liquidations and potential new price low mentioned.",
+    "text": "🚨ALERT: Bitcoin PLUNGED below $56,000, closing in on its recent Nov. 21 low of $55,160.\n\nCrypto liquidations hit $809 MILLION in 24 hours, with LONGS accounting for $690 MILLION, about 85% of the total.\n\nWill $55,160 hold, or will $BTC set a new low for this selloff?",
+    "url": "https://x.com/coinbureau/status/2128408270889161014",
+    "images": [
+      "https://pbs.twimg.com/media/HYmeSP3a4AEfV9Z.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796287360074-q36vdu",
+    "source": "x",
+    "ts": "2026-12-03T08:42:40.074Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-03T08:33:32.000Z",
+    "reason": "Noteworthy SEC submission for on-chain trading exemptions.",
+    "text": "Injective Pushes SEC to Bring Stock Trading Onchain\n\nInjective (@injective) $INJ has published its third formal submission on the SEC website. \n\nThe 22-page letter urges regulators to extend trading exemptions to onchain orderbooks. Injective says this could enable 24/7 trading,",
+    "url": "https://x.com/BSCNews/status/2128407273458577827",
+    "images": [
+      "https://pbs.twimg.com/media/HYmfCy8a0AE7taX.png"
     ],
     "video": null
   }
