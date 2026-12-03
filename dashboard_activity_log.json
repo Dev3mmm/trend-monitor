@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796138553862-yew2oc",
-    "source": "x",
-    "ts": "2026-12-01T15:22:33.862Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-01T15:14:00.000Z",
-    "reason": "Major upgrade to OpenZeppelin's Defender with increased transaction execution and monitoring capabilities.",
-    "text": "OpenZeppelin Just Got a Major Chainlink Upgrade\n\nWorkflows from @OpenZeppelin’s Defender can now run on the @Chainlink Runtime Environment (CRE).\n\nOver 97 million transactions have been executed through OpenZeppelin Defender on 100+ networks. \n\nMonitoring-triggered responses,",
-    "url": "https://x.com/BSCNews/status/2127783277742239924",
-    "images": [
-      "https://pbs.twimg.com/media/HYdg9hhWsAEJXAx.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796139153306-5o47mt",
-    "source": "x",
-    "ts": "2026-12-01T15:32:33.306Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T15:30:00.000Z",
-    "reason": "No notable move in token prices or relevant institutional activity mentioned.",
-    "text": "Nvidia and Cerebras Announce a Multiyear Collaboration to Accelerate AI Agents.\n\nThe initial solution pairs Nvidia GB300 NVL72 systems for prompt processing with Cerebras CS-3 systems for token generation, and is expected to be available through Cerebras Cloud this year.",
-    "url": "https://x.com/DecryptMedia/status/2127787306795090250"
-  },
-  {
     "id": "x-1796139158230-lq55at",
     "source": "x",
     "ts": "2026-12-01T15:32:38.230Z",
@@ -7846,6 +7815,35 @@
     "reason": "Price well outside the recent trading range, a genuine breakout.",
     "text": "🚨 JUST IN: $BTC drops below $55,000.",
     "url": "https://x.com/Cointelegraph/status/2128424379210170868",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796292139135-zp9fon",
+    "source": "x",
+    "ts": "2026-12-03T10:02:19.135Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 27,
+    "originTimestamp": "2026-12-03T09:34:33.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Markets move constantly. Responsibility does not change.",
+    "url": "https://x.com/binance/status/2128428338762973504"
+  },
+  {
+    "id": "x-1796292143658-vrr766",
+    "source": "x",
+    "ts": "2026-12-03T10:02:23.658Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-03T09:53:29.000Z",
+    "reason": "No notable move; price is within its recent range.",
+    "text": "🚨 JUST IN: Bitcoin falls below $53,000.\n\nCrypto liquidations hit $1.45 billion over the past 24 hours.",
+    "url": "https://x.com/Cointelegraph/status/2128427392901509542",
     "images": [],
     "video": null
   }
