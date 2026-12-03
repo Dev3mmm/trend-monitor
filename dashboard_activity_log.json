@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796188387463-cv7i1b",
-    "source": "x",
-    "ts": "2026-12-02T05:13:07.463Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-02T05:10:18.000Z",
-    "reason": "Ripple's move on XRP Ledger's Lending Protocol is notable regulatory action.",
-    "text": "BREAKING: Ripple pulls support for the $XRP Ledger's Lending Protocol while developers work on fixes.",
-    "url": "https://x.com/BSCNews/status/2127993740237414776",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796188906997-tehthf",
-    "source": "x",
-    "ts": "2026-12-02T05:21:46.997Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-02T05:15:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "CrowdStrike Expands Nvidia Collaboration to Speed Up AI Agent Security.\n\nCrowdStrike said it is evaluating Nvidia Groq 3 LPX to accelerate inference for the SafeMind security models in Falcon Guardian, citing up to 20x faster input processing in Nvidia testing.",
-    "url": "https://x.com/DecryptMedia/status/2127994921835446560"
-  },
-  {
     "id": "x-1796189519108-h9yasw",
     "source": "x",
     "ts": "2026-12-02T05:31:59.108Z",
@@ -7896,5 +7867,36 @@
     "url": "https://x.com/BSCNews/status/2128538927783162205",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796319125266-c36jdv",
+    "source": "x",
+    "ts": "2026-12-03T17:32:05.266Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T17:29:41.000Z",
+    "reason": "Notable institutional support for a specific token swap.",
+    "text": "Uphold will handle the Telcoin token swap for its users\n\n@UpholdInc will support the $TEL token swap, which converts old TEL to new TEL one-for-one. Holders on the platform need to take no action.\n\nTEL deposits and withdrawals are suspended from Friday, December 4, and buys and",
+    "url": "https://x.com/BSCNews/status/2128542199834984734",
+    "images": [
+      "https://pbs.twimg.com/media/HYoZwlHWYAAKZti.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796319127117-bm9huy",
+    "source": "x",
+    "ts": "2026-12-03T17:32:07.117Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-03T17:28:49.000Z",
+    "reason": "Ad with no real content.",
+    "text": "🚨 JUST IN: 24 hours remain to claim 20 free @MetaWin spins if you have a verified X account\n\nUse code LEGEND20 and you’ll be credited with 20 spins on their Legend of Tartarus slot\n\nNo deposit or wagering afterwards required",
+    "url": "https://x.com/BSCNews/status/2128541982280872401"
   }
 ]
