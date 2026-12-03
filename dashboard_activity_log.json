@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796134633814-dk1zdd",
-    "source": "x",
-    "ts": "2026-12-01T14:17:13.814Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-01T14:11:22.000Z",
-    "reason": "Fidelity's entry into the crypto ETF space is a notable move in the regulatory landscape.",
-    "text": "JUST IN: Fidelity begins formal steps toward launching the $HYPE ETF after filing to register the Hyperliquid fund in Delaware.",
-    "url": "https://x.com/BSCNews/status/2127767517531885678",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796134636211-tllev8",
-    "source": "x",
-    "ts": "2026-12-01T14:17:16.211Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-01T14:07:05.000Z",
-    "reason": "Fireblocks' quantum-safe Bitcoin fix is notable for its potential impact on cryptocurrency security.",
-    "text": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
-    "url": "https://x.com/DecryptMedia/status/2127766439582937389",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796134638544-prmwk0",
-    "source": "x",
-    "ts": "2026-12-01T14:17:18.544Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-01T14:04:37.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🚨BREAKING: Nvidia ($NVDA) CEO Jensen Huang has spoken before Congress. “Nvidia has not sold restricted chips to China,” he said.\n\n“Nvidia has complied with all export controls,” Huang added.\n\nHe said that, to his knowledge, MegaSpeed did not divert chips to China.\n\nOn Alice",
-    "url": "https://x.com/coinbureau/status/2127765816229986340"
-  },
-  {
     "id": "x-1796134640392-cux6wx",
     "source": "x",
     "ts": "2026-12-01T14:17:20.392Z",
@@ -7837,5 +7792,54 @@
     "reason": "No notable move or concrete information provided.",
     "text": "⚡️ ELON MUSK: \"Your BTC is safe (for now).\"",
     "url": "https://x.com/Cointelegraph/status/2128391383945740672"
+  },
+  {
+    "id": "x-1796283718018-msehjj",
+    "source": "x",
+    "ts": "2026-12-03T07:41:58.018Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-03T07:36:06.000Z",
+    "reason": "Liquidation event of significant crypto long positions with specific dollar amount and price mention.",
+    "text": "🚨 NOW: $74M in crypto long positions liquidated in one hour as bitcoin:native briefly slips to $56,000.",
+    "url": "https://x.com/Cointelegraph/status/2128392820138643721",
+    "images": [
+      "https://pbs.twimg.com/media/HYmR-evaYAEk2-V.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796283720438-efdmgx",
+    "source": "x",
+    "ts": "2026-12-03T07:42:00.438Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-03T07:33:28.000Z",
+    "reason": "No specific, verifiable event or news beyond a tweet about a statement without concrete evidence or action.",
+    "text": "JUST IN: Elon Musk says Bitcoin is safe “for now” after sharing an NSA advisory urging a faster shift to quantum-resistant cryptography, per Forbes.\n\n“Very important to upgrade your cryptography. Older protocols are no longer secure,” Musk added.",
+    "url": "https://x.com/coinbureau/status/2128392155010044055"
+  },
+  {
+    "id": "x-1796283722992-c02avg",
+    "source": "x",
+    "ts": "2026-12-03T07:42:02.992Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-03T07:32:18.000Z",
+    "reason": "New cryptocurrency mainnet launch designed for telecom industry applications.",
+    "text": "Telcoin Mainnet Goes Live With a Different Vision For Crypto Adoption\n\nTelcoin Network (@telcoin) $TEL mainnet is now live, introducing a Layer 1 built for the global telecom industry.\n\nThe EVM compatible platform is designed for mobile finance applications and e-commerce. It is",
+    "url": "https://x.com/BSCNews/status/2128391861626941936",
+    "images": [
+      "https://pbs.twimg.com/media/HYmBDsKaAAA4vZ2.png"
+    ],
+    "video": null
   }
 ]
