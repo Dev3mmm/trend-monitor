@@ -1,6 +1,5 @@
 {
   "seen": [
-    "x-1794939175149-cq8tsu",
     "x-1794939810398-bgvqd8",
     "x-1794940384471-y9x28i",
     "x-1794940394289-0lnd3w",
@@ -1999,18 +1998,10 @@
     "x-1796303598093-vsuuxe",
     "x-1796303605693-tpvn8q",
     "x-1796304125517-z19rzr",
-    "x-1796304130902-a36q2h"
+    "x-1796304130902-a36q2h",
+    "x-1796304739477-ngrb9a"
   ],
   "queue": [
-    {
-      "text": "🇪🇺 NEW: The European Banking Authority urges banks to begin preparing for the transition to post-quantum cryptography.\n\n99% of EU banks now use AI, per EBA.",
-      "url": "https://x.com/Cointelegraph/status/2128451753293013467",
-      "images": [
-        "https://pbs.twimg.com/media/HYnHlRtW0AEAA86.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796297573654
-    },
     {
       "text": "Bitcoin falls to a TWO-YEAR low. Is it all OVER? 🔥\n\nBitcoin plunged as much as 12% today, dropping below $52,300. Ether fell more than 9% to about $1,520. \n\nThat took $BTC below its September 6, 2024 low of about $52,756. And, a closer to its August 5 “Crypto Black Monday” low.",
       "url": "https://x.com/coinbureau/status/2128456310211707364",
@@ -2088,20 +2079,19 @@
       ],
       "video": null,
       "enqueuedAt": 1796304131485
+    },
+    {
+      "text": "California Sues Kalshi as an 'Illegal Sports Gambling Platform'; Kalshi Says It's 'Not a Sportsbook.'\n\nAG Rob Bonta said Kalshi \"effectively placed a casino inside consumers' pockets,\" while Kalshi GC Yaakov Roth called it \"a federally regulated derivatives exchange.\"",
+      "url": "https://x.com/DecryptMedia/status/2128481884657086812",
+      "images": [
+        "https://pbs.twimg.com/media/HYm_JyaXwAAq3bG.png",
+        "https://pbs.twimg.com/media/HYm_LHkWwAAq5wq.png"
+      ],
+      "video": null,
+      "enqueuedAt": 1796304744331
     }
   ],
   "posted": [
-    {
-      "text": "🇷🇺 JUST IN: Pres. Vladimir Putin says Russia is among the few countries developing a national cryptocurrency, calling it a major achievement.",
-      "final": "🇷🇺 JUST IN: Pres. Vladimir Putin says Russia is among the few countries developing a national cryptocurrency, calling it a major achievement.\n\n#Crypto",
-      "images": [
-        "https://pbs.twimg.com/media/HYc_8VjbcAAZX_I.jpg",
-        "https://pbs.twimg.com/media/HYc_-04akAEKYiI.jpg"
-      ],
-      "at": 1796131344462,
-      "status": "failed",
-      "error": "20261201/cbfa1e6176454bcbacfea982cc6f8de5.jpg\nUploading: sq_1796131344462_1.jpg\n  Uploaded to S3, polling status...\n  Processing... (1/10)\n  Ready: https://public.bnbstatic.com/image/pgc/20261201/dc2b84cf4fbf4f578fea4c86fb806041.jpg\nPublishing...\n\n\nFailed: API error [20022]: Detected sensitive words"
-    },
     {
       "text": "🇺🇸 JUST IN: US President Donald Trump is reportedly weighing a government equity stake in Nvidia, following a similar move with Intel in 2025.",
       "final": "🇺🇸 JUST IN: US President Donald Trump is reportedly weighing a government equity stake in Nvidia, following a similar move with Intel in 2025.\n\n#Crypto",
@@ -2741,7 +2731,16 @@
       "at": 1796302935616,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/394902515137485?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🇪🇺 NEW: The European Banking Authority urges banks to begin preparing for the transition to post-quantum cryptography.\n\n99% of EU banks now use AI, per EBA.",
+      "final": "🇪🇺 NEW: The European Banking Authority urges banks to begin preparing for the transition to post-quantum cryptography.\n\n99% of EU banks now use AI, per EBA.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HYnHlRtW0AEAA86.jpg"
+      ],
+      "at": 1796304744331,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796302935616
+  "lastPostAt": 1796304744331
 }
