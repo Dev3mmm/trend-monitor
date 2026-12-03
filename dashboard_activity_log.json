@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796112165256-w1lwsv",
-    "source": "x",
-    "ts": "2026-12-01T08:02:45.256Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-01T07:54:00.000Z",
-    "reason": "No notable price or movement information provided, only percentage changes for companies.",
-    "text": "Major Assets DOWN In November:\n\n1.  Marvell Technology, $MRVL: -26%\n2.  Western Digital, $WDC: -13%\n3.  Super Micro, $SMCI: -28%\n4.  CoreWeave, $CRWV: -13%\n5.  Broadcom, $AVGO: -0.5%\n6.  SanDisk, $SNDK: -38%\n7.   Microsoft, $MSFT: -7%\n8.  Nebius, $NBIS: -38%\n9.   Palantir, $PLTR:",
-    "url": "https://x.com/coinbureau/status/2127672549928837179"
-  },
-  {
-    "id": "x-1796112721700-6js6q1",
-    "source": "x",
-    "ts": "2026-12-01T08:12:01.700Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T08:09:58.000Z",
-    "reason": "Memecoin price surge without context or recent range reference is suspicious.",
-    "text": "NOW: $WOJAK memecoin surges 70% in 24 hours, pushing its weekly gains to 200%, per CoinGecko.",
-    "url": "https://x.com/BSCNews/status/2127676568466239695",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796114526430-o597wm",
     "source": "x",
     "ts": "2026-12-01T08:42:06.430Z",
@@ -7805,6 +7776,40 @@
       "https://pbs.twimg.com/media/HYko9pjXMAAcu5E.jpg",
       "https://pbs.twimg.com/media/HYko90_XUAArNVY.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796256731380-lhhimz",
+    "source": "x",
+    "ts": "2026-12-03T00:12:11.380Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T00:10:11.000Z",
+    "reason": "Exploit of ApeChain's native yield code led to significant token movement.",
+    "text": "🚨 TODAY: Yuga Labs VP of Blockchain Quit said an attacker exploited a bug in ApeChain's native yield code and bridged 138M APE to Ethereum. \n\nThe team froze another 130M APE and paused the chain.",
+    "url": "https://x.com/Cointelegraph/status/2128280601039929643",
+    "images": [
+      "https://pbs.twimg.com/media/HYkr7HyXwAABBCr.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796256736322-vef91c",
+    "source": "x",
+    "ts": "2026-12-03T00:12:16.322Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-03T00:02:00.000Z",
+    "reason": "New use of token in a broader ecosystem environment.",
+    "text": "The @Avax ecosystem is more than just one single network. Meet the industries building their own blockchain environments on $AVAX ...",
+    "url": "https://x.com/BSCNews/status/2128278540802224395",
+    "images": [],
     "video": null
   }
 ]
