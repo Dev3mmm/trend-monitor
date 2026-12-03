@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796151173539-t2249a",
-    "source": "x",
-    "ts": "2026-12-01T18:52:53.539Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-01T18:43:10.000Z",
-    "reason": "Significant institutional buying impacting BTC supply.",
-    "text": "JUST IN: Strategy bought more BTC than miners produced in the month of November! 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2127835915146117258",
-    "images": [
-      "https://pbs.twimg.com/media/HYeXG3WWoAAlqan.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796151721342-9a5pmf",
-    "source": "x",
-    "ts": "2026-12-01T19:02:01.342Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-01T19:00:51.000Z",
-    "reason": "No notable crypto-related move or adoption mentioned.",
-    "text": "🇺🇸 🇮🇷 NEW: US President Trump says the US is no longer seeking an agreement with Iran. \n\n\"We're not looking for an agreement in any way, shape, or form.\"",
-    "url": "https://x.com/Cointelegraph/status/2127840367907405839"
-  },
-  {
-    "id": "x-1796151726048-8nnqhf",
-    "source": "x",
-    "ts": "2026-12-01T19:02:06.048Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T19:00:00.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "US Job Openings Little Changed at 7.7 Million in October, BLS Says.\n\nTotal nonfarm job openings rose by 569,000 over the year, while hires and total separations changed little at 5.4 million and 5.2 million, respectively, the Bureau of Labor Statistics said on Dec. 1.",
-    "url": "https://x.com/DecryptMedia/status/2127840151942619558"
-  },
-  {
     "id": "x-1796151729868-drqx2l",
     "source": "x",
     "ts": "2026-12-01T19:02:09.868Z",
@@ -7860,6 +7816,54 @@
     "url": "https://x.com/PeckShieldAlert/status/2128475787066318967",
     "images": [
       "https://pbs.twimg.com/media/HYndbZ7a0AETefc.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796304125517-z19rzr",
+    "source": "x",
+    "ts": "2026-12-03T13:22:05.517Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-03T13:21:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
+    "url": "https://x.com/DecryptMedia/status/2128479618214527191",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796304127910-b8bxia",
+    "source": "x",
+    "ts": "2026-12-03T13:22:07.910Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T13:19:29.000Z",
+    "reason": "No crypto-related content.",
+    "text": "🇮🇷🇺🇸TRUMP: We are \"kicking the hell out of Iran, with the best blockade in Naval history.\"",
+    "url": "https://x.com/BSCNews/status/2128479235668951240"
+  },
+  {
+    "id": "x-1796304130902-a36q2h",
+    "source": "x",
+    "ts": "2026-12-03T13:22:10.902Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-03T13:13:50.000Z",
+    "reason": "Starknet token price jump is notable and specific.",
+    "text": "🔥 UPDATE: Starknet's $STRK token jumps 50% in the last 24 hours.",
+    "url": "https://x.com/Cointelegraph/status/2128477811333640701",
+    "images": [
+      "https://pbs.twimg.com/media/HYnfSOUXAAAFA0K.jpg",
+      "https://pbs.twimg.com/media/HYnfScxW4AA-E2a.jpg"
     ],
     "video": null
   }
