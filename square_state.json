@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1794909762704-y0htpj",
-    "x-1794910982403-9se192",
     "x-1794911518344-70ksus",
     "x-1794911524623-6ylsra",
     "x-1794911530114-9evgzs",
@@ -1999,21 +1997,11 @@
     "x-1796273529857-z2cxj6",
     "x-1796274218687-t1c27p",
     "x-1796275972852-gyhxwo",
-    "x-1796277115415-febxci"
+    "x-1796277115415-febxci",
+    "x-1796277748082-5dsolt",
+    "x-1796277752085-g16hom"
   ],
   "queue": [
-    {
-      "text": "🔥 TODAY: LayerZero launches ATLAS, with its initial lineup of trading venues now live.",
-      "url": "https://x.com/Cointelegraph/status/2128323341450715309",
-      "images": [],
-      "video": {
-        "url": "https://video.twimg.com/amplify_video/2128263012557754368/vid/avc1/1280x720/aQfTwyJFu2eDGLf7.mp4?tag=16",
-        "duration": 45,
-        "gif": false,
-        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128263012557754368/img/ckwRye1hhXIELVje.jpg"
-      },
-      "enqueuedAt": 1796266963999
-    },
     {
       "text": "🚨 NEW: Trump Media took out $450M in loans from Coinbase and Blockchaincom, backed by its own Bitcoin, to help repay more than $800M owed to bondholders, per The NYT.",
       "url": "https://x.com/Cointelegraph/status/2128346064511979861",
@@ -2034,21 +2022,28 @@
       ],
       "video": null,
       "enqueuedAt": 1796275979117
+    },
+    {
+      "text": "🚨 NOW: Over $309M in long positions were liquidated within an hour as bitcoin:native fell below $57K.",
+      "url": "https://x.com/Cointelegraph/status/2128368755717853217",
+      "images": [
+        "https://pbs.twimg.com/media/HYl719ibcAA4CDS.jpg",
+        "https://pbs.twimg.com/media/HYl7_AOaAAAvYe_.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1796277756494
+    },
+    {
+      "text": "🇰🇷 JUST IN: South Korean won soars to its strongest level against the US dollar in more than 2 YEARS.",
+      "url": "https://x.com/coinbureau/status/2128368637757001859",
+      "images": [
+        "https://pbs.twimg.com/media/HYlcm1Mb0AAj2fO.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1796277756494
     }
   ],
   "posted": [
-    {
-      "text": "🚨 TODAY: Trump-backed World Liberty Financial sold 5,725 $ETH ($9.36M) and 18,392 $SOL ($1.3M), per Lookonchain.",
-      "final": "🚨 TODAY: Trump-backed World Liberty Financial sold 5,725 $ETH ($9.36M) and 18,392 $SOL ($1.3M), per Lookonchain.\n\n#Ethereum $ETH #Solana $SOL",
-      "images": [
-        "https://pbs.twimg.com/media/HYbGqtOWgAAlWyX.jpg",
-        "https://pbs.twimg.com/media/HYbGrDNWAAA0H6r.png",
-        "https://pbs.twimg.com/media/HYbGrSeW4AE2YnO.jpg"
-      ],
-      "at": 1796104914074,
-      "status": "posted",
-      "link": "https://app.binance.com/uni-qr/cpos/394091439989287?r=XAQZ06ZX&l=en"
-    },
     {
       "text": "🇺🇸🇨🇳 BIG: The US has warned American companies of \"heightened\" business risks in China under new Beijing rules, per the FT.",
       "final": "🇺🇸🇨🇳 BIG: The US has warned American companies of \"heightened\" business risks in China under new Beijing rules, per the FT.\n\n#Crypto",
@@ -2672,7 +2667,14 @@
       "at": 1796275979117,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/394792128745597?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🔥 TODAY: LayerZero launches ATLAS, with its initial lineup of trading venues now live.",
+      "final": "🔥 TODAY: LayerZero launches ATLAS, with its initial lineup of trading venues now live.\n\n#Crypto",
+      "images": [],
+      "at": 1796277756494,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796275979117
+  "lastPostAt": 1796277756494
 }
