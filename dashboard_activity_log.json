@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796232122493-1nzrgi",
-    "source": "x",
-    "ts": "2026-12-02T17:22:02.493Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-02T17:12:54.000Z",
-    "reason": "Bitcoin price well below recent trading range suggests a potential downward trend.",
-    "text": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
-    "url": "https://x.com/DecryptMedia/status/2128175586531057686",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796232733138-bv9omm",
-    "source": "x",
-    "ts": "2026-12-02T17:32:13.138Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-02T17:30:56.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "⚡️ BULLISH: Grayscale says, “It’s hard to see how tokenization is going to work without Chainlink.”",
-    "url": "https://x.com/Cointelegraph/status/2128180127418748955"
-  },
-  {
     "id": "x-1796233377583-jndc72",
     "source": "x",
     "ts": "2026-12-02T17:42:57.583Z",
@@ -7945,6 +7916,42 @@
     "text": "What happened when Avalanche (@avax) put a minimum price on gas? Minting bots dropped to zero, real users stayed, and more $AVAX gets burned every day ⬇️",
     "url": "https://x.com/BSCNews/status/2128624067439644920",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796340173937-nr3ez1",
+    "source": "x",
+    "ts": "2026-12-03T23:22:53.937Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Michael Saylor",
+    "ageMin": 91,
+    "originTimestamp": "2026-12-03T21:51:18.000Z",
+    "reason": "Bitcoin Core developers prioritize new cryptographic security measures.",
+    "text": "Bitcoin Core developers have announced making the availability of post-quantum signatures their \"top priority\".",
+    "url": "https://x.com/saylor/status/2128630552798355778",
+    "images": [
+      "https://pbs.twimg.com/media/HYpVuugWEAAlLnQ.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796340178189-hjh2du",
+    "source": "x",
+    "ts": "2026-12-03T23:22:58.189Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-03T23:15:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Investors are pouring money into $ZEC!\n\nCurrently the best performing crypto ETF, @Grayscale's spot @Zcash ETF is now on a three-day net inflow streak.\n\nIt is up +$11.25M for December already and holds a whopping 3.19% of $ZEC's current supply.",
+    "url": "https://x.com/BSCNews/status/2128629100575084997",
+    "images": [
+      "https://pbs.twimg.com/media/HYnCEUIXUAACB_z.jpg"
+    ],
     "video": null
   }
 ]
