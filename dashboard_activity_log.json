@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796148452243-omt338",
-    "source": "x",
-    "ts": "2026-12-01T18:07:32.243Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-01T17:58:12.000Z",
-    "reason": "No notable crypto news related to the tweet content.",
-    "text": "NOW: @WhatsApp will stop working on iPhones with outdated iOS until users update, because opening a harmful website is enough to get those phones hacked.",
-    "url": "https://x.com/BSCNews/status/2127824600671121709"
-  },
-  {
-    "id": "x-1796148455728-yuz09d",
-    "source": "x",
-    "ts": "2026-12-01T18:07:35.728Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-01T17:53:20.000Z",
-    "reason": "Large-scale liquidity injection from the Fed.",
-    "text": "🇺🇸 HUGE: The Fed injects another $34 BILLION into the US banking system today.\n\nTotal liquidity injections over the past three days have now reached $99 BILLION, the highest level recorded in 2026.",
-    "url": "https://x.com/coinbureau/status/2127823374441451781",
-    "images": [
-      "https://pbs.twimg.com/media/HYeLgSBa0AAoj6U.png",
-      "https://pbs.twimg.com/media/HYeLiRYbEAAdx_T.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796148743988-5aoz16",
-    "source": "x",
-    "ts": "2026-12-01T18:12:23.988Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-01T18:09:21.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
-    "url": "https://x.com/DecryptMedia/status/2127827405582598643"
-  },
-  {
     "id": "x-1796148747414-0qi3qj",
     "source": "x",
     "ts": "2026-12-01T18:12:27.414Z",
@@ -7851,5 +7806,62 @@
     "reason": "No notable move or specific event is described.",
     "text": "Short on time? We've got you.\n\nThe biggest Binance announcements from Binance Blockchain Week.\n\nAll under 90 seconds. 👇",
     "url": "https://x.com/binance/status/2128465349821558923"
+  },
+  {
+    "id": "x-1796301779397-jwpt3h",
+    "source": "x",
+    "ts": "2026-12-03T12:42:59.397Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T12:40:44.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨 INSIGHT: Will Bitcoin fall below $50K?\n\n@CoinMarketCap Head of Research @AliceCrypto3 weighs in on how much longer the Bitcoin sell-off could last as extreme fear grips the market.",
+    "url": "https://x.com/Cointelegraph/status/2128469481387127172",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128469339279921152/vid/avc1/1280x720/BgVo7zlb5C0VpJ1N.mp4?tag=16",
+      "duration": 49,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128469339279921152/img/TUvw1KTwWHf9LKXC.jpg"
+    }
+  },
+  {
+    "id": "x-1796301783259-jc9m9s",
+    "source": "x",
+    "ts": "2026-12-03T12:43:03.259Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 54,
+    "originTimestamp": "2026-12-03T11:48:23.000Z",
+    "reason": "Bitcoin breaking below key support and hitting a significant intra-day low.",
+    "text": "🚨UPDATE: Bitcoin’s daily red candle is getting LONGER by the hour. $BTC is down about 14% on the day.\n\nBitcoin just broke below $52,000 before the US opening bell. It’s now trading around its August 2024 “Crypto Black Monday” low.\n\nAcross crypto, $2 BILLION in longs have been",
+    "url": "https://x.com/coinbureau/status/2128468464964878559",
+    "images": [
+      "https://pbs.twimg.com/media/HYnWQvcaEAA_KyA.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796301786602-rqkylu",
+    "source": "x",
+    "ts": "2026-12-03T12:43:06.602Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-03T12:35:36.000Z",
+    "reason": "New institutional integration with Stellar's Classic DEX.",
+    "text": "LI(.)FI Adds Stellar's Classic DEX as a New Swap Venue\n\nLI(.)FI is incorporating @StellarOrg's classic DEX into its trading offering.\n\nUsers can utilize LI(.)FI swaps on Stellar via SDEX, increasing the liquidity depth available for each transaction.",
+    "url": "https://x.com/BSCNews/status/2128468192846864832",
+    "images": [
+      "https://pbs.twimg.com/media/HYnWe5QXkAAm-bX.jpg"
+    ],
+    "video": null
   }
 ]
