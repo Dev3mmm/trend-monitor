@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796140405850-s0alt9",
-    "source": "x",
-    "ts": "2026-12-01T15:53:25.850Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-01T15:49:46.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Investment opportunities shouldn't be closed off for the rich.\n\nIt's time to update what it means to be an accredited investor.",
-    "url": "https://x.com/coinbase/status/2127792680088265028"
-  },
-  {
-    "id": "x-1796141177694-cpdv0s",
-    "source": "x",
-    "ts": "2026-12-01T16:06:17.694Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-01T16:01:24.000Z",
-    "reason": "Is a recovery next? suggests potential market sentiment change, but lacks concrete data.",
-    "text": "🔥 INSIGHT: Bitcoin long liquidations hit their highest level since 2023, signaling a possible market bottom, per Glassnode. \n\nIs a recovery next?",
-    "url": "https://x.com/Cointelegraph/status/2127795207840121134",
-    "images": [
-      "https://pbs.twimg.com/media/HYdyddOWcAAATcz.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796141180442-xc7kgv",
     "source": "x",
     "ts": "2026-12-01T16:06:20.442Z",
@@ -7852,6 +7821,37 @@
     "text": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
     "url": "https://x.com/DecryptMedia/status/2128432429811609682",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796293935253-ne3orr",
+    "source": "x",
+    "ts": "2026-12-03T10:32:15.253Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 18,
+    "originTimestamp": "2026-12-03T10:13:30.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Bitcoin Crashes to $52,033, Its Lowest Since Aug. 5, 2024, as Ethereum Hits Its Lowest Since April 2025.\n\nThe drop follows $190.2 million in net inflows for US spot Bitcoin ETFs on Dec. 2, which ended ten straight net-outflow sessions from Nov. 17 through Dec. 1.",
+    "url": "https://x.com/DecryptMedia/status/2128436544880943511"
+  },
+  {
+    "id": "x-1796293941015-7d6hg8",
+    "source": "x",
+    "ts": "2026-12-03T10:32:21.015Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-03T10:28:13.000Z",
+    "reason": "Significant exploit and security response in the DeFi ecosystem.",
+    "text": "Polkadot’s Biggest DeFi Platform Just Got Drained!\n\n@Polkadot's leading DeFi platform, Hydration (@Hydration_net), announced that it is responding to a live exploit and has activated all security protocols, including halting the respective operations. \n\nAbout 1,421 $ETH ($2.23M)",
+    "url": "https://x.com/BSCNews/status/2128436134120165428",
+    "images": [
+      "https://pbs.twimg.com/media/HYm5RM6WYAAQzIB.jpg"
+    ],
     "video": null
   }
 ]
