@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796124157491-1azlke",
-    "source": "x",
-    "ts": "2026-12-01T11:22:37.492Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-01T11:20:51.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🇨🇦 ALERT: Canada detects a suspected AI-powered cyberattack on government networks, warning that some public websites and services may temporarily go offline as authorities install security patches.",
-    "url": "https://x.com/Cointelegraph/status/2127724605972365312"
-  },
-  {
-    "id": "x-1796124160600-43isgz",
-    "source": "x",
-    "ts": "2026-12-01T11:22:40.600Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-01T11:15:31.000Z",
-    "reason": "Notable regulatory move impacting crypto investments",
-    "text": "🇯🇵BREAKING: Per Nikkei, Japan wants to remove crypto ETFs from its NISA tax-free investment scheme.",
-    "url": "https://x.com/BSCNews/status/2127723260284694669",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796125319345-w3qhpm",
-    "source": "x",
-    "ts": "2026-12-01T11:41:59.345Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-01T11:40:50.000Z",
-    "reason": "Specific regulatory approval for crypto services",
-    "text": "🇬🇧 NEW: WisdomTree secures UK FCA approval to offer crypto services to retail investors.",
-    "url": "https://x.com/Cointelegraph/status/2127729635139989886",
-    "images": [
-      "https://pbs.twimg.com/media/HYc20NTXwAAYuNk.png",
-      "https://pbs.twimg.com/media/HYc203kXQAAeHuF.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796125322525-oj67kk",
     "source": "x",
     "ts": "2026-12-01T11:42:02.525Z",
@@ -7853,5 +7805,54 @@
     "reason": "Generic speculative prediction without factual backing or specific evidence.",
     "text": "⚡️ LATEST: Arthur Hayes says a deeper Nasdaq crash will force the Fed to bail out the AI bubble with fresh money printing, and names Zcash and Ethena as his picks for when that happens.",
     "url": "https://x.com/Cointelegraph/status/2128330948403925133"
+  },
+  {
+    "id": "x-1796269890152-7wgyv2",
+    "source": "x",
+    "ts": "2026-12-03T03:51:30.152Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T03:49:19.000Z",
+    "reason": "Exploit leads to significant balance manipulation of ApeCoin.",
+    "text": "ApeCoin Faces a $9.8M Nightmare After ApeChain Exploit\n\nA single transaction has put ApeChain in crisis. \n\nAn attacker exploited a bug in its yield feature, turning a balance of 1 $APE (@apecoin) into 268 million. They then used the official LayerZero (@LayerZero_Core) $ZRO",
+    "url": "https://x.com/BSCNews/status/2128335748655182171",
+    "images": [
+      "https://pbs.twimg.com/media/HYldyf_aEAA0Q_I.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796269893167-blgppm",
+    "source": "x",
+    "ts": "2026-12-03T03:51:33.167Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-03T03:39:25.000Z",
+    "reason": "Notable financial institutions support quantum cryptography guidance.",
+    "text": "🇺🇸 HUGE: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issue a joint statement in support of US government guidance that urges a fast move to post-quantum cryptography.",
+    "url": "https://x.com/Cointelegraph/status/2128333255703224486",
+    "images": [
+      "https://pbs.twimg.com/media/HYlb0PwXcAA-Zvw.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796269895816-yvlqgr",
+    "source": "x",
+    "ts": "2026-12-03T03:51:35.816Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-03T03:37:47.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "🚨 BREAKING: NVIDIA reportedly considered hiring Alice Huang after she approached CEO Jensen Huang seeking a job.\n\nNVIDIA General Counsel Tim Teter told lawmakers that Alice Huang, the suspected Chinese intelligence asset, requested a government relations role focused on China.",
+    "url": "https://x.com/coinbureau/status/2128332847069168092"
   }
 ]
