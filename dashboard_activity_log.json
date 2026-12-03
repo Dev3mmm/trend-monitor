@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796150558736-35ch3c",
-    "source": "x",
-    "ts": "2026-12-01T18:42:38.736Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T18:40:00.000Z",
-    "reason": "No notable move in BTC mining supply.",
-    "text": "🔥 SAYLOR: \"Through November 2026, Strategy added 180,000 BTC while miners produced about 150,000. Only about $880,000 BTC remain to be mined through 2140.\"",
-    "url": "https://x.com/Cointelegraph/status/2127835118702051345"
-  },
-  {
-    "id": "x-1796151167293-c4iudj",
-    "source": "x",
-    "ts": "2026-12-01T18:52:47.293Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T18:50:56.000Z",
-    "reason": "Notable regulatory alert from a major law enforcement agency.",
-    "text": "🇺🇸JUST IN: The @FBI warns that scammers posing as European investors are stealing crypto from US tech startup founders.",
-    "url": "https://x.com/BSCNews/status/2127837872661405706",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796151170830-m7opg2",
-    "source": "x",
-    "ts": "2026-12-01T18:52:50.830Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-01T18:43:44.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Why did @chainlink ($LINK) switch off its cross-chain service on 11 blockchains this week? Find out⬇️",
-    "url": "https://x.com/BSCNews/status/2127836059736457261",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796151173539-t2249a",
     "source": "x",
     "ts": "2026-12-01T18:52:53.539Z",
@@ -7858,5 +7813,54 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "JUST IN: Bitcoin drops to $50,947\n\nHODL ✊",
     "url": "https://x.com/BitcoinMagazine/status/2128473325332541869"
+  },
+  {
+    "id": "x-1796303598093-vsuuxe",
+    "source": "x",
+    "ts": "2026-12-03T13:13:18.093Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T13:11:07.000Z",
+    "reason": "Gate supports LayerZero blockchain integration.",
+    "text": "Gate Web3 Now Supports LayerZero's Blockchain\n\n@GateDEX Web3 will be implementing support for Zero blockchain which is developed by @LayerZero_Core. \n\nGate Wallet users will be able to check their balances and perform transactions on the blockchain.\n\nThe users will also be able",
+    "url": "https://x.com/BSCNews/status/2128477127855005840",
+    "images": [
+      "https://pbs.twimg.com/media/HYnepyHXMAAPuqN.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796303601735-wmlxma",
+    "source": "x",
+    "ts": "2026-12-03T13:13:21.735Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-03T13:08:35.000Z",
+    "reason": "No notable move, price increase within recent range.",
+    "text": "PRECIOUS METALS are waking up.\n\nGold hit $3,776 an ounce. Silver reached $46.60, its highest in more than two weeks.\n\nTogether, gold and silver added an estimated $774 BILLION in market value today, about 5.6 times the $138 BILLION Bitcoin lost.\n\n🟡 Gold +$668 BILLION (+2.6%)\n⚪",
+    "url": "https://x.com/coinbureau/status/2128476493722563063"
+  },
+  {
+    "id": "x-1796303605693-tpvn8q",
+    "source": "x",
+    "ts": "2026-12-03T13:13:25.693Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "PeckShieldAlert",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-03T13:05:47.000Z",
+    "reason": "Possible DAO exploit or misappropriation of funds",
+    "text": "#PeckShieldAlert The Address 0x5CBC6...22059, which is related to the #EthereumFoundation and received 17,785 $ETH from an address that originally received 20,756 $ETH from #EF1, has swapped 3,300 $ETH for ~4.95M $USDS",
+    "url": "https://x.com/PeckShieldAlert/status/2128475787066318967",
+    "images": [
+      "https://pbs.twimg.com/media/HYndbZ7a0AETefc.jpg"
+    ],
+    "video": null
   }
 ]
