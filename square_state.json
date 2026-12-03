@@ -1,6 +1,5 @@
 {
   "seen": [
-    "x-1794902773374-hw0glu",
     "x-1794904352042-6wd8e6",
     "x-1794904943336-zud6wv",
     "x-1794906174713-pxqutx",
@@ -1999,28 +1998,10 @@
     "x-1796265761142-evaps6",
     "x-1796266410562-553c6e",
     "x-1796266413708-3seumo",
-    "x-1796266416843-5tbke0"
+    "x-1796266416843-5tbke0",
+    "x-1796266963490-6ruet5"
   ],
   "queue": [
-    {
-      "text": "🚨 JUST IN: OpenAI and SpaceX have reached a new agreement to bring OpenAI models, including Astra, to Build, the coding tool formerly known as Cursor.",
-      "url": "https://x.com/Cointelegraph/status/2128277344682950937",
-      "images": [
-        "https://pbs.twimg.com/media/HYko9pjXMAAcu5E.jpg",
-        "https://pbs.twimg.com/media/HYko90_XUAArNVY.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796256135751
-    },
-    {
-      "text": "🚨 TODAY: Yuga Labs VP of Blockchain Quit said an attacker exploited a bug in ApeChain's native yield code and bridged 138M APE to Ethereum. \n\nThe team froze another 130M APE and paused the chain.",
-      "url": "https://x.com/Cointelegraph/status/2128280601039929643",
-      "images": [
-        "https://pbs.twimg.com/media/HYkr7HyXwAABBCr.png"
-      ],
-      "video": null,
-      "enqueuedAt": 1796256737070
-    },
     {
       "text": "⚡️ NEW: Cardano founder Charles Hoskinson says, “I'll be announcing a new era for Cardano tonight.”",
       "url": "https://x.com/Cointelegraph/status/2128285654387728856",
@@ -2079,20 +2060,21 @@
       ],
       "video": null,
       "enqueuedAt": 1796266420050
+    },
+    {
+      "text": "🔥 TODAY: LayerZero launches ATLAS, with its initial lineup of trading venues now live.",
+      "url": "https://x.com/Cointelegraph/status/2128323341450715309",
+      "images": [],
+      "video": {
+        "url": "https://video.twimg.com/amplify_video/2128263012557754368/vid/avc1/1280x720/aQfTwyJFu2eDGLf7.mp4?tag=16",
+        "duration": 45,
+        "gif": false,
+        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128263012557754368/img/ckwRye1hhXIELVje.jpg"
+      },
+      "enqueuedAt": 1796266963999
     }
   ],
   "posted": [
-    {
-      "text": "JUST IN: YZi Labs, formerly Binance Labs, put more money into 6 ROBOTICS companies than 87 crypto companies combined.\n\nRobotics got $242 MILLION and crypto $224 MILLION, out of $905 MILLION across 134 deals in 2025 and 2026.\n\nYet YZi Labs says crypto is its strongest-performing",
-      "final": "JUST IN: YZi Labs, formerly Binance Labs, put more money into 6 ROBOTICS companies than 87 crypto companies combined.\n\nRobotics got $242 MILLION and crypto $224 MILLION, out of $905 MILLION across 134 deals in 2025 and 2026.\n\nYet YZi Labs says crypto is its strongest-performing\n\n#Crypto #Binance",
-      "images": [
-        "https://pbs.twimg.com/media/HYahUetasAAi2Oe.png",
-        "https://pbs.twimg.com/media/HYaiYUzbAAAcLyb.png"
-      ],
-      "at": 1796094132891,
-      "status": "posted",
-      "link": "https://app.binance.com/uni-qr/cpos/394047259201250?r=XAQZ06ZX&l=en"
-    },
     {
       "text": "🚨 NEW: OpenAI Chief Research Officer Mark Chen has told researchers not to use the company's AI on math problems that could break cryptography, per The Information.",
       "final": "🚨 NEW: OpenAI Chief Research Officer Mark Chen has told researchers not to use the company's AI on math problems that could break cryptography, per The Information.\n\n#Crypto",
@@ -2714,7 +2696,16 @@
       "at": 1796265148204,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/394747773803784?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 TODAY: Yuga Labs VP of Blockchain Quit said an attacker exploited a bug in ApeChain's native yield code and bridged 138M APE to Ethereum. \n\nThe team froze another 130M APE and paused the chain.",
+      "final": "🚨 TODAY: Yuga Labs VP of Blockchain Quit said an attacker exploited a bug in ApeChain's native yield code and bridged 138M APE to Ethereum. \n\nThe team froze another 130M APE and paused the chain.\n\n#Ethereum $ETH #Hack",
+      "images": [
+        "https://pbs.twimg.com/media/HYkr7HyXwAABBCr.png"
+      ],
+      "at": 1796266963999,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796265148204
+  "lastPostAt": 1796266963999
 }
