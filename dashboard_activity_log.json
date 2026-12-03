@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796152916536-jxux90",
-    "source": "x",
-    "ts": "2026-12-01T19:21:56.536Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-01T19:19:39.000Z",
-    "reason": "No notable crypto-related information.",
-    "text": "🇺🇸NOW: The US cyber agency CISA (@CISACyber) warns that hackers are using AI tools to break into networks faster and on a larger scale.\nCISA says it has already handled numerous cases involving federal agencies, state and local governments, and critical infrastructure.",
-    "url": "https://x.com/BSCNews/status/2127845099048698013"
-  },
-  {
-    "id": "x-1796153575823-8ko4bl",
-    "source": "x",
-    "ts": "2026-12-01T19:32:55.823Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-01T19:29:07.000Z",
-    "reason": "No crypto-related content.",
-    "text": "🇺🇸JUST IN: President Trump says the US is no longer looking for an agreement with Iran \"in any way, shape, or form.\"",
-    "url": "https://x.com/BSCNews/status/2127847481543442506"
-  },
-  {
-    "id": "x-1796153581285-s0hvxj",
-    "source": "x",
-    "ts": "2026-12-01T19:33:01.285Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-01T19:28:00.000Z",
-    "reason": "Notable bank adoption of a stablecoin for crypto-backed loans.",
-    "text": "Japan's Daiwa-owned lender now accepts XRP for yen loans\n\n@Fintertech_jp, a lender owned by Daiwa Securities Group and Credit Saison, has added ripple:native to its crypto-backed loan service. Companies and sole business owners can now raise yen without selling their XRP.\n\nLoans",
-    "url": "https://x.com/BSCNews/status/2127847198440210601",
-    "images": [
-      "https://pbs.twimg.com/media/HYeQxpzW8AAX3T4.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796153586420-n40xgx",
     "source": "x",
     "ts": "2026-12-01T19:33:06.420Z",
@@ -7864,5 +7820,55 @@
     "reason": "Memes and predictions without factual backing are noise.",
     "text": "🚨 PETER SCHIFF: How is that digital gold working out for you?",
     "url": "https://x.com/Cointelegraph/status/2128482411310710872"
+  },
+  {
+    "id": "x-1796305975431-web9ow",
+    "source": "x",
+    "ts": "2026-12-03T13:52:55.431Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-03T13:51:12.000Z",
+    "reason": "Notable price move for a meme coin.",
+    "text": "🚨 NOW: Strategy’s $MSTR shares plunge 15% in pre-market trading.",
+    "url": "https://x.com/Cointelegraph/status/2128487215047000138",
+    "images": [
+      "https://pbs.twimg.com/media/HYnn1k0W8AAYeIK.jpg",
+      "https://pbs.twimg.com/media/HYnn130WMAAukFn.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796305980252-uur6ic",
+    "source": "x",
+    "ts": "2026-12-03T13:53:00.252Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-03T13:51:00.000Z",
+    "reason": "Notable institutional response to security concerns.",
+    "text": "Celestia Speeds Up Its Quantum Upgrade After NSA Warning\n\n@celestia is accelerating its scheduled migration to post-quantum cryptography following a recent NSA recommendation.\n\nMeanwhile, it is preparing to incorporate ML-DSA signatures into the protocol and work with wallet",
+    "url": "https://x.com/BSCNews/status/2128487165390893392",
+    "images": [
+      "https://pbs.twimg.com/media/HYnjPxOXYAAp4rm.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796305985300-7ruagk",
+    "source": "x",
+    "ts": "2026-12-03T13:53:05.300Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-03T13:43:49.000Z",
+    "reason": "No notable move in crypto news related to unemployment claims.",
+    "text": "US Initial Jobless Claims Fall to 181,000, the Lowest Level in 58 Years\n\nThe number of people filing new claims for unemployment benefits in the US fell by 10,000 to 181,000 in the fourth week of November, the lowest in 58 years, and firmly below market expectations of 195,000.",
+    "url": "https://x.com/WuBlockchain/status/2128485357931143459"
   }
 ]
