@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796231945984-tqjr4j",
-    "source": "x",
-    "ts": "2026-12-02T17:19:05.984Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 28,
-    "originTimestamp": "2026-12-02T16:44:30.000Z",
-    "reason": "No notable crypto-related event or news.",
-    "text": "BREAKING: Jensen Huang gets a close look at NVIDIA and SpaceX's supercomputer for data centers in space.\n\nAt GTC, NVIDIA VP Ian Buck explains to Jensen how Kyber Galaxy was redesigned to be just one-third the size of its Earth-based counterpart.",
-    "url": "https://x.com/elonmusk/status/2128173593163182205"
-  },
-  {
-    "id": "x-1796231950105-ldtmdc",
-    "source": "x",
-    "ts": "2026-12-02T17:19:10.105Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-02T17:02:15.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🇺🇸JUST IN: The US Senate has passed the second Epstein files bill without objection and sent it to President Trump for signature.",
-    "url": "https://x.com/BSCNews/status/2128172908514361482"
-  },
-  {
-    "id": "x-1796232117804-65sdhl",
-    "source": "x",
-    "ts": "2026-12-02T17:21:57.804Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-02T17:15:37.000Z",
-    "reason": "Japan's Metaplanet becomes the first country to launch a US Bitcoin treasury subsidiary.",
-    "text": "🇯🇵 NEW: Japan’s Metaplanet launches its U.S. Bitcoin treasury subsidiary Superplanet with 2,155 $BTC on its balance sheet.\n\nSuperplanet will begin trading on Nasdaq under the ticker $SUPA on December 3.",
-    "url": "https://x.com/Cointelegraph/status/2128176270135472128",
-    "images": [
-      "https://pbs.twimg.com/media/HYjNCGbWkAAZsw9.jpg",
-      "https://pbs.twimg.com/media/HYjNCb4XsAE5Qpo.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796232122493-1nzrgi",
     "source": "x",
     "ts": "2026-12-02T17:22:02.493Z",
@@ -7942,6 +7897,54 @@
     "images": [
       "https://pbs.twimg.com/media/HYpe64tWgAAFr8Z.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796339286082-x0mwlr",
+    "source": "x",
+    "ts": "2026-12-03T23:08:06.082Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-03T23:00:34.000Z",
+    "reason": "No notable move or specific event is indicated.",
+    "text": "🇺🇸 LATEST: Trump says Fed Chair Kevin Warsh called him to discuss the U.S. economy ahead of next week’s interest rate decision.",
+    "url": "https://x.com/Cointelegraph/status/2128625469272494369"
+  },
+  {
+    "id": "x-1796339289506-0wwqtq",
+    "source": "x",
+    "ts": "2026-12-03T23:08:09.506Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-03T23:00:00.000Z",
+    "reason": "Starknet advisor role highlights potential changes in cryptography.",
+    "text": "Former X Head of Product Nikita Bier Joins Starknet as an Advisor.\n\nBier said on X he joined \"to prepare consumers for the transition to a post-quantum world,\" citing \"recent disclosures about potential vulnerabilities in cryptography.\"",
+    "url": "https://x.com/DecryptMedia/status/2128625327135916442",
+    "images": [
+      "https://pbs.twimg.com/media/HYoqDydWUAA4jop.jpg",
+      "https://pbs.twimg.com/media/HYoqK5NXwAA4K4R.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796339292815-m64s54",
+    "source": "x",
+    "ts": "2026-12-03T23:08:12.815Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-03T22:55:00.000Z",
+    "reason": "On-chain data point showing significant change in user behavior on the Avalanche network.",
+    "text": "What happened when Avalanche (@avax) put a minimum price on gas? Minting bots dropped to zero, real users stayed, and more $AVAX gets burned every day ⬇️",
+    "url": "https://x.com/BSCNews/status/2128624067439644920",
+    "images": [],
     "video": null
   }
 ]
