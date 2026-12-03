@@ -1,70 +1,5 @@
 [
   {
-    "id": "x-1796148747414-0qi3qj",
-    "source": "x",
-    "ts": "2026-12-01T18:12:27.414Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-01T18:08:31.000Z",
-    "reason": "Specific institutional move with potential impact on Ripple and its ecosystem.",
-    "text": "JUST IN: ripple:native Ledger lending is delayed after a final code check found issues to fix before launch, per @XRPLOperations.",
-    "url": "https://x.com/BSCNews/status/2127827196441993421",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796149351134-y7tw8w",
-    "source": "x",
-    "ts": "2026-12-01T18:22:31.134Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-01T18:21:43.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Through November 2026, Strategy added 180,000 BTC while miners produced about 150,000. Only about 880,000 BTC remain to be mined through 2140. Demand for Digital Credit could finance the purchase of that much bitcoin, or more.",
-    "url": "https://x.com/saylor/status/2127830519635472468"
-  },
-  {
-    "id": "x-1796149356604-j1ss16",
-    "source": "x",
-    "ts": "2026-12-01T18:22:36.605Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-01T18:20:48.000Z",
-    "reason": "Security issues delay native lending protocol launch.",
-    "text": "⚡️ JUST IN: XRP Ledger delays the launch of its native lending protocol after final security checks uncovered issues.\n\nRipple and other validators are withdrawing their votes until fixes are independently verified. No funds are at risk.",
-    "url": "https://x.com/Cointelegraph/status/2127830287337800180",
-    "images": [
-      "https://pbs.twimg.com/media/HYeSXfrW0AEr0Ub.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796149936914-mipjhr",
-    "source": "x",
-    "ts": "2026-12-01T18:32:16.914Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-01T18:25:25.000Z",
-    "reason": "Notable new use of a token in a public challenge.",
-    "text": "Midnight puts its zero-knowledge code up for a public challenge\n\nzkGolf, a contest run by @zksecurityXYZ, has added a challenge built on @MidnightNtwrk (midnight-3:native) code. The goal is a cheaper version of Midnight's SHA-256 circuit, a building block for proofs that show",
-    "url": "https://x.com/BSCNews/status/2127831448849633323",
-    "images": [
-      "https://pbs.twimg.com/media/HYeTC9qXsAAK-eA.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796150555758-vz2pmj",
     "source": "x",
     "ts": "2026-12-01T18:42:35.758Z",
@@ -7863,5 +7798,68 @@
       "https://pbs.twimg.com/media/HYnWe5QXkAAm-bX.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796302348235-imem31",
+    "source": "x",
+    "ts": "2026-12-03T12:52:28.235Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-03T12:51:16.000Z",
+    "reason": "Confirmation of a confirmed incident, with affected party's verification.",
+    "text": "⚠️UPDATE: Parity Technologies (@Paritytech) confirms @Polkadot hub was not affected by the recent Hydration exploit.",
+    "url": "https://x.com/BSCNews/status/2128472133898522964",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796302352383-abzo8l",
+    "source": "x",
+    "ts": "2026-12-03T12:52:32.383Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-03T12:48:26.000Z",
+    "reason": "Specific institutional move with significant potential impact on cryptocurrency infrastructure.",
+    "text": "🚨 JUST IN: Cloudflare moves its deadline for full post-quantum cryptography adoption from 2029 to 2027.",
+    "url": "https://x.com/Cointelegraph/status/2128471420460048842",
+    "images": [
+      "https://pbs.twimg.com/media/HYnZegFXkAAh6NG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796302357026-evqjfi",
+    "source": "x",
+    "ts": "2026-12-03T12:52:37.026Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-03T12:45:24.000Z",
+    "reason": "Wallet sold ETH at a notable price point.",
+    "text": "NOW: Wallet linked to @ethereumfndn sold another 2,800 $ETH ($4.2M) at $1,501 in the past 25 mins.",
+    "url": "https://x.com/BSCNews/status/2128470657897751027",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796302361679-rp30ue",
+    "source": "x",
+    "ts": "2026-12-03T12:52:41.679Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-03T12:45:00.000Z",
+    "reason": "No notable move in cryptocurrency prices.",
+    "text": "Lutnick Agrees to Public Senate Hearing on Nvidia: \"I Have Nothing to Hide. See You on the 17th!\"\n\nThe Commerce Secretary's Dec. 17 Senate Banking appearance had been set as a sworn, closed-door interview; Chairman Tim Scott called a public hearing \"a win.\"",
+    "url": "https://x.com/DecryptMedia/status/2128470556198740441"
   }
 ]
