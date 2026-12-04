@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796284362996-fxg2dc",
-    "source": "x",
-    "ts": "2026-12-03T07:52:42.996Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T07:50:57.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🇸🇻 NEW: El Salvador now holds more Bitcoin per person than the United States, with 122,600 sats per resident versus 94,100 in the US.",
-    "url": "https://x.com/BSCNews/status/2128396555879419949"
-  },
-  {
     "id": "x-1796284366936-ee8co9",
     "source": "x",
     "ts": "2026-12-03T07:52:46.936Z",
@@ -7968,6 +7955,22 @@
     "images": [
       "https://pbs.twimg.com/media/HYrXoSKaMAAe7ED.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796370733065-fz0gd3",
+    "source": "x",
+    "ts": "2026-12-04T07:52:13.065Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-04T07:46:10.000Z",
+    "reason": "BlackRock's research highlights significant on-chain activity of SOL.",
+    "text": "NEW: BlackRock published its first research report on smart contract blockchains, highlighting Solana's $SOL 3.4B successful non-vote transactions.",
+    "url": "https://x.com/BSCNews/status/2128757739317039177",
+    "images": [],
     "video": null
   }
 ]
