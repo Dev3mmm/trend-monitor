@@ -1,60 +1,5 @@
 [
   {
-    "id": "x-1796334178563-xkol9d",
-    "source": "x",
-    "ts": "2026-12-03T21:42:58.563Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-03T21:42:17.000Z",
-    "reason": "Specific institutional statement about new security features in crypto technology.",
-    "text": "JUST IN: @cosmos says quantum-resistant accounts have been available to chains built on its software since October.",
-    "url": "https://x.com/BSCNews/status/2128605767871922688",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796334182650-e4s8rn",
-    "source": "x",
-    "ts": "2026-12-03T21:43:02.650Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 101,
-    "originTimestamp": "2026-12-03T20:01:53.000Z",
-    "reason": "Notable statement about stablecoin usage and growth.",
-    "text": "Coinbase's @RVanGrack on stablecoins:\n\n\"I think we've long passed the universe where stablecoins are going to remain or are an offshore development.\"\n\n\"$400 million in stablecoin transactions occur every hour, and that pace continues to accelerate.\" 📈",
-    "url": "https://x.com/BitcoinMagazine/status/2128605094614880718",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2128580473563549696/vid/avc1/1280x720/mZoDoZZmnj93xNLM.mp4?tag=29",
-      "duration": 26,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128580473563549696/img/LAJI3APbJCJZxpEt.jpg"
-    }
-  },
-  {
-    "id": "x-1796334186685-mpddep",
-    "source": "x",
-    "ts": "2026-12-03T21:43:06.685Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Wu Blockchain",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-03T21:39:36.000Z",
-    "reason": "Specific action by Bitcoin developers with technical importance.",
-    "text": "Bitcoin Developers Prioritize Post-Quantum Signatures, Plan Draft Proposals by January 2027\n\nNine Bitcoin developers, including Matt Corallo and Pieter Wuille, issued a joint statement making post-quantum signature support in Bitcoin their top priority. They plan to draft",
-    "url": "https://x.com/WuBlockchain/status/2128605092781928775",
-    "images": [
-      "https://pbs.twimg.com/media/HYpTC5rb0AAz4FO.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796334762964-uv6lun",
     "source": "x",
     "ts": "2026-12-03T21:52:42.964Z",
@@ -7888,5 +7833,53 @@
     "reason": "No notable move or specific event is described.",
     "text": "Good assessment",
     "url": "https://x.com/elonmusk/status/2128958339111641387"
+  },
+  {
+    "id": "x-1796419330442-x199e2",
+    "source": "x",
+    "ts": "2026-12-04T21:22:10.442Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 22,
+    "originTimestamp": "2026-12-04T21:00:01.000Z",
+    "reason": "No notable move or specific event is clearly stated or verified.",
+    "text": "🔎 Q1 2027 DEX and Launchpad, a 20M $PI app fund, new AI tools and a 200K USDT hackathon. Here's what happened at Pi Network's first Ecosystem Summit.",
+    "url": "https://x.com/BSCNews/status/2128962213562229140"
+  },
+  {
+    "id": "x-1796419332632-r3id8e",
+    "source": "x",
+    "ts": "2026-12-04T21:22:12.632Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-04T21:17:58.000Z",
+    "reason": "Specific claim about network security and roadmap.",
+    "text": "🔐 TODAY: @Filecoin (filecoin:native) says no known attack threatens its network and promises a quantum-safe roadmap in the coming months.",
+    "url": "https://x.com/BSCNews/status/2128962035774030184",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796419335005-f4irld",
+    "source": "x",
+    "ts": "2026-12-04T21:22:15.005Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-04T21:17:58.000Z",
+    "reason": "Notable institutional investment and holding of BTC",
+    "text": "JUST IN: 🇺🇸 Twenty One Capital bought 100.98 BTC for $5 million today 👀\n\nThey are now the 2nd largest public Bitcoin treasury company with 44,035 BTC! 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2128962035308171475",
+    "images": [
+      "https://pbs.twimg.com/media/HYuWaGwWwAAEfbX.jpg",
+      "https://pbs.twimg.com/media/HYuWap2XcAAp8Ve.jpg"
+    ],
+    "video": null
   }
 ]
