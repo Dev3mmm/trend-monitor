@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796298720028-oksgd0",
-    "source": "x",
-    "ts": "2026-12-03T11:52:00.028Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 102,
-    "originTimestamp": "2026-12-03T10:09:46.000Z",
-    "reason": "Price outside the recent range indicates a significant move.",
-    "text": "Bitcoin falls to a TWO-YEAR low. Is it all OVER? 🔥\n\nBitcoin plunged as much as 12% today, dropping below $52,300. Ether fell more than 9% to about $1,520. \n\nThat took $BTC below its September 6, 2024 low of about $52,756. And, a closer to its August 5 “Crypto Black Monday” low.",
-    "url": "https://x.com/coinbureau/status/2128456310211707364",
-    "images": [
-      "https://pbs.twimg.com/media/HYnJUgFa0AAYTXV.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796298721929-7hvq0k",
-    "source": "x",
-    "ts": "2026-12-03T11:52:01.929Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-03T11:46:03.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🚨 INSIGHT: @CoinMarketCap Head of Research @AliceCrypto3 sits down with @itsciaranlyons at Proof of Talk to break down why the crypto market is falling.",
-    "url": "https://x.com/Cointelegraph/status/2128455723205922966"
-  },
-  {
-    "id": "x-1796298724544-cg0bf4",
-    "source": "x",
-    "ts": "2026-12-03T11:52:04.544Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-03T11:45:00.000Z",
-    "reason": "Ethereum exploit with significant financial impact and on-chain activity.",
-    "text": "Hydration Says Around 1,421 ETH, About $2.23 Million, Left the Protocol in an Active Exploit.\n\nHydration said relevant operations are paused, remaining affected funds are frozen onchain and reclaimable by the protocol, and offered the attacker a bounty to return the funds.",
-    "url": "https://x.com/DecryptMedia/status/2128455456842514895",
-    "images": [
-      "https://pbs.twimg.com/media/HYnFCSuW4AAUKwq.png",
-      "https://pbs.twimg.com/media/HYnFvI7WoAADLwv.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796298726727-7cmla7",
     "source": "x",
     "ts": "2026-12-03T11:52:06.727Z",
@@ -7968,5 +7918,58 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "🚨 Is the Lazarus Group run by Israeli Spies?",
     "url": "https://x.com/Cointelegraph/status/2128817844670378021"
+  },
+  {
+    "id": "x-1796385742980-n9i10g",
+    "source": "x",
+    "ts": "2026-12-04T12:02:22.980Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T12:00:56.000Z",
+    "reason": "Notable update on Ethereum's roadmap and scalability.",
+    "text": "🔥 UPDATE: Vitalik Buterin wants Ethereum to speed up EIP-8288, aiming to make quantum-safe privacy cheaper as early as 2027.",
+    "url": "https://x.com/Cointelegraph/status/2128821854781440253",
+    "images": [
+      "https://pbs.twimg.com/media/HYsYLrIWkAA2kWd.png",
+      "https://pbs.twimg.com/media/HYsYMJ5XYAAOnQW.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796385745545-zb9rsc",
+    "source": "x",
+    "ts": "2026-12-04T12:02:25.545Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T12:00:25.000Z",
+    "reason": "Specific institutional data release值得关注",
+    "text": "Transparency is more than a promise.\n\nFrom trading activity to on-chain reserves, here are the receipts.\n\nExplore the full data in our latest Binance Research report 👇",
+    "url": "https://x.com/binance/status/2128821726469316877",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/ext_tw_video/2128821694055821312/pu/vid/avc1/720x898/2GE6o5b6W_19eHd9.mp4?tag=12",
+      "duration": 10,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2128821694055821312/pu/img/-WyHh7NyLtnX4Hot.jpg"
+    }
+  },
+  {
+    "id": "x-1796385749048-otztd4",
+    "source": "x",
+    "ts": "2026-12-04T12:02:29.048Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-04T11:56:00.000Z",
+    "reason": "No notable move or newsworthy information provided.",
+    "text": "Here is one impressive stat about PEPE... \n\nPer Coingecko, $PEPE hit its all time low three years ago, precisely on the 17th of April, 2023. \n\nHere's something interesting... \n\nThe memecoin is currently 5714.1% above its all time low, meaning holders who got in at that entry are",
+    "url": "https://x.com/BSCNews/status/2128820612839670193"
   }
 ]
