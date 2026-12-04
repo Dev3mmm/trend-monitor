@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796278955804-canzc4",
-    "source": "x",
-    "ts": "2026-12-03T06:22:35.804Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 23,
-    "originTimestamp": "2026-12-03T05:59:15.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Ur btc is safe (for now) 😂",
-    "url": "https://x.com/elonmusk/status/2128373091260633307"
-  },
-  {
-    "id": "x-1796278957772-tp75ae",
-    "source": "x",
-    "ts": "2026-12-03T06:22:37.772Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-03T06:15:11.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "🚨 LATEST: BlackRock's 2027 outlook turns overweight US equities as the AI trade shifts from builders to adopters. \n\nIt also says neither gold nor Bitcoin has protected portfolios in recent risk-asset sell-offs.",
-    "url": "https://x.com/Cointelegraph/status/2128372456377159922"
-  },
-  {
     "id": "x-1796279539284-v71jyg",
     "source": "x",
     "ts": "2026-12-03T06:32:19.284Z",
@@ -7974,5 +7948,40 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128708606929534976/img/BQAjtpvvV1Nc3jZr.jpg"
     }
+  },
+  {
+    "id": "x-1796365997542-wl55bk",
+    "source": "x",
+    "ts": "2026-12-04T06:33:17.542Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-04T06:30:22.000Z",
+    "reason": "Heavily penalized for alleged crypto theft",
+    "text": "🇺🇸 NEW: The US DOJ charges 21-year-old Christian Nieves over the alleged theft of more than $6M in crypto from 50+ Coinbase users.\n\nHe allegedly posed as Coinbase support with fake websites, emails and calls to trick victims into handing over their funds.",
+    "url": "https://x.com/Cointelegraph/status/2128738663567597798",
+    "images": [
+      "https://pbs.twimg.com/media/HYrMhldWAAAkU4h.jpg",
+      "https://pbs.twimg.com/media/HYrMiHhWYAA3QOs.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796366000490-e4eg68",
+    "source": "x",
+    "ts": "2026-12-04T06:33:20.490Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-04T06:25:52.000Z",
+    "reason": "Newsworthy on-chain event revealing active Bitcoin addresses after a long dormancy.",
+    "text": "BREAKING: Several more dormant Bitcoin addresses holding 50 $BTC have suddenly become active after nearly 17 years, per Whale Alert.",
+    "url": "https://x.com/BSCNews/status/2128737534050234380",
+    "images": [],
+    "video": null
   }
 ]
