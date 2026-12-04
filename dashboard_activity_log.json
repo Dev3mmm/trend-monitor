@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796339286082-x0mwlr",
-    "source": "x",
-    "ts": "2026-12-03T23:08:06.082Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-03T23:00:34.000Z",
-    "reason": "No notable move or specific event is indicated.",
-    "text": "🇺🇸 LATEST: Trump says Fed Chair Kevin Warsh called him to discuss the U.S. economy ahead of next week’s interest rate decision.",
-    "url": "https://x.com/Cointelegraph/status/2128625469272494369"
-  },
-  {
-    "id": "x-1796339289506-0wwqtq",
-    "source": "x",
-    "ts": "2026-12-03T23:08:09.506Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-03T23:00:00.000Z",
-    "reason": "Starknet advisor role highlights potential changes in cryptography.",
-    "text": "Former X Head of Product Nikita Bier Joins Starknet as an Advisor.\n\nBier said on X he joined \"to prepare consumers for the transition to a post-quantum world,\" citing \"recent disclosures about potential vulnerabilities in cryptography.\"",
-    "url": "https://x.com/DecryptMedia/status/2128625327135916442",
-    "images": [
-      "https://pbs.twimg.com/media/HYoqDydWUAA4jop.jpg",
-      "https://pbs.twimg.com/media/HYoqK5NXwAA4K4R.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796339292815-m64s54",
-    "source": "x",
-    "ts": "2026-12-03T23:08:12.815Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-03T22:55:00.000Z",
-    "reason": "On-chain data point showing significant change in user behavior on the Avalanche network.",
-    "text": "What happened when Avalanche (@avax) put a minimum price on gas? Minting bots dropped to zero, real users stayed, and more $AVAX gets burned every day ⬇️",
-    "url": "https://x.com/BSCNews/status/2128624067439644920",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796340173937-nr3ez1",
     "source": "x",
     "ts": "2026-12-03T23:22:53.937Z",
@@ -7901,5 +7853,54 @@
     "url": "https://x.com/BSCNews/status/2128981170536776155",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796424744254-9f6und",
+    "source": "x",
+    "ts": "2026-12-04T22:52:24.254Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T22:51:22.000Z",
+    "reason": "Bitcoin price well outside recent range, indicating a potential significant move.",
+    "text": "JUST IN: Bitcoin drops to $45,599",
+    "url": "https://x.com/BitcoinMagazine/status/2128985543312867595",
+    "images": [
+      "https://pbs.twimg.com/media/HYus-eZWMAAqaB2.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796424749138-o3utmo",
+    "source": "x",
+    "ts": "2026-12-04T22:52:29.138Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-04T22:45:18.000Z",
+    "reason": "Fidelity's SEC filing could signal institutional interest in Near Protocol.",
+    "text": "🚨 JUST IN: Fidelity submits an S-1 filing to the US SEC for its proposed NEAR Fund.",
+    "url": "https://x.com/Cointelegraph/status/2128984015034097784",
+    "images": [
+      "https://pbs.twimg.com/media/HYurrZzXkAEnpdd.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796424753756-hajfp5",
+    "source": "x",
+    "ts": "2026-12-04T22:52:33.756Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-04T22:45:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Internet Computer founder teases year-end launches \n\nDFINITY founder @dominic_w tells followers to expect \"big new releases this December,\" without naming them.\n\nHe says $ICP can quickly change its protocols to counter AI and quantum threats because upgrades run through the",
+    "url": "https://x.com/BSCNews/status/2128983939612053523"
   }
 ]
