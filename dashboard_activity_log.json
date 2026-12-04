@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796238854632-zx3vxd",
-    "source": "x",
-    "ts": "2026-12-02T19:14:14.632Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-02T19:08:34.000Z",
-    "reason": "Crypto-related outage affecting developer tools.",
-    "text": "⚠️ALERT: GitHub is experiencing an OUTAGE.\n\nThe company says a cascading failure disrupted GitHub Actions, notifications, webhooks and its Slack integration. \n\nUpdates to pull requests, Issues and Projects were also delayed. \n\nAs of 1:48 p.m. ET, webhook deliveries had recovered.",
-    "url": "https://x.com/coinbureau/status/2128204697626636675",
-    "images": [
-      "https://pbs.twimg.com/media/HYjlEXCbsAAJZ0d.jpg",
-      "https://pbs.twimg.com/media/HYjlF-9bQAAu-__.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796239542866-gh79xj",
-    "source": "x",
-    "ts": "2026-12-02T19:25:42.866Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-02T19:23:48.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "JUST IN: @Google launches Gemini 4 Live, a voice AI that can watch a live camera and alert users when something changes.",
-    "url": "https://x.com/BSCNews/status/2128208530658193816"
-  },
-  {
     "id": "x-1796239547983-0i38dl",
     "source": "x",
     "ts": "2026-12-02T19:25:47.983Z",
@@ -7976,5 +7944,39 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "ICP and Chainlink the most developed AI platforms.\n\nAccording to @SantimentData, both @dfinity's Internet Computer and @Chainlink are the most developed 'AI &amp; Big Data projects' in crypto right now.\n\n$ICP sits well ahead of even $LINK, which is followed by names like",
     "url": "https://x.com/BSCNews/status/2128654014716022786"
+  },
+  {
+    "id": "x-1796347850865-lzmzyl",
+    "source": "x",
+    "ts": "2026-12-04T01:30:50.865Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-04T01:30:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears\n\nBitcoin is suffering its sharpest daily sell-off in four years, breaking a historically significant support zone.",
+    "url": "https://x.com/DecryptMedia/status/2128663077360980173",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796347856985-21ut19",
+    "source": "x",
+    "ts": "2026-12-04T01:30:56.985Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-04T01:27:00.000Z",
+    "reason": "Noteworthy increase in Stellar's stablecoin transfer volume.",
+    "text": "Stellar is king of stablecoins...\n\nThe @StellarOrg L1 network shocked the industry in Q3 2026 by processing some $25.1B in stablecoin transfer volume.\n\nThis was more than a +100% increase on the previous quarter.\n\nFor context, Stellar has a stablecoin supply of $486M, around 75%",
+    "url": "https://x.com/BSCNews/status/2128662319534358678",
+    "images": [
+      "https://pbs.twimg.com/media/HYnCS9vXMAAgeFS.jpg"
+    ],
+    "video": null
   }
 ]
