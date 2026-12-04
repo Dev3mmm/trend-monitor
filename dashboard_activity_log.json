@@ -1,71 +1,5 @@
 [
   {
-    "id": "x-1796303605693-tpvn8q",
-    "source": "x",
-    "ts": "2026-12-03T13:13:25.693Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "PeckShieldAlert",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-03T13:05:47.000Z",
-    "reason": "Possible DAO exploit or misappropriation of funds",
-    "text": "#PeckShieldAlert The Address 0x5CBC6...22059, which is related to the #EthereumFoundation and received 17,785 $ETH from an address that originally received 20,756 $ETH from #EF1, has swapped 3,300 $ETH for ~4.95M $USDS",
-    "url": "https://x.com/PeckShieldAlert/status/2128475787066318967",
-    "images": [
-      "https://pbs.twimg.com/media/HYndbZ7a0AETefc.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796304125517-z19rzr",
-    "source": "x",
-    "ts": "2026-12-03T13:22:05.517Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T13:21:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "Morning Minute: Bitcoin Plummets as The NSA Warns Post-Quantum Crypto Needed Now",
-    "url": "https://x.com/DecryptMedia/status/2128479618214527191",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796304127910-b8bxia",
-    "source": "x",
-    "ts": "2026-12-03T13:22:07.910Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-03T13:19:29.000Z",
-    "reason": "No crypto-related content.",
-    "text": "🇮🇷🇺🇸TRUMP: We are \"kicking the hell out of Iran, with the best blockade in Naval history.\"",
-    "url": "https://x.com/BSCNews/status/2128479235668951240"
-  },
-  {
-    "id": "x-1796304130902-a36q2h",
-    "source": "x",
-    "ts": "2026-12-03T13:22:10.902Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-03T13:13:50.000Z",
-    "reason": "Starknet token price jump is notable and specific.",
-    "text": "🔥 UPDATE: Starknet's $STRK token jumps 50% in the last 24 hours.",
-    "url": "https://x.com/Cointelegraph/status/2128477811333640701",
-    "images": [
-      "https://pbs.twimg.com/media/HYnfSOUXAAAFA0K.jpg",
-      "https://pbs.twimg.com/media/HYnfScxW4AA-E2a.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796304739477-ngrb9a",
     "source": "x",
     "ts": "2026-12-03T13:32:19.477Z",
@@ -7971,5 +7905,75 @@
     "reason": "No notable move in price or specific event is mentioned.",
     "text": "The RWA and tokenisation sectors are dominated by a small number of players. \n\n@Ondo is certainly one of then, and is even making headway into other sectors through the likes of @OndoPerps.\n\nBut here's what holding $ONDO actually gets you...",
     "url": "https://x.com/BSCNews/status/2128834957027991695"
+  },
+  {
+    "id": "x-1796390584353-4m84ub",
+    "source": "x",
+    "ts": "2026-12-04T13:23:04.353Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-04T13:22:30.000Z",
+    "reason": "Update on Bitcoin core development could impact long-term adoption.",
+    "text": "🚨UPDATE: Bitcoin core devs to propose post-quantum signatures by the end of January 2027.",
+    "url": "https://x.com/BSCNews/status/2128842380795134223",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796390590597-ni97u8",
+    "source": "x",
+    "ts": "2026-12-04T13:23:10.597Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T13:20:08.000Z",
+    "reason": "Notable institutional support for post-quantum upgrades in Bitcoin.",
+    "text": "F2Pool Open to Proven Post-Quantum Upgrade as Saylor Warns Against Rushing Bitcoin Changes\n\nF2Pool co-founder Wang Chun said the pool, which mined about 17% of Bitcoin blocks over the past month, would be willing to signal support for a well-justified and provably secure",
+    "url": "https://x.com/WuBlockchain/status/2128841784554139720",
+    "images": [
+      "https://pbs.twimg.com/media/HYsqTlVaUAEh1fN.jpg",
+      "https://pbs.twimg.com/media/HYsqT1iaUAA2GTk.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796390595345-4hqljc",
+    "source": "x",
+    "ts": "2026-12-04T13:23:15.345Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-04T13:19:03.000Z",
+    "reason": "Specific event involving Bitcoin Core Developers and future proposals.",
+    "text": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
+    "url": "https://x.com/DecryptMedia/status/2128841512968503464",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796390600260-l3oc9y",
+    "source": "x",
+    "ts": "2026-12-04T13:23:20.260Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-04T13:15:22.000Z",
+    "reason": "Crypto-related fraud case with potential victim losses",
+    "text": "🇺🇸 UPDATE: US authorities arrest and indict Christian Nieves, who allegedly stole over $4M from 30+ victims, per ZachXBT.",
+    "url": "https://x.com/Cointelegraph/status/2128840585456824514",
+    "images": [
+      "https://pbs.twimg.com/media/HYspOABWQAAEGXD.png",
+      "https://pbs.twimg.com/media/HYspOi6WEAA6AYD.jpg"
+    ],
+    "video": null
   }
 ]
