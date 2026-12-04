@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1796338385983-1m7fho",
-    "source": "x",
-    "ts": "2026-12-03T22:53:05.983Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-03T22:45:00.000Z",
-    "reason": "Notable regulatory move affecting Bitcoin mining.",
-    "text": "🇺🇸 JUST IN: President Trump signs a law making Bitcoin miners and AI data centers pay the FULL cost of their grid power.\n\nUnder the bill:\n\n - Bitcoin mining is now written into federal law as a \"computational load site,\" the same class as AI data centers\n\n - It applies to mining",
-    "url": "https://x.com/coinbureau/status/2128621551696105793",
-    "images": [
-      "https://pbs.twimg.com/media/HYpVYvqbcAAdvMZ.jpg",
-      "https://pbs.twimg.com/media/HYpVc9takAAHkWX.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796338389729-otoxf3",
-    "source": "x",
-    "ts": "2026-12-03T22:53:09.729Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 44,
-    "originTimestamp": "2026-12-03T22:08:25.000Z",
-    "reason": "No notable move or breaking news, price drop attributed to NSA reports.",
-    "text": "🚨 JUST IN: Elon Musk says he believes Bitcoin's longterm future is \"GOOD,\" despite the massive drop today\n\n\"It is an EXCELLENT design... Bitcoin is EXTREMELY good engineered scarcity.\"\n\n$BTC dropped sharply today based on NSA reports of cryptography being threatened, but Elon",
-    "url": "https://x.com/saylor/status/2128621345797702110"
-  },
-  {
-    "id": "x-1796338393680-wew4co",
-    "source": "x",
-    "ts": "2026-12-03T22:53:13.681Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-03T22:42:16.000Z",
-    "reason": "Elon Musk's endorsement of Bitcoin's long-term future.",
-    "text": "JUST IN: Elon Musk says \"Bitcoin's long term future is good\" during Tesla’s 2026 annual shareholder meeting. 👀\n\n“My guess is Bitcoin’s long-term future is good. It is an excellent design. It’s engineered scarcity, and Bitcoin is extremely good engineered scarcity.” 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2128620864161693723",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2128620245338238976/vid/avc1/1280x720/vbNDw7vnEvTZzu08.mp4?tag=29",
-      "duration": 26,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128620245338238976/img/60uVrC16X_Q8IpwO.jpg"
-    }
-  },
-  {
     "id": "x-1796338396753-m8bg7d",
     "source": "x",
     "ts": "2026-12-03T22:53:16.753Z",
@@ -7903,5 +7850,58 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "🔥 NEW: OpenAI tells employees to prepare for operating as a public company and make top-line revenue its key metric before an IPO, per CNBC.",
     "url": "https://x.com/Cointelegraph/status/2128976464657698997"
+  },
+  {
+    "id": "x-1796423513061-n2q87r",
+    "source": "x",
+    "ts": "2026-12-04T22:31:53.061Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T22:30:20.000Z",
+    "reason": "Regulatory move affecting stablecoin payments in the banking sector",
+    "text": "🚨 UPDATE: Banks are becoming increasingly comfortable with stablecoin payments, Forbes reports. \n\nRegulatory capital requirements remain an important consideration.",
+    "url": "https://x.com/Cointelegraph/status/2128980248830042444",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796423515184-24g3lg",
+    "source": "x",
+    "ts": "2026-12-04T22:31:55.184Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-04T22:26:18.000Z",
+    "reason": "No notable move, price is well inside its recent range.",
+    "text": "🚨 ALERT: Strategy’s MSTR closes below $70 for the first time since February 2024.",
+    "url": "https://x.com/Cointelegraph/status/2128979233904980141",
+    "images": [
+      "https://pbs.twimg.com/media/HYunU88XIAAt49f.jpg",
+      "https://pbs.twimg.com/media/HYunVInWoAALG5L.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796423517742-dee84d",
+    "source": "x",
+    "ts": "2026-12-04T22:31:57.742Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Wu Blockchain",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-04T22:23:34.000Z",
+    "reason": "Notable institutional crypto transaction involving a high-profile figure.",
+    "text": "Trump Media Transfers 575.5 BTC, Including 150 BTC to Binance, After Signaling Plans to Sell Bitcoin to Fund Operations\n\nArkham data shows that Trump Media transferred a total of 575.5 BTC worth approximately $27.68 million in two transactions, with 150 BTC ($7.24 million) sent",
+    "url": "https://x.com/WuBlockchain/status/2128978546941157616",
+    "images": [
+      "https://pbs.twimg.com/media/HYumsizaoAA6ZmU.jpg"
+    ],
+    "video": null
   }
 ]
