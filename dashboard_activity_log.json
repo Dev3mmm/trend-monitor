@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1796294529485-v9215g",
-    "source": "x",
-    "ts": "2026-12-03T10:42:09.485Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T10:40:13.000Z",
-    "reason": "New use of a stablecoin impacting the US dollar and Treasury yields.",
-    "text": "🔥 JUST IN: Stablecoin demand is strengthening the US dollar and lowering short-term Treasury yields, according to a new BIS study.",
-    "url": "https://x.com/Cointelegraph/status/2128439154996375677",
-    "images": [
-      "https://pbs.twimg.com/media/HYm8H7HXMAAVFHC.png",
-      "https://pbs.twimg.com/media/HYm8IOnXUAAmQUB.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796294534430-3l37j8",
     "source": "x",
     "ts": "2026-12-03T10:42:14.430Z",
@@ -7961,5 +7942,18 @@
       "https://pbs.twimg.com/media/HYsEuL3W4AAhteh.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796381490061-uqhfvw",
+    "source": "x",
+    "ts": "2026-12-04T10:51:30.061Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T10:50:00.000Z",
+    "reason": "Price is well within the recent trading range.",
+    "text": "🚨 UPDATE: ripple:native drops below $0.82, its lowest price since November 2024.",
+    "url": "https://x.com/Cointelegraph/status/2128804003244888472"
   }
 ]
