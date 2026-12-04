@@ -1,71 +1,5 @@
 [
   {
-    "id": "x-1796293406980-c33s9m",
-    "source": "x",
-    "ts": "2026-12-03T10:23:26.981Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-03T10:13:30.000Z",
-    "reason": "Price movement outside recent range suggests a significant event or move.",
-    "text": "Bitcoin Plunges Double Digits as Big Tech Urges Switch to Post-Quantum Cryptography",
-    "url": "https://x.com/DecryptMedia/status/2128432429811609682",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796293935253-ne3orr",
-    "source": "x",
-    "ts": "2026-12-03T10:32:15.253Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-03T10:13:30.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Bitcoin Crashes to $52,033, Its Lowest Since Aug. 5, 2024, as Ethereum Hits Its Lowest Since April 2025.\n\nThe drop follows $190.2 million in net inflows for US spot Bitcoin ETFs on Dec. 2, which ended ten straight net-outflow sessions from Nov. 17 through Dec. 1.",
-    "url": "https://x.com/DecryptMedia/status/2128436544880943511"
-  },
-  {
-    "id": "x-1796293941015-7d6hg8",
-    "source": "x",
-    "ts": "2026-12-03T10:32:21.015Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-03T10:28:13.000Z",
-    "reason": "Significant exploit and security response in the DeFi ecosystem.",
-    "text": "Polkadot’s Biggest DeFi Platform Just Got Drained!\n\n@Polkadot's leading DeFi platform, Hydration (@Hydration_net), announced that it is responding to a live exploit and has activated all security protocols, including halting the respective operations. \n\nAbout 1,421 $ETH ($2.23M)",
-    "url": "https://x.com/BSCNews/status/2128436134120165428",
-    "images": [
-      "https://pbs.twimg.com/media/HYm5RM6WYAAQzIB.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796294524955-y9ypn2",
-    "source": "x",
-    "ts": "2026-12-03T10:42:04.955Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T10:40:39.000Z",
-    "reason": "Yuga Labs addressing a significant exploit event with their own resources.",
-    "text": "Yuga Labs Will Back 138 Million Exploited APE With Its Own Treasury, CEO Michael Figge Says.\n\n130 million frozen APE will be removed from supply, ApeChain stays paused until the issues are resolved, and Otherside, six days from launch, will get a new date.",
-    "url": "https://x.com/DecryptMedia/status/2128439262479634870",
-    "images": [
-      "https://pbs.twimg.com/media/HYm6GFRWwAAo_Pi.png",
-      "https://pbs.twimg.com/media/HYm7h-SXQAAf4nY.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796294529485-v9215g",
     "source": "x",
     "ts": "2026-12-03T10:42:09.485Z",
@@ -7960,5 +7894,72 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
     "url": "https://x.com/elonmusk/status/2128796425622552680"
+  },
+  {
+    "id": "x-1796380921336-v4ewm3",
+    "source": "x",
+    "ts": "2026-12-04T10:42:01.336Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T10:41:04.000Z",
+    "reason": "xdc-crowd-sale native token showing a notable increase.",
+    "text": "UPDATE: @XDCNetwork's xdce-crowd-sale:native is now up 10% in the past 24 hours.",
+    "url": "https://x.com/BSCNews/status/2128801754594807925",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796380925922-dud7v1",
+    "source": "x",
+    "ts": "2026-12-04T10:42:05.922Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-04T10:37:37.000Z",
+    "reason": "Elon Musk's comment on AI/SI threat does not constitute newsworthy breaking news.",
+    "text": "🚨LATEST: Elon Musk says there is \"no immediate risk\" to bank account or crypto due to AI/SI security threat.",
+    "url": "https://x.com/BSCNews/status/2128800886730190959",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796380929316-0lqaid",
+    "source": "x",
+    "ts": "2026-12-04T10:42:09.316Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-04T10:37:30.000Z",
+    "reason": "Senators grill CEO over China chip concerns in crypto-themed reference.",
+    "text": "'What Was the First Clue, Sherlock?': Senators Grill Jensen Huang Over China Chips",
+    "url": "https://x.com/DecryptMedia/status/2128800857583935903",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796380933856-1nqcli",
+    "source": "x",
+    "ts": "2026-12-04T10:42:13.856Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-04T10:35:51.000Z",
+    "reason": "Elon Musk's statement about AI security concerns does not qualify as a notable crypto news event.",
+    "text": "🚨 UPDATE: “There is no immediate risk to your bank account or cryptocurrency,” Elon Musk says amid AI security concerns.",
+    "url": "https://x.com/Cointelegraph/status/2128800444998635982",
+    "images": [
+      "https://pbs.twimg.com/media/HYsEt2VXMAAks7U.jpg",
+      "https://pbs.twimg.com/media/HYsEuL3W4AAhteh.png"
+    ],
+    "video": null
   }
 ]
