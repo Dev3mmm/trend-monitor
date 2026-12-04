@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796340816545-w8drob",
-    "source": "x",
-    "ts": "2026-12-03T23:33:36.545Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-03T23:27:00.000Z",
-    "reason": "Notable price movement for a Perps contract trading volume.",
-    "text": "TRADING: @OndoPerps trading volume falls -43% on the week as crypto markets collapse.",
-    "url": "https://x.com/BSCNews/status/2128632120486629621",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796340820339-rnhtqj",
-    "source": "x",
-    "ts": "2026-12-03T23:33:40.339Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Michael Saylor",
-    "ageMin": 102,
-    "originTimestamp": "2026-12-03T21:51:18.000Z",
-    "reason": "Bitcoin Core developers prioritize new cryptographic techniques.",
-    "text": "Bitcoin Core developers have announced making the availability of post-quantum signatures their \"top priority\".",
-    "url": "https://x.com/saylor/status/2128630552798355778",
-    "images": [
-      "https://pbs.twimg.com/media/HYpVuugWEAAlLnQ.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796340826582-cwehix",
     "source": "x",
     "ts": "2026-12-03T23:33:46.582Z",
@@ -7908,6 +7874,43 @@
     "images": [
       "https://pbs.twimg.com/media/HYuvy_RXAAEuDva.jpg",
       "https://pbs.twimg.com/media/HYuvzLtX0AAoVK8.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796426542015-kaklmq",
+    "source": "x",
+    "ts": "2026-12-04T23:22:22.015Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T23:20:19.000Z",
+    "reason": "Notable institutional regulatory approval for digital asset custody.",
+    "text": "⚡️ JUST IN: Kraken parent company Payward receives conditional OCC approval to establish a national trust company offering federally regulated digital asset custody.",
+    "url": "https://x.com/Cointelegraph/status/2128992828348842296",
+    "images": [
+      "https://pbs.twimg.com/media/HYuzsNeW8AAqaz3.jpg",
+      "https://pbs.twimg.com/media/HYuzsdaWMAE4c0E.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796426546102-ggsmkn",
+    "source": "x",
+    "ts": "2026-12-04T23:22:26.102Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-04T23:19:00.000Z",
+    "reason": "Notable institutional adoption and high percentage of a new token in an ETF.",
+    "text": "Bitwise' ETF now holds 1 in 50 $NEAR tokens.\n\nFollowing an impressive +$24.50M net inflow on December 2, @Bitwise' @NEARProtocol ETF now boasts 2.02% of NEAR's circulating supply.\n\nEquivalent to more than 1 in every 50 NEAR tokens.\n\nLaunched only ~2 months ago, the ETF has",
+    "url": "https://x.com/BSCNews/status/2128992495056859605",
+    "images": [
+      "https://pbs.twimg.com/media/HYsd8JhW4AAf-E8.jpg"
     ],
     "video": null
   }
