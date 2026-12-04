@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796317285425-607afn",
-    "source": "x",
-    "ts": "2026-12-03T17:01:25.425Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T17:00:23.000Z",
-    "reason": "No concrete price or event is mentioned.",
-    "text": "Bitcoin Crashes to Two-Year Low: It’s Not Just AI and Quantum Fears",
-    "url": "https://x.com/DecryptMedia/status/2128534825887752679"
-  },
-  {
-    "id": "x-1796317289316-62tolh",
-    "source": "x",
-    "ts": "2026-12-03T17:01:29.316Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T17:00:00.000Z",
-    "reason": "Notable regulatory and economic impact analysis by the BIS.",
-    "text": "BIS: An Estimated 67% to 75% of Dollar Stablecoins Are Held Outside the US.\n\nA Dec. 3 BIS Bulletin found stablecoin growth lowers US Treasury bill yields and tends to strengthen the dollar, but said those effects dissipate within a few weeks.",
-    "url": "https://x.com/DecryptMedia/status/2128534730077303277",
-    "images": [
-      "https://pbs.twimg.com/media/HYnGAWQXoAA3xHv.png",
-      "https://pbs.twimg.com/media/HYnHGCtWMAAIUmY.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796317292055-yr5z22",
-    "source": "x",
-    "ts": "2026-12-03T17:01:32.055Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-03T16:57:11.000Z",
-    "reason": "No notable crypto-related event or news.",
-    "text": "🇺🇸 LATEST: NVIDIA CEO Jensen Huang confirmed his company donated $25 million toward a White House ballroom.\n\nSen. Raphael Warnock says the donation helped Huang get his CEO job back.",
-    "url": "https://x.com/Cointelegraph/status/2128534020292022280"
-  },
-  {
     "id": "x-1796317294747-iaxan5",
     "source": "x",
     "ts": "2026-12-03T17:01:34.747Z",
@@ -7938,5 +7893,56 @@
     "reason": "No notable move described.",
     "text": "Meet the product suite that has turned @bonk_inu $BONK into more than just another meme on @Solana...",
     "url": "https://x.com/BSCNews/status/2128892335002177853"
+  },
+  {
+    "id": "x-1796403836928-8g3vao",
+    "source": "x",
+    "ts": "2026-12-04T17:03:56.928Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T17:01:32.000Z",
+    "reason": "Attorney general asking for disclosure related to prediction markets, potential regulatory or transparency move.",
+    "text": "🇺🇸 NEW: Connecticut’s attorney general asks Yale to disclose its ties to prediction markets.",
+    "url": "https://x.com/Cointelegraph/status/2128897503890141219",
+    "images": [
+      "https://pbs.twimg.com/media/HYtc_V8WsAAYQnO.jpg",
+      "https://pbs.twimg.com/media/HYtc_p3WYAAl6nG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796403840272-5fflva",
+    "source": "x",
+    "ts": "2026-12-04T17:04:00.272Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-04T17:00:01.000Z",
+    "reason": "Regulatory move affecting speculative crypto trading contracts.",
+    "text": "CFTC Finalizes Framework to Vet Event Contracts Involving War, Terrorism, Assassination, and Gaming.\n\nContracts it deems contrary to the public interest may not be listed or cleared on CFTC-registered entities; the rule takes effect 60 days after Federal Register publication.",
+    "url": "https://x.com/DecryptMedia/status/2128897120027775218",
+    "images": [
+      "https://pbs.twimg.com/media/HYtUV7UWIAA0sRy.png",
+      "https://pbs.twimg.com/media/HYtUgoSX0AAJCom.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796403842860-bt7zte",
+    "source": "x",
+    "ts": "2026-12-04T17:04:02.860Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-04T16:58:30.000Z",
+    "reason": "No notable regulatory move or use case for Bitcoin mentioned.",
+    "text": "Google to Block Certain Elliptic Curve Cryptography Certificates: What It Means for Bitcoin",
+    "url": "https://x.com/DecryptMedia/status/2128896739050496483"
   }
 ]
