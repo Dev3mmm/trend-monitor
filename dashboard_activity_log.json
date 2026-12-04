@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796307879611-0cit1a",
-    "source": "x",
-    "ts": "2026-12-03T14:24:39.611Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 5,
-    "author": "Decrypt",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-03T14:06:20.000Z",
-    "reason": "Notable institutional adoption of Polygon by Coinbase Base.",
-    "text": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-    "url": "https://x.com/DecryptMedia/status/2128491024221675643",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796307882620-jjyjp9",
-    "source": "x",
-    "ts": "2026-12-03T14:24:42.620Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 6,
-    "author": "BSCN",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-03T14:04:55.000Z",
-    "reason": "Specific claim about a prominent figure in the crypto industry.",
-    "text": "JUST IN: $TRX Founder Justin Sun believes crypto will fix quantum risks faster than banks &amp; financial institutions.",
-    "url": "https://x.com/BSCNews/status/2128490667831640498",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796308916691-jcwhdk",
     "source": "x",
     "ts": "2026-12-03T14:41:56.691Z",
@@ -7971,5 +7939,36 @@
     "url": "https://x.com/BSCNews/status/2128854083259830748",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796394223693-w3eks9",
+    "source": "x",
+    "ts": "2026-12-04T14:23:43.693Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-04T14:19:00.000Z",
+    "reason": "This tweet discusses a regulatory and technological shift affecting cryptocurrencies, which is noteworthy.",
+    "text": "Algorand's Chief Scientist Says the Post-Quantum Migration Can't Wait\n\nAccording to @Algorand's Chief Scientific Officer Chris Peikert (@ChrisPeikert), organizations \"should have started yesterday with post-quantum cryptography,\" but if they haven't, they should do so now.\n\nThis",
+    "url": "https://x.com/BSCNews/status/2128856599930528055",
+    "images": [
+      "https://pbs.twimg.com/media/HYs06e5W4AAkckU.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796394227866-q5nany",
+    "source": "x",
+    "ts": "2026-12-04T14:23:47.866Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-04T14:15:22.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🔥 SAYLOR: \"Bitcoin’s quantum leap will harden the network and reinforce its scarcity.\" \n\nSaylor expects Bitcoin’s quantum upgrade to protect holders and permanently lock lost coins.",
+    "url": "https://x.com/Cointelegraph/status/2128855687769772542"
   }
 ]
