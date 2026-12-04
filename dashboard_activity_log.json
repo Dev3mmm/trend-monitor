@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796332374315-nqo2i1",
-    "source": "x",
-    "ts": "2026-12-03T21:12:54.315Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-03T21:03:53.000Z",
-    "reason": "Notable use case for a stablecoin in real estate tokenization.",
-    "text": "🚨BREAKING: Real Estate tokenization platform @asx_capital now pays monthly distributions in tokenized @BNBCHAIN Bstocks, $BTCB, and @matrixdock tokenized gold.",
-    "url": "https://x.com/BSCNews/status/2128596105202180253",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2128596030941786113/vid/avc1/720x1280/qni8DlbJDRdwDJ82.mp4?tag=29",
-      "duration": 35,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128596030941786113/img/8MC_TY3DvK4c4GGu.jpg"
-    }
-  },
-  {
-    "id": "x-1796332938650-2y47tp",
-    "source": "x",
-    "ts": "2026-12-03T21:22:18.650Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-03T21:19:32.000Z",
-    "reason": "Notable figure calls quantum computing a strategic threat.",
-    "text": "🇺🇸NOW: Former NSA cybersecurity director Rob Joyce (@RGB_Lights) calls the quantum warning \"a strategic call to arms,\" not an emergency.",
-    "url": "https://x.com/BSCNews/status/2128600042541830457",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796332942577-layi6p",
     "source": "x",
     "ts": "2026-12-03T21:22:22.577Z",
@@ -7904,5 +7867,36 @@
     "url": "https://x.com/BSCNews/status/2128948213646532620",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796416951034-vnn1v0",
+    "source": "x",
+    "ts": "2026-12-04T20:42:31.034Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-04T20:34:00.000Z",
+    "reason": "Notable development in cryptocurrency security and cryptography.",
+    "text": "Kaspa core developer builds a quantum-resistant vault prototype\n\nKaspa core developer @michaelsuttonil has published an experimental vault for $KAS that approves payments with one-time hash-based signatures, a method built to resist quantum attacks.\n\nEach key signs once, and the",
+    "url": "https://x.com/BSCNews/status/2128950971439153447",
+    "images": [
+      "https://pbs.twimg.com/media/HYuLQ6UWwAAZQnE.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796416956262-tkmhox",
+    "source": "x",
+    "ts": "2026-12-04T20:42:36.262Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-04T20:32:24.000Z",
+    "reason": "No notable move, price is well within its recent range.",
+    "text": "🚨BREAKING: Bitcoin crashes BELOW $48,000 for the FIRST TIME since February 2024, down 19% in just 2 days.\n\nIts market value is now about $965 BILLION, 62% below its October 2025 record.",
+    "url": "https://x.com/coinbureau/status/2128950570883108982"
   }
 ]
