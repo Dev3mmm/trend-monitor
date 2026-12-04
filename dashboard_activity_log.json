@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796287948232-ispod1",
-    "source": "x",
-    "ts": "2026-12-03T08:52:28.232Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-03T08:47:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Did You Know? Warren Buffett received 1.93M $TRX and 1 $BTC six years ago. Both remain untouched.",
-    "url": "https://x.com/BSCNews/status/2128410661138944398"
-  },
-  {
     "id": "x-1796287953352-enasl4",
     "source": "x",
     "ts": "2026-12-03T08:52:33.352Z",
@@ -7948,6 +7935,24 @@
     "text": "NEW: Polygon $POL expanded its Open Money Stack to Coinbase’s Base, bringing stablecoin payments for businesses worldwide.",
     "url": "https://x.com/BSCNews/status/2128765791214633307",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796373156069-ak7406",
+    "source": "x",
+    "ts": "2026-12-04T08:32:36.069Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T08:30:27.000Z",
+    "reason": "Regulatory change affecting web security and crypto transactions.",
+    "text": "🚨 JUST IN: Google Chrome will stop trusting certificate authorities using ECDSA P-256 keys from March 15, 2027, citing \"increased urgency\" on post-quantum security.",
+    "url": "https://x.com/Cointelegraph/status/2128768883632857255",
+    "images": [
+      "https://pbs.twimg.com/media/HYroBEZXoAAV2qs.jpg"
+    ],
     "video": null
   }
 ]
