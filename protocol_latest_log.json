@@ -5000,5 +5000,19 @@
     "fetchedAt": "2026-12-04T21:43:12.960Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-4ca507e2432d249c",
+    "title": "MCP server for AI agents and a public x402 facilitator on Cardano mainnet",
+    "url": "https://forum.cardano.org/t/mcp-server-for-ai-agents-and-a-public-x402-facilitator-on-cardano-mainnet/158718",
+    "description": "Hi all, I run the stake pool [TOOLS] and the free site cardano-tools.io . This week I shipped two things for the agent world that you may find useful. 1. An MCP server with Cardano chain data https://cardano-tools.io/api/mcp (Streamable HTTP, no account, no key) Add it to Claude, ChatGPT (developer mode), Cursor or VS Code. Then you can ask your assistant things like “Is $myhandle staked with a go",
+    "publishedAt": "2026-12-04T22:35:35.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-04T22:43:04.655Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
