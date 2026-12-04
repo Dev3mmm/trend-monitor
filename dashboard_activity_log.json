@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796340808673-p2fnlp",
-    "source": "x",
-    "ts": "2026-12-03T23:33:28.673Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-03T23:30:01.000Z",
-    "reason": "No notable move in ETH price within its recent range.",
-    "text": "Claude's Personal Finance Beta Rolls Out to 100% of Pro, Max, and Ultra Users in the US.\n\nThe feature answers money questions from the balances and transactions of accounts users choose to connect, with read-only access that \"can't move, manage, or invest your money.\"",
-    "url": "https://x.com/DecryptMedia/status/2128632879966040379"
-  },
-  {
-    "id": "x-1796340812052-umn88x",
-    "source": "x",
-    "ts": "2026-12-03T23:33:32.052Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-03T23:29:58.000Z",
-    "reason": "Generic hype with no factual claim.",
-    "text": "⚡️ ELON MUSK: “Welcome to the Singularity.”",
-    "url": "https://x.com/Cointelegraph/status/2128632867873812643"
-  },
-  {
     "id": "x-1796340816545-w8drob",
     "source": "x",
     "ts": "2026-12-03T23:33:36.545Z",
@@ -7900,6 +7874,41 @@
     "text": "Stock trading around the clock, with self-custody? Here is what @injective ($INJ) is asking the SEC for ⬇️",
     "url": "https://x.com/BSCNews/status/2128986706699337793",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796425955260-uzsw1v",
+    "source": "x",
+    "ts": "2026-12-04T23:12:35.260Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T23:10:17.000Z",
+    "reason": "Notable regulatory delay affecting crypto transfers.",
+    "text": "🚨 JUST IN: FinCEN delays its order restricting certain transfers involving crypto exchange MEXC by 30 days to Jan. 9, 2027.",
+    "url": "https://x.com/Cointelegraph/status/2128990300974485670",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796425959244-eofdii",
+    "source": "x",
+    "ts": "2026-12-04T23:12:39.244Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-04T23:03:18.000Z",
+    "reason": "Large-scale liquidations indicate significant market volatility.",
+    "text": "🚨 NOW: $1.47 billion in crypto positions liquidated in the past hour.",
+    "url": "https://x.com/Cointelegraph/status/2128988546060964321",
+    "images": [
+      "https://pbs.twimg.com/media/HYuvy_RXAAEuDva.jpg",
+      "https://pbs.twimg.com/media/HYuvzLtX0AAoVK8.jpg"
+    ],
     "video": null
   }
 ]
