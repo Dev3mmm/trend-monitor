@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796291531469-q4dz6v",
-    "source": "x",
-    "ts": "2026-12-03T09:52:11.469Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-03T09:41:30.000Z",
-    "reason": "Price well outside the recent trading range, a genuine breakout.",
-    "text": "🚨 JUST IN: $BTC drops below $55,000.",
-    "url": "https://x.com/Cointelegraph/status/2128424379210170868",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796292139135-zp9fon",
     "source": "x",
     "ts": "2026-12-03T10:02:19.135Z",
@@ -7964,5 +7948,18 @@
     "url": "https://x.com/BSCNews/status/2128787227295777059",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796378571376-ke4h4j",
+    "source": "x",
+    "ts": "2026-12-04T10:02:51.376Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-04T09:53:28.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Vitalik Identifies Wallet Migration as Ethereum's Big Quantum Challenge\n\nVitalik Buterin (@VitalikButerin) says Ethereum's (@ethereum) $ETH execution layer is relatively ready for a post-quantum transition. He points to EIP-8141 and a few companion upgrades as the main protocol",
+    "url": "https://x.com/BSCNews/status/2128789775666794553"
   }
 ]
