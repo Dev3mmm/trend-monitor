@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1796283718018-msehjj",
-    "source": "x",
-    "ts": "2026-12-03T07:41:58.018Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-03T07:36:06.000Z",
-    "reason": "Liquidation event of significant crypto long positions with specific dollar amount and price mention.",
-    "text": "🚨 NOW: $74M in crypto long positions liquidated in one hour as bitcoin:native briefly slips to $56,000.",
-    "url": "https://x.com/Cointelegraph/status/2128392820138643721",
-    "images": [
-      "https://pbs.twimg.com/media/HYmR-evaYAEk2-V.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796283720438-efdmgx",
-    "source": "x",
-    "ts": "2026-12-03T07:42:00.438Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-03T07:33:28.000Z",
-    "reason": "No specific, verifiable event or news beyond a tweet about a statement without concrete evidence or action.",
-    "text": "JUST IN: Elon Musk says Bitcoin is safe “for now” after sharing an NSA advisory urging a faster shift to quantum-resistant cryptography, per Forbes.\n\n“Very important to upgrade your cryptography. Older protocols are no longer secure,” Musk added.",
-    "url": "https://x.com/coinbureau/status/2128392155010044055"
-  },
-  {
-    "id": "x-1796283722992-c02avg",
-    "source": "x",
-    "ts": "2026-12-03T07:42:02.992Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-03T07:32:18.000Z",
-    "reason": "New cryptocurrency mainnet launch designed for telecom industry applications.",
-    "text": "Telcoin Mainnet Goes Live With a Different Vision For Crypto Adoption\n\nTelcoin Network (@telcoin) $TEL mainnet is now live, introducing a Layer 1 built for the global telecom industry.\n\nThe EVM compatible platform is designed for mobile finance applications and e-commerce. It is",
-    "url": "https://x.com/BSCNews/status/2128391861626941936",
-    "images": [
-      "https://pbs.twimg.com/media/HYmBDsKaAAA4vZ2.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796284362996-fxg2dc",
     "source": "x",
     "ts": "2026-12-03T07:52:42.996Z",
@@ -7968,6 +7919,50 @@
     "ageMin": 3,
     "originTimestamp": "2026-12-04T07:29:38.000Z",
     "reason": "Quantum computing threat to cryptocurrency wallets is discussed.",
+    "text": "Satoshi's Bitcoin Could Trigger Crypto's Biggest Quantum Alarm\n\nWhat if Satoshi's dormant Bitcoin $BTC suddenly moves?\n\nSlowMist founder Cos says it could be an early warning that quantum computers can break existing wallet cryptography.\n\nSatoshi's early P2PK addresses expose",
+    "url": "https://x.com/BSCNews/status/2128753581323071556",
+    "images": [
+      "https://pbs.twimg.com/media/HYrXoSKaMAAe7ED.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796370154350-hd2uog",
+    "source": "x",
+    "ts": "2026-12-04T07:42:34.350Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-04T07:30:01.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "What Is Lattice-Based Cryptography? Inside Post-Quantum Security\n\nLattice-based cryptography underpins new standards built to resist quantum computers. Here's how it works and why AI put it in the spotlight.",
+    "url": "https://x.com/DecryptMedia/status/2128753675418157393"
+  },
+  {
+    "id": "x-1796370157412-if6o1n",
+    "source": "x",
+    "ts": "2026-12-04T07:42:37.412Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-04T07:30:00.000Z",
+    "reason": "Noise: generic hype with no real content.",
+    "text": "Crypto has always had a reputation for being strange, but 2026 took things to another level. Some of these stories sound completely made up.\n\nThey aren't.\n\nHere are some of the most unhinged moments of the year. Which one takes the crown? 👇",
+    "url": "https://x.com/Cointelegraph/status/2128753673433981100"
+  },
+  {
+    "id": "x-1796370161376-okjemg",
+    "source": "x",
+    "ts": "2026-12-04T07:42:41.376Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-04T07:29:38.000Z",
+    "reason": "Quantum computing threat to cryptocurrency wallets is notable news.",
     "text": "Satoshi's Bitcoin Could Trigger Crypto's Biggest Quantum Alarm\n\nWhat if Satoshi's dormant Bitcoin $BTC suddenly moves?\n\nSlowMist founder Cos says it could be an early warning that quantum computers can break existing wallet cryptography.\n\nSatoshi's early P2PK addresses expose",
     "url": "https://x.com/BSCNews/status/2128753581323071556",
     "images": [
