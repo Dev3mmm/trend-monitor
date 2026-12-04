@@ -1,93 +1,5 @@
 [
   {
-    "id": "x-1796313135775-64av8g",
-    "source": "x",
-    "ts": "2026-12-03T15:52:15.775Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-03T15:51:47.000Z",
-    "reason": "Exploit involving dormant cryptocurrency wallet depositing large amounts.",
-    "text": "⚠️ALERT: Dormant $ETH wallet inactive since 2018 deposits 7,339.9 ETH worth ~ $11.72M into @Coinbase.",
-    "url": "https://x.com/BSCNews/status/2128517561323290927",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796313139188-v5upjw",
-    "source": "x",
-    "ts": "2026-12-03T15:52:19.188Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-03T15:50:12.000Z",
-    "reason": "Growing concerns over cryptographic vulnerabilities impacting Binance's security roadmap.",
-    "text": "🚨 LATEST: Binance is accelerating its post-quantum security roadmap amid growing concerns over cryptographic vulnerabilities. \n\nThe exchange says there is no public evidence that Bitcoin’s encryption has been compromised.",
-    "url": "https://x.com/Cointelegraph/status/2128517162952216617",
-    "images": [
-      "https://pbs.twimg.com/media/HYoDEqKXUAAm8kY.jpg",
-      "https://pbs.twimg.com/media/HYoDE-4WsAAYRWF.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796313142726-86i78v",
-    "source": "x",
-    "ts": "2026-12-03T15:52:22.726Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 43,
-    "originTimestamp": "2026-12-03T15:09:06.000Z",
-    "reason": "No notable move; price is within the recent range.",
-    "text": "BMTV Analyst @realseanhagan on last night's NSA post-quantum headlines:\n\n\"This is what happens when headlines are either taken out of proportion or perhaps disclosures are shared in a very irresponsible manner.\"\n\n\"A lot of the frenzy and the panic kind of wasn't waiting for",
-    "url": "https://x.com/BitcoinMagazine/status/2128515198764106083",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2128506762684702722/vid/avc1/1280x720/TTfSrJu0vFPUGs3G.mp4?tag=29",
-      "duration": 50,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128506762684702722/img/8HE47omjzSxU7Li3.jpg"
-    }
-  },
-  {
-    "id": "x-1796313808357-8sh5du",
-    "source": "x",
-    "ts": "2026-12-03T16:03:28.357Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T16:02:05.000Z",
-    "reason": "BNB Chain's roadmap includes a significant technological advancement with a targeted testnet launch.",
-    "text": "BNB Chain Announces Post-Quantum Security Roadmap BEP-713, Targets Testnet Launch Around January 2027\n\nBNB Chain announced BEP-713, its post-quantum security roadmap for BSC, targeting a testnet rollout within four to eight weeks (around January 2027), with no mainnet date",
-    "url": "https://x.com/WuBlockchain/status/2128520153931587692",
-    "images": [
-      "https://pbs.twimg.com/media/HYoFyoybgAAu-vi.jpg",
-      "https://pbs.twimg.com/media/HYoFy4naMAACHQx.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796313812198-kl3a1o",
-    "source": "x",
-    "ts": "2026-12-03T16:03:32.198Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-03T16:00:11.000Z",
-    "reason": "No notable move or specific event is indicated.",
-    "text": "🚨NOW: @terra_money's $LUNC token is still up +48% in the past year!\n\nMore LUNC news:",
-    "url": "https://x.com/BSCNews/status/2128519768596730072"
-  },
-  {
     "id": "x-1796313817916-yyi420",
     "source": "x",
     "ts": "2026-12-03T16:03:37.916Z",
@@ -7949,5 +7861,89 @@
     "reason": "No notable crypto-related event mentioned.",
     "text": "🇺🇸🇮🇷UPDATE: Iran declares it is ready to negotiate with the United States.",
     "url": "https://x.com/BSCNews/status/2128870696923361484"
+  },
+  {
+    "id": "x-1796398353611-qfzg96",
+    "source": "x",
+    "ts": "2026-12-04T15:32:33.611Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T15:30:28.000Z",
+    "reason": "Large price move with significant financial loss reported by Glassnode",
+    "text": "🚨 UPDATE: $BTC records its largest capitulation in history, with $4B in realized losses, surpassing the $3.2B peak in June 2022, per Glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2128874583952351381",
+    "images": [
+      "https://pbs.twimg.com/media/HYtIJkYXQAA442Z.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796398357355-52k2pd",
+    "source": "x",
+    "ts": "2026-12-04T15:32:37.355Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coinbase 🛡️",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T15:29:49.000Z",
+    "reason": "Noteworthy security incident involving crypto scams detection.",
+    "text": "A fake Elon offered to double people's crypto. Our scam defenses stopped $4.7 million from reaching the scammers.\n\nHere's November @Coinbase, the security edition.\n\nIncluding a note from Brian Armstrong on Coinbase's preparations for a post-quantum world ↓",
+    "url": "https://x.com/coinbase/status/2128874549009658221",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796398361435-bz7o9y",
+    "source": "x",
+    "ts": "2026-12-04T15:32:41.435Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T15:30:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "\"The Time to Act Is Now\": Nine Bitcoin Developers Make Post-Quantum Signatures Their Top Priority.\n\nThe group, including Pieter Wuille, said it is \"not aware of any concrete attacks\" and plans proposals by the end of January 2027, including a post-quantum signature scheme.",
+    "url": "https://x.com/DecryptMedia/status/2128874467321676060"
+  },
+  {
+    "id": "x-1796398365965-dfe9tw",
+    "source": "x",
+    "ts": "2026-12-04T15:32:45.965Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Bitcoin Magazine",
+    "ageMin": 21,
+    "originTimestamp": "2026-12-04T15:11:36.000Z",
+    "reason": "Quantum fears leading to Bitcoin price concerns according to @Blockstream.",
+    "text": "Quantum fears are hitting Bitcoin. @Blockstream's @adam3us says the market is mistaking a rumor for a shortage:\n\n\"It's like the salt shortage in supermarkets, when there's no salt shortage, but they have just in time delivery.\"\n\n\"People are confused, they're uncertain. Some",
+    "url": "https://x.com/BitcoinMagazine/status/2128874050713727279",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128869153062768640/vid/avc1/1280x720/nEV2O_UwqffrfjU6.mp4?tag=29",
+      "duration": 409,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128869153062768640/img/qjnHAtUZQi65VaVD.jpg"
+    }
+  },
+  {
+    "id": "x-1796398369033-6mvset",
+    "source": "x",
+    "ts": "2026-12-04T15:32:49.033Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-04T15:24:31.000Z",
+    "reason": "Specific institutional announcement related to a stablecoin.",
+    "text": "⚡️BREAKING: @inter_link confirms transferable $ITLG has been distributed to users.",
+    "url": "https://x.com/BSCNews/status/2128873086636470372",
+    "images": [],
+    "video": null
   }
 ]
