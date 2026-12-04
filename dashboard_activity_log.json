@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796292750169-n72wjz",
-    "source": "x",
-    "ts": "2026-12-03T10:12:30.169Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-03T10:06:00.000Z",
-    "reason": "Announcement of significant technological advancement in blockchain security.",
-    "text": "LATEST: Solana $SOL announces to bring post-quantum security to mainnet by March 31, 2027.",
-    "url": "https://x.com/BSCNews/status/2128430542173642853",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796292754944-kj92c4",
-    "source": "x",
-    "ts": "2026-12-03T10:12:34.944Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-03T10:05:08.000Z",
-    "reason": "Bitcoin price below a significant psychological level with security concerns mentioned.",
-    "text": "BREAKING: Bitcoin ($BTC) falls 12% below $53,000 amid growing quantum security concerns.",
-    "url": "https://x.com/BSCNews/status/2128430325240053771",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796292758801-02yvdq",
-    "source": "x",
-    "ts": "2026-12-03T10:12:38.801Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-03T10:03:30.000Z",
-    "reason": "Exploit involving a significant amount of ETH.",
-    "text": "‼️ALERT: @Polkadot's Hydration faces exploit, with approximately $2.23M worth of $ETH hacked.",
-    "url": "https://x.com/BSCNews/status/2128429915221770415",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796293396354-2xw38d",
     "source": "x",
     "ts": "2026-12-03T10:23:16.354Z",
@@ -7964,5 +7916,55 @@
     "reason": "No notable move or specific event described.",
     "text": "Vitalik Identifies Wallet Migration as Ethereum's Big Quantum Challenge\n\nVitalik Buterin (@VitalikButerin) says Ethereum's (@ethereum) $ETH execution layer is relatively ready for a post-quantum transition. He points to EIP-8141 and a few companion upgrades as the main protocol",
     "url": "https://x.com/BSCNews/status/2128789775666794553"
+  },
+  {
+    "id": "x-1796379813184-025gjf",
+    "source": "x",
+    "ts": "2026-12-04T10:23:33.184Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-04T10:19:53.000Z",
+    "reason": "No immediate risk to bank accounts or cryptocurrency accounts is mentioned, no specific threat or event described.",
+    "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency",
+    "url": "https://x.com/elonmusk/status/2128796425622552680"
+  },
+  {
+    "id": "x-1796379817186-6gvtz2",
+    "source": "x",
+    "ts": "2026-12-04T10:23:37.186Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-04T10:10:32.000Z",
+    "reason": "Notable institutional Bitcoin outflows reported.",
+    "text": "BlackRock's Bitcoin Fund Takes a Heavy Hit\n\nUS spot Bitcoin $BTC ETFs recorded $715.6 million in net outflows on Dec. 3, the largest since May 27.\n\nBlackRock's (@BlackRock) iShares Bitcoin Trust led the outflows, accounting for $420.39 million. Fidelity's (@Fidelity) FBTC",
+    "url": "https://x.com/BSCNews/status/2128794070537658413",
+    "images": [
+      "https://pbs.twimg.com/media/HYr9M4lbYAAk8bC.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796379820132-1wr24h",
+    "source": "x",
+    "ts": "2026-12-04T10:23:40.132Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-04T10:10:21.000Z",
+    "reason": "On-chain data point with significant value and rarity.",
+    "text": "🐋 ALERT: 3,400 $BTC worth $183M moves after sitting untouched for 16 years, per Arkham.",
+    "url": "https://x.com/Cointelegraph/status/2128794024035209520",
+    "images": [
+      "https://pbs.twimg.com/media/HYr-4GyX0AA__sE.jpg",
+      "https://pbs.twimg.com/media/HYr-4cUXYAAv5ov.jpg"
+    ],
+    "video": null
   }
 ]
