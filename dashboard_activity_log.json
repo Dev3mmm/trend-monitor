@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796332365643-2yeu11",
-    "source": "x",
-    "ts": "2026-12-03T21:12:45.643Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-03T20:59:56.000Z",
-    "reason": "No notable move or specific event is mentioned.",
-    "text": "Tesla shareholder meeting underway!",
-    "url": "https://x.com/elonmusk/status/2128597342056014012"
-  },
-  {
-    "id": "x-1796332369491-pcya4w",
-    "source": "x",
-    "ts": "2026-12-03T21:12:49.491Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-03T21:07:26.000Z",
-    "reason": "No notable move, price is well within the recent range.",
-    "text": "Read the NSA's actual words, not the headlines. Bill Miller IV defended Bitcoin security on Power Lunch this afternoon.",
-    "url": "https://x.com/saylor/status/2128597000304144707"
-  },
-  {
     "id": "x-1796332374315-nqo2i1",
     "source": "x",
     "ts": "2026-12-03T21:12:54.315Z",
@@ -7896,5 +7870,39 @@
     "reason": "No notable move in price or significant event.",
     "text": "Based upon what we know so far, the recent notices relate to classical cryptography with classical computing - not quantum computing.\n\nEither way, Coinbase has long been working towards this for years, and it’s incredible to see the wider industry also stepping up to make the",
     "url": "https://x.com/coinbase/status/2128943197154058365"
+  },
+  {
+    "id": "x-1796416325045-cnu37j",
+    "source": "x",
+    "ts": "2026-12-04T20:32:05.045Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T20:30:25.000Z",
+    "reason": "Unclear action without context or details",
+    "text": "⚡️ JUST IN: Binance founder CZ said “a crisis is an opportunity”.",
+    "url": "https://x.com/Cointelegraph/status/2128950069839777953",
+    "images": [
+      "https://pbs.twimg.com/media/HYuMzhvXIAAFn4a.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796416327333-v5kl55",
+    "source": "x",
+    "ts": "2026-12-04T20:32:07.333Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-04T20:23:02.000Z",
+    "reason": "Specific, notable institutional adoption and collaboration between crypto projects.",
+    "text": "🔐TODAY: @Algorand ($ALGO) tells @ethereum it is welcome to test Algorand's quantum-safe wallet for ERC-20 tokens.",
+    "url": "https://x.com/BSCNews/status/2128948213646532620",
+    "images": [],
+    "video": null
   }
 ]
