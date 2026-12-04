@@ -4944,5 +4944,19 @@
     "fetchedAt": "2026-12-04T18:34:47.911Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-e841e303866f62d7",
+    "title": "What does \"quantum resistant\" cover in KERI/Veridian?",
+    "url": "https://forum.cardano.org/t/what-does-quantum-resistant-cover-in-keri-veridian/158711",
+    "description": "Hi all, I may be missing something obvious, so please bear with me. I’ve seen Veridian presented as “quantum resistant”. I also noticed that NSA’s new advisory lists EdDSA among the non-approved algorithms to look for, and as far as I can tell the Veridian Wallet creates Ed25519 keys by default. I understand that pre-rotation keeps the next keys hidden. But what about the keys in use today? If som",
+    "publishedAt": "2026-12-04T18:59:44.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-04T19:03:36.279Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
