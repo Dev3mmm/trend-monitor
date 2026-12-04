@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796277748082-5dsolt",
-    "source": "x",
-    "ts": "2026-12-03T06:02:28.082Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T06:00:29.000Z",
-    "reason": "Liquidations are often significant in crypto markets, especially for large positions.",
-    "text": "🚨 NOW: Over $309M in long positions were liquidated within an hour as bitcoin:native fell below $57K.",
-    "url": "https://x.com/Cointelegraph/status/2128368755717853217",
-    "images": [
-      "https://pbs.twimg.com/media/HYl719ibcAA4CDS.jpg",
-      "https://pbs.twimg.com/media/HYl7_AOaAAAvYe_.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796277752085-g16hom",
-    "source": "x",
-    "ts": "2026-12-03T06:02:32.085Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-03T06:00:01.000Z",
-    "reason": "Specific currency move with notable historical context.",
-    "text": "🇰🇷 JUST IN: South Korean won soars to its strongest level against the US dollar in more than 2 YEARS.",
-    "url": "https://x.com/coinbureau/status/2128368637757001859",
-    "images": [
-      "https://pbs.twimg.com/media/HYlcm1Mb0AAj2fO.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796277755940-ggj6y5",
-    "source": "x",
-    "ts": "2026-12-03T06:02:35.940Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-03T05:52:12.000Z",
-    "reason": "No notable move or specific actionable information provided.",
-    "text": "⚡️ ELON MUSK: “Very important to upgrade your cryptography. Older protocols are no longer secure.”",
-    "url": "https://x.com/Cointelegraph/status/2128366671874179269"
-  },
-  {
     "id": "x-1796278302908-wj39y2",
     "source": "x",
     "ts": "2026-12-03T06:11:42.908Z",
@@ -7968,6 +7918,58 @@
     "text": "JUST IN: Zhejiang University researchers claim a breakthrough in solving the math behind Bitcoin $BTC signatures, per Solid Intel.",
     "url": "https://x.com/BSCNews/status/2128726492146462790",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796364126120-cywvwa",
+    "source": "x",
+    "ts": "2026-12-04T06:02:06.120Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T06:00:31.000Z",
+    "reason": "Large-scale Bitcoin movement detected by @glassnode",
+    "text": "🚨 UPDATE: Whales sent one of the largest waves of $BTC to exchanges since 2023 over the past 24 hours, per @glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2128731153959964737",
+    "images": [
+      "https://pbs.twimg.com/media/HYrFszOXsAAZOcT.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796364129784-uutvwv",
+    "source": "x",
+    "ts": "2026-12-04T06:02:09.784Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T06:00:01.000Z",
+    "reason": "Exploit led to significant token loss and price impact.",
+    "text": "ApeCoin Drops to Record Low After ApeChain Exploit Conjures 268M APE\n\nAn attacker doubled a balance of 1 APE 28 times in a single transaction, bridging out 138 million tokens before ApeChain was paused.",
+    "url": "https://x.com/DecryptMedia/status/2128731028688712076",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796364134103-msamh7",
+    "source": "x",
+    "ts": "2026-12-04T06:02:14.103Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-04T05:58:00.000Z",
+    "reason": "Polygon demonstrates progress in securing against quantum computing threats.",
+    "text": "Polygon Moves Ahead in The Quantum Security Race\n\nPolygon (@0xPolygon) ethereum:0x455e53cbb86018ac2b8092fdcd39d8444affc3f6 has launched native post-quantum signature verification on its devnet.\n\n\"Polygon Chain is secure today, and we're building post-quantum cryptography into it",
+    "url": "https://x.com/BSCNews/status/2128730519059755236",
+    "images": [
+      "https://pbs.twimg.com/media/HYq53WDasAAU7C4.png"
+    ],
     "video": null
   }
 ]
