@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796335942881-uf420y",
-    "source": "x",
-    "ts": "2026-12-03T22:12:22.881Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-03T22:06:44.000Z",
-    "reason": "Notable use of a token for a specific purpose.",
-    "text": "JUST IN: @DogecoinFdn engineer @EdTubbs says the first phase of post-quantum signatures is live on the $DOGE main network.",
-    "url": "https://x.com/BSCNews/status/2128611921083417069",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796335947719-pyrx6x",
-    "source": "x",
-    "ts": "2026-12-03T22:12:27.719Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-03T22:05:08.000Z",
-    "reason": "Specific institutional crypto investment and holding announcement.",
-    "text": "JUST IN: 🇺🇸 Twenty One Capital bought 93.59 Bitcoin for $5 million today. 👀\n\nThey now hold 43,935 BTC worth $2.35 billion! 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2128611517016813763",
-    "images": [
-      "https://pbs.twimg.com/media/HYpY5KfWcAABSRU.jpg",
-      "https://pbs.twimg.com/media/HYpY5KWXgAEWNRf.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796336549755-jis19r",
     "source": "x",
     "ts": "2026-12-03T22:22:29.755Z",
@@ -7903,5 +7868,40 @@
     "reason": "No notable crypto-related content or move mentioned.",
     "text": "🇨🇳🇺🇸 SHOCKING: US officials say China likely HACKED 3 US agencies, including the CIA and FBI, and Anthropic ADMITS no top AI lab can stop government hackers yet.\n\nThey used an AI tool called Artex to hit a CIA intelligence system and the FBI's national crime database, per the",
     "url": "https://x.com/coinbureau/status/2128963806126911520"
+  },
+  {
+    "id": "x-1796421146619-gejbit",
+    "source": "x",
+    "ts": "2026-12-04T21:52:26.619Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T21:50:18.000Z",
+    "reason": "No notable news, as unrealized losses are speculative and not a concrete event.",
+    "text": "🚨 HUGE: Tom Lee’s BitMine is estimated to be sitting on more than $10 billion in unrealized Ethereum losses.",
+    "url": "https://x.com/Cointelegraph/status/2128970176078942610",
+    "images": [
+      "https://pbs.twimg.com/media/HYufFu2XcAANXkg.jpg",
+      "https://pbs.twimg.com/media/HYufF68WoAASk9V.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796421150477-erfzvt",
+    "source": "x",
+    "ts": "2026-12-04T21:52:30.477Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-04T21:42:00.000Z",
+    "reason": "Regulatory move impacting prediction markets in crypto.",
+    "text": "🇺🇸 JUST IN: @CFTC approves a final rule on prediction markets, including sports contracts.",
+    "url": "https://x.com/BSCNews/status/2128968084019122638",
+    "images": [],
+    "video": null
   }
 ]
