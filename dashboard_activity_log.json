@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796247714199-4aqfrx",
-    "source": "x",
-    "ts": "2026-12-02T21:41:54.199Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-02T21:40:21.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: @LayerZero_Core co-founder @PrimordialAA says nobody actually uses Chainlink ($LINK).",
-    "url": "https://x.com/BSCNews/status/2128242893592961384",
-    "images": [
-      "https://pbs.twimg.com/media/HYkJjTGXMAAV9G2.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796248353090-yfj10e",
-    "source": "x",
-    "ts": "2026-12-02T21:52:33.090Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-02T21:34:00.000Z",
-    "reason": "No notable move in STRC price or significant event mentioned.",
-    "text": "Red rain all year. She brought an umbrella. $STRC",
-    "url": "https://x.com/saylor/status/2128245763859714224"
-  },
-  {
     "id": "x-1796249007391-whl03l",
     "source": "x",
     "ts": "2026-12-02T22:03:27.391Z",
@@ -7962,5 +7931,37 @@
     "reason": "No notable move in ETH price, price is within the recent range.",
     "text": "⚡ Crypto moves fast. Your news should too.\n\nToday's top story on the BSCN app: Pyth Network Opens Market Data to AI Agents Through MCP on All Paid Plans\n\n🍎 \n🤖",
     "url": "https://x.com/BSCNews/status/2128676815820767596"
+  },
+  {
+    "id": "x-1796353337201-zk0u07",
+    "source": "x",
+    "ts": "2026-12-04T03:02:17.201Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T03:00:27.000Z",
+    "reason": "AI breakthroughs and encryption warning indicate significant cybersecurity and tech developments.",
+    "text": "🚨 NEW: AI breakthroughs from OpenAI and Anthropic prompted the NSA's urgent encryption warning, but the findings did not compromise RSA-2048, per FT.",
+    "url": "https://x.com/Cointelegraph/status/2128685837038584288",
+    "images": [
+      "https://pbs.twimg.com/media/HYqce_CW4AEA8oD.jpg",
+      "https://pbs.twimg.com/media/HYqcfMlWgAAGvpN.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796353341234-ls8azi",
+    "source": "x",
+    "ts": "2026-12-04T03:02:21.234Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T03:00:04.000Z",
+    "reason": "Vague opinion without factual claim",
+    "text": "\"All of these pumps will have clocks on them.\"\n\n@Tyler_Did_It on why he doesn't trust a ZEC and NEAR rebound driven by perp traders rather than spot buyers.",
+    "url": "https://x.com/DecryptMedia/status/2128685740355719420"
   }
 ]
