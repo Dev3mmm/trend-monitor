@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1796292139135-zp9fon",
-    "source": "x",
-    "ts": "2026-12-03T10:02:19.135Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 27,
-    "originTimestamp": "2026-12-03T09:34:33.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Markets move constantly. Responsibility does not change.",
-    "url": "https://x.com/binance/status/2128428338762973504"
-  },
-  {
-    "id": "x-1796292143658-vrr766",
-    "source": "x",
-    "ts": "2026-12-03T10:02:23.658Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-03T09:53:29.000Z",
-    "reason": "No notable move; price is within its recent range.",
-    "text": "🚨 JUST IN: Bitcoin falls below $53,000.\n\nCrypto liquidations hit $1.45 billion over the past 24 hours.",
-    "url": "https://x.com/Cointelegraph/status/2128427392901509542",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796292746057-yqjizl",
-    "source": "x",
-    "ts": "2026-12-03T10:12:26.057Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 94,
-    "originTimestamp": "2026-12-03T08:37:30.000Z",
-    "reason": "Significant liquidation event followed by regulatory pressure on crypto.",
-    "text": "🚨MASSIVE: Over $1,100,000,000 in crypto positions were reportedly liquidated in the past 24 hours as Bitcoin fell below $53,000, its lowest level in about 27 months.\n\nThe SELL OFF followed after eight major tech and AI companies urged organizations to rapidly adopt post-quantum",
-    "url": "https://x.com/coinbureau/status/2128431490019229801",
-    "images": [
-      "https://pbs.twimg.com/media/HYm0REdaYAA7y0M.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796292750169-n72wjz",
     "source": "x",
     "ts": "2026-12-03T10:12:30.169Z",
@@ -7959,6 +7912,56 @@
     "ageMin": 9,
     "originTimestamp": "2026-12-04T09:53:28.000Z",
     "reason": "No notable move or specific event is described.",
+    "text": "Vitalik Identifies Wallet Migration as Ethereum's Big Quantum Challenge\n\nVitalik Buterin (@VitalikButerin) says Ethereum's (@ethereum) $ETH execution layer is relatively ready for a post-quantum transition. He points to EIP-8141 and a few companion upgrades as the main protocol",
+    "url": "https://x.com/BSCNews/status/2128789775666794553"
+  },
+  {
+    "id": "x-1796379221422-mfu3yk",
+    "source": "x",
+    "ts": "2026-12-04T10:13:41.422Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-04T10:10:32.000Z",
+    "reason": "Significant institutional outflows from a major ETF.",
+    "text": "BlackRock's Bitcoin Fund Takes a Heavy Hit\n\nUS spot Bitcoin $BTC ETFs recorded $715.6 million in net outflows on Dec. 3, the largest since May 27.\n\nBlackRock's (@BlackRock) iShares Bitcoin Trust led the outflows, accounting for $420.39 million. Fidelity's (@Fidelity) FBTC",
+    "url": "https://x.com/BSCNews/status/2128794070537658413",
+    "images": [
+      "https://pbs.twimg.com/media/HYr9M4lbYAAk8bC.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796379225048-uc3jd5",
+    "source": "x",
+    "ts": "2026-12-04T10:13:45.048Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-04T10:10:21.000Z",
+    "reason": "An unusual and significant event involving a substantial amount of Bitcoin.",
+    "text": "🐋 ALERT: 3,400 $BTC worth $183M moves after sitting untouched for 16 years, per Arkham.",
+    "url": "https://x.com/Cointelegraph/status/2128794024035209520",
+    "images": [
+      "https://pbs.twimg.com/media/HYr-4GyX0AA__sE.jpg",
+      "https://pbs.twimg.com/media/HYr-4cUXYAAv5ov.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796379228296-w6j8li",
+    "source": "x",
+    "ts": "2026-12-04T10:13:48.296Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-04T09:53:28.000Z",
+    "reason": "No notable move or specific event described.",
     "text": "Vitalik Identifies Wallet Migration as Ethereum's Big Quantum Challenge\n\nVitalik Buterin (@VitalikButerin) says Ethereum's (@ethereum) $ETH execution layer is relatively ready for a post-quantum transition. He points to EIP-8141 and a few companion upgrades as the main protocol",
     "url": "https://x.com/BSCNews/status/2128789775666794553"
   }
