@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796296938166-j4aip0",
-    "source": "x",
-    "ts": "2026-12-03T11:22:18.166Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-03T11:15:29.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🇮🇱🇮🇷WAR: Isreal's Defense Minister says Iran is developing missiles carrying deadly chemical gas warheads.",
-    "url": "https://x.com/BSCNews/status/2128448031389323456"
-  },
-  {
-    "id": "x-1796296941920-a226t3",
-    "source": "x",
-    "ts": "2026-12-03T11:22:21.920Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-03T11:13:01.000Z",
-    "reason": "Fears of AI threat to encryption have led to a significant rally in Algorand token prices.",
-    "text": "Algorand Rallies Double-Digits as Fears of AI Threat to Encryption Rattle Crypto",
-    "url": "https://x.com/DecryptMedia/status/2128447409764040917",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796297567510-4aqea7",
     "source": "x",
     "ts": "2026-12-03T11:32:47.510Z",
@@ -7964,6 +7935,41 @@
       "https://pbs.twimg.com/media/HYsMnxRXEAACWBg.jpg",
       "https://pbs.twimg.com/media/HYsMo5tX0AA7OgW.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796383913099-5xsq45",
+    "source": "x",
+    "ts": "2026-12-04T11:31:53.099Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-04T11:30:35.000Z",
+    "reason": "Notable statement from a high-profile figure in the crypto space regarding a technical concern.",
+    "text": "🚨 JUST IN: Michael Saylor calls Bitcoin's quantum scare a marketing win for Anthropic and Cloudflare, saying there is no credible threat.",
+    "url": "https://x.com/Cointelegraph/status/2128814217423732894",
+    "images": [
+      "https://pbs.twimg.com/media/HYsROeyWkAAZkm5.jpg",
+      "https://pbs.twimg.com/media/HYsRP1RWgAA4VUR.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796383917527-6bxhhd",
+    "source": "x",
+    "ts": "2026-12-04T11:31:57.527Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-04T11:29:34.000Z",
+    "reason": "Activation of a wallet containing 50 BTC after 16.9 years is notable whale activity.",
+    "text": "🐳NEW: Wallet containing 50 $BTC has been activated after 16.9 years ~ Whale Alert",
+    "url": "https://x.com/BSCNews/status/2128813962150154736",
+    "images": [],
     "video": null
   }
 ]
