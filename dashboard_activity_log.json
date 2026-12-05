@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796379225048-uc3jd5",
-    "source": "x",
-    "ts": "2026-12-04T10:13:45.048Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-04T10:10:21.000Z",
-    "reason": "An unusual and significant event involving a substantial amount of Bitcoin.",
-    "text": "🐋 ALERT: 3,400 $BTC worth $183M moves after sitting untouched for 16 years, per Arkham.",
-    "url": "https://x.com/Cointelegraph/status/2128794024035209520",
-    "images": [
-      "https://pbs.twimg.com/media/HYr-4GyX0AA__sE.jpg",
-      "https://pbs.twimg.com/media/HYr-4cUXYAAv5ov.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796379228296-w6j8li",
-    "source": "x",
-    "ts": "2026-12-04T10:13:48.296Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-04T09:53:28.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Vitalik Identifies Wallet Migration as Ethereum's Big Quantum Challenge\n\nVitalik Buterin (@VitalikButerin) says Ethereum's (@ethereum) $ETH execution layer is relatively ready for a post-quantum transition. He points to EIP-8141 and a few companion upgrades as the main protocol",
-    "url": "https://x.com/BSCNews/status/2128789775666794553"
-  },
-  {
     "id": "x-1796379813184-025gjf",
     "source": "x",
     "ts": "2026-12-04T10:23:33.184Z",
@@ -7750,5 +7718,37 @@
     "reason": "No notable move, price is well within its recent range.",
     "text": "🔥 HUGE: The entire crypto market is now worth less than Anthropic, with total market cap down to $1.57T vs Anthropic's $1.68T.",
     "url": "https://x.com/Cointelegraph/status/2129342786067460105"
+  },
+  {
+    "id": "x-1796511173129-lssmkc",
+    "source": "x",
+    "ts": "2026-12-05T22:52:53.129Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-05T22:46:51.000Z",
+    "reason": "Noteworthy development in Bitcoin's security with a new testnet version.",
+    "text": "🚨 JUST IN: eToro CEO Yoni Assia unveils Bitcoin2x, a version of Bitcoin with quantum-resistant signatures, now live on a public testnet.\n\nThe risk: a powerful enough quantum computer could work out a private key from a public key, and millions of $BTC sit in addresses where that",
+    "url": "https://x.com/BSCNews/status/2129346793247043629",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796511176599-ia89t6",
+    "source": "x",
+    "ts": "2026-12-05T22:52:56.599Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-05T22:43:00.000Z",
+    "reason": "Specific and verifiable institutional action in crypto market.",
+    "text": "BULLISH: Bitcoin accumulation wallets bought 85,000 $BTC in 30 days, their biggest haul since December 2022.",
+    "url": "https://x.com/BSCNews/status/2129345823062343844",
+    "images": [],
+    "video": null
   }
 ]
