@@ -1,60 +1,5 @@
 [
   {
-    "id": "x-1796343182984-s0zoky",
-    "source": "x",
-    "ts": "2026-12-04T00:13:02.984Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-04T00:09:00.000Z",
-    "reason": "Specific event involving a notable blockchain pause.",
-    "text": "ICYMI: The @terra_money $LUNC blockchain was paused, but for good reason...",
-    "url": "https://x.com/BSCNews/status/2128642690082648098",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796343186219-y94rz0",
-    "source": "x",
-    "ts": "2026-12-04T00:13:06.219Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-04T00:00:32.000Z",
-    "reason": "Nvidia's stock grants tied to a recent price drop is notable regulatory and market news.",
-    "text": "🚨 JUST IN: Nvidia will give some employees one-time stock grants that vest in just two years after a sharp drop in its share price, per Bloomberg.",
-    "url": "https://x.com/Cointelegraph/status/2128640561552732388",
-    "images": [
-      "https://pbs.twimg.com/media/HYpzTovWkAAyQ_-.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796343190232-ha8m07",
-    "source": "x",
-    "ts": "2026-12-04T00:13:10.232Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Wu Blockchain",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-04T00:00:02.000Z",
-    "reason": "Justin Sun's willingness to buy FTX is significant given the current financial situation.",
-    "text": "Justin Sun: Still Willing to Buy FTX Today\n\nOn November 29, Justin Sun @justinsuntron spoke about FTX at the closing fireside chat of Binance Blockchain Week. He said that about 10 minutes after FTX decided to file for bankruptcy, he made an offer to buy it. \n\nHe said that had",
-    "url": "https://x.com/WuBlockchain/status/2128640435010884085",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2128418046641664000/vid/avc1/1280x720/iiHcOSHxiFoG3Lv1.mp4?tag=29",
-      "duration": 51,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128418046641664000/img/H5x0x-ML79GjJs7G.jpg"
-    }
-  },
-  {
     "id": "x-1796343193139-mh278t",
     "source": "x",
     "ts": "2026-12-04T00:13:13.139Z",
@@ -7899,5 +7844,62 @@
     "reason": "No notable move in ETH price.",
     "text": "🚨 JUST IN: $USDT just flipped $ETH.",
     "url": "https://x.com/Cointelegraph/status/2128996262502437149"
+  },
+  {
+    "id": "x-1796428921964-x8biy5",
+    "source": "x",
+    "ts": "2026-12-05T00:02:01.964Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-05T00:00:33.000Z",
+    "reason": "Trump Media's BTC movements suggest potential manipulation or insider trading.",
+    "text": "🇺🇸 JUST IN: Trump Media moved 575.5 $BTC in two hours as Bitcoin fell below $48K, with 150 BTC sent straight to a Binance deposit address.\n\nThe other 425.5 BTC went to the same wallet that took 481.3 BTC from them a day earlier.",
+    "url": "https://x.com/Cointelegraph/status/2129002953973403872",
+    "images": [
+      "https://pbs.twimg.com/media/HYu85wkXsAEzCXg.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796428925502-uus1t6",
+    "source": "x",
+    "ts": "2026-12-05T00:02:05.502Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-05T00:00:02.000Z",
+    "reason": "Mention of Binance co-founder discussing Bitcoin's cycle.",
+    "text": "CZ: Behind Bitcoin's Four-Year Cycle Is Human Forgetfulness and Greed\n\nOn November 27, Binance co-founder CZ @cz_binance said at an event in Bangkok, Thailand, that Bitcoin's recent decline is hard to attribute to any single factor, but the four-year cycle still holds. \n\nHe said",
+    "url": "https://x.com/WuBlockchain/status/2129002822968697032",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128780709653626880/vid/avc1/1280x720/ZCXdkVH5OSkp4KKO.mp4?tag=29",
+      "duration": 82,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128780709653626880/img/b3EFcKLI4cYYc-Z2.jpg"
+    }
+  },
+  {
+    "id": "x-1796428930019-jgq9to",
+    "source": "x",
+    "ts": "2026-12-05T00:02:10.019Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-04T23:52:00.000Z",
+    "reason": "BlackRock's crypto ETFs experienced significant losses on a single day.",
+    "text": "Blackrock BTC/ETH ETFs just lost $522M.\n\nDecember 3 was an ugly day indeed for @Blackrock's $BTC and $ETH ETF products:\n\nBitcoin ETF: -$420.39M\nEthereum ETF: -$101.24M\nCombined Net: -$521.63M\n\nDespite losing half a billion dollars in a single day, Blackrock still holds top spot",
+    "url": "https://x.com/BSCNews/status/2129000799820718576",
+    "images": [
+      "https://pbs.twimg.com/media/HYsd_-6XYAAbb0b.jpg"
+    ],
+    "video": null
   }
 ]
