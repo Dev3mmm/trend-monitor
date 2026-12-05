@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796240839110-3kkgtm",
-    "source": "x",
-    "ts": "2026-12-02T19:47:19.110Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-02T19:40:02.000Z",
-    "reason": "Notable exploit reported on a specific token.",
-    "text": "BREAKING: @blockaid_ reports a $9.9M exploit on @apecoin as apecoin:native  falls over 18%.",
-    "url": "https://x.com/BSCNews/status/2128212613616271627",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796241517566-4acf3j",
-    "source": "x",
-    "ts": "2026-12-02T19:58:37.566Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-02T19:54:17.000Z",
-    "reason": "Exploit involving a significant amount of tokens on a popular NFT platform.",
-    "text": "🚨ALERT: The ApeCoin bridge was reportedly hit by an EXPLOIT that drained 138M APE worth $9.87 MILLION, per Blockaid.\n\nThe attacker started with just 1 APE on ApeChain and artificially inflated their balance to roughly 268M APE.\n\nThey then moved 138M APE through the official",
-    "url": "https://x.com/coinbureau/status/2128216201147130036",
-    "images": [
-      "https://pbs.twimg.com/media/HYjw4fxboAAU1Rx.png",
-      "https://pbs.twimg.com/media/HYjw8SwaEAAZmUG.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796350475723-1bp58f",
     "source": "x",
     "ts": "2026-12-04T02:14:35.723Z",
@@ -7859,5 +7824,34 @@
     "reason": "No notable move or specific event described.",
     "text": "The decision from $PI Ventures to invest in @openmind_agi and @axisrobotics could have an outsized impact on the @PiCoreTeam ecosystem itself. Here's why...",
     "url": "https://x.com/BSCNews/status/2129038799959122251"
+  },
+  {
+    "id": "x-1796439746185-4ar906",
+    "source": "x",
+    "ts": "2026-12-05T03:02:26.185Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-05T03:00:22.000Z",
+    "reason": "Metaplanet is making a significant move by potentially selling a portion of its holdings, which could impact the price of $BTC.",
+    "text": "🇯🇵 BIG: Metaplanet just dropped its 100,000 $BTC target and says it may sell about 15% of its stack to buy back its own discounted stock.",
+    "url": "https://x.com/Cointelegraph/status/2129048203047698571",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796439749168-pvapsf",
+    "source": "x",
+    "ts": "2026-12-05T03:02:29.168Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-05T03:00:04.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?\n\nBitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen.",
+    "url": "https://x.com/DecryptMedia/status/2129048128447713766"
   }
 ]
