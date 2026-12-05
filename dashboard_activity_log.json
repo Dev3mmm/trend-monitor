@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796343193139-mh278t",
-    "source": "x",
-    "ts": "2026-12-04T00:13:13.139Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-03T23:59:00.000Z",
-    "reason": "No notable move or specific event is mentioned.",
-    "text": "\"For the first time, I feel like the hand is forced. You either go post quantum or it's over.\"\n\n@Tyler_Did_It on the quantum scare that knocked Bitcoin down as much as 15% in a day.",
-    "url": "https://x.com/DecryptMedia/status/2128640173546025138"
-  },
-  {
     "id": "x-1796236171069-nehyxj",
     "source": "x",
     "ts": "2026-12-02T18:29:31.069Z",
@@ -7899,6 +7886,24 @@
     "url": "https://x.com/BSCNews/status/2129000799820718576",
     "images": [
       "https://pbs.twimg.com/media/HYsd_-6XYAAbb0b.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796429528097-9g25qy",
+    "source": "x",
+    "ts": "2026-12-05T00:12:08.097Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-05T00:10:27.000Z",
+    "reason": "Exploit of large leveraged positions being liquidated",
+    "text": "🚨 REKT: Over $3.65B in leveraged position were wiped out from the market in just 24 hours. \n\n$3.1B of those were longs.",
+    "url": "https://x.com/Cointelegraph/status/2129005444106502577",
+    "images": [
+      "https://pbs.twimg.com/media/HYu_Jr-XAAAFNek.jpg"
     ],
     "video": null
   }
