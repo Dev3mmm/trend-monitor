@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796259809407-dp7eui",
-    "source": "x",
-    "ts": "2026-12-03T01:03:29.407Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-03T01:00:10.000Z",
-    "reason": "Notable drop in operator wallets affecting network stability.",
-    "text": "🚨 NEW: @THORChain's registered operator wallets have dropped 21% since the Bybit hack, with just four wallets accounting for 38% of active nodes as of December 2.",
-    "url": "https://x.com/Cointelegraph/status/2128293178717491496",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796259812890-8zwf74",
-    "source": "x",
-    "ts": "2026-12-03T01:03:32.890Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-03T00:54:14.000Z",
-    "reason": "No notable move or specific event, just a vague opinion.",
-    "text": "⚡️ NOW: Vitalik Buterin says last week's cryptography announcements should have shared full results openly instead of vague hints. \n\nHe warns the field is turning into a \"toxic social game.\"",
-    "url": "https://x.com/Cointelegraph/status/2128291684769276409"
-  },
-  {
     "id": "x-1796260949147-t9gel2",
     "source": "x",
     "ts": "2026-12-03T01:22:29.147Z",
@@ -7828,6 +7799,42 @@
     "url": "https://x.com/Cointelegraph/status/2129193517389930993",
     "images": [
       "https://pbs.twimg.com/media/HYxpZmNWkAAoHzx.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796475752007-ncrxrj",
+    "source": "x",
+    "ts": "2026-12-05T13:02:32.007Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-05T13:00:02.000Z",
+    "reason": "Price far outside recent range, potential significant event.",
+    "text": "🚨 REKT: $BTC just fell below $42K.\n\nIt hasn't been this low since January 2024.",
+    "url": "https://x.com/Cointelegraph/status/2129199115560984749",
+    "images": [
+      "https://pbs.twimg.com/media/HYxt6nTW0AA6j8H.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796475758023-18cfit",
+    "source": "x",
+    "ts": "2026-12-05T13:02:38.023Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-05T12:54:00.000Z",
+    "reason": "Price milestones and notable volume and transaction data are newsworthy.",
+    "text": "Ondo has the world's fastest-growing perps DEX.\n\n@Ondo's 2026-launched @OndoPerps platform has had the best honeymoon period of any perps DEX in the industry.\n\nSince launching in early July, Ondo Perps...\n\n- Has hit $32B in total volume.\n- Processed $831M in one day.\n- Supports",
+    "url": "https://x.com/BSCNews/status/2129197596648321358",
+    "images": [
+      "https://pbs.twimg.com/media/HYsndNzW8AAjN2a.jpg"
     ],
     "video": null
   }
