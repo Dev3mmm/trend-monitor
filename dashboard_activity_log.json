@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796254347654-363tq5",
-    "source": "x",
-    "ts": "2026-12-02T23:32:27.654Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-02T23:29:00.000Z",
-    "reason": "No notable move or institutional activity.",
-    "text": "LATEST: Spot $DOGE ETFs have seen only $14.65M in net inflows since launching in Q4 2025.",
-    "url": "https://x.com/BSCNews/status/2128270235770003573"
-  },
-  {
-    "id": "x-1796254352494-7ajjwv",
-    "source": "x",
-    "ts": "2026-12-02T23:32:32.494Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-02T23:23:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "One of the most important metrics for any PoS blockchain.\n\nA blockchain's staking ratio represents the % of the chain's native token currently staked on the network, and is widely seen as a reflection of both asset demand and holder commitment.\n\nHere's how some of the industry's",
-    "url": "https://x.com/BSCNews/status/2128268726026068357"
-  },
-  {
-    "id": "x-1796254961923-m9vrs2",
-    "source": "x",
-    "ts": "2026-12-02T23:42:41.923Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-02T23:42:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "Dogecoin going private...?\n\nThough details are yet to emerge in full, @StealthOS_xyz appears to be working on privacy-focused technology specifically for the @dogecoin network.\n\nPrivacy has become somewhat of a meta in the crypto sector and StealthOS' technology could bring",
-    "url": "https://x.com/BSCNews/status/2128273507553362047",
-    "images": [
-      "https://pbs.twimg.com/media/HYh9O0OW8AEgmQb.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796255515413-h1cn5h",
     "source": "x",
     "ts": "2026-12-02T23:51:55.413Z",
@@ -7823,6 +7779,62 @@
     "url": "https://x.com/WuBlockchain/status/2129165664384381289",
     "images": [
       "https://pbs.twimg.com/media/HYxQyaiaUAAEAQS.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796468509187-2cg0fa",
+    "source": "x",
+    "ts": "2026-12-05T11:01:49.187Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-05T11:01:21.000Z",
+    "reason": "Specific event with potential security and blockchain integrity implications.",
+    "text": "🔥 LATEST: Satoshi didn't move anything. \n\nArkham says its system was hacked to add fake Satoshi Nakamoto labels.",
+    "url": "https://x.com/Cointelegraph/status/2129169247372812734",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796468512888-9955f3",
+    "source": "x",
+    "ts": "2026-12-05T11:01:52.888Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-05T11:00:03.000Z",
+    "reason": "Notable investment and price movement for a meme coin.",
+    "text": "\"It was like double bullishness.\"\n\n@farokh on Hyperliquid's Assistance Fund buying the $HYPE dip: 316,483 HYPE for $19.8 million in 24 hours, per HyperliquidNews.",
+    "url": "https://x.com/DecryptMedia/status/2129168921022374237",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2128956188217729024/vid/avc1/1280x720/67hCDRLZjaEhp07S.mp4?tag=29",
+      "duration": 35,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128956188217729024/img/qneSk2itIMjYOrhk.jpg"
+    }
+  },
+  {
+    "id": "x-1796468516887-92yvyc",
+    "source": "x",
+    "ts": "2026-12-05T11:01:56.887Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-05T10:53:24.000Z",
+    "reason": "Wallet linked to Bitcoin creator Satoshi Nakamoto moves BTC.",
+    "text": "🚨 BREAKING: A wallet potentially linked to Bitcoin creator Satoshi Nakamoto has moved 50 BTC after remaining dormant since December 27, 2009, according to Arkham.\n\nThe wallet is labelled by Arkham as potentially belonging to Satoshi, but its ownership has not been confirmed.",
+    "url": "https://x.com/coinbureau/status/2129167245993734348",
+    "images": [
+      "https://pbs.twimg.com/media/HYxSSgXbgAAAHdA.jpg",
+      "https://pbs.twimg.com/media/HYxSSgba8AAISWG.jpg"
     ],
     "video": null
   }
