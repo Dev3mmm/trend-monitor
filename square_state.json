@@ -1,6 +1,5 @@
 {
   "seen": [
-    "x-1795249948934-i5g0g9",
     "x-1795252342009-qhgb4g",
     "x-1795253561156-akq9tu",
     "x-1795254133527-o6v3un",
@@ -1999,19 +1998,10 @@
     "x-1796474585223-1c2lqw",
     "x-1796475144782-8ew9d6",
     "x-1796475752007-ncrxrj",
-    "x-1796475758023-18cfit"
+    "x-1796475758023-18cfit",
+    "x-1796476344700-sma5ou"
   ],
-  "queue": [
-    {
-      "text": "🚨 REKT: $BTC just fell below $42K.\n\nIt hasn't been this low since January 2024.",
-      "url": "https://x.com/Cointelegraph/status/2129199115560984749",
-      "images": [
-        "https://pbs.twimg.com/media/HYxt6nTW0AA6j8H.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796475758495
-    }
-  ],
+  "queue": [],
   "posted": [
     {
       "text": "🇪🇺 NEW: The European Banking Authority urges banks to begin preparing for the transition to post-quantum cryptography.\n\n99% of EU banks now use AI, per EBA.",
@@ -2476,7 +2466,16 @@
       "at": 1796474585876,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/395605610612152?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 REKT: $BTC just fell below $42K.\n\nIt hasn't been this low since January 2024.",
+      "final": "🚨 REKT: $BTC just fell below $42K.\n\nIt hasn't been this low since January 2024.\n\n#Bitcoin $BTC",
+      "images": [
+        "https://pbs.twimg.com/media/HYxt6nTW0AA6j8H.jpg"
+      ],
+      "at": 1796476350292,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796474585876
+  "lastPostAt": 1796476350292
 }
