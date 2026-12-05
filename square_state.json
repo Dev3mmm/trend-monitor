@@ -2725,7 +2725,8 @@
         "https://pbs.twimg.com/media/HYuW_FpbUAAMXc2.png"
       ],
       "at": 1796432613063,
-      "status": "posting"
+      "status": "failed",
+      "error": "d24499db9dba1a24c829a6e.png\nUploading: sq_1796432613063_1.png\n  Uploaded to S3, polling status...\n  Processing... (1/10)\n  Ready: https://public.bnbstatic.com/image/pgc/20261205/f17b50dc254c410282155692d2707311.png\nPublishing...\n\n\nFailed: API error [220095]: Coin pair count exceeds the allowed limit"
     }
   ],
   "lastPostAt": 1796432613063
