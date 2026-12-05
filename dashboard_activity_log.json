@@ -1,92 +1,5 @@
 [
   {
-    "id": "x-1796364775703-1rjsna",
-    "source": "x",
-    "ts": "2026-12-04T06:12:55.703Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T06:10:47.000Z",
-    "reason": "No notable move, statement by Mark Cuban is speculative and lacks specific action.",
-    "text": "JUST IN: Mark Cuban says Chainlink $LINK and crypto would benefit from focusing on fewer, dominant blockchains.",
-    "url": "https://x.com/BSCNews/status/2128733738746171798"
-  },
-  {
-    "id": "x-1796365332145-v5p4ee",
-    "source": "x",
-    "ts": "2026-12-04T06:22:12.146Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-04T06:15:00.000Z",
-    "reason": "Elon Musk's comments lack concrete information and are speculative.",
-    "text": "🚨 TODAY: Elon Musk says Bitcoin's long-term future looks GOOD, praising it as \"extremely good engineered scarcity.\"\n\n\"I guess I've got to be careful about providing investment advice. But my guess is Bitcoin's long-term future is good.\"\n\n\"It is an excellent design. It's",
-    "url": "https://x.com/coinbureau/status/2128734797015265684",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2128708606929534976/vid/avc1/1280x720/OMdGcET1srlXqJYR.mp4?tag=29",
-      "duration": 26,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128708606929534976/img/BQAjtpvvV1Nc3jZr.jpg"
-    }
-  },
-  {
-    "id": "x-1796365997542-wl55bk",
-    "source": "x",
-    "ts": "2026-12-04T06:33:17.542Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-04T06:30:22.000Z",
-    "reason": "Heavily penalized for alleged crypto theft",
-    "text": "🇺🇸 NEW: The US DOJ charges 21-year-old Christian Nieves over the alleged theft of more than $6M in crypto from 50+ Coinbase users.\n\nHe allegedly posed as Coinbase support with fake websites, emails and calls to trick victims into handing over their funds.",
-    "url": "https://x.com/Cointelegraph/status/2128738663567597798",
-    "images": [
-      "https://pbs.twimg.com/media/HYrMhldWAAAkU4h.jpg",
-      "https://pbs.twimg.com/media/HYrMiHhWYAA3QOs.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796366000490-e4eg68",
-    "source": "x",
-    "ts": "2026-12-04T06:33:20.490Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-04T06:25:52.000Z",
-    "reason": "Newsworthy on-chain event revealing active Bitcoin addresses after a long dormancy.",
-    "text": "BREAKING: Several more dormant Bitcoin addresses holding 50 $BTC have suddenly become active after nearly 17 years, per Whale Alert.",
-    "url": "https://x.com/BSCNews/status/2128737534050234380",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796366574246-r2zzjp",
-    "source": "x",
-    "ts": "2026-12-04T06:42:54.246Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-04T06:37:15.000Z",
-    "reason": "Notable change in Ripple's strategy focused on SEC, CFTC, and OCC due to stalled CLARITY Act.",
-    "text": "Ripple Shifts Gears as CLARITY Act Hits a Wall\n\nRipple (@Ripple) Chief Legal Officer Stuart Alderoty (@s_alderoty) says the company is now focused on the SEC, CFTC and OCC.\n\nWith the CLARITY Act stalled in the Senate, Ripple is prioritizing regulatory guidance and agency",
-    "url": "https://x.com/BSCNews/status/2128740398197871073",
-    "images": [
-      "https://pbs.twimg.com/media/HYrJdjSb0AA14KV.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796367155279-ebgwf7",
     "source": "x",
     "ts": "2026-12-04T06:52:35.279Z",
@@ -7779,5 +7692,81 @@
     "reason": "Vague opinion with no basis given",
     "text": "⚡ TYLER WINKLEVOSS: \"Once the bitcoin community and core devs can demonstrate convincingly to the market that they can [upgrade its encryption schemes over the next 6-12 months], the price will rebound quickly.\"\n\nDo you think they can?",
     "url": "https://x.com/Cointelegraph/status/2129267175202451590"
+  },
+  {
+    "id": "x-1796492567092-cocajt",
+    "source": "x",
+    "ts": "2026-12-05T17:42:47.092Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-05T17:40:19.000Z",
+    "reason": "Notable threat to internet cryptography by AI models.",
+    "text": "🚨 JUST IN: Anthropic and OpenAI say their AI models found weaknesses in some internet cryptography, but call it no immediate threat to the public.\n\nBoth are still moving their own post-quantum migration up to the first half of 2027.",
+    "url": "https://x.com/Cointelegraph/status/2129269650764530076",
+    "images": [
+      "https://pbs.twimg.com/media/HYyvdboXAAA3xFI.png",
+      "https://pbs.twimg.com/media/HYyvdpvXsAAmRUB.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796492571765-hvpqj3",
+    "source": "x",
+    "ts": "2026-12-05T17:42:51.765Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-05T17:37:43.000Z",
+    "reason": "No notable move or specific event is mentioned.",
+    "text": "Anthropic and OpenAI Issue Joint Statement on Cryptographic Weaknesses, Say They Pose No Immediate Threat to the Public\n\nAnthropic and OpenAI said in a joint statement that, in recent months, their researchers had independently discovered weaknesses in the underlying mathematics",
+    "url": "https://x.com/WuBlockchain/status/2129268997975875811"
+  },
+  {
+    "id": "x-1796492576271-h27co6",
+    "source": "x",
+    "ts": "2026-12-05T17:42:56.271Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-05T17:36:52.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "JUST IN: The Bitcoin Fear &amp; Greed Index is now at 6, \"Extreme Fear\" 👀\n\nBe greedy when others are fearful ✊",
+    "url": "https://x.com/BitcoinMagazine/status/2129268783231668622"
+  },
+  {
+    "id": "x-1796492581247-erczla",
+    "source": "x",
+    "ts": "2026-12-05T17:43:01.247Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-05T17:33:45.000Z",
+    "reason": "No notable move in crypto prices or adoption mentioned.",
+    "text": "🚨BREAKING: Anthropic and OpenAI say testing unreleased AI models revealed weaknesses in some internet cryptography, and they'll switch to post-quantum by mid-2027.\n\nIn a joint statement, the two companies said:\n\n1. Researchers at each company found the weaknesses separately, and",
+    "url": "https://x.com/coinbureau/status/2129267999605723300"
+  },
+  {
+    "id": "x-1796492587538-5ahavd",
+    "source": "x",
+    "ts": "2026-12-05T17:43:07.538Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-05T17:33:00.000Z",
+    "reason": "Institutions showing interest in XRP and ZEC cryptocurrencies.",
+    "text": "Institutions pouring cash into $XRP and $ZEC. \n\nETFs for both @Ripple @XRP and @Zcash have seen impressive inflows in the past week.\n\nXRP [+$2.83M]\nZEC [+$42.84M]",
+    "url": "https://x.com/BSCNews/status/2129267809184108943",
+    "images": [
+      "https://pbs.twimg.com/media/HYyPRNpX0AEZdHq.jpg"
+    ],
+    "video": null
   }
 ]
