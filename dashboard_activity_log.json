@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796362280500-b6fne6",
-    "source": "x",
-    "ts": "2026-12-04T05:31:20.500Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-04T05:30:23.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 TODAY: Tom Lee calls the new Bitcoin post-quantum push a possible \"positive fundamental inflection\" for $BTC.",
-    "url": "https://x.com/Cointelegraph/status/2128723568263352516"
-  },
-  {
-    "id": "x-1796362283130-a4smca",
-    "source": "x",
-    "ts": "2026-12-04T05:31:23.130Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-04T05:30:00.000Z",
-    "reason": "Specific institutional action with a notable target change.",
-    "text": "LATEST: Second-largest Bitcoin treasury firm, Metaplanet, SCRAPS its target of accumulating 100,000 $BTC by the end of 2026 and signals it may SELL part of its existing holdings.\n\nThe company says it may sell approximately 15% of its Bitcoin holdings as a guideline.\n\nMetaplanet",
-    "url": "https://x.com/coinbureau/status/2128723474956816823",
-    "images": [
-      "https://pbs.twimg.com/media/HYqsFH2bEAAZiiK.jpg",
-      "https://pbs.twimg.com/media/HYqsERHbUAAyqrK.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796362285251-sxy9t4",
     "source": "x",
     "ts": "2026-12-04T05:31:25.251Z",
@@ -7835,6 +7803,40 @@
     "images": [
       "https://pbs.twimg.com/media/HYx9P9fXAAAlVQe.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796479934632-avzjgr",
+    "source": "x",
+    "ts": "2026-12-05T14:12:14.632Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-05T14:05:00.000Z",
+    "reason": "Significant increase in staked HBAR tokens.",
+    "text": "More than 1 in 4 HBAR tokens are now staked.\n\n@Hedera has seen its holders display impressive commitment, locking up 27% of all circulating HBAR tokens in the form of staking.\n\nThough Hedera staking features no lock-up period, the 27% ratio reflects a whopping 12B HBAR tokens,",
+    "url": "https://x.com/BSCNews/status/2129215465126084823",
+    "images": [
+      "https://pbs.twimg.com/media/HYsnkn3XUAAV3PB.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796479939297-28ejw5",
+    "source": "x",
+    "ts": "2026-12-05T14:12:19.297Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-05T14:04:48.000Z",
+    "reason": "New use of a token/stablecoin (Zcash) moving towards quantum-safe technology.",
+    "text": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+    "url": "https://x.com/DecryptMedia/status/2129215414601146499",
+    "images": [],
     "video": null
   }
 ]
