@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1795204960915-u24es4",
-    "x-1795207020712-fxkpcz",
     "x-1795207026167-00x6uu",
     "x-1795207030970-cr5268",
     "x-1795207367872-hz1jtz",
@@ -1999,37 +1997,11 @@
     "x-1796428930019-jgq9to",
     "x-1796429528097-9g25qy",
     "x-1796430736131-zck4hf",
-    "x-1796433220520-oy3r3w"
+    "x-1796433220520-oy3r3w",
+    "x-1796434331495-2opcoq",
+    "x-1796434335594-vop6c5"
   ],
   "queue": [
-    {
-      "text": "🚨 ALERT: Strategy’s MSTR closes below $70 for the first time since February 2024.",
-      "url": "https://x.com/Cointelegraph/status/2128979233904980141",
-      "images": [
-        "https://pbs.twimg.com/media/HYunU88XIAAt49f.jpg",
-        "https://pbs.twimg.com/media/HYunVInWoAALG5L.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796423518182
-    },
-    {
-      "text": "Trump Media Transfers 575.5 BTC, Including 150 BTC to Binance, After Signaling Plans to Sell Bitcoin to Fund Operations\n\nArkham data shows that Trump Media transferred a total of 575.5 BTC worth approximately $27.68 million in two transactions, with 150 BTC ($7.24 million) sent",
-      "url": "https://x.com/WuBlockchain/status/2128978546941157616",
-      "images": [
-        "https://pbs.twimg.com/media/HYumsizaoAA6ZmU.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796423518182
-    },
-    {
-      "text": "JUST IN: Bitcoin drops to $45,599",
-      "url": "https://x.com/BitcoinMagazine/status/2128985543312867595",
-      "images": [
-        "https://pbs.twimg.com/media/HYus-eZWMAAqaB2.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796424754399
-    },
     {
       "text": "🚨 JUST IN: Fidelity submits an S-1 filing to the US SEC for its proposed NEAR Fund.",
       "url": "https://x.com/Cointelegraph/status/2128984015034097784",
@@ -2716,7 +2688,16 @@
       "at": 1796432613063,
       "status": "failed",
       "error": "d24499db9dba1a24c829a6e.png\nUploading: sq_1796432613063_1.png\n  Uploaded to S3, polling status...\n  Processing... (1/10)\n  Ready: https://public.bnbstatic.com/image/pgc/20261205/f17b50dc254c410282155692d2707311.png\nPublishing...\n\n\nFailed: API error [220095]: Coin pair count exceeds the allowed limit"
+    },
+    {
+      "text": "JUST IN: Bitcoin drops to $45,599",
+      "final": "JUST IN: Bitcoin drops to $45,599\n\n#Bitcoin $BTC",
+      "images": [
+        "https://pbs.twimg.com/media/HYus-eZWMAAqaB2.jpg"
+      ],
+      "at": 1796434336738,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796432613063
+  "lastPostAt": 1796434336738
 }
