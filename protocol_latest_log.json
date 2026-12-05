@@ -5028,5 +5028,19 @@
     "fetchedAt": "2026-12-05T13:53:34.115Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-1ac162d5763e6987",
+    "title": "Potential Synchronization Denial of Service via Adversarial Inbound Peers",
+    "url": "https://forum.bnbchain.org/t/potential-synchronization-denial-of-service-via-adversarial-inbound-peers/5806",
+    "description": "TL;DR An attacker may delay or prevent a BSC node from completing synchronization, even while the node remains connected to honest peers. The attacker attempts to maintain adversarial inbound connections and uses forged total difficulties to influence synchronization peer selection. Once selected, an adversarial peer does not respond to synchronization requests, causing a timeout. If adversarial p",
+    "publishedAt": "2026-12-05T15:39:38.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-05T15:42:41.531Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
