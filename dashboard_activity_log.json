@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796371971519-2fuenz",
-    "source": "x",
-    "ts": "2026-12-04T08:12:51.519Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-04T08:01:38.000Z",
-    "reason": "No notable crypto-related event or news.",
-    "text": "🚨BREAKING: Australia’s largest supermarket chain, Woolworths, hit by CYBERATTACK, exposing 14 MILLION customer data.\n\nThe data accessed includes names, birthdates, home addresses, emails, phone numbers and Everyday Rewards card numbers.\n\nThe company is still assessing how many",
-    "url": "https://x.com/coinbureau/status/2128761633652810183"
-  },
-  {
-    "id": "x-1796371975922-293g74",
-    "source": "x",
-    "ts": "2026-12-04T08:12:55.922Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-04T08:01:26.000Z",
-    "reason": "No notable move or specific event is clearly described.",
-    "text": "🚨 JUST IN: Hyperliquid makes quantum-resistant security a top priority, with technical proposals expected in Q1 2027.",
-    "url": "https://x.com/Cointelegraph/status/2128761581492183316"
-  },
-  {
     "id": "x-1796371982271-moppqm",
     "source": "x",
     "ts": "2026-12-04T08:13:02.271Z",
@@ -7765,5 +7739,39 @@
     "reason": "No notable on-chain data point or price movement is indicated.",
     "text": "虽然亚洲时间已经进入周末了，但实际上欧美到了今天下午才算是周末，所以目前看到的换手率很高也是正常的，而且我可以负责的说，目前的换手率应该是我看数据以来最高的一次了，全天有将近 55 万枚的 Bitcoin 更换了地址。",
     "url": "https://x.com/PhyrexNi/status/2129298434297622919"
+  },
+  {
+    "id": "x-1796500368228-mmgqei",
+    "source": "x",
+    "ts": "2026-12-05T19:52:48.228Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-05T19:52:00.000Z",
+    "reason": "Potential controversy and unusual transaction related to Bitcoin's founder.",
+    "text": "🚨FALSE ALERT: Satoshi did not just wake up.\n\nAn early Bitcoin miner moved ~4,650 $BTC this week, Arkham labelling it as Satoshi.\n\nNow, leading researchers at @galaxyhq, @bubblemaps, and @Arkham itself have denied the label's accuracy.",
+    "url": "https://x.com/BSCNews/status/2129302789461316014",
+    "images": [
+      "https://pbs.twimg.com/media/HYyWNvUXEAAYwnk.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796500372098-h5wfl0",
+    "source": "x",
+    "ts": "2026-12-05T19:52:52.098Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-05T19:45:00.000Z",
+    "reason": "Exploit in the DeFi space with significant financial impact",
+    "text": "🚨 BREAKING: @aave just had the biggest fee day in its history, earning $33 MILLION in 24 hours as liquidations rip through DeFi.",
+    "url": "https://x.com/BSCNews/status/2129301028050755617",
+    "images": [],
+    "video": null
   }
 ]
