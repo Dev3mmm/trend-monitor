@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796361122384-18k790",
-    "source": "x",
-    "ts": "2026-12-04T05:12:02.384Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 6,
-    "author": "Coin Bureau",
-    "ageMin": 41,
-    "originTimestamp": "2026-12-04T04:30:38.000Z",
-    "reason": "No notable move, price is well within the recent range.",
-    "text": "🚨 BREAKING: Cardano founder Charles Hoskinson warns that \"Satoshi's coins are going to get stolen\" and claims \"Bitcoin cannot handle this attack\" amid growing quantum computing fears.\n\nHoskinson then took aim at Bitcoin maximalists, saying: \"I'm going to enjoy every one of these",
-    "url": "https://x.com/coinbureau/status/2128708533281857946",
-    "images": [
-      "https://pbs.twimg.com/media/HYqxID2aUAEcUWZ.png",
-      "https://pbs.twimg.com/media/HYqxIEEb0AAYvDJ.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796361126073-l7lock",
-    "source": "x",
-    "ts": "2026-12-04T05:12:06.073Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 41,
-    "originTimestamp": "2026-12-04T04:30:25.000Z",
-    "reason": "No notable move or specific event related to crypto.",
-    "text": "🇺🇸 LATEST: President Trump says Republicans should feel free to investigate Nvidia CEO Jensen Huang and that he could \"very easily change my mind\" about backing him, per NYT.",
-    "url": "https://x.com/Cointelegraph/status/2128708476817817781"
-  },
-  {
     "id": "x-1796361129779-obdce6",
     "source": "x",
     "ts": "2026-12-04T05:12:09.779Z",
@@ -7818,5 +7786,42 @@
     "reason": "No notable move, price is within its recent range.",
     "text": "📈 While everything else bleeds, Quantum Resistant Ledger ( $QRL ) is UP 75% this week.",
     "url": "https://x.com/BSCNews/status/2129153052888146131"
+  },
+  {
+    "id": "x-1796361117443-a2uj88",
+    "source": "x",
+    "ts": "2026-12-04T05:11:57.443Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 5,
+    "author": "BSCN",
+    "ageMin": 33,
+    "originTimestamp": "2026-12-04T04:38:00.000Z",
+    "reason": "Specific, verifiable statement from a notable figure in crypto.",
+    "text": "LATEST: Michael Saylor says Bitcoin $BTC is preparing for the quantum era, adding that no practical quantum attack has been publicly demonstrated.",
+    "url": "https://x.com/BSCNews/status/2128710386098524291",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796465615734-mg9xji",
+    "source": "x",
+    "ts": "2026-12-05T10:13:35.734Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-05T10:09:11.000Z",
+    "reason": "Solana co-founder recalls ecosystem response to FTX crisis",
+    "text": "Solana Co-Founder Recalls How the Ecosystem Survived the FTX Crisis\n\nIn an interview with CoinDesk @CoinDesk, Solana co-founder Anatoly Yakovenko @toly recalled how he and fellow co-founder Raj Gokal called around 80 ecosystem companies after FTX collapsed to assess their",
+    "url": "https://x.com/WuBlockchain/status/2129156119977144447",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2129154654915481600/vid/avc1/1278x720/xTvqkCPjZ-MkATvk.mp4?tag=29",
+      "duration": 130,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129154654915481600/img/SXnzktC53wDL7caK.jpg"
+    }
   }
 ]
