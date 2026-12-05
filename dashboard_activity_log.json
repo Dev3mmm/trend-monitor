@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796367155279-ebgwf7",
-    "source": "x",
-    "ts": "2026-12-04T06:52:35.279Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-04T06:52:04.000Z",
-    "reason": "Specific institutional data on Bitcoin ETFs' performance.",
-    "text": "JUST IN: Bitcoin $BTC spot ETFs saw $715M in outflows on Dec. 3, the biggest daily loss in six months.",
-    "url": "https://x.com/BSCNews/status/2128744124434272343",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796367159807-65t1v7",
-    "source": "x",
-    "ts": "2026-12-04T06:52:39.807Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-04T06:45:36.000Z",
-    "reason": "Notable ETF flows with XRP outperforming BTC and ETH.",
-    "text": "🇺🇸 ETF FLOWS: XRP spot ETFs saw net inflows on Dec. 3, while BTC and ETH spot ETFs saw net outflows.\n\nBTC: -$715.61M\nETH: -$155.25M\nXRP: $573.65K",
-    "url": "https://x.com/Cointelegraph/status/2128742498080031116",
-    "images": [
-      "https://pbs.twimg.com/media/HYrQBIeXIAA8dlI.jpg",
-      "https://pbs.twimg.com/media/HYrQBU_XMAAryro.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796367787932-s95a46",
     "source": "x",
     "ts": "2026-12-04T07:03:07.932Z",
@@ -7768,5 +7733,31 @@
       "https://pbs.twimg.com/media/HYyPRNpX0AEZdHq.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796493154945-5s2aft",
+    "source": "x",
+    "ts": "2026-12-05T17:52:34.945Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 34,
+    "originTimestamp": "2026-12-05T17:18:08.000Z",
+    "reason": "No factual claim or notable move.",
+    "text": "Next year will be even bigger",
+    "url": "https://x.com/elonmusk/status/2129272563310239873"
+  },
+  {
+    "id": "x-1796493157819-ew9mee",
+    "source": "x",
+    "ts": "2026-12-05T17:52:37.819Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-05T17:50:00.000Z",
+    "reason": "No notable move in price or significant event is described.",
+    "text": "💬 @cz_binance on the crash: \"A crisis is an opportunity.\"",
+    "url": "https://x.com/BSCNews/status/2129272087189614893"
   }
 ]
