@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796351655000-lvmhdm",
-    "source": "x",
-    "ts": "2026-12-04T02:34:15.000Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-04T02:20:27.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "⚡ Crypto moves fast. Your news should too.\n\nToday's top story on the BSCN app: Pyth Network Opens Market Data to AI Agents Through MCP on All Paid Plans\n\n🍎 \n🤖",
-    "url": "https://x.com/BSCNews/status/2128676815820767596"
-  },
-  {
     "id": "x-1796246056982-rur1p7",
     "source": "x",
     "ts": "2026-12-02T21:14:16.982Z",
@@ -7849,5 +7836,24 @@
     "reason": "No notable move in price or specific event is mentioned.",
     "text": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount\n\nTesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography.",
     "url": "https://x.com/DecryptMedia/status/2129078317156372498"
+  },
+  {
+    "id": "x-1796447559701-ckjgvb",
+    "source": "x",
+    "ts": "2026-12-05T05:12:39.702Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-05T05:08:05.000Z",
+    "reason": "Binance issues security advisory affecting user credentials",
+    "text": "⚠️ ALERT: Binance issues security advisory over outdated Android Chrome versions that expose saved passwords and account credentials.\n\nThe vulnerability can reportedly be triggered simply by opening a webpage, without downloading or installing anything.\n\nBinance advises users",
+    "url": "https://x.com/coinbureau/status/2129080344771231922",
+    "images": [
+      "https://pbs.twimg.com/media/HYwDROGa0AE2CTR.jpg",
+      "https://pbs.twimg.com/media/HYwDPesa0AE6dKX.jpg"
+    ],
+    "video": null
   }
 ]
