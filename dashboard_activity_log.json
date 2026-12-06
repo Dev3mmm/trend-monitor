@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796409652165-hr27zz",
-    "source": "x",
-    "ts": "2026-12-04T18:40:52.165Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-04T18:23:31.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "🚨 BREAKING: Bitcoin  drops below $50,000 for the first time since August 2024.\n\n$BTC market cap is now less than $1 TRILLION.\n\nBitcoin is down nearly -61% from its peak, wiping out approximately $1.52 TRILLION in market value.",
-    "url": "https://x.com/coinbureau/status/2128918135030124657"
-  },
-  {
-    "id": "x-1796409655968-r4b7sx",
-    "source": "x",
-    "ts": "2026-12-04T18:40:55.968Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Decrypt",
-    "ageMin": 23,
-    "originTimestamp": "2026-12-04T18:17:03.000Z",
-    "reason": "Elon Musk's statement on Bitcoin's AI risk is notable but does not qualify as breaking news without further evidence.",
-    "text": "Elon Musk Says Bitcoin Faces 'No Immediate Risk' From AI as Crypto Security Fears Mount",
-    "url": "https://x.com/DecryptMedia/status/2128916507132313855",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796409660597-0rtt81",
     "source": "x",
     "ts": "2026-12-04T18:41:00.597Z",
@@ -7670,6 +7641,42 @@
     "ageMin": 7,
     "originTimestamp": "2026-12-06T20:56:00.000Z",
     "reason": "Notable and verifiable on-chain data point about stablecoin supply collapse.",
+    "text": "Supply of $WLFI's stablecoin has collapsed.\n\nSince February, the supply of @worldlibertyfi's $USD1 stablecoin is down -61%\n\nIt has fallen from $5.37B to just $2.11B today.",
+    "url": "https://x.com/BSCNews/status/2129681283445924314",
+    "images": [
+      "https://pbs.twimg.com/media/HY2R2PbXwAAo-gz.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796591573246-9538nu",
+    "source": "x",
+    "ts": "2026-12-06T21:12:53.246Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-06T21:03:02.000Z",
+    "reason": "Notable regulatory and security agency action related to cryptography research.",
+    "text": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter.",
+    "url": "https://x.com/WuBlockchain/status/2129683056575619268",
+    "images": [
+      "https://pbs.twimg.com/media/HY4ncVlbMAA1KwJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796591576603-w5kt29",
+    "source": "x",
+    "ts": "2026-12-06T21:12:56.603Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-06T20:56:00.000Z",
+    "reason": "On-chain data showing significant supply collapse of a stablecoin.",
     "text": "Supply of $WLFI's stablecoin has collapsed.\n\nSince February, the supply of @worldlibertyfi's $USD1 stablecoin is down -61%\n\nIt has fallen from $5.37B to just $2.11B today.",
     "url": "https://x.com/BSCNews/status/2129681283445924314",
     "images": [
