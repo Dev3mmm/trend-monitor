@@ -5084,5 +5084,19 @@
     "fetchedAt": "2026-12-06T13:03:37.845Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-29bb433032cb2e44",
+    "title": "A security warning about the BN254 curve",
+    "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
+    "description": "This is a security warning about BN254, a curve relied upon by Tornado Cash and other SNARK-based systems across Ethereum and other networks. BN254 should now be treated as insecure, including against classical, non-quantum attackers. Ethereum L1 is not at risk. ETH and tokens held in ordinary wallets are...",
+    "publishedAt": "2026-12-06T00:00:00.000Z",
+    "source": "Ethereum",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-06T14:12:53.785Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
