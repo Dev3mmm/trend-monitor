@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796398369033-6mvset",
-    "source": "x",
-    "ts": "2026-12-04T15:32:49.033Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-04T15:24:31.000Z",
-    "reason": "Specific institutional announcement related to a stablecoin.",
-    "text": "⚡️BREAKING: @inter_link confirms transferable $ITLG has been distributed to users.",
-    "url": "https://x.com/BSCNews/status/2128873086636470372",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796398959955-xcmroi",
-    "source": "x",
-    "ts": "2026-12-04T15:42:39.955Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-04T15:39:18.000Z",
-    "reason": "Unlikely to be a real event, speculative tweet.",
-    "text": "🇺🇸 ALERT: The US stock market lost $1 trillion in market capitalization within 45 minutes of the opening bell.",
-    "url": "https://x.com/Cointelegraph/status/2128876810586779829",
-    "images": [
-      "https://pbs.twimg.com/media/HYtKLLTWIAAydhx.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796398966222-aok0im",
     "source": "x",
     "ts": "2026-12-04T15:42:46.222Z",
@@ -7759,6 +7725,37 @@
     "text": "🚨 BREAKING: The Ethereum Foundation says the BN254 curve should now be treated as insecure and tells Tornado Cash users to withdraw their funds. @ethereum L1 and ordinary $ETH wallets are not affected.",
     "url": "https://x.com/BSCNews/status/2129588421777580087",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796569353750-1rr5z8",
+    "source": "x",
+    "ts": "2026-12-06T15:02:33.750Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-06T15:00:04.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "⚡ SAYLOR: \"One dot at a time.\"\n\nIs Strategy going to buy the dip?",
+    "url": "https://x.com/Cointelegraph/status/2129591710925955468"
+  },
+  {
+    "id": "x-1796569357207-tpkna5",
+    "source": "x",
+    "ts": "2026-12-06T15:02:37.207Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-06T14:51:57.000Z",
+    "reason": "Elon Musk's endorsement on Bitcoin's safety is notable, though the statement lacks specific detail.",
+    "text": "NEW: Elon Musk agrees that Bitcoin is \"EXTREMELY safe.\" 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2129589668802916492",
+    "images": [
+      "https://pbs.twimg.com/media/HY3ShJAWcAAuKkS.jpg"
+    ],
     "video": null
   }
 ]
