@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796398357355-52k2pd",
-    "source": "x",
-    "ts": "2026-12-04T15:32:37.355Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coinbase 🛡️",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T15:29:49.000Z",
-    "reason": "Noteworthy security incident involving crypto scams detection.",
-    "text": "A fake Elon offered to double people's crypto. Our scam defenses stopped $4.7 million from reaching the scammers.\n\nHere's November @Coinbase, the security edition.\n\nIncluding a note from Brian Armstrong on Coinbase's preparations for a post-quantum world ↓",
-    "url": "https://x.com/coinbase/status/2128874549009658221",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796398361435-bz7o9y",
-    "source": "x",
-    "ts": "2026-12-04T15:32:41.435Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T15:30:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "\"The Time to Act Is Now\": Nine Bitcoin Developers Make Post-Quantum Signatures Their Top Priority.\n\nThe group, including Pieter Wuille, said it is \"not aware of any concrete attacks\" and plans proposals by the end of January 2027, including a post-quantum signature scheme.",
-    "url": "https://x.com/DecryptMedia/status/2128874467321676060"
-  },
-  {
     "id": "x-1796398365965-dfe9tw",
     "source": "x",
     "ts": "2026-12-04T15:32:45.965Z",
@@ -7757,5 +7728,42 @@
     "reason": "No concrete event or news is provided.",
     "text": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
     "url": "https://x.com/DecryptMedia/status/2129577556357632240"
+  },
+  {
+    "id": "x-1796567555821-l44usc",
+    "source": "x",
+    "ts": "2026-12-06T14:32:35.821Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-06T14:30:55.000Z",
+    "reason": "Tornado Cash users are advised to withdraw, indicating potential security issues.",
+    "text": "🚨 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?",
+    "url": "https://x.com/Cointelegraph/status/2129584375293460565",
+    "images": [
+      "https://pbs.twimg.com/media/HY3NsmdXgAAtL-d.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796567558348-rus9w1",
+    "source": "x",
+    "ts": "2026-12-06T14:32:38.348Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-06T14:28:44.000Z",
+    "reason": "Ethereum Foundation highlights significant security issue with Tornado Cash token.",
+    "text": "🚨BREAKING: Ethereum Foundation says $492 MILLION Tornado Cash is now INSECURE, even without quantum computers.\n\nIt's telling users to withdraw: \"Do not panic and do not rush.\"\n\nRAILGUN and Privacy Pools, the tool built on Vitalik Buterin's research, hold nearly $100 MILLION more",
+    "url": "https://x.com/coinbureau/status/2129583827282751956",
+    "images": [
+      "https://pbs.twimg.com/media/HY3LsmNaEAA608w.jpg",
+      "https://pbs.twimg.com/media/HY3L7T8aQAAFnzy.png"
+    ],
+    "video": null
   }
 ]
