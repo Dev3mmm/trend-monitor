@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796397137126-n1xv7y",
-    "source": "x",
-    "ts": "2026-12-04T15:12:17.126Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-04T15:03:09.000Z",
-    "reason": "No notable move or specific event is clearly stated.",
-    "text": "$BTC Devs Speak Up, $ZEC Outperforms, OpenAI &amp; NVDA Drive Lower and Hype’s Revenue ATH",
-    "url": "https://x.com/DecryptMedia/status/2128867711446810790"
-  },
-  {
     "id": "x-1796397724539-zlgccm",
     "source": "x",
     "ts": "2026-12-04T15:22:04.539Z",
@@ -7751,5 +7738,24 @@
     "reason": "No notable move or specific event is mentioned.",
     "text": "One dot at a time.",
     "url": "https://x.com/saylor/status/2129567654449225801"
+  },
+  {
+    "id": "x-1796564521969-frovzl",
+    "source": "x",
+    "ts": "2026-12-06T13:42:01.969Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "PeckShieldAlert",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-06T13:41:17.000Z",
+    "reason": "Exploit of the ERC-20 token DORY reported.",
+    "text": "#PeckShieldAlert $DORY has been exploited, resulting in 1M $DORY being minted. The exploiter swapped the stolen $DORY for 2.23M USDC and is holding it at 0xDD4e2...DaF3.\n$DORY is down -99.9%.",
+    "url": "https://x.com/PeckShieldAlert/status/2129571882710221062",
+    "images": [
+      "https://pbs.twimg.com/media/HY3CTZMbwAAx6-3.jpg",
+      "https://pbs.twimg.com/media/HY3CU0Sa0AE639g.jpg"
+    ],
+    "video": null
   }
 ]
