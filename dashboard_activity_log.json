@@ -1,26 +1,5 @@
 [
   {
-    "id": "x-1796398365965-dfe9tw",
-    "source": "x",
-    "ts": "2026-12-04T15:32:45.965Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 21,
-    "originTimestamp": "2026-12-04T15:11:36.000Z",
-    "reason": "Quantum fears leading to Bitcoin price concerns according to @Blockstream.",
-    "text": "Quantum fears are hitting Bitcoin. @Blockstream's @adam3us says the market is mistaking a rumor for a shortage:\n\n\"It's like the salt shortage in supermarkets, when there's no salt shortage, but they have just in time delivery.\"\n\n\"People are confused, they're uncertain. Some",
-    "url": "https://x.com/BitcoinMagazine/status/2128874050713727279",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2128869153062768640/vid/avc1/1280x720/nEV2O_UwqffrfjU6.mp4?tag=29",
-      "duration": 409,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2128869153062768640/img/qjnHAtUZQi65VaVD.jpg"
-    }
-  },
-  {
     "id": "x-1796398369033-6mvset",
     "source": "x",
     "ts": "2026-12-04T15:32:49.033Z",
@@ -7764,6 +7743,22 @@
       "https://pbs.twimg.com/media/HY3LsmNaEAA608w.jpg",
       "https://pbs.twimg.com/media/HY3L7T8aQAAFnzy.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796568725774-rmqch0",
+    "source": "x",
+    "ts": "2026-12-06T14:52:05.774Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-06T14:47:00.000Z",
+    "reason": "Notable security issue affecting a popular privacy tool.",
+    "text": "🚨 BREAKING: The Ethereum Foundation says the BN254 curve should now be treated as insecure and tells Tornado Cash users to withdraw their funds. @ethereum L1 and ordinary $ETH wallets are not affected.",
+    "url": "https://x.com/BSCNews/status/2129588421777580087",
+    "images": [],
     "video": null
   }
 ]
