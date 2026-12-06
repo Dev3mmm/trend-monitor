@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796398971042-un9pza",
-    "source": "x",
-    "ts": "2026-12-04T15:42:51.042Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-04T15:36:00.000Z",
-    "reason": "Exploit causing losses in a significant token.",
-    "text": "🚨UPDATE: @Dfinity's ICPSwap experienced an exploit leading to losses worth 6,000+ $ICP.",
-    "url": "https://x.com/BSCNews/status/2128875977648300056",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796398977212-ws2ung",
-    "source": "x",
-    "ts": "2026-12-04T15:42:57.212Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-04T15:30:28.000Z",
-    "reason": "Concrete and specific price move, backed by Glassnode data.",
-    "text": "🚨 UPDATE: $BTC records its largest capitulation in history, with $4B in realized losses, surpassing the $3.2B peak in June 2022, per Glassnode.",
-    "url": "https://x.com/Cointelegraph/status/2128874583952351381",
-    "images": [
-      "https://pbs.twimg.com/media/HYtIJkYXQAA442Z.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796398982955-6g04jr",
     "source": "x",
     "ts": "2026-12-04T15:43:02.955Z",
@@ -7762,5 +7728,34 @@
       "https://pbs.twimg.com/media/HY2TN9fWIAAUnq-.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796570536023-w8ia7c",
+    "source": "x",
+    "ts": "2026-12-06T15:22:16.023Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-06T15:19:30.000Z",
+    "reason": "Ethereum Foundation flags potential exploit in Tornado Cash, suggesting users should prepare for a possible withdrawal.",
+    "text": "Tornado Cash Users Told to 'Calmly' Withdraw as Ethereum Foundation Flags BN254 Flaw",
+    "url": "https://x.com/DecryptMedia/status/2129596600653594804",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796570539195-8sumbq",
+    "source": "x",
+    "ts": "2026-12-06T15:22:19.195Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-06T15:15:00.000Z",
+    "reason": "No notable move in the tweet provided.",
+    "text": "🚨This is BIGGER than Bitcoin. \n\nCrypto took the hit, but the same kind of encryption protects your bank, your phone and 6 BILLION internet users.\n\nIt's called public-key cryptography, and you use it almost every time you go online without ever seeing it.\n\nIt's the math that",
+    "url": "https://x.com/coinbureau/status/2129595468636442627"
   }
 ]
