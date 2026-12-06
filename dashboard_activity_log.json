@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796322772531-c67v60",
-    "source": "x",
-    "ts": "2026-12-03T18:32:52.531Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-03T18:22:56.000Z",
-    "reason": "Specific technical security claim related to a notable project.",
-    "text": "JUST IN: @FlareNetworks says $FLR's cryptography is safe against all existing computers, both quantum and classical.",
-    "url": "https://x.com/BSCNews/status/2128555602557161650",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796410293723-dd9mp0",
     "source": "x",
     "ts": "2026-12-04T18:51:33.723Z",
@@ -7673,5 +7657,18 @@
     "url": "https://x.com/BSCNews/status/2129689336518230117",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796593343174-czdp39",
+    "source": "x",
+    "ts": "2026-12-06T21:42:23.174Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 91,
+    "originTimestamp": "2026-12-06T20:11:23.000Z",
+    "reason": "Generic hype with no real content.",
+    "text": "Grok Bot can preheat your oven for you while you’re on your way home",
+    "url": "https://x.com/elonmusk/status/2129691375545303187"
   }
 ]
