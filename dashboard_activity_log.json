@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796388822114-07mt7m",
-    "source": "x",
-    "ts": "2026-12-04T12:53:42.114Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-04T12:40:18.000Z",
-    "reason": "Significant liquidity event affecting multiple major stablecoins.",
-    "text": "🚨 UPDATE: $14.71B wiped from stablecoin supply in 30 days, including $5.82B from USDT and $3.18B from USDC, per RootData.",
-    "url": "https://x.com/Cointelegraph/status/2128831762314764625",
-    "images": [
-      "https://pbs.twimg.com/media/HYshNGHXkAAQ77N.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796389352815-yked54",
-    "source": "x",
-    "ts": "2026-12-04T13:02:32.815Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-04T13:01:07.000Z",
-    "reason": "Trump Media's Bitcoin borrowing event with potential liquidation risk.",
-    "text": "🚨 NEW: Trump Media borrowed $450M against its Bitcoin holdings to repay $883.5M in debt.\n\nNow its $200M loan faces collateral liquidation between $49,200 and $51,500, per CNBC.",
-    "url": "https://x.com/Cointelegraph/status/2128836999234584735",
-    "images": [
-      "https://pbs.twimg.com/media/HYsl9KhWIAA5h_p.png",
-      "https://pbs.twimg.com/media/HYsl92IXwAA5__W.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796389356933-ycmoq0",
     "source": "x",
     "ts": "2026-12-04T13:02:36.933Z",
@@ -7736,5 +7699,37 @@
     "url": "https://x.com/elonmusk/status/2129474006092832830",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796542941011-042lb3",
+    "source": "x",
+    "ts": "2026-12-06T07:42:21.011Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-06T07:41:45.000Z",
+    "reason": "Notable institution (Binance) committing substantial funds to crypto security research.",
+    "text": "JUST IN: Binance founder CZ calls for using AI to find better encryption, as Binance commits $10 MILLION to post-quantum security.\n\n\"Lets use AI to find better encryption algos,\" CZ said.\n\nBinance's $10 MILLION program will fund open-source developers and cryptography",
+    "url": "https://x.com/coinbureau/status/2129481403675164794",
+    "images": [
+      "https://pbs.twimg.com/media/HY1wC_JacAAn5LF.png",
+      "https://pbs.twimg.com/media/HY1tmV5asAANHF9.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796542942470-idwmu8",
+    "source": "x",
+    "ts": "2026-12-06T07:42:22.470Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 26,
+    "originTimestamp": "2026-12-06T07:15:58.000Z",
+    "reason": "No factual claim or verified event mentioned.",
+    "text": "Bill Gates turned USAID into a slush fund for his propaganda arm.",
+    "url": "https://x.com/elonmusk/status/2129480103126004209"
   }
 ]
