@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1796394812262-5ohpb6",
-    "source": "x",
-    "ts": "2026-12-04T14:33:32.262Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-04T14:19:00.000Z",
-    "reason": "This tweet discusses a significant technical advancement in cryptography but lacks concrete action or impact details to be considered news.",
-    "text": "Algorand's Chief Scientist Says the Post-Quantum Migration Can't Wait\n\nAccording to @Algorand's Chief Scientific Officer Chris Peikert (@ChrisPeikert), organizations \"should have started yesterday with post-quantum cryptography,\" but if they haven't, they should do so now.\n\nThis",
-    "url": "https://x.com/BSCNews/status/2128856599930528055",
-    "images": [
-      "https://pbs.twimg.com/media/HYs06e5W4AAkckU.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796394816152-2483qi",
     "source": "x",
     "ts": "2026-12-04T14:33:36.152Z",
@@ -7750,5 +7732,18 @@
     "url": "https://x.com/DecryptMedia/status/2129541173022765318",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796557924159-f90sld",
+    "source": "x",
+    "ts": "2026-12-06T11:52:04.159Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 30,
+    "originTimestamp": "2026-12-06T11:22:06.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "非常不同意去质押，因为质押就相当于加杠杆了，目前这个阶段，说不定一根针下去就爆仓了，最好的方式还是保存足够的现货，然后有较为充足的现金保证。",
+    "url": "https://x.com/PhyrexNi/status/2129542024751886621"
   }
 ]
