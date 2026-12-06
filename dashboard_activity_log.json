@@ -1,68 +1,5 @@
 [
   {
-    "id": "x-1796388194882-scp16y",
-    "source": "x",
-    "ts": "2026-12-04T12:43:14.882Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T12:40:18.000Z",
-    "reason": "Notable change in stablecoin supply and value.",
-    "text": "🚨 UPDATE: $14.71B wiped from stablecoin supply in 30 days, including $5.82B from USDT and $3.18B from USDC, per RootData.",
-    "url": "https://x.com/Cointelegraph/status/2128831762314764625",
-    "images": [
-      "https://pbs.twimg.com/media/HYshNGHXkAAQ77N.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796388198225-wu3zqe",
-    "source": "x",
-    "ts": "2026-12-04T12:43:18.225Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-04T12:30:46.000Z",
-    "reason": "Notable move in combined market cap on Arbitrum.",
-    "text": "DATA: The combined market cap of $NVDA, $SPCX, and Tokenized Nasdaq-100 on @Arbitrum increased by $33.7M over 30 days ~ MSB Intel &amp; Token Terminal.",
-    "url": "https://x.com/BSCNews/status/2128829362682167439",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796388201199-pjgwbx",
-    "source": "x",
-    "ts": "2026-12-04T12:43:21.199Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Decrypt",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-04T12:28:45.000Z",
-    "reason": "Bitcoin-related news suggesting potential liquidity or value reallocation.",
-    "text": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-    "url": "https://x.com/DecryptMedia/status/2128828854298906939",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796388204020-cr85o4",
-    "source": "x",
-    "ts": "2026-12-04T12:43:24.020Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 23,
-    "originTimestamp": "2026-12-04T12:19:24.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Turbulence isn’t new for this industry, and neither is building through it.\n\nThe challenges are real. So is the progress.\n\nThanks @BitcoinMagazine @BMTV for having me on.",
-    "url": "https://x.com/coinbase/status/2128827230167970300"
-  },
-  {
     "id": "x-1796388206519-4n32zt",
     "source": "x",
     "ts": "2026-12-04T12:43:26.519Z",
@@ -7742,5 +7679,62 @@
     "url": "https://x.com/BSCNews/status/2129466870696968540",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796541804270-almrc4",
+    "source": "x",
+    "ts": "2026-12-06T07:23:24.270Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-06T07:21:00.000Z",
+    "reason": "Exploit highlight and protocol milestone披露了一个重大清算事件和协议记录。",
+    "text": "Aave is untouchable.\n\n@aave founder @StaniKulechov highlighted that this week, the protocol handled a $46.7M liquidation - the biggest in history.\n\nThis week, it also handled $511M in liquidated assets, across 14 different chains.",
+    "url": "https://x.com/BSCNews/status/2129476182131216562",
+    "images": [
+      "https://pbs.twimg.com/media/HYyXDn8WEAAt2Ur.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796541807519-ob9mmt",
+    "source": "x",
+    "ts": "2026-12-06T07:23:27.519Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 22,
+    "originTimestamp": "2026-12-06T07:00:44.000Z",
+    "reason": "Generic tweet with no substantive content or price information.",
+    "text": "Try 𝕏 Money",
+    "url": "https://x.com/elonmusk/status/2129475483335115040"
+  },
+  {
+    "id": "x-1796541810712-wnum6p",
+    "source": "x",
+    "ts": "2026-12-06T07:23:30.712Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 25,
+    "originTimestamp": "2026-12-06T06:57:56.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Essential analysis of our times.",
+    "url": "https://x.com/elonmusk/status/2129474681707299123"
+  },
+  {
+    "id": "x-1796541814282-wndnf4",
+    "source": "x",
+    "ts": "2026-12-06T07:23:34.282Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-06T07:12:21.000Z",
+    "reason": "Incomplete and unverified claim without additional context or evidence.",
+    "text": "USAID was a Bill Gates slush fund",
+    "url": "https://x.com/elonmusk/status/2129474006092832830"
   }
 ]
