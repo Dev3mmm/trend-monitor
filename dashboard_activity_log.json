@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796398982955-6g04jr",
-    "source": "x",
-    "ts": "2026-12-04T15:43:02.955Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Coinbase 🛡️",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-04T15:29:49.000Z",
-    "reason": "Noteworthy security incident involving Coinbase's scam defenses.",
-    "text": "A fake Elon offered to double people's crypto. Our scam defenses stopped $4.7 million from reaching the scammers.\n\nHere's November @Coinbase, the security edition.\n\nIncluding a note from Brian Armstrong on Coinbase's preparations for a post-quantum world ↓",
-    "url": "https://x.com/coinbase/status/2128874549009658221",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796398989190-nzehy2",
-    "source": "x",
-    "ts": "2026-12-04T15:43:09.190Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 5,
-    "author": "Decrypt",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-04T15:30:00.000Z",
-    "reason": "Specific announcement about a technical development in Bitcoin.",
-    "text": "\"The Time to Act Is Now\": Nine Bitcoin Developers Make Post-Quantum Signatures Their Top Priority.\n\nThe group, including Pieter Wuille, said it is \"not aware of any concrete attacks\" and plans proposals by the end of January 2027, including a post-quantum signature scheme.",
-    "url": "https://x.com/DecryptMedia/status/2128874467321676060",
-    "images": [
-      "https://pbs.twimg.com/media/HYsvCHiWcAAtNkj.png",
-      "https://pbs.twimg.com/media/HYsvCgyW4AAP4Wi.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796398994527-69ivsf",
     "source": "x",
     "ts": "2026-12-04T15:43:14.527Z",
@@ -7757,5 +7722,39 @@
     "reason": "No notable move in the tweet provided.",
     "text": "🚨This is BIGGER than Bitcoin. \n\nCrypto took the hit, but the same kind of encryption protects your bank, your phone and 6 BILLION internet users.\n\nIt's called public-key cryptography, and you use it almost every time you go online without ever seeing it.\n\nIt's the math that",
     "url": "https://x.com/coinbureau/status/2129595468636442627"
+  },
+  {
+    "id": "x-1796571129220-t32gqa",
+    "source": "x",
+    "ts": "2026-12-06T15:32:09.220Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-06T15:30:58.000Z",
+    "reason": "Notable rate hike from the Bank of Japan.",
+    "text": "🇯🇵 BIG: The Bank of Japan reportedly plans to hike rates to 1.5% on Dec 17-18, its third hike this year and the first time it's done that in 37 years.",
+    "url": "https://x.com/Cointelegraph/status/2129599487299461426",
+    "images": [
+      "https://pbs.twimg.com/media/HY3bcOKWwAA3Slb.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796571134584-lbneb8",
+    "source": "x",
+    "ts": "2026-12-06T15:32:14.584Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 32,
+    "originTimestamp": "2026-12-06T15:00:04.000Z",
+    "reason": "New use of ICP with potential for decentralized AI applications.",
+    "text": "📰 DFINITY founder Dominic Williams says \"Fluid Web\" is coming to Open SaaS on the Internet Computer, letting AI agents build apps on the fly. 🤖 $ICP\n\n\n\n#ICP #InternetComputer",
+    "url": "https://x.com/BSCNews/status/2129598045100917106",
+    "images": [],
+    "video": null
   }
 ]
