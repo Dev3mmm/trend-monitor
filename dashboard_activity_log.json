@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796310139772-5p6oaf",
-    "source": "x",
-    "ts": "2026-12-03T15:02:19.772Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-03T15:00:57.000Z",
-    "reason": "No notable move or concrete information provided.",
-    "text": "Is your crypto project quantum ready?",
-    "url": "https://x.com/Cointelegraph/status/2128504768213496182"
-  },
-  {
     "id": "x-1796310142810-2swek5",
     "source": "x",
     "ts": "2026-12-03T15:02:22.810Z",
@@ -7748,6 +7735,24 @@
     "url": "https://x.com/coinbureau/status/2129555846887829661",
     "images": [
       "https://pbs.twimg.com/media/HY2zgx7a4AAJb0u.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796561509002-1d709n",
+    "source": "x",
+    "ts": "2026-12-06T12:51:49.002Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-06T12:46:00.000Z",
+    "reason": "Specific announcement of a crypto token's post-quantum wallet compatibility.",
+    "text": "Opentensor promises chain will go \"fully post-quantum\".\n\n@opentensor has made a public promise to go fully post-quantum, while boasting that $TAO can already be stored in post-quantum wallets.",
+    "url": "https://x.com/BSCNews/status/2129557971231289455",
+    "images": [
+      "https://pbs.twimg.com/media/HY2QtxgWoAAMjUG.jpg"
     ],
     "video": null
   }
