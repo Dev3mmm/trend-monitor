@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796380404828-r5dasz",
-    "source": "x",
-    "ts": "2026-12-04T10:33:24.828Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-04T10:30:19.000Z",
-    "reason": "Specific announcement about long-term technological planning.",
-    "text": "NEW: @Polkadot has been planning post-quantum future since 2025.",
-    "url": "https://x.com/BSCNews/status/2128799051327930395",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796380406905-csxbw7",
-    "source": "x",
-    "ts": "2026-12-04T10:33:26.905Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 22,
-    "originTimestamp": "2026-12-04T10:10:48.000Z",
-    "reason": "No substantive content or action described.",
-    "text": "Just ask Grok",
-    "url": "https://x.com/elonmusk/status/2128798065846817220"
-  },
-  {
     "id": "x-1796380409753-sa8fna",
     "source": "x",
     "ts": "2026-12-04T10:33:29.753Z",
@@ -7741,6 +7712,37 @@
     "text": "🚨 BREAKING: OpenAI and Anthropic confirm their unreleased AI models found weaknesses in the encryption that protects the internet.",
     "url": "https://x.com/BSCNews/status/2129362432669950102",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796517319071-vu12u1",
+    "source": "x",
+    "ts": "2026-12-06T00:35:19.071Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-06T00:30:55.000Z",
+    "reason": "No notable move, price is well within its recent range.",
+    "text": "🚨 WILD: $BTC is about to drop out of the top 20 list of assets ranked by market cap.",
+    "url": "https://x.com/Cointelegraph/status/2129372982090834204"
+  },
+  {
+    "id": "x-1796517323405-zelu7j",
+    "source": "x",
+    "ts": "2026-12-06T00:35:23.405Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-06T00:27:00.000Z",
+    "reason": "Discussion about future plans does not constitute a newsworthy event.",
+    "text": "Stellar is ready for the quantum future.\n\n@StellarOrg's @nicolassf says the chain \"already has a post-quantum plan\".\n\nStellar itself also published a \"Quantum Preparedness Update\" on December 4.",
+    "url": "https://x.com/BSCNews/status/2129371995418583424",
+    "images": [
+      "https://pbs.twimg.com/media/HYyWmaBWgAA9y0X.jpg"
+    ],
     "video": null
   }
 ]
