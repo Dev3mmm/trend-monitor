@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796393536768-dqncv1",
-    "source": "x",
-    "ts": "2026-12-04T14:12:16.768Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-04T14:09:00.000Z",
-    "reason": "No new information provided, appears to be a press release or old news.",
-    "text": "LATEST: Bitcoin Security Consortium found no public research showing that $BTC cryptography can be attacked.",
-    "url": "https://x.com/BSCNews/status/2128854083259830748",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796394223693-w3eks9",
-    "source": "x",
-    "ts": "2026-12-04T14:23:43.693Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-04T14:19:00.000Z",
-    "reason": "This tweet discusses a regulatory and technological shift affecting cryptocurrencies, which is noteworthy.",
-    "text": "Algorand's Chief Scientist Says the Post-Quantum Migration Can't Wait\n\nAccording to @Algorand's Chief Scientific Officer Chris Peikert (@ChrisPeikert), organizations \"should have started yesterday with post-quantum cryptography,\" but if they haven't, they should do so now.\n\nThis",
-    "url": "https://x.com/BSCNews/status/2128856599930528055",
-    "images": [
-      "https://pbs.twimg.com/media/HYs06e5W4AAkckU.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796394227866-q5nany",
     "source": "x",
     "ts": "2026-12-04T14:23:47.866Z",
@@ -7730,6 +7696,45 @@
     "ageMin": 7,
     "originTimestamp": "2026-12-06T10:26:00.000Z",
     "reason": "Noteworthy ETH exploit and price move.",
+    "text": "🚨 The biggest single liquidation of the past 24 hours was an $11.92 MILLION bet on Ethereum, and ETH is already trading back above its wipeout price.\n\nThe long position was wiped out at $1,378.53, as nearly 200,000 traders were liquidated, per CoinGlass.\n\nETH went on to fall to",
+    "url": "https://x.com/coinbureau/status/2129522739191107927",
+    "images": [
+      "https://pbs.twimg.com/media/HY2Q4xwbQAA20vh.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796553743419-q84yuc",
+    "source": "x",
+    "ts": "2026-12-06T10:42:23.419Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-06T10:30:00.000Z",
+    "reason": "Notable figure suggests potential new targets for quantum hacking attacks.",
+    "text": "🚨 HOT TAKE: Quantum hackers have bigger fish than Bitcoin, according to former @PwC global crypto leader @HenriArslanian.\n\nHe told @itsciaranlyons that he'd go after military facilities and government data first.",
+    "url": "https://x.com/Cointelegraph/status/2129523748495655141",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2129503196812849152/vid/avc1/1280x720/vnPuTscHtw0JKELW.mp4?tag=29",
+      "duration": 63,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129503196812849152/img/MAOx762IL04ooH85.jpg"
+    }
+  },
+  {
+    "id": "x-1796553747457-qxt5x5",
+    "source": "x",
+    "ts": "2026-12-06T10:42:27.457Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 16,
+    "originTimestamp": "2026-12-06T10:26:00.000Z",
+    "reason": "Noteworthy ETH liquidation event with significant trader impact.",
     "text": "🚨 The biggest single liquidation of the past 24 hours was an $11.92 MILLION bet on Ethereum, and ETH is already trading back above its wipeout price.\n\nThe long position was wiped out at $1,378.53, as nearly 200,000 traders were liquidated, per CoinGlass.\n\nETH went on to fall to",
     "url": "https://x.com/coinbureau/status/2129522739191107927",
     "images": [
