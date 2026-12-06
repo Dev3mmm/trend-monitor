@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796387546363-jt6yh5",
-    "source": "x",
-    "ts": "2026-12-04T12:32:26.363Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-04T12:28:45.000Z",
-    "reason": "Specific crypto-related move involving a significant asset (Bitcoin) by a notable entity (Metaplanet)",
-    "text": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-    "url": "https://x.com/DecryptMedia/status/2128828854298906939",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796387550741-kolt5k",
-    "source": "x",
-    "ts": "2026-12-04T12:32:30.741Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-04T12:19:24.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "Turbulence isn’t new for this industry, and neither is building through it.\n\nThe challenges are real. So is the progress.\n\nThanks @BitcoinMagazine @BMTV for having me on.",
-    "url": "https://x.com/coinbase/status/2128827230167970300"
-  },
-  {
     "id": "x-1796387554288-opiqrw",
     "source": "x",
     "ts": "2026-12-04T12:32:34.288Z",
@@ -7737,6 +7708,37 @@
     "url": "https://x.com/BSCNews/status/2129441453432823887",
     "images": [
       "https://pbs.twimg.com/media/HYyW4e7XAAAnJUh.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796535155227-iubhx8",
+    "source": "x",
+    "ts": "2026-12-06T05:32:35.227Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-06T05:31:35.000Z",
+    "reason": "Prediction with no basis given",
+    "text": "CoinEx and ViaBTC Founder Predicts Bitcoin Could Bottom at $20,000–$30,000 in H2 2027\n\nCoinEx and ViaBTC founder Haipo Yang said Bitcoin could bottom between $20,000 and $30,000, most likely in Q3 2027. He noted that Wave A, which began above $120,000, lasted nine months, while",
+    "url": "https://x.com/WuBlockchain/status/2129448648778121263"
+  },
+  {
+    "id": "x-1796535158642-c4xhqx",
+    "source": "x",
+    "ts": "2026-12-06T05:32:38.642Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-06T05:30:00.000Z",
+    "reason": "Specific regulatory move affecting stablecoins.",
+    "text": "🇺🇸 REGULATION: The NCUA just sent its final GENIUS Act rule on stablecoin issuer standards to the White House for review, per Eleanor Terrett.",
+    "url": "https://x.com/Cointelegraph/status/2129448250797064562",
+    "images": [
+      "https://pbs.twimg.com/media/HY1MD4UWsAEunlO.jpg"
     ],
     "video": null
   }
