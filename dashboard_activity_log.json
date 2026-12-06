@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796398966222-aok0im",
-    "source": "x",
-    "ts": "2026-12-04T15:42:46.222Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-04T15:36:58.000Z",
-    "reason": "No notable financial news affecting cryptocurrencies.",
-    "text": "🇺🇸 BREAKING: US stock market erases $1 TRILLION in the first 45 minutes as AI stocks PLUMMET\n\nOracle $ORCL -7.8%\nNebius $NBIS -13.2%\nIren Ltd $IREN -13.1%\nCoreWeave $CRWV -13.6%\nTeraWulf $WULF -14.4%\n\nNvidia is dragging the entire sector lower, plunging more than -9% after",
-    "url": "https://x.com/coinbureau/status/2128876223053156565"
-  },
-  {
     "id": "x-1796398971042-un9pza",
     "source": "x",
     "ts": "2026-12-04T15:42:51.042Z",
@@ -7755,6 +7742,24 @@
     "url": "https://x.com/BitcoinMagazine/status/2129589668802916492",
     "images": [
       "https://pbs.twimg.com/media/HY3ShJAWcAAuKkS.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796569922691-zlma1i",
+    "source": "x",
+    "ts": "2026-12-06T15:12:02.691Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-06T15:05:00.000Z",
+    "reason": "Pi Network highlights a looming security issue related to quantum computing threats.",
+    "text": "Pi Network not immune to quantum threat!\n\n$Pi Network mainnet relies on traditional cryptography that is not quantum-resistant. \n\nSo like other chains, it will need to adapt and make changes to be resistant to quantum threats in the future.\n\nSo far, @PiCoreTeam has made no formal",
+    "url": "https://x.com/BSCNews/status/2129592952997454215",
+    "images": [
+      "https://pbs.twimg.com/media/HY2TN9fWIAAUnq-.jpg"
     ],
     "video": null
   }
