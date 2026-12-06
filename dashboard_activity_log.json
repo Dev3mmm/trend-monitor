@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796409660597-0rtt81",
-    "source": "x",
-    "ts": "2026-12-04T18:41:00.597Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 5,
-    "author": "Wu Blockchain",
-    "ageMin": 25,
-    "originTimestamp": "2026-12-04T18:15:18.000Z",
-    "reason": "BTC fell below its recent range for the first time in over a year.",
-    "text": "BTC Falls Below $50,000 for First Time Since August 2024, With $965M Liquidated in 24 Hours\n\nAccording to Binance market data, BTC fell below $50,000 for the first time since August 2024, hitting a low of $49,369 and currently trading at $49,874, down 2.49% on the day. ETH fell",
-    "url": "https://x.com/WuBlockchain/status/2128916065619251401",
-    "images": [
-      "https://pbs.twimg.com/media/HYtt37CbEAAUQmb.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796409663277-4nrum8",
-    "source": "x",
-    "ts": "2026-12-04T18:41:03.277Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 6,
-    "author": "BSCN",
-    "ageMin": 26,
-    "originTimestamp": "2026-12-04T18:13:56.000Z",
-    "reason": "European Parliament committee considering crypto oversight.",
-    "text": "🇪🇺 NEW: A European Parliament committee is set to vote Monday on a plan to put big crypto firms under one EU watchdog.",
-    "url": "https://x.com/BSCNews/status/2128915723124871668",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796322766148-5g3a5m",
     "source": "x",
     "ts": "2026-12-03T18:32:46.148Z",
@@ -7681,6 +7647,37 @@
     "url": "https://x.com/BSCNews/status/2129681283445924314",
     "images": [
       "https://pbs.twimg.com/media/HY2R2PbXwAAo-gz.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796592141107-9h8qob",
+    "source": "x",
+    "ts": "2026-12-06T21:22:21.107Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-06T21:08:54.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Michael Saylor explains how Bitcoin should prepare for quantum computers.\n\nHis thesis: Bitcoin is secure today. Build a post quantum option now, keep it optional, and make it required only when the evidence demands it. \n\nPrepare, don't evacuate. \n\nWatch the recap 👇",
+    "url": "https://x.com/saylor/status/2129687610134286561"
+  },
+  {
+    "id": "x-1796592145025-pb9jyu",
+    "source": "x",
+    "ts": "2026-12-06T21:22:25.025Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 19,
+    "originTimestamp": "2026-12-06T21:03:02.000Z",
+    "reason": "Notable regulatory move involving cryptography and cryptography research.",
+    "text": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter.",
+    "url": "https://x.com/WuBlockchain/status/2129683056575619268",
+    "images": [
+      "https://pbs.twimg.com/media/HY4ncVlbMAA1KwJ.jpg"
     ],
     "video": null
   }
