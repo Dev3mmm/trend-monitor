@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796440925792-xkk1v7",
-    "source": "x",
-    "ts": "2026-12-05T03:22:05.792Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-05T03:08:35.000Z",
-    "reason": "ICP hit a new all-time low, a significant price movement for a cryptocurrency token.",
-    "text": "$ICP launched at $700 in 2021 and today it hit a new all-time low of $1.40.",
-    "url": "https://x.com/BSCNews/status/2129050271779074361",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796441543218-3b0hah",
-    "source": "x",
-    "ts": "2026-12-05T03:32:23.218Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-05T03:26:55.000Z",
-    "reason": "Noise: generic tweet without factual content or price information.",
-    "text": "Testing Starship deorbit burn",
-    "url": "https://x.com/elonmusk/status/2129054886444621999"
-  },
-  {
-    "id": "x-1796441547092-tsozyo",
-    "source": "x",
-    "ts": "2026-12-05T03:32:27.092Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-05T03:17:24.000Z",
-    "reason": "No notable crypto related event or use described.",
-    "text": "Starship 43 demonstrating a deorbit burn with a single engine static fire",
-    "url": "https://x.com/elonmusk/status/2129054092680913110"
-  },
-  {
     "id": "x-1796442140479-un7bqw",
     "source": "x",
     "ts": "2026-12-05T03:42:20.479Z",
@@ -7640,6 +7598,50 @@
     "text": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
     "url": "https://x.com/DecryptMedia/status/2129904257289646335",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796644950000-ibhysi",
+    "source": "x",
+    "ts": "2026-12-07T12:02:30.000Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T12:01:06.000Z",
+    "reason": "No notable move or newsworthy information provided.",
+    "text": "Binance will never tell you where to invest or ask for your funds. \n\nWe provide tools, knowledge, and resources to help users make informed decisions. That distinction matters as scams grow more sophisticated. \n\nFor more clarity, read our security blog:",
+    "url": "https://x.com/binance/status/2129909060015145240"
+  },
+  {
+    "id": "x-1796644953332-f4a5aa",
+    "source": "x",
+    "ts": "2026-12-07T12:02:33.332Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 54,
+    "originTimestamp": "2026-12-07T11:08:05.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Finally some good news!\n\nThe biggest tech event of 2027, @BlockDownFest, is now just 50 days away.\n\nThe event that has played host to the likes of @Binance founder CZ, @Chainlink founder Sergey Nazarov, and @Ripple's David Schwartz, is back.\n\nBigger and better than ever.\n\n📅",
+    "url": "https://x.com/BSCNews/status/2129908956403241353"
+  },
+  {
+    "id": "x-1796644957629-q3kxh4",
+    "source": "x",
+    "ts": "2026-12-07T12:02:37.629Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T11:59:00.000Z",
+    "reason": "Huge user milestone for a launchpad launching memecoins.",
+    "text": "Core Blockchain Launchpad hits huge milestone... \n\n@Memekodotfun, the memecoin launchpad on @Coredao_Org, disclosed that its user count has exceeded 1,000 people, currently reaching 1,013.\n\nAt the moment, 119 tokens have been launched, while 6 tokens have graduated. The overall",
+    "url": "https://x.com/BSCNews/status/2129908531172364763",
+    "images": [
+      "https://pbs.twimg.com/media/HY7yukeXcAAV75h.jpg"
+    ],
     "video": null
   }
 ]
