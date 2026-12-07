@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1796425339178-lwydee",
-    "source": "x",
-    "ts": "2026-12-04T23:02:19.178Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-04T22:56:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "Stock trading around the clock, with self-custody? Here is what @injective ($INJ) is asking the SEC for ⬇️",
-    "url": "https://x.com/BSCNews/status/2128986706699337793",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796425955260-uzsw1v",
-    "source": "x",
-    "ts": "2026-12-04T23:12:35.260Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T23:10:17.000Z",
-    "reason": "Notable regulatory delay affecting crypto transfers.",
-    "text": "🚨 JUST IN: FinCEN delays its order restricting certain transfers involving crypto exchange MEXC by 30 days to Jan. 9, 2027.",
-    "url": "https://x.com/Cointelegraph/status/2128990300974485670",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796425959244-eofdii",
-    "source": "x",
-    "ts": "2026-12-04T23:12:39.244Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-04T23:03:18.000Z",
-    "reason": "Large-scale liquidations indicate significant market volatility.",
-    "text": "🚨 NOW: $1.47 billion in crypto positions liquidated in the past hour.",
-    "url": "https://x.com/Cointelegraph/status/2128988546060964321",
-    "images": [
-      "https://pbs.twimg.com/media/HYuvy_RXAAEuDva.jpg",
-      "https://pbs.twimg.com/media/HYuvzLtX0AAoVK8.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796426542015-kaklmq",
     "source": "x",
     "ts": "2026-12-04T23:22:22.015Z",
@@ -7618,5 +7567,55 @@
       "https://pbs.twimg.com/media/HY6-G27WIAA0H_V.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796631793395-d8inuq",
+    "source": "x",
+    "ts": "2026-12-07T08:23:13.395Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-07T08:17:59.000Z",
+    "reason": "Quantum-resistant Bitcoin demonstration on mainnet",
+    "text": "Bitcoin’s Quantum Defense Got 30,000 Times Faster\n\nResearchers from Yale University and NYU have demonstrated a quantum resistant Bitcoin $BTC transaction on mainnet.\n\nTheir Practical Quantum Safe Bitcoin (PQSB) method reportedly signs transactions over 30,000 times faster than",
+    "url": "https://x.com/BSCNews/status/2129852912436494555",
+    "images": [
+      "https://pbs.twimg.com/media/HY7AlzAbcAEz2N1.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796631797108-l761mz",
+    "source": "x",
+    "ts": "2026-12-07T08:23:17.108Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-07T08:11:01.000Z",
+    "reason": "Regulatory scrutiny of AI company Anthropic's involvement with AI law.",
+    "text": "🚨JUST IN: Anthropic CEO Dario Amodei admits he NEVER read a draft AI law his own company wrote.\n\nThe draft \"bill,\" which leaked in October, was meant to turn Anthropic's own AI safety framework, the AAIF, into national LAW.\n\nThe maker of Claude has long pushed for strict AI",
+    "url": "https://x.com/coinbureau/status/2129851158034612374",
+    "images": [
+      "https://pbs.twimg.com/media/HY6_i26bAAA52kR.jpg",
+      "https://pbs.twimg.com/media/HY7AT5QagAAP8-Z.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796631799840-rogfyi",
+    "source": "x",
+    "ts": "2026-12-07T08:23:19.840Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-07T08:06:00.000Z",
+    "reason": "No factual claim, just Elon Musk's opinion without evidence.",
+    "text": "BREAKING: Elon Musk says Bitcoin $BTC has plenty of time before AI poses a serious threat to its cryptographic security.",
+    "url": "https://x.com/BSCNews/status/2129849894693126226"
   }
 ]
