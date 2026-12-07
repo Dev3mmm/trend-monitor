@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1796424744254-9f6und",
-    "source": "x",
-    "ts": "2026-12-04T22:52:24.254Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-04T22:51:22.000Z",
-    "reason": "Bitcoin price well outside recent range, indicating a potential significant move.",
-    "text": "JUST IN: Bitcoin drops to $45,599",
-    "url": "https://x.com/BitcoinMagazine/status/2128985543312867595",
-    "images": [
-      "https://pbs.twimg.com/media/HYus-eZWMAAqaB2.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796424749138-o3utmo",
     "source": "x",
     "ts": "2026-12-04T22:52:29.138Z",
@@ -7616,6 +7598,24 @@
     "url": "https://x.com/BSCNews/status/2129845616746619361",
     "images": [
       "https://pbs.twimg.com/media/HY60eaBaEAEF6Gh.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796630613783-x9zybo",
+    "source": "x",
+    "ts": "2026-12-07T08:03:33.783Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T08:01:16.000Z",
+    "reason": "Significant on-chain activity from dormant wallets.",
+    "text": "🚨 BIG: Dormant Bitcoin wallets woke up in record numbers three days in a row, moving 43,079 BTC ($2B) since Dec. 3, but only 9.7% has hit exchanges, according to Kairos Research.",
+    "url": "https://x.com/Cointelegraph/status/2129848704525902098",
+    "images": [
+      "https://pbs.twimg.com/media/HY6-G27WIAA0H_V.jpg"
     ],
     "video": null
   }
