@@ -1,66 +1,5 @@
 [
   {
-    "id": "x-1796418759110-u693oo",
-    "source": "x",
-    "ts": "2026-12-04T21:12:39.110Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 42,
-    "originTimestamp": "2026-12-04T20:30:06.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Good assessment",
-    "url": "https://x.com/elonmusk/status/2128958339111641387"
-  },
-  {
-    "id": "x-1796419330442-x199e2",
-    "source": "x",
-    "ts": "2026-12-04T21:22:10.442Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 22,
-    "originTimestamp": "2026-12-04T21:00:01.000Z",
-    "reason": "No notable move or specific event is clearly stated or verified.",
-    "text": "🔎 Q1 2027 DEX and Launchpad, a 20M $PI app fund, new AI tools and a 200K USDT hackathon. Here's what happened at Pi Network's first Ecosystem Summit.",
-    "url": "https://x.com/BSCNews/status/2128962213562229140"
-  },
-  {
-    "id": "x-1796419332632-r3id8e",
-    "source": "x",
-    "ts": "2026-12-04T21:22:12.632Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-04T21:17:58.000Z",
-    "reason": "Specific claim about network security and roadmap.",
-    "text": "🔐 TODAY: @Filecoin (filecoin:native) says no known attack threatens its network and promises a quantum-safe roadmap in the coming months.",
-    "url": "https://x.com/BSCNews/status/2128962035774030184",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796419335005-f4irld",
-    "source": "x",
-    "ts": "2026-12-04T21:22:15.005Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-04T21:17:58.000Z",
-    "reason": "Notable institutional investment and holding of BTC",
-    "text": "JUST IN: 🇺🇸 Twenty One Capital bought 100.98 BTC for $5 million today 👀\n\nThey are now the 2nd largest public Bitcoin treasury company with 44,035 BTC! 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2128962035308171475",
-    "images": [
-      "https://pbs.twimg.com/media/HYuWaGwWwAAEfbX.jpg",
-      "https://pbs.twimg.com/media/HYuWap2XcAAp8Ve.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796419942703-zvwnef",
     "source": "x",
     "ts": "2026-12-04T21:32:22.703Z",
@@ -7645,6 +7584,69 @@
     "ageMin": 2,
     "originTimestamp": "2026-12-07T04:50:53.000Z",
     "reason": "Notable statement about potential changes in banking and crypto services.",
+    "text": "🚨 NOW: Solana co-founder Anatoly Yakovenko says, “Bank services are going to be slower and more expensive while stables and crypto rails will become cheaper and faster.”",
+    "url": "https://x.com/Cointelegraph/status/2129800794278855000",
+    "images": [
+      "https://pbs.twimg.com/media/HY6SiAvXUAATO_x.jpg",
+      "https://pbs.twimg.com/media/HY6SiP5XEAEIY3Q.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796619748626-0vkmdv",
+    "source": "x",
+    "ts": "2026-12-07T05:02:28.626Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T05:00:58.000Z",
+    "reason": "Update on Bitcoin liquidity crisis underscores potential risk for holders.",
+    "text": "🚨 UPDATE: Bitcoin holders had more than 12 million BTC underwater on Saturday, the most pain since 2019 and worse than the FTX bottom, per @glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2129803331333714378",
+    "images": [
+      "https://pbs.twimg.com/media/HY6U1ShXsAEOP2x.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796619751197-sj9vyo",
+    "source": "x",
+    "ts": "2026-12-07T05:02:31.197Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 88,
+    "originTimestamp": "2026-12-07T03:34:17.000Z",
+    "reason": "No notable move or specific event identified.",
+    "text": "True",
+    "url": "https://x.com/elonmusk/status/2129803072167924199"
+  },
+  {
+    "id": "x-1796619753587-a78ep6",
+    "source": "x",
+    "ts": "2026-12-07T05:02:33.587Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-07T04:56:14.000Z",
+    "reason": "No concrete or specific claim.",
+    "text": "LATEST: Donald Trump demands a “giant” Fed rate cut, claiming the US is facing deflation.",
+    "url": "https://x.com/BSCNews/status/2129802140264919375"
+  },
+  {
+    "id": "x-1796619757550-5xs6to",
+    "source": "x",
+    "ts": "2026-12-07T05:02:37.550Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-07T04:50:53.000Z",
+    "reason": "Bank services comparison with stables and crypto rails suggests regulatory or tech changes.",
     "text": "🚨 NOW: Solana co-founder Anatoly Yakovenko says, “Bank services are going to be slower and more expensive while stables and crypto rails will become cheaper and faster.”",
     "url": "https://x.com/Cointelegraph/status/2129800794278855000",
     "images": [
