@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796547733539-ft8mye",
-    "source": "x",
-    "ts": "2026-12-06T09:02:13.539Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-06T08:56:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🇯🇵 BREAKING: Japan's interest rates are reportedly set to DOUBLE in 12 months, hitting a 31-year high of 1.5% this month.\n\nThe Bank of Japan has told the government it will hike from 1.25% at its December 17 and 18 meeting, per Kyodo.\n\n1. It would be the 7th hike since Japan",
-    "url": "https://x.com/coinbureau/status/2129500089857298605"
-  },
-  {
-    "id": "x-1796547737823-quxdt5",
-    "source": "x",
-    "ts": "2026-12-06T09:02:17.824Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-06T08:54:09.000Z",
-    "reason": "Successful quantum-resistant Bitcoin transaction by Yale and NYU researchers",
-    "text": "🚨BREAKING: Yale and NYU researchers successfully test a quantum-resistant $BTC transaction.",
-    "url": "https://x.com/BSCNews/status/2129499624310514113",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796548371746-8bsj9r",
     "source": "x",
     "ts": "2026-12-06T09:12:51.746Z",
@@ -7731,6 +7702,38 @@
     "text": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
     "url": "https://x.com/DecryptMedia/status/2130038403164958787",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796676725095-2o96qb",
+    "source": "x",
+    "ts": "2026-12-07T20:52:05.095Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-07T20:47:36.000Z",
+    "reason": "No notable move in the quoted Stellar update.",
+    "text": "Stellar's quantum plan: one stage live, two to go\n\n@StellarOrg has updated its post-quantum plan. Stage 1 is live on mainnet: smart contract accounts can already verify signatures built to resist quantum computers.\n\nStage 2 is pulled forward to Q1 2027. It will let every classic",
+    "url": "https://x.com/BSCNews/status/2130041558787322177"
+  },
+  {
+    "id": "x-1796676728835-8dnlc9",
+    "source": "x",
+    "ts": "2026-12-07T20:52:08.835Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-07T20:45:00.000Z",
+    "reason": "Bank loan offloading indicates potential project failure.",
+    "text": "🚨 HUGE: Banks behind Oracle's $18 BILLION AI data center loan are reportedly trying to offload their exposure as concerns over the project's viability mount.\n\nAccording to Semafor, some of the 20+ lenders financing Project Jupiter, the massive Stargate campus in New Mexico",
+    "url": "https://x.com/coinbureau/status/2130040903809343894",
+    "images": [
+      "https://pbs.twimg.com/media/HY9LsYqa0AAWxrH.jpg",
+      "https://pbs.twimg.com/media/HY9LsYrbYAAbCRb.png"
+    ],
     "video": null
   }
 ]
