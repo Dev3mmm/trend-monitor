@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796459527394-08mzzm",
-    "source": "x",
-    "ts": "2026-12-05T08:32:07.394Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-05T08:30:22.000Z",
-    "reason": "No notable move, price is well outside the recent trading range.",
-    "text": "⚡ NEW: Base will switch on post-quantum signatures and account migration in Q1 2027, then upgrade the whole stack by mid-year.",
-    "url": "https://x.com/Cointelegraph/status/2129131251940425808"
-  },
-  {
-    "id": "x-1796459528993-vbzart",
-    "source": "x",
-    "ts": "2026-12-05T08:32:08.994Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 85,
-    "originTimestamp": "2026-12-05T07:06:26.000Z",
-    "reason": "No notable move or specific action is described.",
-    "text": "Grok @bot has completely changed my life.",
-    "url": "https://x.com/elonmusk/status/2129130507741081685"
-  },
-  {
-    "id": "x-1796460147130-h3lt2j",
-    "source": "x",
-    "ts": "2026-12-05T08:42:27.130Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-05T08:39:00.000Z",
-    "reason": "Notable institutional volume in crypto derivatives markets.",
-    "text": "TRADING: RWA perps saw $1.39 trillion in volume in November, per @PythNetwork.",
-    "url": "https://x.com/BSCNews/status/2129133423474208886",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796460149811-0ir131",
     "source": "x",
     "ts": "2026-12-05T08:42:29.811Z",
@@ -7691,6 +7649,60 @@
     "text": "DATA: Within 30 days, $BTC holders moved $1.5 bIllion from quantum-vulrenable addresses.",
     "url": "https://x.com/BSCNews/status/2129939485664411773",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796653360936-q1z3h9",
+    "source": "x",
+    "ts": "2026-12-07T14:22:40.936Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T14:19:18.000Z",
+    "reason": "Blackrock outflows from Bitcoin and Ethereum highlight crypto's growing institutional interest.",
+    "text": "HUGE: @Blackrock $IBIT saw $522M worth of $BTC &amp; $62M worth of $ETH outflows ~ Arkham.",
+    "url": "https://x.com/BSCNews/status/2129943839511044124",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796653364824-kn1fc9",
+    "source": "x",
+    "ts": "2026-12-07T14:22:44.824Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-07T14:13:25.000Z",
+    "reason": "Not a notable move for a significant price or event.",
+    "text": "🚨 JUST IN: Michael Saylor’s Strategy buys another 500 BTC for $23.4 MILLION, extending its buying streak to SIX consecutive weeks.\n\nThe company also repurchased $293 MILLION of its $STRC preferred stock.\n\nStrategy now holds a total 853,000 BTC and $4.5 BILLION in U.S. dollar",
+    "url": "https://x.com/coinbureau/status/2129942360536780869",
+    "images": [
+      "https://pbs.twimg.com/media/HY8TQqybcAAS1OI.png",
+      "https://pbs.twimg.com/media/HY8TSOSacAA91Nx.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796653368063-zpdo1k",
+    "source": "x",
+    "ts": "2026-12-07T14:22:48.063Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Bitcoin Magazine",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-07T14:12:33.000Z",
+    "reason": "Notable institutional investment in Bitcoin.",
+    "text": "JUST IN: 🇺🇸 Public companies Strategy and Strive bought a combined 1,258 Bitcoin worth $58.6 million! 🚀  \n\nStrategy: 500 BTC \nStrive: 758 BTC",
+    "url": "https://x.com/BitcoinMagazine/status/2129942142131093749",
+    "images": [
+      "https://pbs.twimg.com/media/HY8ShtMbsAAA1Qe.jpg",
+      "https://pbs.twimg.com/media/HY8ShtTaMAAUAWI.jpg"
+    ],
     "video": null
   }
 ]
