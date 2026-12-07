@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796453534211-1s6rhe",
-    "source": "x",
-    "ts": "2026-12-05T06:52:14.211Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-05T06:45:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 BREAKING: Crypto fear just hit the LOWEST level ever recorded.",
-    "url": "https://x.com/BSCNews/status/2129104734779060647"
-  },
-  {
-    "id": "x-1796453537779-ci6zi1",
-    "source": "x",
-    "ts": "2026-12-05T06:52:17.779Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-05T06:44:39.000Z",
-    "reason": "Potential impact on Bitcoin mining and distribution mechanism.",
-    "text": "F2Pool co-founder Wang Chun: Long-Dormant Bitcoin Could Be Recycled Into Mining Rewards and Gradually Distributed to Miners\n\nF2Pool co-founder Wang Chun suggested exploring a mechanism to reclaim long-dormant bitcoin and gradually redistribute it to miners as mining rewards.",
-    "url": "https://x.com/WuBlockchain/status/2129104649559122404",
-    "images": [
-      "https://pbs.twimg.com/media/HYwZVT2a4AAZFIB.png",
-      "https://pbs.twimg.com/media/HYwZWYCbwAAfvdL.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796454185178-s2h1ob",
     "source": "x",
     "ts": "2026-12-05T07:03:05.178Z",
@@ -7671,6 +7639,41 @@
     "reason": "The tweet mentions a significant crypto acquisition that is noteworthy and specific.",
     "text": "LATEST: @Strategy acquired 500 $BTC. The firm now holds 853,000 $BTC as of December 6.",
     "url": "https://x.com/BSCNews/status/2129928783075434735",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796650387652-sf9iel",
+    "source": "x",
+    "ts": "2026-12-07T13:33:07.652Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T13:30:00.000Z",
+    "reason": "Cyberattack impact on global production noted.",
+    "text": "LG Energy Solution Restarts 7 of 15 Plants After Cyberattack Halted Global Production.\n\nThe South Korean battery maker said seven plants have resumed after system inspections, with the rest to restart in phases after safety checks.",
+    "url": "https://x.com/DecryptMedia/status/2129931432856637628",
+    "images": [
+      "https://pbs.twimg.com/media/HY7oSIJWoAEv7Uc.jpg",
+      "https://pbs.twimg.com/media/HY7oTTcWgAAYa5D.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796650391541-cvjl0h",
+    "source": "x",
+    "ts": "2026-12-07T13:33:11.541Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T13:29:23.000Z",
+    "reason": "Notable financial performance from a major DeFi platform",
+    "text": "NEW: Per DefiLlama, @aave made over $3M in revenue on December 6.",
+    "url": "https://x.com/BSCNews/status/2129931277117628605",
     "images": [],
     "video": null
   }
