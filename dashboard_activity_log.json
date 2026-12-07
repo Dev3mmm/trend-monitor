@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796420561317-dkp9z2",
-    "source": "x",
-    "ts": "2026-12-04T21:42:41.317Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Phyrex",
-    "ageMin": 21,
-    "originTimestamp": "2026-12-04T21:21:09.000Z",
-    "reason": "Concrete on-chain data point about Bitcoin trading volume.",
-    "text": "从最新的 URPD 数据来看，恐慌仍然在持续，最近24小时的换手有将近 40 万枚 Bitcoin ，虽然我记不清楚这是不是最高的换手数据，但肯定是属于最高的区间之一。\n\n这就说明起码到目前，投资者的恐慌并没有结束，不过恐慌投资者的组成还是和昨天相似，持仓价格在 55,000 美元到 65,000",
-    "url": "https://x.com/PhyrexNi/status/2128964204086649121",
-    "images": [
-      "https://pbs.twimg.com/media/HYuZp1PbsAE_lT8.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796420566227-b4z0ag",
-    "source": "x",
-    "ts": "2026-12-04T21:42:46.227Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-04T21:25:00.000Z",
-    "reason": "No notable crypto-related content or move mentioned.",
-    "text": "🇨🇳🇺🇸 SHOCKING: US officials say China likely HACKED 3 US agencies, including the CIA and FBI, and Anthropic ADMITS no top AI lab can stop government hackers yet.\n\nThey used an AI tool called Artex to hit a CIA intelligence system and the FBI's national crime database, per the",
-    "url": "https://x.com/coinbureau/status/2128963806126911520"
-  },
-  {
     "id": "x-1796421146619-gejbit",
     "source": "x",
     "ts": "2026-12-04T21:52:26.619Z",
@@ -7645,5 +7614,34 @@
     "reason": "No notable move or specific, verifiable claim.",
     "text": "JUST IN: Vitalik Buterin expects cryptography to survive and believes the AI threat will be a one-time event.",
     "url": "https://x.com/BSCNews/status/2129809629261824459"
+  },
+  {
+    "id": "x-1796623397965-qtacbr",
+    "source": "x",
+    "ts": "2026-12-07T06:03:17.965Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T06:01:02.000Z",
+    "reason": "Vague opinion without factual claim",
+    "text": "⚡️ TOM LEE: “Cryptographic risk is not only a risk for ‘crypto digital assets.’ It is a risk for anything digital secured like banks, healthcare, governments, transportation.”",
+    "url": "https://x.com/Cointelegraph/status/2129818445634007244"
+  },
+  {
+    "id": "x-1796623404708-y286h2",
+    "source": "x",
+    "ts": "2026-12-07T06:03:24.708Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-07T05:52:00.000Z",
+    "reason": "Japan's company invests a significant amount in Bitcoin.",
+    "text": "NEW: Japan's Remixpoint buys 127.5 $BTC worth $6.2 million.",
+    "url": "https://x.com/BSCNews/status/2129816172291858763",
+    "images": [],
+    "video": null
   }
 ]
