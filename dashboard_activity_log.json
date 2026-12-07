@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796434331495-2opcoq",
-    "source": "x",
-    "ts": "2026-12-05T01:32:11.495Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-05T01:30:28.000Z",
-    "reason": "Significant price movement from all-time high.",
-    "text": "🚨 BREAKING: $XRP is now down 80% from its all-time high.",
-    "url": "https://x.com/BSCNews/status/2129025578984460586",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796434335594-vop6c5",
-    "source": "x",
-    "ts": "2026-12-05T01:32:15.594Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-05T01:30:00.000Z",
-    "reason": "Cathie Wood's ARK Invest buys into crypto, indicating institutional interest.",
-    "text": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes\n\nARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling.",
-    "url": "https://x.com/DecryptMedia/status/2129025463200706763",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796435230771-1lyujd",
     "source": "x",
     "ts": "2026-12-05T01:47:10.771Z",
@@ -7633,5 +7601,37 @@
     "reason": "No notable move, price is within its recent range.",
     "text": "Just how much has algorand:native outperformed...?\n\nWe used @ElanInsights backtesting tool to see just how ahead of the market @Algorand's quantum-ready narrative has put it.\n\nTry now:  \n\nFor the purposes of testing, we compared Algorand to a basket of",
     "url": "https://x.com/BSCNews/status/2129893694257909807"
+  },
+  {
+    "id": "x-1796641941344-skc0zs",
+    "source": "x",
+    "ts": "2026-12-07T11:12:21.344Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-07T11:11:52.000Z",
+    "reason": "Bitcoin treasury firm repays Coinbase credit facility with BTC.",
+    "text": "🚨 LATEST: Bitcoin treasury firm The Smarter Web Company sells 805 BTC for $35.7M to fully repay its Coinbase credit facility.\n\nThe company now holds 2,100 BTC with no collateralized debt.",
+    "url": "https://x.com/Cointelegraph/status/2129896669877600519",
+    "images": [
+      "https://pbs.twimg.com/media/HY7pupuXwAEfEkf.jpg",
+      "https://pbs.twimg.com/media/HY7pu4yWkAAePy9.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796641943289-nrle8x",
+    "source": "x",
+    "ts": "2026-12-07T11:12:23.289Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-07T11:01:48.000Z",
+    "reason": "No notable move or specific actionable information provided.",
+    "text": "How is Ripple (@Ripple) preparing XRP (@XRP) for the quantum era? \n\nFrom network security to future upgrades, here's what you need to know about XRP's $XRP quantum plan 👇",
+    "url": "https://x.com/BSCNews/status/2129894136673439805"
   }
 ]
