@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796457799825-59axec",
-    "source": "x",
-    "ts": "2026-12-05T08:03:19.825Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-05T08:00:03.000Z",
-    "reason": "No notable move in Bitcoin's price, price is well within the recent range.",
-    "text": "🚨 LATEST: Elon Musk is BULLISH on Bitcoin.\n\nHe backed Gemini co-founder Tyler Winklevoss's view that BTC could stage a rapid recovery once investors regain confidence in its ability to upgrade its cryptography.\n\nWinklevoss argues that Bitcoin's roughly 40% decline over the past",
-    "url": "https://x.com/coinbureau/status/2129123621897703688"
-  },
-  {
-    "id": "x-1796458342273-8lkcwf",
-    "source": "x",
-    "ts": "2026-12-05T08:12:22.273Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-05T08:00:03.000Z",
-    "reason": "No notable move or specific event is reported.",
-    "text": "🚨 LATEST: Elon Musk is BULLISH on Bitcoin.\n\nHe backed Gemini co-founder Tyler Winklevoss's view that BTC could stage a rapid recovery once investors regain confidence in its ability to upgrade its cryptography.\n\nWinklevoss argues that Bitcoin's roughly 40% decline over the past",
-    "url": "https://x.com/coinbureau/status/2129123621897703688"
-  },
-  {
-    "id": "x-1796458919629-hpfyi6",
-    "source": "x",
-    "ts": "2026-12-05T08:21:59.629Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-05T08:14:00.000Z",
-    "reason": "No notable move, post-quantum planning is not typically newsworthy without concrete outcomes or risks.",
-    "text": "Polkadot flexes post-quantum planning since 2025.\n\n@Polkadot, in response to massive new fears around the quantum risk to blockchain...\n\n... has highlighted the @Web3foundation 2025-published paper on a post-quantum roadmap for $DOT specifically.\n\nFortunately for the Polkadot",
-    "url": "https://x.com/BSCNews/status/2129127132265599398"
-  },
-  {
     "id": "x-1796459527394-08mzzm",
     "source": "x",
     "ts": "2026-12-05T08:32:07.394Z",
@@ -7684,5 +7645,52 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "When there's risk around cryptography, you want to be in an industry that moves fast and is filled with the world's best cryptographers.\n\nSounds familiar. . . . . . . .🤔",
     "url": "https://x.com/coinbase/status/2129935056017760578"
+  },
+  {
+    "id": "x-1796652706491-19kyql",
+    "source": "x",
+    "ts": "2026-12-07T14:11:46.491Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T14:10:00.000Z",
+    "reason": "Significant liquidity event and potential security issue highlight",
+    "text": "🔥 JUST IN: 32,000 $BTC worth $1.5B moved out of quantum-vulnerable addresses in 30 days, the fastest pace since 2013, per @glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2129941499043266980",
+    "images": [
+      "https://pbs.twimg.com/media/HY7_Pk0XsAAlR5x.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796652708509-ot7ty2",
+    "source": "x",
+    "ts": "2026-12-07T14:11:48.509Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-07T14:07:39.000Z",
+    "reason": "No notable move or news event identified.",
+    "text": "Cronos just hit its best day in terms of revenue \n\nThe @CronosNetwork, which powers the Ult app, generated $981.59 in revenue on Dec. 3, its best day in three months.\n\nThis took weekly revenue from $1,500 to $1,809.\n\nBecause these numbers are small in absolute terms, a good day",
+    "url": "https://x.com/BSCNews/status/2129940906090316084"
+  },
+  {
+    "id": "x-1796652710331-r9jnnb",
+    "source": "x",
+    "ts": "2026-12-07T14:11:50.331Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-07T14:02:00.000Z",
+    "reason": "On-chain data point confirming significant wallet movement.",
+    "text": "DATA: Within 30 days, $BTC holders moved $1.5 bIllion from quantum-vulrenable addresses.",
+    "url": "https://x.com/BSCNews/status/2129939485664411773",
+    "images": [],
+    "video": null
   }
 ]
