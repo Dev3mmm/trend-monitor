@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796424166178-jsn261",
-    "source": "x",
-    "ts": "2026-12-04T22:42:46.178Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-04T22:34:00.000Z",
-    "reason": "Security vulnerabilities of major AI firms reported",
-    "text": "🇺🇸 JUST IN: Security reviews found Anthropic and OpenAI highly vulnerable to Chinese state hackers, the Financial Times reports.",
-    "url": "https://x.com/BSCNews/status/2128981170536776155",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796424744254-9f6und",
     "source": "x",
     "ts": "2026-12-04T22:52:24.254Z",
@@ -7616,5 +7600,23 @@
     "reason": "Generic opinion without supporting evidence or data.",
     "text": "JUST IN: Michael Saylor says Bitcoin $BTC  is secure today, but holders should have quantum-resistant options ready before they are needed.",
     "url": "https://x.com/BSCNews/status/2129842344849707032"
+  },
+  {
+    "id": "x-1796629943772-p98fey",
+    "source": "x",
+    "ts": "2026-12-07T07:52:23.772Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T07:49:00.000Z",
+    "reason": "No notable move in KASPA token; tweet discusses technical development without price impact.",
+    "text": "Kaspa May Have Found a Faster Path to Quantum Security\n\nKaspa (@kaspaunchained) $KAS community contributors including Ori Newman and Michael Sutton have developed a hash based alternative to MuHash for UTXO commitments.\n\nThe proposal is designed with future quantum computers in",
+    "url": "https://x.com/BSCNews/status/2129845616746619361",
+    "images": [
+      "https://pbs.twimg.com/media/HY60eaBaEAEF6Gh.png"
+    ],
+    "video": null
   }
 ]
