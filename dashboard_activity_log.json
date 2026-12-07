@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796326333409-2jbq3s",
-    "source": "x",
-    "ts": "2026-12-03T19:32:13.409Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-03T19:25:01.000Z",
-    "reason": "Notable institutional move in crypto infrastructure development.",
-    "text": "JUST IN: @XRP Ledger developers begin a test-network drill to move all 21 network keys to quantum-resistant cryptography.",
-    "url": "https://x.com/BSCNews/status/2128571222825013280",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796326336883-mwd31m",
-    "source": "x",
-    "ts": "2026-12-03T19:32:16.883Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-03T19:15:12.000Z",
-    "reason": "Zcash surpassing Hyperliquid in market cap, notable move in token valuation.",
-    "text": "🔥 UPDATE: Zcash flips Hyperliquid by market cap, $15.7B vs $15.5B.",
-    "url": "https://x.com/Cointelegraph/status/2128568752555852051",
-    "images": [
-      "https://pbs.twimg.com/media/HYox_rLWEAE_FSF.jpg",
-      "https://pbs.twimg.com/media/HYox_-JXwAACnP2.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796326340079-a76mbf",
     "source": "x",
     "ts": "2026-12-03T19:32:20.079Z",
@@ -7660,5 +7625,40 @@
     "reason": "No substantive content or action described.",
     "text": "Yup",
     "url": "https://x.com/elonmusk/status/2129738603026620554"
+  },
+  {
+    "id": "x-1796605337194-0kvoj4",
+    "source": "x",
+    "ts": "2026-12-07T01:02:17.194Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T01:00:59.000Z",
+    "reason": "Vitalik Buterin's comments on Ethereum security could impact user trust and development timelines.",
+    "text": "🚨 TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.",
+    "url": "https://x.com/Cointelegraph/status/2129742938003444021",
+    "images": [
+      "https://pbs.twimg.com/media/HY5d6U1X0AA4hmQ.jpg",
+      "https://pbs.twimg.com/media/HY5d6j5WoAAen5Y.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796605341686-7wav52",
+    "source": "x",
+    "ts": "2026-12-07T01:02:21.686Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-07T00:58:00.000Z",
+    "reason": "Prediction without evidence or basis",
+    "text": "📉 BEARISH: CoinEx founder Haipo Yang says $BTC will bottom between $20,000 and $30,000, most likely in Q3 2027. \"Wave C has only just begun.\"",
+    "url": "https://x.com/BSCNews/status/2129742184761147899",
+    "images": [],
+    "video": null
   }
 ]
