@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796427224884-txwvp6",
-    "source": "x",
-    "ts": "2026-12-04T23:33:44.884Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Rarma",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-04T23:24:50.000Z",
-    "reason": "A notable price drop for a cryptocurrency token.",
-    "text": "cosmos:native is now worth less than 1 USD.\n\nYikes.",
-    "url": "https://x.com/Rarma_/status/2128993964170838349",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796427725016-iqmfnx",
-    "source": "x",
-    "ts": "2026-12-04T23:42:05.016Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 77,
-    "originTimestamp": "2026-12-04T22:24:44.000Z",
-    "reason": "Significant institutional investment in Bitcoin.",
-    "text": "🚨 BREAKING: Trump Media has poured over $40 MILLION of Bitcoin into its loan collateral since Thursday as it faces a MARGIN CALL.\n\nThe company transferred $25 MILLION to cover a margin call on its $200 MILLION loan from Blockchain(.)com, per Reuters.\n\nOn-chain data shows 907 BTC",
-    "url": "https://x.com/coinbureau/status/2128997526087127281",
-    "images": [
-      "https://pbs.twimg.com/media/HYu3j7aa4AAS24L.png",
-      "https://pbs.twimg.com/media/HYu3liubEAA1ly5.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796427727071-omom04",
     "source": "x",
     "ts": "2026-12-04T23:42:07.071Z",
@@ -7621,5 +7586,39 @@
       "https://pbs.twimg.com/media/HY7As0yaUAAKH2J.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796634733993-q5evd6",
+    "source": "x",
+    "ts": "2026-12-07T09:12:13.993Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-07T09:07:00.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "NEW: Anthropic CEO Dario Amodei admits errors in leaked AI safety draft.",
+    "url": "https://x.com/BSCNews/status/2129865246080639271"
+  },
+  {
+    "id": "x-1796634737983-1h1o90",
+    "source": "x",
+    "ts": "2026-12-07T09:12:17.983Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-07T09:02:51.000Z",
+    "reason": "Security concerns highlighted by high-profile hacks may lead to improved practices.",
+    "text": "🎥  @Ledger VP Sébastien Badault told @itsciaranlyons Bybit and Binance \"cut corners\" on security, but both now take it \"a lot more seriously\" after their hacks.\n\n\"Unfortunately, people only start caring about security when they get hacked.\"",
+    "url": "https://x.com/Cointelegraph/status/2129864203020243169",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2129864103808086017/vid/avc1/1280x720/SOm46zH36Y-hQcLt.mp4?tag=16",
+      "duration": 46,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129864103808086017/img/_htFJucVuskAAD0t.jpg"
+    }
   }
 ]
