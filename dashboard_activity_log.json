@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796549579222-xxfr5u",
-    "source": "x",
-    "ts": "2026-12-06T09:32:59.222Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-06T09:27:00.000Z",
-    "reason": "No notable crypto-related event or move mentioned.",
-    "text": "🇮🇳JUST IN: India's GDP grew +7.9% YoY in Q2 2026, says Prime Minister @narendramodi.",
-    "url": "https://x.com/BSCNews/status/2129507891040202782"
-  },
-  {
-    "id": "x-1796550199436-2g3hzn",
-    "source": "x",
-    "ts": "2026-12-06T09:43:19.436Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-06T09:41:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🚨BREAKING: Bitcoin lost roughly $16,000 this week, about as much as its entire price at the 2022 bear market bottom.\n\nIt's on track for its worst week since the March 2020 COVID crash, down over 26% since last Sunday.\n\nHere's what happened after Bitcoin's 10 worst weeks since",
-    "url": "https://x.com/coinbureau/status/2129511414532608267"
-  },
-  {
-    "id": "x-1796550203655-49809v",
-    "source": "x",
-    "ts": "2026-12-06T09:43:23.655Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-06T09:30:00.000Z",
-    "reason": "Notable figure in Bitcoin history making a statement about Craig Wright.",
-    "text": "🔥 HUGE: The OG miner moving 10,000 $BTC from 2009 is the same guy who called Craig Wright \"a liar and a fraud\" in 2020, per Galaxy Research.",
-    "url": "https://x.com/Cointelegraph/status/2129508647076049068",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796550207637-1ouqjy",
     "source": "x",
     "ts": "2026-12-06T09:43:27.637Z",
@@ -7729,6 +7687,56 @@
     "text": "🛠️ JUST IN: @telcoin schedules wallet maintenance for Tuesday at 21:00 UTC and expects the downtime to be brief, two hours at most.",
     "url": "https://x.com/BSCNews/status/2130048083090428359",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796679717387-kqdcp3",
+    "source": "x",
+    "ts": "2026-12-07T21:41:57.387Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T21:40:53.000Z",
+    "reason": "Reasonable speculation, no concrete price movement or action mentioned",
+    "text": "🔥 TODAY: CZ says he has been accumulating Bitcoin on a near-daily basis over the past month through spot purchases without leverage or selling.",
+    "url": "https://x.com/Cointelegraph/status/2130054968673497549",
+    "images": [
+      "https://pbs.twimg.com/media/HY95s9wXIAATDxX.jpg",
+      "https://pbs.twimg.com/media/HY95tJ7W0AAQmZV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796679719959-lfa3l6",
+    "source": "x",
+    "ts": "2026-12-07T21:41:59.959Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-07T21:37:15.000Z",
+    "reason": "No notable move in ETH price within its recent range.",
+    "text": "Your Hisense TV Is Spying on What You Watch—And the Privacy Setting Is a Decoy",
+    "url": "https://x.com/DecryptMedia/status/2130054052582949208"
+  },
+  {
+    "id": "x-1796679724072-s2y4ov",
+    "source": "x",
+    "ts": "2026-12-07T21:42:04.072Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-07T21:35:00.000Z",
+    "reason": "Private transactions and new listing on Robinhood Legend highlight Injective's expanding ecosystem.",
+    "text": "Injective's week: Private sends, a Robinhood Legend listing, and quantum-safe keys\n\n@injective put its CypherOS privacy platform live on testnet, where users can shield $INJ and $USDC and send them privately with zero gas fees.\n\nINJ also went live on Robinhood Legend, the",
+    "url": "https://x.com/BSCNews/status/2130053486532501789",
+    "images": [
+      "https://pbs.twimg.com/media/HY9yQhEXsAA7Lao.jpg"
+    ],
     "video": null
   }
 ]
