@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796447559701-ckjgvb",
-    "source": "x",
-    "ts": "2026-12-05T05:12:39.702Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-05T05:08:05.000Z",
-    "reason": "Binance issues security advisory affecting user credentials",
-    "text": "⚠️ ALERT: Binance issues security advisory over outdated Android Chrome versions that expose saved passwords and account credentials.\n\nThe vulnerability can reportedly be triggered simply by opening a webpage, without downloading or installing anything.\n\nBinance advises users",
-    "url": "https://x.com/coinbureau/status/2129080344771231922",
-    "images": [
-      "https://pbs.twimg.com/media/HYwDROGa0AE2CTR.jpg",
-      "https://pbs.twimg.com/media/HYwDPesa0AE6dKX.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796448141869-pwgv5j",
-    "source": "x",
-    "ts": "2026-12-05T05:22:21.869Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-05T05:19:00.000Z",
-    "reason": "No notable move or specific event is indicated.",
-    "text": "🚨 BREAKING: One year ago, $BTC was $89,000.",
-    "url": "https://x.com/BSCNews/status/2129083091864170799"
-  },
-  {
     "id": "x-1796448778337-jup4oj",
     "source": "x",
     "ts": "2026-12-05T05:32:58.337Z",
@@ -7662,5 +7630,31 @@
     "url": "https://x.com/BSCNews/status/2129915053507744161",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796647360595-7sglcn",
+    "source": "x",
+    "ts": "2026-12-07T12:42:40.596Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T12:40:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Let's settle this: What should happen to Satoshi Nakamoto's Bitcoin? 👇",
+    "url": "https://x.com/Cointelegraph/status/2129918849214718329"
+  },
+  {
+    "id": "x-1796647363331-8yfsm5",
+    "source": "x",
+    "ts": "2026-12-07T12:42:43.331Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-07T12:35:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "JUST IN: $ZETA has surged over 50% in the past 24 hours.",
+    "url": "https://x.com/BSCNews/status/2129917591258825190"
   }
 ]
