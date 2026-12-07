@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796460149811-0ir131",
-    "source": "x",
-    "ts": "2026-12-05T08:42:29.811Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Elon Musk",
-    "ageMin": 96,
-    "originTimestamp": "2026-12-05T07:06:02.000Z",
-    "reason": "Price is well outside the recent trading range for BTC.",
-    "text": "𝕏",
-    "url": "https://x.com/elonmusk/status/2129133414452216240",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796460697688-5qfd8v",
-    "source": "x",
-    "ts": "2026-12-05T08:51:37.688Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-05T08:45:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "🚨Let's get this straight:\n\n2013: \"China will kill Bitcoin\"\n2014: \"Mt. Gox will kill Bitcoin\"\n2017: \"Block size war will kill Bitcoin\"\n2020: \"COVID will kill Bitcoin\"\n2022: \"FTX will kill Bitcoin\"\n\nAnd Now..\n2026: \"A computer that doesn't exist yet will kill Bitcoin\"\n\nEvery",
-    "url": "https://x.com/coinbureau/status/2129134933683954070"
-  },
-  {
-    "id": "x-1796462562482-bzhcqa",
-    "source": "x",
-    "ts": "2026-12-05T09:22:42.482Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 59,
-    "originTimestamp": "2026-12-05T08:23:27.000Z",
-    "reason": "No concrete or specific event, only opinion and speculation.",
-    "text": "这是好事，首先应该先普及目前抗量子对加密货币的影响，尤其是这次的下跌，只有很少部分是因为美国的货币政策，更多的都是因为对“抗量子”的恐慌，这种恐慌，在我的生涯中见过几次。\n\n最多的就是 USDT 和 USDC",
-    "url": "https://x.com/PhyrexNi/status/2129142172289311088"
-  },
-  {
     "id": "x-1796463130668-3etsyk",
     "source": "x",
     "ts": "2026-12-05T09:32:10.668Z",
@@ -7702,6 +7660,51 @@
     "images": [
       "https://pbs.twimg.com/media/HY8ShtMbsAAA1Qe.jpg",
       "https://pbs.twimg.com/media/HY8ShtTaMAAUAWI.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796653991647-wpx947",
+    "source": "x",
+    "ts": "2026-12-07T14:33:11.647Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T14:30:01.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Standard Chartered Restores Mobile Banking in Most Markets After Security Suspension.\n\nThe London-based bank said it temporarily suspended mobile and online banking in a number of markets as a precaution, citing \"the evolving cyber security environment.\"",
+    "url": "https://x.com/DecryptMedia/status/2129946534771134886"
+  },
+  {
+    "id": "x-1796653996239-iz0ncc",
+    "source": "x",
+    "ts": "2026-12-07T14:33:16.239Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T14:30:00.000Z",
+    "reason": "No notable move or specific factual claim is made.",
+    "text": "Interlink Sets Out Plan for Post-Quantum Security \n\nThe @Inter_Link Foundation has created a special team of five researchers last year in order to create post-quantum cryptographic signatures.\n\nNow the foundation emphasizes that post-quantum security is the main priority within",
+    "url": "https://x.com/BSCNews/status/2129946534363934974"
+  },
+  {
+    "id": "x-1796654000803-5ls7t6",
+    "source": "x",
+    "ts": "2026-12-07T14:33:20.803Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-07T14:23:27.000Z",
+    "reason": "Potential security update affecting Telegram's voice message feature.",
+    "text": "⚡️ UPDATE: Telegram founder Pavel Durov confirms that a reported voice message vulnerability has been patched, adding that the flaw was not Telegram-specific.",
+    "url": "https://x.com/Cointelegraph/status/2129944885461708876",
+    "images": [
+      "https://pbs.twimg.com/media/HY8VjB7aEAAmf59.jpg",
+      "https://pbs.twimg.com/media/HY8Vk59b0AAWQmm.png"
     ],
     "video": null
   }
