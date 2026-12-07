@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796489548295-smg6em",
-    "source": "x",
-    "ts": "2026-12-05T16:52:28.295Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-05T16:50:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🇺🇸 BREAKING: FBI officially warns \"Super Intelligence\" hackers have targeted the US government for 2 months, reportedly including the FBI itself.\n\nThe FBI's new alert says threat actors have \"weaponized SI to conduct agentic attacks,\" hitting government and law enforcement",
-    "url": "https://x.com/coinbureau/status/2129256987921707117"
-  },
-  {
-    "id": "x-1796490709613-5dtv0k",
-    "source": "x",
-    "ts": "2026-12-05T17:11:49.613Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-05T17:07:33.000Z",
-    "reason": "No notable move for a CEO statement without specific price or action reference.",
-    "text": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-    "url": "https://x.com/DecryptMedia/status/2129261406109204903",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796491312448-14rl35",
     "source": "x",
     "ts": "2026-12-05T17:21:52.448Z",
@@ -7734,5 +7705,34 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129977397017468928/img/hN1ldkmewRPIx9B3.jpg"
     }
+  },
+  {
+    "id": "x-1796662347868-i9rvvf",
+    "source": "x",
+    "ts": "2026-12-07T16:52:27.868Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T16:49:00.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "The @SUPRA_Labs team is taking the quantum threat seriously. Here's what you need to know about its roadmap plans...",
+    "url": "https://x.com/BSCNews/status/2129981511927484525"
+  },
+  {
+    "id": "x-1796662351325-xrbmf2",
+    "source": "x",
+    "ts": "2026-12-07T16:52:31.325Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-07T16:47:15.000Z",
+    "reason": "Price outside the recent range indicates potential significant move.",
+    "text": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
+    "url": "https://x.com/DecryptMedia/status/2129981072133808410",
+    "images": [],
+    "video": null
   }
 ]
