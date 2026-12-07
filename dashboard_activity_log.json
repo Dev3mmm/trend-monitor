@@ -1,61 +1,5 @@
 [
   {
-    "id": "x-1796419946005-b0v8cb",
-    "source": "x",
-    "ts": "2026-12-04T21:32:26.005Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T21:30:25.000Z",
-    "reason": "Notable institutional move regarding a high-profile figure in the crypto/economy space.",
-    "text": "🚨 UPDATE: Polymarket traders now see a 46% chance of Jensen Huang leaving Nvidia by the end of 2027 following his congressional testimony.",
-    "url": "https://x.com/Cointelegraph/status/2128965169338323430",
-    "images": [
-      "https://pbs.twimg.com/media/HYuaiI5WkAAcYXb.jpg",
-      "https://pbs.twimg.com/media/HYuaicgXgAE9WTI.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796419949437-ijribu",
-    "source": "x",
-    "ts": "2026-12-04T21:32:29.437Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T21:30:00.000Z",
-    "reason": "Regulatory and technical developments impacting Bitcoin security.",
-    "text": "Tether CEO Paolo Ardoino Calls Satoshi Wallet \"Our Canary in the Mine\": \"No Freeze.\"\n\nStrategy's Michael Saylor said he expects Bitcoin to \"phase out vulnerable signatures, protect legitimate owners’ ability to spend, and keep lost coins permanently out of circulation.\"",
-    "url": "https://x.com/DecryptMedia/status/2128965064308772941",
-    "images": [
-      "https://pbs.twimg.com/media/HYuUgngXQAAKB_q.png",
-      "https://pbs.twimg.com/media/HYuVOrGWYAAt3Pv.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796419955197-vi17vv",
-    "source": "x",
-    "ts": "2026-12-04T21:32:35.197Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Phyrex",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-04T21:21:09.000Z",
-    "reason": "Panic still ongoing as Bitcoin trading volume exceeds 400,000 with prices around 55,000-65,000 USD.",
-    "text": "从最新的 URPD 数据来看，恐慌仍然在持续，最近24小时的换手有将近 40 万枚 Bitcoin ，虽然我记不清楚这是不是最高的换手数据，但肯定是属于最高的区间之一。\n\n这就说明起码到目前，投资者的恐慌并没有结束，不过恐慌投资者的组成还是和昨天相似，持仓价格在 55,000 美元到 65,000",
-    "url": "https://x.com/PhyrexNi/status/2128964204086649121",
-    "images": [
-      "https://pbs.twimg.com/media/HYuZp1PbsAE_lT8.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796419958358-pdj03j",
     "source": "x",
     "ts": "2026-12-04T21:32:38.358Z",
@@ -7654,5 +7598,58 @@
       "https://pbs.twimg.com/media/HY6TqMPagAAlBIk.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796621555467-c2izct",
+    "source": "x",
+    "ts": "2026-12-07T05:32:35.468Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T05:30:00.000Z",
+    "reason": "Elon Musk's opinion on Bitcoin's cryptography is not considered a notable news event.",
+    "text": "🚨 LATEST: Elon Musk thinks Bitcoin has \"plenty of time\" to deal with the AI threat to its cryptography.",
+    "url": "https://x.com/Cointelegraph/status/2129810636552933612",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/1280x720/d1Us9QHpgR-6lME-.mp4?tag=29",
+      "duration": 5642,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129729024972779520/img/Ns0w3pQtKOfwr53w.jpg"
+    }
+  },
+  {
+    "id": "x-1796621561966-5w330k",
+    "source": "x",
+    "ts": "2026-12-07T05:32:41.966Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T05:29:31.000Z",
+    "reason": "Vitalik Buterin's announcement about quantum-resistant security upgrades for Ethereum is a significant development in the blockchain industry.",
+    "text": "🚨 BREAKING: Vitalik Buterin says Ethereum, $ETH, will accelerate its shift to quantum-resistant, hash-based security after warnings that elliptic curves like BN254 have been significantly weakened.\n\nA major quantum-resistance security test targeting 65,536 validators is expected",
+    "url": "https://x.com/coinbureau/status/2129810514721272138",
+    "images": [
+      "https://pbs.twimg.com/media/HY6a7xvbIAACFTQ.png",
+      "https://pbs.twimg.com/media/HY6bA9AaYAEvk4y.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796621565888-1zsm8f",
+    "source": "x",
+    "ts": "2026-12-07T05:32:45.888Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-07T05:26:00.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "JUST IN: Vitalik Buterin expects cryptography to survive and believes the AI threat will be a one-time event.",
+    "url": "https://x.com/BSCNews/status/2129809629261824459"
   }
 ]
