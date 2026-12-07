@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796553171083-t7c3rn",
-    "source": "x",
-    "ts": "2026-12-06T10:32:51.083Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-06T10:30:00.000Z",
-    "reason": "Potential regulatory or security impact on major infrastructure.",
-    "text": "🚨 HOT TAKE: Quantum hackers have bigger fish than Bitcoin, according to former @PwC global crypto leader @HenriArslanian.\n\nHe told @itsciaranlyons that he'd go after military facilities and government data first.",
-    "url": "https://x.com/Cointelegraph/status/2129523748495655141",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2129503196812849152/vid/avc1/1280x720/vnPuTscHtw0JKELW.mp4?tag=29",
-      "duration": 63,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129503196812849152/img/MAOx762IL04ooH85.jpg"
-    }
-  },
-  {
-    "id": "x-1796553174782-142g0t",
-    "source": "x",
-    "ts": "2026-12-06T10:32:54.782Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-06T10:26:00.000Z",
-    "reason": "Noteworthy ETH exploit and price move.",
-    "text": "🚨 The biggest single liquidation of the past 24 hours was an $11.92 MILLION bet on Ethereum, and ETH is already trading back above its wipeout price.\n\nThe long position was wiped out at $1,378.53, as nearly 200,000 traders were liquidated, per CoinGlass.\n\nETH went on to fall to",
-    "url": "https://x.com/coinbureau/status/2129522739191107927",
-    "images": [
-      "https://pbs.twimg.com/media/HY2Q4xwbQAA20vh.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796553743419-q84yuc",
     "source": "x",
     "ts": "2026-12-06T10:42:23.419Z",
@@ -7728,5 +7689,39 @@
     "reason": "Noise: meme without content.",
     "text": "😂",
     "url": "https://x.com/elonmusk/status/2130060511383568688"
+  },
+  {
+    "id": "x-1796682121529-auxfjz",
+    "source": "x",
+    "ts": "2026-12-07T22:22:01.529Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-07T22:15:53.000Z",
+    "reason": "Coinbase's commitment to research could impact Bitcoin's security in the future.",
+    "text": "⚡️ NEW: Coinbase commits $1M to Localhost Research to accelerate Bitcoin’s post-quantum security development.",
+    "url": "https://x.com/Cointelegraph/status/2130063776674185338",
+    "images": [
+      "https://pbs.twimg.com/media/HY-BttuXsAA869I.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796682127509-1c3ri9",
+    "source": "x",
+    "ts": "2026-12-07T22:22:07.509Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-07T22:15:00.000Z",
+    "reason": "Notable security update and potential change in @zksync's protocol.",
+    "text": "🛡️ NOW: @zksync plans to add a second, hash-based proof to its chains by year-end, after @ethereumfndn flagged the BN254 curve as insecure. $ZK holders need to take no action.",
+    "url": "https://x.com/BSCNews/status/2130063553885282801",
+    "images": [],
+    "video": null
   }
 ]
