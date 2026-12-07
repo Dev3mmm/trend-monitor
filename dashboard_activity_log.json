@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796559691205-duddxv",
-    "source": "x",
-    "ts": "2026-12-06T12:21:31.205Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-06T12:13:00.000Z",
-    "reason": "The tweet mentions a significant interest rate increase, which could impact crypto markets.",
-    "text": "🚨JUST IN: Japanese interest rates expected to reach a 31-year high of 1.5% in December.",
-    "url": "https://x.com/BSCNews/status/2129549666505142641",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796560332244-0rct9l",
     "source": "x",
     "ts": "2026-12-06T12:32:12.244Z",
@@ -7734,5 +7718,18 @@
       "https://pbs.twimg.com/media/HY7zBwVXsAAfS_A.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796686334471-l7sj52",
+    "source": "x",
+    "ts": "2026-12-07T23:32:14.471Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T23:30:14.000Z",
+    "reason": "No notable move in the tweet provided.",
+    "text": "🚨 JUST IN: Goldman Sachs forecasts China’s GDP growth to slow from 4.6% in 2026 to 4.5% in 2027. The bank expects lower interest rates, a stronger yuan and mid-to-high teen returns for Chinese equities in 2027.",
+    "url": "https://x.com/Cointelegraph/status/2130082488659685592"
   }
 ]
