@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796550207637-1ouqjy",
-    "source": "x",
-    "ts": "2026-12-06T09:43:27.637Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Binance",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-06T09:28:38.000Z",
-    "reason": "No notable news or move, price within recent range.",
-    "text": "Binance partnered with Emirates Red Crescent for the HODL for Good initiative, with $10 donated for every second users stayed on the HODL bar, working toward a fundraising target in support of ERC’s winter mission.\n\nThank you to everyone who participated and helped make this",
-    "url": "https://x.com/binance/status/2129508302329462943",
-    "images": [
-      "https://pbs.twimg.com/media/HY2ITJYWAAAf4kJ.jpg",
-      "https://pbs.twimg.com/media/HY2IVADWMAA73T6.jpg",
-      "https://pbs.twimg.com/media/HY2IWMsWcAA9_9G.jpg",
-      "https://pbs.twimg.com/media/HY2IXugWUAACi7n.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796550211266-9clzhu",
-    "source": "x",
-    "ts": "2026-12-06T09:43:31.266Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Elon Musk",
-    "ageMin": 34,
-    "originTimestamp": "2026-12-06T09:08:46.000Z",
-    "reason": "Noteworthy institutional move in crypto security.",
-    "text": "X Money is highlighting its post-quantum security architecture to protect financial transactions against emerging cybersecurity threats.\n\nThe system uses TLS 1.3 exclusively for secure connections.\n\nIt implements X25519MLKEM768, a hybrid key exchange designed to protect data",
-    "url": "https://x.com/elonmusk/status/2129508003485536645",
-    "images": [
-      "https://pbs.twimg.com/media/HY2D5x3aIAA1O3m.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796550214019-wk43uf",
     "source": "x",
     "ts": "2026-12-06T09:43:34.019Z",
@@ -7738,5 +7699,31 @@
       "https://pbs.twimg.com/media/HY9yQhEXsAA7Lao.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796680446522-e43wny",
+    "source": "x",
+    "ts": "2026-12-07T21:54:06.522Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T21:53:00.000Z",
+    "reason": "No notable move related to crypto.",
+    "text": "🇺🇸 TODAY: With a shutdown deadline on Friday, President Trump says US troops would have to leave Asia, Africa, and Europe, \"including Ukraine and NATO.\"",
+    "url": "https://x.com/BSCNews/status/2130058015998972100"
+  },
+  {
+    "id": "x-1796680450901-emwxmc",
+    "source": "x",
+    "ts": "2026-12-07T21:54:10.901Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-07T21:46:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "🗳️ NOW: @dominic_w says AI makes fast upgrades vital for blockchains and predicts many will now build the kind of built-in governance that $ICP has since 2021.",
+    "url": "https://x.com/BSCNews/status/2130056254508630229"
   }
 ]
