@@ -1,68 +1,5 @@
 [
   {
-    "id": "x-1796410446410-59cssl",
-    "source": "x",
-    "ts": "2026-12-04T18:54:06.410Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T18:52:00.000Z",
-    "reason": "New use of a token/stablecoin in payroll verification",
-    "text": "Should your salary be visible on a public blockchain? @Zebec_HQ (solana:ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU) says private payroll is coming soon ⬇️",
-    "url": "https://x.com/BSCNews/status/2128925302126477612",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796410448538-htqs1c",
-    "source": "x",
-    "ts": "2026-12-04T18:54:08.538Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-04T18:50:18.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 LATEST: Bitcoin falls to the 19th spot among the world’s largest assets with a market cap of $1.002 trillion.",
-    "url": "https://x.com/Cointelegraph/status/2128924874848473279",
-    "images": [
-      "https://pbs.twimg.com/media/HYt14-TXcAAJjU4.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796410450334-atgsig",
-    "source": "x",
-    "ts": "2026-12-04T18:54:10.334Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-04T18:46:15.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
-    "url": "https://x.com/DecryptMedia/status/2128923855842353322"
-  },
-  {
-    "id": "x-1796410452226-v0iaf1",
-    "source": "x",
-    "ts": "2026-12-04T18:54:12.226Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-04T18:42:53.000Z",
-    "reason": "Concrete price drop below a significant threshold.",
-    "text": "🚨 BREAKING: Bitcoin (bitcoin:native) drops below $50,000, and its market cap slips under $1 trillion.",
-    "url": "https://x.com/BSCNews/status/2128923009222074631",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796325744790-tnz6vd",
     "source": "x",
     "ts": "2026-12-03T19:22:24.790Z",
@@ -7672,6 +7609,61 @@
     "images": [
       "https://pbs.twimg.com/media/HY5Lk8mW0AAkNuT.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796601750224-2bck1u",
+    "source": "x",
+    "ts": "2026-12-07T00:02:30.224Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T00:01:01.000Z",
+    "reason": "Generic quote without specific actionable information or data.",
+    "text": "⚡️ NOW: Coinbase CEO Brian Armstrong says AI will likely favor crypto over fiat.\n\n\"Cryptocurrency can be upgraded more quickly and you can reason about the risks since it's all transparent onchain.\"",
+    "url": "https://x.com/Cointelegraph/status/2129727843735044530"
+  },
+  {
+    "id": "x-1796601754042-gtzxeu",
+    "source": "x",
+    "ts": "2026-12-07T00:02:34.042Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T00:00:01.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Your Price Alerts just learned to talk.\n\nSmart Alert uses AI voice calls to notify you the moment assets move, no more staring at charts.\n\nExplore →",
+    "url": "https://x.com/binance/status/2129727595814035594"
+  },
+  {
+    "id": "x-1796601758855-ml3pah",
+    "source": "x",
+    "ts": "2026-12-07T00:02:38.855Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T00:00:01.000Z",
+    "reason": "No notable move in the crypto market or noteworthy event is mentioned.",
+    "text": "AI Raises Cryptographic Security Concerns, but Musk Remains Bullish on Bitcoin's Long-Term Prospects\n\nAs AI and superintelligence continue to advance, the security of traditional cryptographic systems is once again drawing attention. Cloudflare CEO Matthew Prince warned that",
+    "url": "https://x.com/WuBlockchain/status/2129727594421707048"
+  },
+  {
+    "id": "x-1796601764095-pv5zsd",
+    "source": "x",
+    "ts": "2026-12-07T00:02:44.095Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-06T23:52:00.000Z",
+    "reason": "Notable change in stablecoin holdings and value.",
+    "text": "💵 DATA: $14.7 BILLION has left stablecoins in 30 days, a 4.8% drop, per RootData. Tether's USDT shrank by $5.8 billion and USDC by $3.2 billion.",
+    "url": "https://x.com/BSCNews/status/2129725575354810718",
+    "images": [],
     "video": null
   }
 ]
