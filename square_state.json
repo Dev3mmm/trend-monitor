@@ -1,8 +1,5 @@
 {
   "seen": [
-    "x-1795482400827-li3uiq",
-    "x-1795483940414-h8kxo8",
-    "x-1795483947424-hsqksq",
     "x-1795485165861-yv9vfx",
     "x-1795485801410-rc6mnw",
     "x-1795485807569-053os8",
@@ -1999,19 +1996,12 @@
     "x-1796656256808-3qwcou",
     "x-1796656262336-uq5g2q",
     "x-1796656435001-f2xjdp",
-    "x-1796656440650-07gvhz"
+    "x-1796656440650-07gvhz",
+    "x-1796656980845-2njmk7",
+    "x-1796656986211-qixqz1",
+    "x-1796656991040-t5m64n"
   ],
   "queue": [
-    {
-      "text": "NHN Cloud Says Attacker Exploited Nvidia GPU Driver Flaw to Breach Korea's National AI Data Center.\n\nThe company said the attacker installed malware and compromised a hypervisor, but that no personal data leak has been confirmed so far.",
-      "url": "https://x.com/DecryptMedia/status/2129938997715841163",
-      "images": [
-        "https://pbs.twimg.com/media/HY7ra5bWIAAj-w5.jpg",
-        "https://pbs.twimg.com/media/HY7rbyWXMAAynlP.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796652142569
-    },
     {
       "text": "🔥 JUST IN: 32,000 $BTC worth $1.5B moved out of quantum-vulnerable addresses in 30 days, the fastest pace since 2013, per @glassnode.",
       "url": "https://x.com/Cointelegraph/status/2129941499043266980",
@@ -2069,6 +2059,18 @@
       ],
       "video": null,
       "enqueuedAt": 1796655304826
+    },
+    {
+      "text": "⚡️ THROWBACK: In June, @saylor told @itsciaranlyons that quantum computing fears were an “imaginary problem,” arguing that Bitcoin had overcome every other major threat.\n\n“The reason we're talking about quantum computers is cause there's nothing else threatens Bitcoin.”",
+      "url": "https://x.com/Cointelegraph/status/2129959689047666746",
+      "images": [],
+      "video": {
+        "url": "https://video.twimg.com/amplify_video/2129959659956064257/vid/avc1/1280x720/et_5U2hWP_-1a2UZ.mp4?tag=16",
+        "duration": 61,
+        "gif": false,
+        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129959659956064257/img/HDZIC4sL66mtxgqe.jpg"
+      },
+      "enqueuedAt": 1796656991643
     }
   ],
   "posted": [
@@ -2665,7 +2667,17 @@
       "at": 1796655304826,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/396345868621602?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "NHN Cloud Says Attacker Exploited Nvidia GPU Driver Flaw to Breach Korea's National AI Data Center.\n\nThe company said the attacker installed malware and compromised a hypervisor, but that no personal data leak has been confirmed so far.",
+      "final": "NHN Cloud Says Attacker Exploited Nvidia GPU Driver Flaw to Breach Korea's National AI Data Center.\n\nThe company said the attacker installed malware and compromised a hypervisor, but that no personal data leak has been confirmed so far.\n\n#Crypto #Hack",
+      "images": [
+        "https://pbs.twimg.com/media/HY7ra5bWIAAj-w5.jpg",
+        "https://pbs.twimg.com/media/HY7rbyWXMAAynlP.jpg"
+      ],
+      "at": 1796656991643,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796655304826
+  "lastPostAt": 1796656991643
 }
