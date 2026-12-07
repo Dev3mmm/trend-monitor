@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796488305055-py276j",
-    "source": "x",
-    "ts": "2026-12-05T16:31:45.055Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-05T16:24:00.000Z",
-    "reason": "Notable price movement and positive market reaction.",
-    "text": "Algorand surges +45% as quantum narrative pays off!\n\n@Algorand, which has long been praised for its advancements in post-quantum design, is pumping while the rest of the market tanks viciously.\n\nalgorand:native has been making quantum-ready developments for several years, and it",
-    "url": "https://x.com/BSCNews/status/2129250444841206166",
-    "images": [
-      "https://pbs.twimg.com/media/HYyOSmHWYAAb_47.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796489543534-7be4hg",
-    "source": "x",
-    "ts": "2026-12-05T16:52:23.534Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-05T16:51:00.000Z",
-    "reason": "No notable move in the price of $PI.",
-    "text": "PRICE UPDATE: $PI has dropped under 6% in the last 24 hours, about a third of Bitcoin's 16% fall.",
-    "url": "https://x.com/BSCNews/status/2129257239362027869"
-  },
-  {
     "id": "x-1796489548295-smg6em",
     "source": "x",
     "ts": "2026-12-05T16:52:28.295Z",
@@ -7728,5 +7697,42 @@
     "url": "https://x.com/DecryptMedia/status/2129975849881379130",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796661742996-2sotnp",
+    "source": "x",
+    "ts": "2026-12-07T16:42:22.996Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T16:40:55.000Z",
+    "reason": "Notable outflow from emerging markets impacting potential investor interest in crypto.",
+    "text": "🚨 BIG: Foreign investors withdrew $22.8 billion from emerging markets in November, marking the fourth consecutive month of outflows and the longest streak since 2022, per IIF.",
+    "url": "https://x.com/Cointelegraph/status/2129979479992705491",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796661748477-0nzoxv",
+    "source": "x",
+    "ts": "2026-12-07T16:42:28.477Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-07T16:36:16.000Z",
+    "reason": "Concrete statement about a potential Bitcoin upgrade timeframe.",
+    "text": "JUST IN: AnchorWatch CEO Rob Hamilton says a post-quantum Bitcoin upgrade \"could be done well before the end of next year.\"\n\n\"I think there's a world where Bitcoin could even have this upgrade and activation done before even Cloudflare finishes their work by the end of March.\" 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2129978309241156047",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2129977397017468928/vid/avc1/1280x720/IiVv6i-KXSf3IZiD.mp4?tag=29",
+      "duration": 71,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129977397017468928/img/hN1ldkmewRPIx9B3.jpg"
+    }
   }
 ]
