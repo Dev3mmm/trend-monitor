@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796485342802-8pa19h",
-    "source": "x",
-    "ts": "2026-12-05T15:42:22.802Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-05T15:29:20.000Z",
-    "reason": "FUD is not a specific or concrete event.",
-    "text": "\"Déjà FUD\"",
-    "url": "https://x.com/saylor/status/2129236686974718114"
-  },
-  {
-    "id": "x-1796485345197-vsfzpc",
-    "source": "x",
-    "ts": "2026-12-05T15:42:25.197Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 64,
-    "originTimestamp": "2026-12-05T14:38:00.000Z",
-    "reason": "Notable regulatory action extending sanctions duration.",
-    "text": "🇺🇸 BREAKING: FinCEN extends its MEXC ( @MEXC ) order to January 9, 2027, keeping the door to the US financial system open as the exchange strengthens compliance.",
-    "url": "https://x.com/BSCNews/status/2129235871069016482",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796485347015-hvqjw8",
     "source": "x",
     "ts": "2026-12-05T15:42:27.015Z",
@@ -7712,6 +7683,42 @@
     "url": "https://x.com/BSCNews/status/2129968174443413748",
     "images": [
       "https://pbs.twimg.com/media/HY8g5zEXsAAa3pG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796660550020-dkw0uu",
+    "source": "x",
+    "ts": "2026-12-07T16:22:30.020Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T16:20:55.000Z",
+    "reason": "New functionality announcement for Zcash addresses.",
+    "text": "⚡️ NEW: Zcash Labs says post-quantum transparent addresses are expected to launch on Zcash’s public testnet within 48 hours.",
+    "url": "https://x.com/Cointelegraph/status/2129974444080726167",
+    "images": [
+      "https://pbs.twimg.com/media/HY8wd7dWAAAt5qC.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796660556090-ncagek",
+    "source": "x",
+    "ts": "2026-12-07T16:22:36.090Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-07T16:17:00.000Z",
+    "reason": "TPS record breaking and significant for blockchain scalability.",
+    "text": "Algorand Hits TPS Record as ALGO Pumps.\n\n@Algorand has broken its own scalability record this past week:\n\n- Peak TPS: 25,000+\n- 10-Block Average: 21,000 TPS\n\nFor context, the ALGO token is up around +50% in the past week at time of writing.",
+    "url": "https://x.com/BSCNews/status/2129973459245555960",
+    "images": [
+      "https://pbs.twimg.com/media/HY70EauXIAEO54t.jpg"
     ],
     "video": null
   }
