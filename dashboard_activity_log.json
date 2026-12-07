@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796417540966-krkbw0",
-    "source": "x",
-    "ts": "2026-12-04T20:52:20.966Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-04T20:44:00.000Z",
-    "reason": "Potential release news for the Internet Computer token.",
-    "text": "TODAY: @dominic_w tells Internet Computer ($ICP) followers to expect \"big new releases this December.\"",
-    "url": "https://x.com/BSCNews/status/2128953487832592524",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796418138775-qv0c8d",
     "source": "x",
     "ts": "2026-12-04T21:02:18.775Z",
@@ -7644,5 +7628,21 @@
     "reason": "No notable crypto-related move or event.",
     "text": "🔐 MARCH 15: Google Chrome will stop trusting website certificates signed with ECDSA P-256 authority keys from March 15, 2027. Google's own certificate service uses those keys today.",
     "url": "https://x.com/BSCNews/status/2129786224990912955"
+  },
+  {
+    "id": "x-1796617332456-cqssln",
+    "source": "x",
+    "ts": "2026-12-07T04:22:12.456Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-07T04:12:58.000Z",
+    "reason": "Vitalik Buterin's warning about Ethereum's validator cryptography raises security concerns.",
+    "text": "JUST IN: Vitalik Buterin warns Ethereum's $ETH validator cryptography may no longer be safe, urging a faster shift to quantum-resistant security.",
+    "url": "https://x.com/BSCNews/status/2129791252304670857",
+    "images": [],
+    "video": null
   }
 ]
