@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796484139509-p4aylq",
-    "source": "x",
-    "ts": "2026-12-05T15:22:19.509Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-05T15:12:11.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "📰 DFINITY founder Dominic Williams says big new $ICP releases are coming this December, and expects AI models to join Internet Computer governance from 2027. 🚀",
-    "url": "https://x.com/BSCNews/status/2129234425699237943",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796484141569-8kcv62",
-    "source": "x",
-    "ts": "2026-12-05T15:22:21.570Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 75,
-    "originTimestamp": "2026-12-05T14:06:55.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Bitcoin is hope.",
-    "url": "https://x.com/saylor/status/2129233944319013113"
-  },
-  {
-    "id": "x-1796484145428-70ohar",
-    "source": "x",
-    "ts": "2026-12-05T15:22:25.428Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-05T15:17:44.000Z",
-    "reason": "Crypto security incident with wallet movements.",
-    "text": "🚨JUST IN: Today's \"Satoshi\" wallet movement was a FALSE alarm, as 181 dormant Bitcoin wallets holding 12,591 $BTC have woken up since Thursday.\n\nArkham has pulled the \"Satoshi\" label from the 2009 wallet that moved 50 BTC, and called a tweet claiming its system was hacked to add",
-    "url": "https://x.com/coinbureau/status/2129233768414388457",
-    "images": [
-      "https://pbs.twimg.com/media/HYyOz5ubQAAuoXj.png",
-      "https://pbs.twimg.com/media/HYyOz4tbkAAr4vI.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796484148528-znlduq",
     "source": "x",
     "ts": "2026-12-05T15:22:28.528Z",
@@ -7708,5 +7660,47 @@
     "url": "https://x.com/saylor/status/2129960036243796241",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796658366470-t58hrq",
+    "source": "x",
+    "ts": "2026-12-07T15:46:06.470Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T15:45:00.000Z",
+    "reason": "Potential regulatory and industry disruption with tokenization of ETFs.",
+    "text": "🇰🇷LATEST: @Securitize and South Korean asset manager Hanwa sign non-binding MOU to explore tokenization of US-listed ETFs.",
+    "url": "https://x.com/BSCNews/status/2129965405976363366",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796658369503-nqjf6k",
+    "source": "x",
+    "ts": "2026-12-07T15:46:09.503Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 39,
+    "originTimestamp": "2026-12-07T15:06:19.000Z",
+    "reason": "No notable move or concrete information provided.",
+    "text": "NEW: @elonmusk pushes back on the Bitcoin encryption panic, telling Tim Pool, \"Bitcoin will be fine.\"\n\nHe says there's plenty of time to address the risks and that people don't need to worry about Bitcoin, while acknowledging some cryptographic systems are more vulnerable than",
+    "url": "https://x.com/BitcoinMagazine/status/2129964776474234955"
+  },
+  {
+    "id": "x-1796658372280-nsu989",
+    "source": "x",
+    "ts": "2026-12-07T15:46:12.280Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-07T15:40:52.000Z",
+    "reason": "No notable move in ETH price mentioned.",
+    "text": "🚨 INSIGHT: AI-related threats to Bitcoin’s cryptography are harder to predict than quantum attacks, according to cryptography researcher Ethan Heilman.\n\nAI could potentially uncover weaknesses in Bitcoin’s signature system without the need for a quantum computer.",
+    "url": "https://x.com/Cointelegraph/status/2129964365558247725"
   }
 ]
