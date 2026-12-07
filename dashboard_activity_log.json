@@ -1,66 +1,5 @@
 [
   {
-    "id": "x-1796491312448-14rl35",
-    "source": "x",
-    "ts": "2026-12-05T17:21:52.448Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-05T17:13:34.000Z",
-    "reason": "Notable institutional security upgrade and increased security spending.",
-    "text": "🚨 JUST IN: Binance is moving its cold wallets to fresh addresses as a post-quantum security upgrade and putting at least $10M toward Bitcoin and Ethereum security work.",
-    "url": "https://x.com/Cointelegraph/status/2129262918743257192",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796491945355-udo04n",
-    "source": "x",
-    "ts": "2026-12-05T17:32:25.355Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-05T17:30:29.000Z",
-    "reason": "Vague opinion with no basis given",
-    "text": "⚡ TYLER WINKLEVOSS: \"Once the bitcoin community and core devs can demonstrate convincingly to the market that they can [upgrade its encryption schemes over the next 6-12 months], the price will rebound quickly.\"\n\nDo you think they can?",
-    "url": "https://x.com/Cointelegraph/status/2129267175202451590"
-  },
-  {
-    "id": "x-1796492567092-cocajt",
-    "source": "x",
-    "ts": "2026-12-05T17:42:47.092Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-05T17:40:19.000Z",
-    "reason": "Notable threat to internet cryptography by AI models.",
-    "text": "🚨 JUST IN: Anthropic and OpenAI say their AI models found weaknesses in some internet cryptography, but call it no immediate threat to the public.\n\nBoth are still moving their own post-quantum migration up to the first half of 2027.",
-    "url": "https://x.com/Cointelegraph/status/2129269650764530076",
-    "images": [
-      "https://pbs.twimg.com/media/HYyvdboXAAA3xFI.png",
-      "https://pbs.twimg.com/media/HYyvdpvXsAAmRUB.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796492571765-hvpqj3",
-    "source": "x",
-    "ts": "2026-12-05T17:42:51.765Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-05T17:37:43.000Z",
-    "reason": "No notable move or specific event is mentioned.",
-    "text": "Anthropic and OpenAI Issue Joint Statement on Cryptographic Weaknesses, Say They Pose No Immediate Threat to the Public\n\nAnthropic and OpenAI said in a joint statement that, in recent months, their researchers had independently discovered weaknesses in the underlying mathematics",
-    "url": "https://x.com/WuBlockchain/status/2129268997975875811"
-  },
-  {
     "id": "x-1796492576271-h27co6",
     "source": "x",
     "ts": "2026-12-05T17:42:56.271Z",
@@ -7734,5 +7673,57 @@
     "url": "https://x.com/DecryptMedia/status/2129981072133808410",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796662923916-g1t9rd",
+    "source": "x",
+    "ts": "2026-12-07T17:02:03.916Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 62,
+    "originTimestamp": "2026-12-07T15:59:35.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "9th flight of this rocket",
+    "url": "https://x.com/elonmusk/status/2129984226762056089"
+  },
+  {
+    "id": "x-1796662925732-2aarnv",
+    "source": "x",
+    "ts": "2026-12-07T17:02:05.732Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 62,
+    "originTimestamp": "2026-12-07T15:59:35.000Z",
+    "reason": "No notable move in ETH price within its recent range.",
+    "text": "Falcon 9’s first stage has landed on Landing Zone 4",
+    "url": "https://x.com/elonmusk/status/2129984145547768246"
+  },
+  {
+    "id": "x-1796662927680-446jat",
+    "source": "x",
+    "ts": "2026-12-07T17:02:07.680Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 52,
+    "originTimestamp": "2026-12-07T16:09:36.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "AnchorWatch CEO Rob Hamilton on why hash-based signatures are a leading post-quantum option for Bitcoin:\n\n\"Hash-based signatures are actually older and more understood in that sense than elliptic curve cryptography, which is what Bitcoin uses today.\"\n\n\"Bitcoin already relies on",
+    "url": "https://x.com/BitcoinMagazine/status/2129983213624033405"
+  },
+  {
+    "id": "x-1796662929964-b7smho",
+    "source": "x",
+    "ts": "2026-12-07T17:02:09.964Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 19,
+    "originTimestamp": "2026-12-07T16:42:55.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "[EXCLUSIVE INTERVIEW]  \n\nCan AI break crypto, or will it force us to build stronger cryptography?  \n\nI sat down with @cz_binance on my new podcast, Inside the Mind of Success, to discuss: \n\n• The encryption scare and whether crypto is really at risk \n• Why he expects stronger",
+    "url": "https://x.com/coinbureau/status/2129982624957600237"
   }
 ]
