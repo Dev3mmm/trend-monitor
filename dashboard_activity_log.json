@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796422419461-kesny2",
-    "source": "x",
-    "ts": "2026-12-04T22:13:39.462Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-04T22:06:53.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🇨🇳 TODAY: China tried to shoot down a missile with a weapon fired from a satellite, Reuters reports.",
-    "url": "https://x.com/BSCNews/status/2128974347171749961"
-  },
-  {
-    "id": "x-1796422423595-3xuyn4",
-    "source": "x",
-    "ts": "2026-12-04T22:13:43.595Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-04T22:00:29.000Z",
-    "reason": "Specific data point on Bitcoin's long-term holder sentiment.",
-    "text": "🚨 ALERT: 46% of Bitcoin’s long-term holder supply is currently held at a loss, the highest percentage since March 2019, per CryptoQuant data.",
-    "url": "https://x.com/Cointelegraph/status/2128972735862669624",
-    "images": [
-      "https://pbs.twimg.com/media/HYuha6RXkAAt6ld.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796422426944-33t0ju",
-    "source": "x",
-    "ts": "2026-12-04T22:13:46.944Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-04T22:00:28.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🚨 BREAKING: $3.3 TRILLION Nvidia's board is investigating CEO Jensen Huang over a possible CONFLICT OF INTEREST and employee relationships.\n\nHere's what Nvidia's new SEC filing reveals:\n\n- The board is checking if Huang's relationship with an ex-Megaspeed executive broke US law",
-    "url": "https://x.com/coinbureau/status/2128972733740716439"
-  },
-  {
     "id": "x-1796422430579-augk79",
     "source": "x",
     "ts": "2026-12-04T22:13:50.579Z",
@@ -7624,5 +7580,50 @@
     "reason": "No notable move or concrete event described.",
     "text": "Well done!",
     "url": "https://x.com/elonmusk/status/2129826412575990047"
+  },
+  {
+    "id": "x-1796626919934-jx6tup",
+    "source": "x",
+    "ts": "2026-12-07T07:01:59.934Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-07T07:01:15.000Z",
+    "reason": "Notable institutional crypto investment by a major entity.",
+    "text": "🔥 TODAY: Japan's Remixpoint adds 127.5 $BTC to its treasury in a ¥1 billion purchase.",
+    "url": "https://x.com/Cointelegraph/status/2129833601621504167",
+    "images": [
+      "https://pbs.twimg.com/media/HY6wXq-WMAA5C0d.jpg",
+      "https://pbs.twimg.com/media/HY6wX3XXYAE4s3z.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796626924922-7fdfo4",
+    "source": "x",
+    "ts": "2026-12-07T07:02:04.922Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-07T07:00:00.000Z",
+    "reason": "No notable move in the price of BTC or ETH mentioned.",
+    "text": "WuBlockchain Weekly Outlook: Jobs are weakening. Inflation remains sticky. The Fed's dot plot arrives before U.S. CPI, while Broadcom reports after 221% growth in AI semiconductor revenue. Strong AI earnings may help, but higher rates could still pressure valuations.",
+    "url": "https://x.com/WuBlockchain/status/2129833288181456940"
+  },
+  {
+    "id": "x-1796626929998-c925an",
+    "source": "x",
+    "ts": "2026-12-07T07:02:09.998Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 16,
+    "originTimestamp": "2026-12-07T06:45:44.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Vitalik Reveals Why Ethereum Needs a Faster Security Upgrade\n\nEthereum (@ethereum) co-founder Vitalik Buterin (@VitalikButerin) says researchers are accelerating plans to replace the network’s validator cryptography. \n\nThe current BLS12-381 system is no longer considered",
+    "url": "https://x.com/BSCNews/status/2129829694199746744"
   }
 ]
