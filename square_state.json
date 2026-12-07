@@ -2003,16 +2003,6 @@
   ],
   "queue": [
     {
-      "text": "🚨 TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.",
-      "url": "https://x.com/Cointelegraph/status/2129742938003444021",
-      "images": [
-        "https://pbs.twimg.com/media/HY5d6U1X0AA4hmQ.jpg",
-        "https://pbs.twimg.com/media/HY5d6j5WoAAen5Y.png"
-      ],
-      "video": null,
-      "enqueuedAt": 1796605342206
-    },
-    {
       "text": "🚨 LATEST: Michael Saylor says \"Bitcoin is secure today\" and the Quantum Transition aims to give holders new ways to protect their BTC, not force a migration.",
       "url": "https://x.com/Cointelegraph/status/2129750479697576399",
       "images": [
@@ -2432,7 +2422,17 @@
       "at": 1796605903039,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/396143454661726?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.",
+      "final": "🚨 TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.\n\n#Ethereum $ETH",
+      "images": [
+        "https://pbs.twimg.com/media/HY5d6U1X0AA4hmQ.jpg",
+        "https://pbs.twimg.com/media/HY5d6j5WoAAen5Y.png"
+      ],
+      "at": 1796607757475,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796605903039
+  "lastPostAt": 1796607757475
 }
