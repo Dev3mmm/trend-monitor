@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796421784219-b3nzp7",
-    "source": "x",
-    "ts": "2026-12-04T22:03:04.219Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T22:00:29.000Z",
-    "reason": "Specific data point on Bitcoin's long-term holder losses.",
-    "text": "🚨 ALERT: 46% of Bitcoin’s long-term holder supply is currently held at a loss, the highest percentage since March 2019, per CryptoQuant data.",
-    "url": "https://x.com/Cointelegraph/status/2128972735862669624",
-    "images": [
-      "https://pbs.twimg.com/media/HYuha6RXkAAt6ld.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796421786972-jwsxzs",
-    "source": "x",
-    "ts": "2026-12-04T22:03:06.972Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T22:00:28.000Z",
-    "reason": "Nvidia's board investigating CEO over potential conflict of interest.",
-    "text": "🚨 BREAKING: $3.3 TRILLION Nvidia's board is investigating CEO Jensen Huang over a possible CONFLICT OF INTEREST and employee relationships.\n\nHere's what Nvidia's new SEC filing reveals:\n\n- The board is checking if Huang's relationship with an ex-Megaspeed executive broke US law",
-    "url": "https://x.com/coinbureau/status/2128972733740716439",
-    "images": [
-      "https://pbs.twimg.com/media/HYuhacba0AAJ_vr.png",
-      "https://pbs.twimg.com/media/HYug7C1bgAAY2Ov.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796421789309-e5dsb6",
     "source": "x",
     "ts": "2026-12-04T22:03:09.309Z",
@@ -7639,5 +7602,34 @@
     "reason": "No notable crypto-related news in the tweet provided.",
     "text": "🚨 NOW: Anthropic CEO Dario Amodei pushes back on claims that Anthropic has been inconsistent on AI safety laws.\n\nHe admits \"several mistakes\" in its leaked federal draft and says he'll push for strong guardrails.",
     "url": "https://x.com/Cointelegraph/status/2129823607383605337"
+  },
+  {
+    "id": "x-1796625127195-4gdr3n",
+    "source": "x",
+    "ts": "2026-12-07T06:32:07.195Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T06:30:51.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "Ethereum just called BN254 insecure, so what happens to the crypto protocols built on it? 👇\n\nRead our full explainer here:",
+    "url": "https://x.com/Cointelegraph/status/2129825951773044838",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796625130169-7hs6ay",
+    "source": "x",
+    "ts": "2026-12-07T06:32:10.169Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-07T06:27:14.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "BREAKING: The NSA is considering restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work, per Reuters.",
+    "url": "https://x.com/BSCNews/status/2129825041378578535"
   }
 ]
