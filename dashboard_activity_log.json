@@ -1,84 +1,5 @@
 [
   {
-    "id": "x-1796416327333-v5kl55",
-    "source": "x",
-    "ts": "2026-12-04T20:32:07.333Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-04T20:23:02.000Z",
-    "reason": "Specific, notable institutional adoption and collaboration between crypto projects.",
-    "text": "🔐TODAY: @Algorand ($ALGO) tells @ethereum it is welcome to test Algorand's quantum-safe wallet for ERC-20 tokens.",
-    "url": "https://x.com/BSCNews/status/2128948213646532620",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796416951034-vnn1v0",
-    "source": "x",
-    "ts": "2026-12-04T20:42:31.034Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-04T20:34:00.000Z",
-    "reason": "Notable development in cryptocurrency security and cryptography.",
-    "text": "Kaspa core developer builds a quantum-resistant vault prototype\n\nKaspa core developer @michaelsuttonil has published an experimental vault for $KAS that approves payments with one-time hash-based signatures, a method built to resist quantum attacks.\n\nEach key signs once, and the",
-    "url": "https://x.com/BSCNews/status/2128950971439153447",
-    "images": [
-      "https://pbs.twimg.com/media/HYuLQ6UWwAAZQnE.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796416956262-tkmhox",
-    "source": "x",
-    "ts": "2026-12-04T20:42:36.262Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-04T20:32:24.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "🚨BREAKING: Bitcoin crashes BELOW $48,000 for the FIRST TIME since February 2024, down 19% in just 2 days.\n\nIts market value is now about $965 BILLION, 62% below its October 2025 record.",
-    "url": "https://x.com/coinbureau/status/2128950570883108982"
-  },
-  {
-    "id": "x-1796417532975-z23wsr",
-    "source": "x",
-    "ts": "2026-12-04T20:52:12.975Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-04T20:50:19.000Z",
-    "reason": "Significant liquidation event with a substantial amount of positions.",
-    "text": "🚨 JUST IN: $1.29 billion in crypto positions have been liquidated over the past 24 hours, including $985.8 million in longs, per CoinGlass.",
-    "url": "https://x.com/Cointelegraph/status/2128955076660068731",
-    "images": [
-      "https://pbs.twimg.com/media/HYuRWx0XYAANDiX.jpg",
-      "https://pbs.twimg.com/media/HYuRW_kW0AAjZ6X.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796417536669-nvejmc",
-    "source": "x",
-    "ts": "2026-12-04T20:52:16.669Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-04T20:45:19.000Z",
-    "reason": "Prediction with no basis given",
-    "text": "⚡️ INTERESTING: Bitcoin needs to rally more than 53% for Michael Saylor’s Strategy to break even on its $64.3 billion Bitcoin investment.",
-    "url": "https://x.com/Cointelegraph/status/2128953821510398278"
-  },
-  {
     "id": "x-1796417540966-krkbw0",
     "source": "x",
     "ts": "2026-12-04T20:52:20.966Z",
@@ -7648,5 +7569,80 @@
       "https://pbs.twimg.com/media/HY6D1qHaYAAUEaS.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796616147771-8fohn5",
+    "source": "x",
+    "ts": "2026-12-07T04:02:27.771Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T04:01:12.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "NEW: Elon Musk says Bitcoin has “plenty of time” to address the threat of AI cracking its cryptography 👀\n\n“You can always solve this problem by adding more bits.”",
+    "url": "https://x.com/BitcoinMagazine/status/2129788289511236021"
+  },
+  {
+    "id": "x-1796616151522-8l1p32",
+    "source": "x",
+    "ts": "2026-12-07T04:02:31.522Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T04:00:57.000Z",
+    "reason": "Notable figure endorsing Bitcoin and suggesting it for future use.",
+    "text": "⚡️ LATEST: Rapper Lil Pump says Bitcoin needs post-quantum signatures \"ASAP\" and floats the idea of using Satoshi's coins as a reserve for future miner rewards.",
+    "url": "https://x.com/Cointelegraph/status/2129788225363304932",
+    "images": [
+      "https://pbs.twimg.com/media/HY6HGWhXcAAwIIR.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796616154907-k9jlba",
+    "source": "x",
+    "ts": "2026-12-07T04:02:34.907Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T03:58:54.000Z",
+    "reason": "Noise: Generic alert without specifics or verifiable information.",
+    "text": "⚠️ ALERT: South Korea's critical infrastructure is under ATTACK.\n\nA wave of cyberattacks is targeting the country's critical infrastructure, including its AI and battery industries.\n\nLG Energy Solution has reportedly suspended production at all its facilities worldwide following",
+    "url": "https://x.com/coinbureau/status/2129787710705672560"
+  },
+  {
+    "id": "x-1796616158874-jstoky",
+    "source": "x",
+    "ts": "2026-12-07T04:02:38.874Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-07T03:44:54.000Z",
+    "reason": "Notable institutional move in staking for NEAR Protocol.",
+    "text": "Staking is coming to a big-name @NEARProtocol fund 📄\n\n@Fidelity filed on December 4 for an ETF that could stake the $NEAR it holds and pass the rewards to shareholders.\n\nSee the numbers ⬇️\nFull story:",
+    "url": "https://x.com/BSCNews/status/2129787575120396356",
+    "images": [
+      "https://pbs.twimg.com/media/HY6DbTGW4AAZjif.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796616161880-oeqe09",
+    "source": "x",
+    "ts": "2026-12-07T04:02:41.880Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-07T03:53:00.000Z",
+    "reason": "No notable crypto-related move or event.",
+    "text": "🔐 MARCH 15: Google Chrome will stop trusting website certificates signed with ECDSA P-256 authority keys from March 15, 2027. Google's own certificate service uses those keys today.",
+    "url": "https://x.com/BSCNews/status/2129786224990912955"
   }
 ]
