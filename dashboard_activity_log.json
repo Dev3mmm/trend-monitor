@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796415770174-29tphb",
-    "source": "x",
-    "ts": "2026-12-04T20:22:50.174Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 24,
-    "originTimestamp": "2026-12-04T19:58:17.000Z",
-    "reason": "No notable move in price or significant event.",
-    "text": "Based upon what we know so far, the recent notices relate to classical cryptography with classical computing - not quantum computing.\n\nEither way, Coinbase has long been working towards this for years, and it’s incredible to see the wider industry also stepping up to make the",
-    "url": "https://x.com/coinbase/status/2128943197154058365"
-  },
-  {
-    "id": "x-1796416325045-cnu37j",
-    "source": "x",
-    "ts": "2026-12-04T20:32:05.045Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-04T20:30:25.000Z",
-    "reason": "Unclear action without context or details",
-    "text": "⚡️ JUST IN: Binance founder CZ said “a crisis is an opportunity”.",
-    "url": "https://x.com/Cointelegraph/status/2128950069839777953",
-    "images": [
-      "https://pbs.twimg.com/media/HYuMzhvXIAAFn4a.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796416327333-v5kl55",
     "source": "x",
     "ts": "2026-12-04T20:32:07.333Z",
@@ -7643,5 +7612,41 @@
     "reason": "No notable move or specific event described.",
     "text": "Yeah",
     "url": "https://x.com/elonmusk/status/2129778726313271540"
+  },
+  {
+    "id": "x-1796615559198-mppt7d",
+    "source": "x",
+    "ts": "2026-12-07T03:52:39.198Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T03:51:08.000Z",
+    "reason": "Potential significant move in SOL price.",
+    "text": "Forward Industries Chairman Kyle Samani Appears to Continue Selling SOL, With Linked Wallets Transferring $53.1 Million in SOL Over 10 Days\n\nAccording to Lookonchain, Forward Industries Chairman and early Solana investor Kyle Samani appears to be continuing to sell SOL. Over the",
+    "url": "https://x.com/WuBlockchain/status/2129785755505664288",
+    "images": [
+      "https://pbs.twimg.com/media/HY6E0qsboAA55g1.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796615563903-qxasot",
+    "source": "x",
+    "ts": "2026-12-07T03:52:43.903Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-07T03:48:19.000Z",
+    "reason": "Binance moves large amount of Bitcoin, indicating internal upgrade or strategy change.",
+    "text": "Binance Moves $15B In Bitcoin!\n\nBinance (@binance) has transferred 340,525 $BTC, worth roughly $15 billion at the time, into eight new Bitcoin addresses.\n\nThe exchange says the migration is part of an internal cold wallet upgrade. The funds remain under Binance's control.",
+    "url": "https://x.com/BSCNews/status/2129785046974464236",
+    "images": [
+      "https://pbs.twimg.com/media/HY6D1qHaYAAUEaS.png"
+    ],
+    "video": null
   }
 ]
