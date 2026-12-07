@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796440921174-dftcha",
-    "source": "x",
-    "ts": "2026-12-05T03:22:01.174Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-05T03:20:00.000Z",
-    "reason": "Michael Saylor's company is experiencing a significant paper loss from its Bitcoin holdings.",
-    "text": "🚨 BREAKING: Michael Saylor's @Strategy is now sitting on a paper loss of roughly $26 BILLION on its $btc.",
-    "url": "https://x.com/BSCNews/status/2129053145103732961",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796440923243-v4zkmr",
-    "source": "x",
-    "ts": "2026-12-05T03:22:03.243Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-05T03:19:36.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Elon Musk Backs Tyler Winklevoss's View That Bitcoin Could Rebound Once Markets Gain Confidence in Cryptography Upgrade\n\nGemini co-founder Tyler Winklevoss said Bitcoin's roughly 40% decline over the past month suggests investors doubt its ability to upgrade its cryptographic",
-    "url": "https://x.com/WuBlockchain/status/2129053044205920568"
-  },
-  {
     "id": "x-1796440925792-xkk1v7",
     "source": "x",
     "ts": "2026-12-05T03:22:05.792Z",
@@ -7638,5 +7609,37 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Don’t want to read cryptography takes from CelebrityGPT?\n\nFollow @JLunglhofer (and other experts).",
     "url": "https://x.com/coinbase/status/2129903675644510709"
+  },
+  {
+    "id": "x-1796644397515-orgz2l",
+    "source": "x",
+    "ts": "2026-12-07T11:53:17.515Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-07T11:49:25.000Z",
+    "reason": "Notable DeFi integration allowing users to bridge between different tokens.",
+    "text": "NOW: TON is now live on @Jupiter Bridge, allowing users to bridge between $GRAM and $SOL with the best rates.",
+    "url": "https://x.com/BSCNews/status/2129906119640297618",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796644401425-kfyjp3",
+    "source": "x",
+    "ts": "2026-12-07T11:53:21.425Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-07T11:42:01.000Z",
+    "reason": "Notable regulatory move affecting tokenized securities.",
+    "text": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
+    "url": "https://x.com/DecryptMedia/status/2129904257289646335",
+    "images": [],
+    "video": null
   }
 ]
