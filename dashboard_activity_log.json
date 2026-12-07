@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796553743419-q84yuc",
-    "source": "x",
-    "ts": "2026-12-06T10:42:23.419Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-06T10:30:00.000Z",
-    "reason": "Notable figure suggests potential new targets for quantum hacking attacks.",
-    "text": "🚨 HOT TAKE: Quantum hackers have bigger fish than Bitcoin, according to former @PwC global crypto leader @HenriArslanian.\n\nHe told @itsciaranlyons that he'd go after military facilities and government data first.",
-    "url": "https://x.com/Cointelegraph/status/2129523748495655141",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2129503196812849152/vid/avc1/1280x720/vnPuTscHtw0JKELW.mp4?tag=29",
-      "duration": 63,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129503196812849152/img/MAOx762IL04ooH85.jpg"
-    }
-  },
-  {
-    "id": "x-1796553747457-qxt5x5",
-    "source": "x",
-    "ts": "2026-12-06T10:42:27.457Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-06T10:26:00.000Z",
-    "reason": "Noteworthy ETH liquidation event with significant trader impact.",
-    "text": "🚨 The biggest single liquidation of the past 24 hours was an $11.92 MILLION bet on Ethereum, and ETH is already trading back above its wipeout price.\n\nThe long position was wiped out at $1,378.53, as nearly 200,000 traders were liquidated, per CoinGlass.\n\nETH went on to fall to",
-    "url": "https://x.com/coinbureau/status/2129522739191107927",
-    "images": [
-      "https://pbs.twimg.com/media/HY2Q4xwbQAA20vh.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796555542302-s0kxli",
     "source": "x",
     "ts": "2026-12-06T11:12:22.302Z",
@@ -7721,6 +7682,41 @@
     "reason": "Notable security update and potential change in @zksync's protocol.",
     "text": "🛡️ NOW: @zksync plans to add a second, hash-based proof to its chains by year-end, after @ethereumfndn flagged the BN254 curve as insecure. $ZK holders need to take no action.",
     "url": "https://x.com/BSCNews/status/2130063553885282801",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796682736043-wy9iil",
+    "source": "x",
+    "ts": "2026-12-07T22:32:16.043Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T22:31:03.000Z",
+    "reason": "Specific financial impact reported based on Bitcoin's price.",
+    "text": "🇺🇸 ALERT: Trump Media shares fell 12.4% to an all-time closing low of $3.45 after Bitcoin’s price decline reportedly triggered a margin call.",
+    "url": "https://x.com/Cointelegraph/status/2130067593859829867",
+    "images": [
+      "https://pbs.twimg.com/media/HY-FLizXAAApYM3.jpg",
+      "https://pbs.twimg.com/media/HY-FL7RWQAEC-sv.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796682740514-m3b4bi",
+    "source": "x",
+    "ts": "2026-12-07T22:32:20.514Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-07T22:25:00.000Z",
+    "reason": "Notable institutional move with regulatory implications.",
+    "text": "🤖 NOW: Citing AI tools that find bugs faster, Cosmos Labs tells CosmWasm chains to close open contract uploads and drafts a @cosmoshub vote for cosmos:native holders.",
+    "url": "https://x.com/BSCNews/status/2130066069079708010",
     "images": [],
     "video": null
   }
