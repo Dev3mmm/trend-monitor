@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796526167244-y18ydp",
-    "source": "x",
-    "ts": "2026-12-06T03:02:47.244Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-06T02:45:00.000Z",
-    "reason": "No notable move or specific event, just a promotional tweet.",
-    "text": "These are the 3 most quantum ready blockchains right now...\n\nWe asked multiple major LLMs which major chains were post ready for the quantum era. The results...\n\n(1) @Algorand algorand:native - One of the furthest along among major chains. Algorand has secured its cross-chain",
-    "url": "https://x.com/BSCNews/status/2129406724587102406"
-  },
-  {
-    "id": "x-1796527397021-voh7h4",
-    "source": "x",
-    "ts": "2026-12-06T03:23:17.021Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-06T03:22:00.000Z",
-    "reason": "Significant outflows from Bitcoin ETFs.",
-    "text": "📉 REPORT: Spot Bitcoin ETFs have lost more than $1.25 billion in net outflows over the past 48 hours.",
-    "url": "https://x.com/BSCNews/status/2129416035732238386",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796527402649-hkp87e",
     "source": "x",
     "ts": "2026-12-06T03:23:22.649Z",
@@ -7735,5 +7706,39 @@
     "reason": "No notable move or specific event.",
     "text": "A lot of people have been asking about this, so I put together an article about cleaning up my X timeline. I unfollowed 3,369 accounts in five days, but IMO how I felt was more interesting than how I did it.\n\nCheck it out 👇",
     "url": "https://x.com/elonmusk/status/2130002442838475065"
+  },
+  {
+    "id": "x-1796668927303-yujvs2",
+    "source": "x",
+    "ts": "2026-12-07T18:42:07.303Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T18:41:00.000Z",
+    "reason": "Notable institutional move with potential regulatory impact.",
+    "text": "🇰🇷 TODAY: @Securitize and South Korea's Hanwha Asset Management sign an MOU to explore tokenizing ETFs and money market funds.",
+    "url": "https://x.com/BSCNews/status/2130009697734602914",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796668932569-5n4sgy",
+    "source": "x",
+    "ts": "2026-12-07T18:42:12.569Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T18:40:52.000Z",
+    "reason": "New governance discussion on protocol fees indicating protocol evolution.",
+    "text": "⚡️ NEW: The Morpho Association will soon open a governance discussion on activating protocol fees, with revenue intended to support network growth.\n\n“A fee makes sense when the money it raises, reinvested, does more good than the cost it adds for users.”",
+    "url": "https://x.com/Cointelegraph/status/2130009666729984408",
+    "images": [
+      "https://pbs.twimg.com/media/HY9QgPWXMAEbE7D.jpg"
+    ],
+    "video": null
   }
 ]
