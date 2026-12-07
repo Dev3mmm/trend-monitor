@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1796479344857-6de36g",
-    "source": "x",
-    "ts": "2026-12-05T14:02:24.857Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-05T14:00:56.000Z",
-    "reason": "Bitdeer's action shows extreme and persistent bearish behavior.",
-    "text": "⚡ BIG: Bitdeer mined 258.6 $BTC this week and sold all 258.6 of it, so it still holds zero Bitcoin.",
-    "url": "https://x.com/Cointelegraph/status/2129214443825287453",
-    "images": [
-      "https://pbs.twimg.com/media/HYx9P9fXAAAlVQe.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796479934632-avzjgr",
-    "source": "x",
-    "ts": "2026-12-05T14:12:14.632Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-05T14:05:00.000Z",
-    "reason": "Significant increase in staked HBAR tokens.",
-    "text": "More than 1 in 4 HBAR tokens are now staked.\n\n@Hedera has seen its holders display impressive commitment, locking up 27% of all circulating HBAR tokens in the form of staking.\n\nThough Hedera staking features no lock-up period, the 27% ratio reflects a whopping 12B HBAR tokens,",
-    "url": "https://x.com/BSCNews/status/2129215465126084823",
-    "images": [
-      "https://pbs.twimg.com/media/HYsnkn3XUAAV3PB.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796479939297-28ejw5",
-    "source": "x",
-    "ts": "2026-12-05T14:12:19.297Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-05T14:04:48.000Z",
-    "reason": "New use of a token/stablecoin (Zcash) moving towards quantum-safe technology.",
-    "text": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-    "url": "https://x.com/DecryptMedia/status/2129215414601146499",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796481152653-7zvkc1",
     "source": "x",
     "ts": "2026-12-05T14:32:32.653Z",
@@ -7702,5 +7650,60 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "Crypto Crash &amp; Rebound, Vitalik in War Mode, Clav the Quant and Hype’s Big Weekend",
     "url": "https://x.com/DecryptMedia/status/2129955329777512477"
+  },
+  {
+    "id": "x-1796656980845-2njmk7",
+    "source": "x",
+    "ts": "2026-12-07T15:23:00.845Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-07T15:22:17.000Z",
+    "reason": "Bitcoin's security is debated, but not news given the context.",
+    "text": "⚡️ THROWBACK: In June, @saylor told @itsciaranlyons that quantum computing fears were an “imaginary problem,” arguing that Bitcoin had overcome every other major threat.\n\n“The reason we're talking about quantum computers is cause there's nothing else threatens Bitcoin.”",
+    "url": "https://x.com/Cointelegraph/status/2129959689047666746",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2129959659956064257/vid/avc1/1280x720/et_5U2hWP_-1a2UZ.mp4?tag=16",
+      "duration": 61,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129959659956064257/img/HDZIC4sL66mtxgqe.jpg"
+    }
+  },
+  {
+    "id": "x-1796656986211-qixqz1",
+    "source": "x",
+    "ts": "2026-12-07T15:23:06.211Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-07T15:21:39.000Z",
+    "reason": "Notable move in Bitcoin security and potential impact on future Bitcoin development.",
+    "text": "JUST IN: The Bitcoin Security Consortium now supports \"the plan to prioritize availability of post-quantum signatures in Bitcoin.\" 👀\n\n\"Members will help fund, review, and test these proposals, while respecting the independence of Bitcoin contributors\" 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2129959531237249043",
+    "images": [
+      "https://pbs.twimg.com/media/HY8iZhQWQAAjuTQ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796656991040-t5m64n",
+    "source": "x",
+    "ts": "2026-12-07T15:23:11.040Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-07T15:18:00.000Z",
+    "reason": "ICE allowing USD Coin (USDC) as collateral for crypto futures trading.",
+    "text": "🇺🇸NOW: ICE Futures U.S. has filed with the CFTC to allow $USDC to be used as collateral for Crypto Futures trading.",
+    "url": "https://x.com/BSCNews/status/2129958611053097100",
+    "images": [],
+    "video": null
   }
 ]
