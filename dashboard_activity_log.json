@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796427221783-l2ywly",
-    "source": "x",
-    "ts": "2026-12-04T23:33:41.783Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 38,
-    "originTimestamp": "2026-12-04T22:55:27.000Z",
-    "reason": "Price movements not substantiated or verified.",
-    "text": "🩸🚨 Absolute BLOODBATH in crypto as $2.3 BILLION is liquidated in just 1 hour:\n\n1. Bitcoin crashed to $41,825, its lowest level since January 2024\n\n2. Bitcoin is now trading BELOW its price on the day US spot Bitcoin ETFs launched\n\n3. Ethereum crashed to $1,327, its lowest since",
-    "url": "https://x.com/coinbureau/status/2128994371446153675"
-  },
-  {
     "id": "x-1796427224884-txwvp6",
     "source": "x",
     "ts": "2026-12-04T23:33:44.884Z",
@@ -7616,5 +7603,23 @@
     "reason": "No notable price movement or specific event is mentioned.",
     "text": "运气还算不错，双币的 bitcoin:native 在结算的时候吃到了，然后就涨上来了，结算的时候一枚亏了 50 美元，但结算后一枚涨了 400 美元，划得来。",
     "url": "https://x.com/PhyrexNi/status/2129860667482231292"
+  },
+  {
+    "id": "x-1796634126110-407rng",
+    "source": "x",
+    "ts": "2026-12-07T09:02:06.110Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-07T08:54:01.000Z",
+    "reason": "Successful quantum security test on the XRP Ledger without halting payments.",
+    "text": "XRP Ledger Tests Quantum Security Without Halting Payments\n\nThe XRP Ledger (@XRP) $XRP Foundation has successfully tested quantum resistant security on its AlphaNet network.\n\nSix validators changed their signing keys individually while payments continued uninterrupted. The",
+    "url": "https://x.com/BSCNews/status/2129861979674431773",
+    "images": [
+      "https://pbs.twimg.com/media/HY7As0yaUAAKH2J.png"
+    ],
+    "video": null
   }
 ]
