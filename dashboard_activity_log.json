@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796432606418-ofd2bt",
-    "source": "x",
-    "ts": "2026-12-05T01:03:26.418Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-05T01:00:23.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "⚡ QUESTION: Are you OK?\n\nWe hope everyone is doing alright. Whatever happens in the market, life comes first, and every cycle brings new opportunities.",
-    "url": "https://x.com/Cointelegraph/status/2129018010862071945"
-  },
-  {
-    "id": "x-1796432609390-vk1ymf",
-    "source": "x",
-    "ts": "2026-12-05T01:03:29.390Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-05T01:00:03.000Z",
-    "reason": "No notable move in crypto prices or events.",
-    "text": "🚨 Elon Musk and OpenAI's own scientist have BOTH pushed back on \"Pharma Bro\" Martin Shkreli's encryption doom claim.\n\nShkreli claimed OpenAI disclosed a \"P=BQP\" result to the intelligence community, and warned \"most cryptography will be affected.\"\n\nThat would mean regular",
-    "url": "https://x.com/coinbureau/status/2129017927043092978"
-  },
-  {
-    "id": "x-1796432612372-fndv55",
-    "source": "x",
-    "ts": "2026-12-05T01:03:32.372Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-05T00:49:52.000Z",
-    "reason": "No notable move; price is outside recent range but event not verified.",
-    "text": "🚨 BREAKING: $BTC is now trading BELOW its price on the day spot Bitcoin ETFs launched in January 2024.\n\nNearly three years of gains erased in 48 hours.",
-    "url": "https://x.com/BSCNews/status/2129015363807678912"
-  },
-  {
     "id": "x-1796433220520-oy3r3w",
     "source": "x",
     "ts": "2026-12-05T01:13:40.520Z",
@@ -7617,5 +7578,50 @@
     "url": "https://x.com/BSCNews/status/2129883095512064490",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796639541383-69xgo0",
+    "source": "x",
+    "ts": "2026-12-07T10:32:21.383Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-07T10:31:38.000Z",
+    "reason": "Notable regulatory move affecting the tokenized securities market.",
+    "text": "🇬🇧 JUST IN: The UK’s FCA and Bank of England target mid-2028 for a near-final regulatory framework for tokenized securities, with the full regime expected to take effect in 2029.",
+    "url": "https://x.com/Cointelegraph/status/2129886545511362766",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796639545955-in2brd",
+    "source": "x",
+    "ts": "2026-12-07T10:32:25.955Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-07T10:25:02.000Z",
+    "reason": "Tornado Cash incident highlights regulatory scrutiny on crypto transactions.",
+    "text": "JUST IN: Tornado Cash records $25M in net outflows after Ethereum Foundation flags BN254 as unsafe.",
+    "url": "https://x.com/BSCNews/status/2129884884303073785",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796639551090-0il1ar",
+    "source": "x",
+    "ts": "2026-12-07T10:32:31.090Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-07T10:21:50.000Z",
+    "reason": "No notable move in Ethereum price.",
+    "text": "🔥ELON MUSK SAYS “AI (SI) WILL BE SMARTER THAN ALL HUMANS COMBINED”\n\nMusk told Tim Pool that in 10-15 years, superintelligence, or SI, will be “orders of magnitude smarter than all humans combined.”\n\n“We’ve been in recursive self-improvement for a while,” Musk said. “It’s just",
+    "url": "https://x.com/coinbureau/status/2129884079155982745"
   }
 ]
