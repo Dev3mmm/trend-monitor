@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796599945936-ma8gkn",
-    "source": "x",
-    "ts": "2026-12-06T23:32:25.936Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 41,
-    "originTimestamp": "2026-12-06T22:51:17.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable!\n\nThe prices we are being offered are eye-wateringly high. Feels almost wrong.",
-    "url": "https://x.com/elonmusk/status/2129718744012218491"
-  },
-  {
     "id": "x-1796600555554-0b7ajl",
     "source": "x",
     "ts": "2026-12-06T23:42:35.554Z",
@@ -7770,6 +7757,22 @@
     "reason": "Jack Dorsey-backed company experiences data breach affecting Bitcoin wallet Bitkey",
     "text": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
     "url": "https://x.com/DecryptMedia/status/2130254435401998752",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796728322771-1w02ou",
+    "source": "x",
+    "ts": "2026-12-08T11:12:02.771Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-08T11:11:06.000Z",
+    "reason": "Specific proposal impacting Bitcoin's signature size.",
+    "text": "🔥 LATEST: BitTorrent creator Bram Cohen proposes cutting Bitcoin’s post-quantum signature size by 41%, from 5,777 to 3,429 bytes, without increasing computational costs.",
+    "url": "https://x.com/Cointelegraph/status/2130258867212742880",
     "images": [],
     "video": null
   }
