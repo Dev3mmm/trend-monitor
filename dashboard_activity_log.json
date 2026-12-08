@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796654649389-x1058l",
-    "source": "x",
-    "ts": "2026-12-07T14:44:09.389Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T14:40:54.000Z",
-    "reason": "Specific financial institution warning about crypto risks",
-    "text": "🚨 INSIGHT: $1.7T Deutsche Bank warns Bitcoin faces risks beyond quantum computing, citing Fed tightening, record ETF outflows and  AI competition.",
-    "url": "https://x.com/Cointelegraph/status/2129949276172083648",
-    "images": [
-      "https://pbs.twimg.com/media/HY8ZksSWUAA_uGY.png",
-      "https://pbs.twimg.com/media/HY8ZlB6WcAA6d2w.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796654651550-mv4jsl",
-    "source": "x",
-    "ts": "2026-12-07T14:44:11.550Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-07T14:39:25.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "The gap between perception and reality is opportunity.",
-    "url": "https://x.com/saylor/status/2129949133884756074"
-  },
-  {
     "id": "x-1796654655075-2mdef1",
     "source": "x",
     "ts": "2026-12-07T14:44:15.075Z",
@@ -7843,5 +7811,41 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "🚨 TODAY: Peter Schiff says quantum computing fears are merely the latest catalyst for Bitcoin’s decline, claiming the crypto bubble is finally bursting.",
     "url": "https://x.com/Cointelegraph/status/2130425998755733651"
+  },
+  {
+    "id": "x-1796769174385-9kh5f6",
+    "source": "x",
+    "ts": "2026-12-08T22:32:54.385Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T22:31:00.000Z",
+    "reason": "Specific, verifiable institutional and technical development announcement.",
+    "text": "Aptos has a quantum plan for USDC, but it is not live yet\n\n@Aptos ($APT) is building a USDC Vault with Petra Wallet that will move $USDC from supported chains to Aptos in one step. It is not live yet and has no launch date.\n\nOnce Aptos enables post-quantum signatures, holders can",
+    "url": "https://x.com/BSCNews/status/2130429967637024847",
+    "images": [
+      "https://pbs.twimg.com/media/HZCjodNXAAAVEub.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796769177360-alvd7d",
+    "source": "x",
+    "ts": "2026-12-08T22:32:57.360Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T22:30:31.000Z",
+    "reason": "Specific, notable change in Bitcoin futures open interest.",
+    "text": "🚨 UPDATE: Bitcoin futures open interest remains up nearly 10% despite the recent crash, unlike all six major crashes since 2021, according to Glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2130429848061432230",
+    "images": [
+      "https://pbs.twimg.com/media/HZDOpyWXwAEX-sS.jpg"
+    ],
+    "video": null
   }
 ]
