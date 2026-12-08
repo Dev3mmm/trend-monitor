@@ -1,60 +1,5 @@
 [
   {
-    "id": "x-1796575923806-ca8uyx",
-    "source": "x",
-    "ts": "2026-12-06T16:52:03.806Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 92,
-    "originTimestamp": "2026-12-06T15:19:42.000Z",
-    "reason": "No notable crypto-related event or move mentioned.",
-    "text": "Last nights SpaceX Starbase Christmas Party",
-    "url": "https://x.com/elonmusk/status/2129618446866681922"
-  },
-  {
-    "id": "x-1796575927538-0mdtpi",
-    "source": "x",
-    "ts": "2026-12-06T16:52:07.538Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 86,
-    "originTimestamp": "2026-12-06T15:25:13.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "Lewis Hamilton deadass gave an interview about how rich people have too much money while wearing a $400,000 watch and not talking about himself.",
-    "url": "https://x.com/elonmusk/status/2129618298073465290"
-  },
-  {
-    "id": "x-1796575932331-8w29xh",
-    "source": "x",
-    "ts": "2026-12-06T16:52:12.331Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-06T16:31:43.000Z",
-    "reason": "No notable economic policy change or regulatory move mentioned.",
-    "text": "🚨JUST IN: President Trump is calling for a “GIANT” Fed rate cut, saying high interest rates have left the US housing market “dead.”\n\nTrump claimed the US is already seeing deflation and warned that other industries could follow housing.\n\nHe argued that lower rates would reduce",
-    "url": "https://x.com/coinbureau/status/2129614774090781182"
-  },
-  {
-    "id": "x-1796402080130-4oophl",
-    "source": "x",
-    "ts": "2026-12-04T16:34:40.130Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-04T16:30:00.000Z",
-    "reason": "Notable increase in stablecoin supply and value.",
-    "text": "STABLECOINS: The supply of @Ripple's RLUSD is up +173% in the past year, now at $2.8B.",
-    "url": "https://x.com/BSCNews/status/2128889569873690890",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796576495129-r387wf",
     "source": "x",
     "ts": "2026-12-06T17:01:35.129Z",
@@ -7751,5 +7696,62 @@
     "url": "https://x.com/BSCNews/status/2130146297399423397",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796702538999-z087hm",
+    "source": "x",
+    "ts": "2026-12-08T04:02:18.999Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T04:01:26.000Z",
+    "reason": "Specific and notable institutional move in the crypto ecosystem.",
+    "text": "Chainlink Sets 2027 Target For Quantum Security Push\n\nChainlink (@chainlink) $LINK is targeting 2027 for a major post-quantum security rollout across its platform.\n\nThe program is designed to shield the decentralized finance space against any possible threats posed by quantum",
+    "url": "https://x.com/BSCNews/status/2130150736671780912",
+    "images": [
+      "https://pbs.twimg.com/media/HY_Qtw0bQAAy8vj.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796702542458-4vy78x",
+    "source": "x",
+    "ts": "2026-12-08T04:02:22.458Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T04:00:27.000Z",
+    "reason": "No notable move or specific, concrete information about a future event.",
+    "text": "Adam Back Says Bitcoin Could Adopt Quantum-Resistant SHRINCS Signatures and Phase Out Elliptic-Curve Cryptographyin 2028\n\nBlockstream co-founder and CEO Adam Back said Bitcoin could introduce the hash-based, quantum-resistant SHRINCS signature scheme through a Taproot v2 upgrade",
+    "url": "https://x.com/WuBlockchain/status/2130150487295164720"
+  },
+  {
+    "id": "x-1796702545113-rjt1kl",
+    "source": "x",
+    "ts": "2026-12-08T04:02:25.113Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T04:00:16.000Z",
+    "reason": "No concrete news or impact on crypto markets.",
+    "text": "🇺🇸 NEW: Treasury Secretary Scott Bessent says, “Iran will lose ALL oil income by the end of the month.”",
+    "url": "https://x.com/Cointelegraph/status/2130150440935256436"
+  },
+  {
+    "id": "x-1796702548062-59e772",
+    "source": "x",
+    "ts": "2026-12-08T04:02:28.062Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T04:00:01.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Cathie Wood: Bitcoin's Faster Response to Security Risks Is Good News\n\nARK Invest founder Cathie Wood @CathieDWood said Bitcoin developers had already been addressing quantum risks, while new challenges from AI have helped bring the ecosystem toward consensus. She views the rapid",
+    "url": "https://x.com/WuBlockchain/status/2130150378100658608"
   }
 ]
