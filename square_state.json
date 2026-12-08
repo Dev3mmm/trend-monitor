@@ -1,6 +1,5 @@
 {
   "seen": [
-    "x-1795543350915-4vamu1",
     "x-1795543357703-pi8w0m",
     "x-1795544528607-364hlt",
     "x-1795544533307-urqypx",
@@ -1999,18 +1998,10 @@
     "x-1796695320793-9c17zk",
     "x-1796695982649-80ja1k",
     "x-1796695986612-fmzm6j",
-    "x-1796696579869-lb1yz5"
+    "x-1796696579869-lb1yz5",
+    "x-1796697131067-kyiinv"
   ],
   "queue": [
-    {
-      "text": "🚨 TODAY: Bitcoin developers proposed a new output type to move Bitcoin off secp256k1 after a claimed cryptanalysis breakthrough.\n\nThe design uses hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.",
-      "url": "https://x.com/Cointelegraph/status/2130097590167327006",
-      "images": [
-        "https://pbs.twimg.com/media/HY-gd6qXsAAVzhK.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796690030432
-    },
     {
       "text": "What you're about to read is NOT made up.\n\nChatGPT's $3 BILLION a year ad business is based on ONE day of sales, per OpenAI CFO Sarah Friar.\n\nIt took ChatGPT ads about 7 months to reach a $1 BILLION run rate, and 2.5 more months to hit $2 BILLION.\n\nThe $3 BILLION came less than a",
       "url": "https://x.com/coinbureau/status/2130097528746250287",
@@ -2637,7 +2628,16 @@
       "at": 1796695321581,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/396509792832097?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 TODAY: Bitcoin developers proposed a new output type to move Bitcoin off secp256k1 after a claimed cryptanalysis breakthrough.\n\nThe design uses hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.",
+      "final": "🚨 TODAY: Bitcoin developers proposed a new output type to move Bitcoin off secp256k1 after a claimed cryptanalysis breakthrough.\n\nThe design uses hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.\n\n#Bitcoin $BTC",
+      "images": [
+        "https://pbs.twimg.com/media/HY-gd6qXsAAVzhK.jpg"
+      ],
+      "at": 1796697131664,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796695321581
+  "lastPostAt": 1796697131664
 }
