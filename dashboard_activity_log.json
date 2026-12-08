@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1796591573246-9538nu",
-    "source": "x",
-    "ts": "2026-12-06T21:12:53.246Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-06T21:03:02.000Z",
-    "reason": "Notable regulatory and security agency action related to cryptography research.",
-    "text": "Reuters: NSA Weighs Restrictions on AI-Powered Cryptography Research as OpenAI, Google and Anthropic Pause Work\n\nThe US National Security Agency (NSA) is considering restrictions on AI-powered cryptography research, Reuters reported, citing two people familiar with the matter.",
-    "url": "https://x.com/WuBlockchain/status/2129683056575619268",
-    "images": [
-      "https://pbs.twimg.com/media/HY4ncVlbMAA1KwJ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796591576603-w5kt29",
-    "source": "x",
-    "ts": "2026-12-06T21:12:56.603Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-06T20:56:00.000Z",
-    "reason": "On-chain data showing significant supply collapse of a stablecoin.",
-    "text": "Supply of $WLFI's stablecoin has collapsed.\n\nSince February, the supply of @worldlibertyfi's $USD1 stablecoin is down -61%\n\nIt has fallen from $5.37B to just $2.11B today.",
-    "url": "https://x.com/BSCNews/status/2129681283445924314",
-    "images": [
-      "https://pbs.twimg.com/media/HY2R2PbXwAAo-gz.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796592141107-9h8qob",
-    "source": "x",
-    "ts": "2026-12-06T21:22:21.107Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-06T21:08:54.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Michael Saylor explains how Bitcoin should prepare for quantum computers.\n\nHis thesis: Bitcoin is secure today. Build a post quantum option now, keep it optional, and make it required only when the evidence demands it. \n\nPrepare, don't evacuate. \n\nWatch the recap 👇",
-    "url": "https://x.com/saylor/status/2129687610134286561"
-  },
-  {
     "id": "x-1796592145025-pb9jyu",
     "source": "x",
     "ts": "2026-12-06T21:22:25.025Z",
@@ -7771,6 +7722,53 @@
       "https://pbs.twimg.com/media/HZAfq7XWYAA8ZZg.png",
       "https://pbs.twimg.com/media/HZAfrIqXwAAadZF.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796724194571-4u73pj",
+    "source": "x",
+    "ts": "2026-12-08T10:03:14.571Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T10:00:01.000Z",
+    "reason": "Bitcoin's decline is significant given its recent trading range.",
+    "text": "🚨 INSIGHT: Bitcoin records its sharpest realized cap decline since the FTX crash, falling over 3.8% in 30 days to $1.04T, per CryptoQuant analyst Darkfost.",
+    "url": "https://x.com/Cointelegraph/status/2130240978615509161",
+    "images": [
+      "https://pbs.twimg.com/media/HY_3PgEWQAA2oN2.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796724198955-zp3kib",
+    "source": "x",
+    "ts": "2026-12-08T10:03:18.955Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T10:00:01.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "471 attendees. 23 nationalities. One Binance community. 💛\n\nOur Binance Super Meetup in Abu Dhabi brought people together to connect, share ideas and explore the future of finance.\n\nThank you to everyone who made it special!",
+    "url": "https://x.com/binance/status/2130240975671021876"
+  },
+  {
+    "id": "x-1796724204176-2zaz7i",
+    "source": "x",
+    "ts": "2026-12-08T10:03:24.176Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-08T09:52:12.000Z",
+    "reason": "Specific and notable development in Ethereum security technology.",
+    "text": "JUST IN: Aztec ethereum:0xa27ec0006e59f245217ff08cd52a7e8b169e62d2 launches an internal post-quantum testnet, targeting full quantum security by 2027.",
+    "url": "https://x.com/BSCNews/status/2130239009817563328",
+    "images": [],
     "video": null
   }
 ]
