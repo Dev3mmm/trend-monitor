@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796628745188-xag9h8",
-    "source": "x",
-    "ts": "2026-12-07T07:32:25.188Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 31,
-    "originTimestamp": "2026-12-07T07:00:57.000Z",
-    "reason": "The tweet is a vague opinion without factual claim.",
-    "text": "Elon Musk on why prosperous countries stop having babies: \"the opportunities for hedonism increase\"\n\nELON MUSK: \"The United States has been below replacement birth rate since roughly '71. I mean, it briefly touched above replacement for a split second. But basically, the domestic",
-    "url": "https://x.com/elonmusk/status/2129839806494699852"
-  },
-  {
-    "id": "x-1796628748393-1x3sh5",
-    "source": "x",
-    "ts": "2026-12-07T07:32:28.393Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-07T07:15:40.000Z",
-    "reason": "Generic hype with no factual claim.",
-    "text": "ELON MUSK: Tesla’s market cap is now about 1,000 times higher than when it went public.\n\n“If you put money in SpaceX and Tesla, I think the probability of it being worth a lot in the future is very high. It certainly has been true thus far. … When I took Tesla public, market cap",
-    "url": "https://x.com/elonmusk/status/2129838913657454698"
-  },
-  {
-    "id": "x-1796629330482-lkgt6r",
-    "source": "x",
-    "ts": "2026-12-07T07:42:10.483Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-07T07:36:00.000Z",
-    "reason": "Generic opinion without supporting evidence or data.",
-    "text": "JUST IN: Michael Saylor says Bitcoin $BTC  is secure today, but holders should have quantum-resistant options ready before they are needed.",
-    "url": "https://x.com/BSCNews/status/2129842344849707032"
-  },
-  {
     "id": "x-1796629943772-p98fey",
     "source": "x",
     "ts": "2026-12-07T07:52:23.772Z",
@@ -7850,5 +7811,53 @@
     "reason": "No notable move in Bitcoin price or significant event is reported.",
     "text": "Michael Saylor Calls It \"the Quantum Panic,\" Says Investors Are \"Fleeing Bitcoin\" for \"Less Secure Alternatives.\"\n\n\"For those with a long time horizon, the opportunity is to buy what fear is putting on sale,\" Saylor added.",
     "url": "https://x.com/DecryptMedia/status/2130346679740063935"
+  },
+  {
+    "id": "x-1796749899551-vhvh7c",
+    "source": "x",
+    "ts": "2026-12-08T17:11:39.551Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T17:09:42.000Z",
+    "reason": "New use of a token/stablecoin in DeFi industry",
+    "text": "🔥 LATEST: @CecuroAudit uses multi-agent AI to help DeFi teams detect and address smart contract vulnerabilities before their code becomes immutable.\n\nDecentralized perpetual futures exchange Plether used Cecuro to identify security flaws ahead of its planned Arbitrum One launch.",
+    "url": "https://x.com/Cointelegraph/status/2130349111744528740",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796749901844-4qd9wz",
+    "source": "x",
+    "ts": "2026-12-08T17:11:41.844Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T17:09:16.000Z",
+    "reason": "Ethereum Foundation targets significant upgrades in security.",
+    "text": "Ethereum Foundation Makes Post-Quantum and AI Security Its Top Priority, Targets Hegotá Upgrade in Q1 2027\n\nThe Ethereum Foundation (EF) has made post-quantum and post-AI security (PQAI) its top priority, citing recent advances in cryptanalysis and frontier AI capabilities. The",
+    "url": "https://x.com/WuBlockchain/status/2130348999647674375",
+    "images": [
+      "https://pbs.twimg.com/media/HZCFHbBbAAA6r5s.jpg",
+      "https://pbs.twimg.com/media/HZCFHh-asAAn1GJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796749903370-qbns2r",
+    "source": "x",
+    "ts": "2026-12-08T17:11:43.370Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-08T16:58:01.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "Bitcoin is global Digital Capital. $BTC",
+    "url": "https://x.com/saylor/status/2130347673349709886"
   }
 ]
