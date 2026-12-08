@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796609553502-dr6r5e",
-    "source": "x",
-    "ts": "2026-12-07T02:12:33.502Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-07T02:03:22.000Z",
-    "reason": "Noise: generic hype with no real content.",
-    "text": "Small, but important",
-    "url": "https://x.com/elonmusk/status/2129759271063789624"
-  },
-  {
     "id": "x-1796609558672-xsir44",
     "source": "x",
     "ts": "2026-12-07T02:12:38.672Z",
@@ -7803,6 +7790,25 @@
     "text": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
     "url": "https://x.com/DecryptMedia/status/2130291114712162775",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796736734508-y7jx5c",
+    "source": "x",
+    "ts": "2026-12-08T13:32:14.508Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T13:31:00.000Z",
+    "reason": "Coinbase CEO suggests strategic funding for Bitcoin development.",
+    "text": "Brian Armstrong Says Bitcoin \"Will Be Quantum/AI Ready Before It's Needed.\"\n\nThe Coinbase CEO said the company is contributing funding and engineering talent to the Bitcoin Security Consortium to support open-source work by Bitcoin developers.",
+    "url": "https://x.com/DecryptMedia/status/2130294071650582564",
+    "images": [
+      "https://pbs.twimg.com/media/HZA3xXIWMAE1L5U.jpg",
+      "https://pbs.twimg.com/media/HZA3xsBW4AA9OnP.png"
+    ],
     "video": null
   }
 ]
