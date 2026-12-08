@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796606537679-152zrx",
-    "source": "x",
-    "ts": "2026-12-07T01:22:17.679Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 41,
-    "originTimestamp": "2026-12-07T00:40:42.000Z",
-    "reason": "Generic hype with no real content.",
-    "text": "PoE2 is one of the best games ever made",
-    "url": "https://x.com/elonmusk/status/2129747607430009111"
-  },
-  {
-    "id": "x-1796607194193-wydvzm",
-    "source": "x",
-    "ts": "2026-12-07T01:33:14.193Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T01:30:57.000Z",
-    "reason": "Notable statement from Bitcoin's CEO on security and potential new use cases.",
-    "text": "🚨 LATEST: Michael Saylor says \"Bitcoin is secure today\" and the Quantum Transition aims to give holders new ways to protect their BTC, not force a migration.",
-    "url": "https://x.com/Cointelegraph/status/2129750479697576399",
-    "images": [
-      "https://pbs.twimg.com/media/HY5kxHhXAAAqEzv.jpg",
-      "https://pbs.twimg.com/media/HY5kxjkXoAA8yL-.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796607197274-e8gqpk",
-    "source": "x",
-    "ts": "2026-12-07T01:33:17.274Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 37,
-    "originTimestamp": "2026-12-07T00:55:17.000Z",
-    "reason": "Memes are not considered newsworthy.",
-    "text": "The circle of graft",
-    "url": "https://x.com/elonmusk/status/2129750307793949058"
-  },
-  {
     "id": "x-1796607756826-5o3xbp",
     "source": "x",
     "ts": "2026-12-07T01:42:36.826Z",
@@ -7793,5 +7748,53 @@
     "reason": "The tweet does not provide specific, verifiable crypto-related information.",
     "text": "Trump Media Shares Close at a Record Low of $3.45.\n\nThe stock fell about 12% on Monday and has lost roughly 27% since closing at $4.725 last Tuesday.",
     "url": "https://x.com/DecryptMedia/status/2130278723207499904"
+  },
+  {
+    "id": "x-1796733741219-kj97ml",
+    "source": "x",
+    "ts": "2026-12-08T12:42:21.219Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T12:36:43.000Z",
+    "reason": "Vague opinion without factual claim.",
+    "text": "How I see crypto bros in 2026. \n\nWhich one are you?",
+    "url": "https://x.com/Cointelegraph/status/2130280410567577763"
+  },
+  {
+    "id": "x-1796733744462-k4rt8c",
+    "source": "x",
+    "ts": "2026-12-08T12:42:24.462Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T12:35:44.000Z",
+    "reason": "New use of a token with technological innovation.",
+    "text": "⏰UPDATE: The $XRP Ledger foundation is testing 3 quantum-resistant signing systems in five days.",
+    "url": "https://x.com/BSCNews/status/2130280165481869754",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796733748322-83bguu",
+    "source": "x",
+    "ts": "2026-12-08T12:42:28.323Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "ZachXBT",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-08T12:30:27.000Z",
+    "reason": "Notable legal/regulatory action against an individual in the crypto space.",
+    "text": "@Martin_Mander @BlueManFamily @BlueManIP POV you launch a new NFT grift after being charged earlier this year by the Estonian law enforcement for operating the alleged Ponzi scheme Matrix Banking which defrauded $1.6M from people.",
+    "url": "https://x.com/zachxbt/status/2130280083466358994",
+    "images": [
+      "https://pbs.twimg.com/media/HZBEt8kaIAETn9h.jpg",
+      "https://pbs.twimg.com/media/HZBEuJMa0AAQKLU.jpg"
+    ],
+    "video": null
   }
 ]
