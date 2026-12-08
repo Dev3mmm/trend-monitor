@@ -1,125 +1,5 @@
 [
   {
-    "id": "x-1796616151522-8l1p32",
-    "source": "x",
-    "ts": "2026-12-07T04:02:31.522Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T04:00:57.000Z",
-    "reason": "Notable figure endorsing Bitcoin and suggesting it for future use.",
-    "text": "⚡️ LATEST: Rapper Lil Pump says Bitcoin needs post-quantum signatures \"ASAP\" and floats the idea of using Satoshi's coins as a reserve for future miner rewards.",
-    "url": "https://x.com/Cointelegraph/status/2129788225363304932",
-    "images": [
-      "https://pbs.twimg.com/media/HY6HGWhXcAAwIIR.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796616154907-k9jlba",
-    "source": "x",
-    "ts": "2026-12-07T04:02:34.907Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T03:58:54.000Z",
-    "reason": "Noise: Generic alert without specifics or verifiable information.",
-    "text": "⚠️ ALERT: South Korea's critical infrastructure is under ATTACK.\n\nA wave of cyberattacks is targeting the country's critical infrastructure, including its AI and battery industries.\n\nLG Energy Solution has reportedly suspended production at all its facilities worldwide following",
-    "url": "https://x.com/coinbureau/status/2129787710705672560"
-  },
-  {
-    "id": "x-1796616158874-jstoky",
-    "source": "x",
-    "ts": "2026-12-07T04:02:38.874Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-07T03:44:54.000Z",
-    "reason": "Notable institutional move in staking for NEAR Protocol.",
-    "text": "Staking is coming to a big-name @NEARProtocol fund 📄\n\n@Fidelity filed on December 4 for an ETF that could stake the $NEAR it holds and pass the rewards to shareholders.\n\nSee the numbers ⬇️\nFull story:",
-    "url": "https://x.com/BSCNews/status/2129787575120396356",
-    "images": [
-      "https://pbs.twimg.com/media/HY6DbTGW4AAZjif.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796616161880-oeqe09",
-    "source": "x",
-    "ts": "2026-12-07T04:02:41.880Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-07T03:53:00.000Z",
-    "reason": "No notable crypto-related move or event.",
-    "text": "🔐 MARCH 15: Google Chrome will stop trusting website certificates signed with ECDSA P-256 authority keys from March 15, 2027. Google's own certificate service uses those keys today.",
-    "url": "https://x.com/BSCNews/status/2129786224990912955"
-  },
-  {
-    "id": "x-1796617332456-cqssln",
-    "source": "x",
-    "ts": "2026-12-07T04:22:12.456Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-07T04:12:58.000Z",
-    "reason": "Vitalik Buterin's warning about Ethereum's validator cryptography raises security concerns.",
-    "text": "JUST IN: Vitalik Buterin warns Ethereum's $ETH validator cryptography may no longer be safe, urging a faster shift to quantum-resistant security.",
-    "url": "https://x.com/BSCNews/status/2129791252304670857",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796617937039-0gr1jn",
-    "source": "x",
-    "ts": "2026-12-07T04:32:17.039Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T04:30:52.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "🚨 INSIGHT: The crypto industry is fighting its biggest-ever threat by racing toward urgent PQAI upgrades. Experts speculate AI may be uncovering attacks the NSA knew about for years.\n\nThis week in Hodler's Digest.",
-    "url": "https://x.com/Cointelegraph/status/2129795755934110066"
-  },
-  {
-    "id": "x-1796617940496-mkuaxs",
-    "source": "x",
-    "ts": "2026-12-07T04:32:20.496Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T04:29:11.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Your bStocks, on autopilot.\n\nSet up recurring bStock buys and get a share of 50 SPCXB in rewards.\n\nYou can make investing part of your routine.\n\nStart now →",
-    "url": "https://x.com/binance/status/2129795330388725887"
-  },
-  {
-    "id": "x-1796617944161-3x6txa",
-    "source": "x",
-    "ts": "2026-12-07T04:32:24.161Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-07T04:28:07.000Z",
-    "reason": "Potential smart contract exploit or unusual institutional activity with SOL.",
-    "text": "BREAKING: Kyle Samani-linked wallets sent $53.1M in $SOL to FalconX and Wintermute, per Lookonchain.",
-    "url": "https://x.com/BSCNews/status/2129795064826318848",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796618521748-yuqxoi",
     "source": "x",
     "ts": "2026-12-07T04:42:01.748Z",
@@ -7829,6 +7709,143 @@
     "images": [
       "https://pbs.twimg.com/media/HZBlrbXawAAJfxe.jpg",
       "https://pbs.twimg.com/media/HZBlsa-akAAJUQP.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796743010211-ohrcy0",
+    "source": "x",
+    "ts": "2026-12-08T15:16:50.211Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T15:10:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "NEW: Michael Saylor says investors are fleeing $BTC for less secure alternatives due to QUANTUM PANIC.",
+    "url": "https://x.com/BSCNews/status/2130318985623412970"
+  },
+  {
+    "id": "x-1796743013963-eu1e35",
+    "source": "x",
+    "ts": "2026-12-08T15:16:53.963Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-08T15:07:07.000Z",
+    "reason": "Notable regulatory action regarding a crypto-related company.",
+    "text": "🚨JUST IN: Financial officials from five U.S. states are urging FTSE Russell and Nasdaq to DELAY adding Anthropic ($ANT) to their stock indexes, Reuters reports.\n\nFTSE Russell plans to add the AI company after markets close on Dec. 11. \n\nThe officials want both providers to",
+    "url": "https://x.com/coinbureau/status/2130318260935725330",
+    "images": [
+      "https://pbs.twimg.com/media/HZBo--EaIAAHtDS.jpg",
+      "https://pbs.twimg.com/media/HZBpBOoaMAAqI1a.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796743016556-9qhy19",
+    "source": "x",
+    "ts": "2026-12-08T15:16:56.556Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-08T15:05:32.000Z",
+    "reason": "Multiple significant crypto developments mentioned",
+    "text": "BTC Rebounds on ETF Inflows, ANT’s October Crypto Break &amp; ETH’s Roadmap Update and ZEC Goes PQ",
+    "url": "https://x.com/DecryptMedia/status/2130317864494125127",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796743020203-jv2rdg",
+    "source": "x",
+    "ts": "2026-12-08T15:17:00.203Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Cointelegraph",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-08T15:05:09.000Z",
+    "reason": "Trump administration set to ease access to crypto in the US retirement market, potentially revolutionizing crypto adoption.",
+    "text": "🇺🇸 JUST IN: Trump administration set to unveil a final rule easing access to alternative assets, including crypto, in the $15T US retirement market, per Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2130317765181677861",
+    "images": [
+      "https://pbs.twimg.com/media/HZBoi0zasAALZtC.png",
+      "https://pbs.twimg.com/media/HZBom46bAAIyQlJ.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796743023045-wbwzd5",
+    "source": "x",
+    "ts": "2026-12-08T15:17:03.045Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "Bitcoin Magazine",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-08T15:04:55.000Z",
+    "reason": "Specific development in cryptocurrency cryptography upgrades.",
+    "text": "JUST IN: Bitcoin developers have published a design to upgrade the network's cryptography against AI and quantum threats 👀\n\n\"The proposal would add stronger digital signatures and a required quantum resistant backup.\" 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2130317708982194412",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130316962836226049/vid/avc1/1280x720/NSMtHH15wqkwSM6F.mp4?tag=29",
+      "duration": 16,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZBovksWUAARqM2.jpg"
+    }
+  },
+  {
+    "id": "x-1796743026758-06ng06",
+    "source": "x",
+    "ts": "2026-12-08T15:17:06.758Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 5,
+    "author": "BSCN",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-08T15:02:11.000Z",
+    "reason": "Notable institution (Visa) integrating with a crypto network (Injective)",
+    "text": "Visa Adds Injective to Its Onchain Analytics Platform\n\n@Visa has added @Injective to its on-chain analytics dashboard, where the network is ranked among blockchains by stablecoin supply.\n\nThe dashboard analyzes the chain's dollar liquidity depth, transaction velocity, and",
+    "url": "https://x.com/BSCNews/status/2130317019664773183",
+    "images": [
+      "https://pbs.twimg.com/media/HZBn3QLWQAAyXxC.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796743029526-omu2rs",
+    "source": "x",
+    "ts": "2026-12-08T15:17:09.526Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-08T14:56:26.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Stablecoins, tokenization, institutions coming onchain. A lot is changing fast.\n\nOne thing that doesn't change, according to @_RichardTeng: do your own research, not the rumor mill.",
+    "url": "https://x.com/binance/status/2130315571770384796"
+  },
+  {
+    "id": "x-1796743033290-abmp7b",
+    "source": "x",
+    "ts": "2026-12-08T15:17:13.290Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 6,
+    "author": "BSCN",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-08T14:56:00.000Z",
+    "reason": "New use of a token/stablecoin for mainstream financial products.",
+    "text": "Chainlink Unlocks 24/7 Oracle Pricing for Stocks &amp; Commodities \n\n@Chainlink formally launches Chainlink 24/7, providing constant on-chain price feeds for mainstream equities and commodities that run nonstop including weekends and holidays.\n\nLeading decentralized finance lending",
+    "url": "https://x.com/BSCNews/status/2130315462646833426",
+    "images": [
+      "https://pbs.twimg.com/media/HZBe1kAXQAARElq.jpg"
     ],
     "video": null
   }
