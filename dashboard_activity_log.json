@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796653368063-zpdo1k",
-    "source": "x",
-    "ts": "2026-12-07T14:22:48.063Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-07T14:12:33.000Z",
-    "reason": "Notable institutional investment in Bitcoin.",
-    "text": "JUST IN: 🇺🇸 Public companies Strategy and Strive bought a combined 1,258 Bitcoin worth $58.6 million! 🚀  \n\nStrategy: 500 BTC \nStrive: 758 BTC",
-    "url": "https://x.com/BitcoinMagazine/status/2129942142131093749",
-    "images": [
-      "https://pbs.twimg.com/media/HY8ShtMbsAAA1Qe.jpg",
-      "https://pbs.twimg.com/media/HY8ShtTaMAAUAWI.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796653991647-wpx947",
-    "source": "x",
-    "ts": "2026-12-07T14:33:11.647Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T14:30:01.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Standard Chartered Restores Mobile Banking in Most Markets After Security Suspension.\n\nThe London-based bank said it temporarily suspended mobile and online banking in a number of markets as a precaution, citing \"the evolving cyber security environment.\"",
-    "url": "https://x.com/DecryptMedia/status/2129946534771134886"
-  },
-  {
     "id": "x-1796653996239-iz0ncc",
     "source": "x",
     "ts": "2026-12-07T14:33:16.239Z",
@@ -7841,5 +7809,42 @@
       "https://pbs.twimg.com/media/HZDHwxWXQAInxlE.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796767924576-i65h2h",
+    "source": "x",
+    "ts": "2026-12-08T22:12:04.576Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T22:06:00.000Z",
+    "reason": "Notable move by a major AI company regarding cryptography.",
+    "text": "🔐 TODAY: Anthropic bans the use of its @claudeai models to develop new ways to break widely used cryptography.",
+    "url": "https://x.com/BSCNews/status/2130423675480588704",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796767926638-3v12tr",
+    "source": "x",
+    "ts": "2026-12-08T22:12:06.638Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T22:05:20.000Z",
+    "reason": "Specific institutional activity related to Bitcoin ETFs.",
+    "text": "JUST IN: Bitwise’s Bradley Duke says European markets saw Bitcoin ETF inflows last week, despite massive outflows in the U.S.\n\n“Even on the peak fear day, we saw inflows.” 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2130423509100683727",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130423448329404416/vid/avc1/1280x720/tAOIlLrdA3-qFfKo.mp4?tag=29",
+      "duration": 109,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZDI-UVXgAAHNDU.jpg"
+    }
   }
 ]
