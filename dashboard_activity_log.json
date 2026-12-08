@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796596333982-9e2z19",
-    "source": "x",
-    "ts": "2026-12-06T22:32:13.982Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-06T22:30:56.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "🔥 HOT TAKE: Tether CEO Paolo Ardoino says dumping Bitcoin over AI cracking cryptography is like quitting school because robots will take all the jobs.",
-    "url": "https://x.com/Cointelegraph/status/2129705174163714408"
-  },
-  {
-    "id": "x-1796596958468-zlaasf",
-    "source": "x",
-    "ts": "2026-12-06T22:42:38.468Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-06T22:41:00.000Z",
-    "reason": "No notable move or specific event reported.",
-    "text": "🐂 BULLISH: 38,955 long-dormant $BTC moved in the past week and only about 2% went to exchanges, per CryptoQuant CEO Ki Young Ju. \"Looks like wallet migration has begun.\"",
-    "url": "https://x.com/BSCNews/status/2129707707787579397"
-  },
-  {
     "id": "x-1796596962178-6mpnre",
     "source": "x",
     "ts": "2026-12-06T22:42:42.178Z",
@@ -7766,5 +7740,39 @@
     "reason": "No notable move or significant news event.",
     "text": "⚡️ LATEST: How can financial institutions verify what AI agents are authorized to do?\n\n@Brickken is developing Ethereum standards for agent authorization and KAIROS to help AI agents evaluate tokenized assets and compliance rules.",
     "url": "https://x.com/Cointelegraph/status/2130248583794294903"
+  },
+  {
+    "id": "x-1796726549030-lspm6t",
+    "source": "x",
+    "ts": "2026-12-08T10:42:29.030Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-08T10:37:36.000Z",
+    "reason": "Bitcoin and Ethereum prices significantly below their all-time highs.",
+    "text": "Bitcoin Sinks More Than 20% in a Week, Now 62% Below Its All-Time High.\n\n$BTC is trading near $47,500, while $ETH has dropped about 15% over the same week to near $1,440, roughly 71% under its August 2025 record.",
+    "url": "https://x.com/DecryptMedia/status/2130250432983506988",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796726554311-8b1cw7",
+    "source": "x",
+    "ts": "2026-12-08T10:42:34.311Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T10:36:29.000Z",
+    "reason": "Regulatory concern and potential impact on Bitcoin's credibility.",
+    "text": "OKX Founder Warns Against Redistributing Satoshi’s Bitcoin\n\nOKX founder Star Xu has strongly opposed proposals to redistribute Satoshi Nakamoto’s dormant $BTC to miners. He called the idea shortsighted and self-serving. \n\nXu warned it could damage Bitcoin’s credibility and",
+    "url": "https://x.com/BSCNews/status/2130250154116780113",
+    "images": [
+      "https://pbs.twimg.com/media/HY_sEjkbYAAPefv.png"
+    ],
+    "video": null
   }
 ]
