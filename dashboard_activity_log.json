@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796636520299-8wr3pb",
-    "source": "x",
-    "ts": "2026-12-07T09:42:00.299Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-07T09:36:06.000Z",
-    "reason": "Notable institutional resistance to AI surveillance capabilities.",
-    "text": "🇺🇸 JUST IN: Google, OpenAI and Anthropic have STOPPED using AI to find encryption flaws at the NSA’s request.\n\nReuters reports the NSA is now weighing sweeping restrictions on how AI firms study encryption flaws and has already shared its proposals with AI firms, per Reuters.",
-    "url": "https://x.com/coinbureau/status/2129872568228462995",
-    "images": [
-      "https://pbs.twimg.com/media/HY7TMUJbIAAjsvP.jpg",
-      "https://pbs.twimg.com/media/HY7TNP-akAASogx.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796636525462-2p8fov",
-    "source": "x",
-    "ts": "2026-12-07T09:42:05.462Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-07T09:32:00.000Z",
-    "reason": "Notable move in regulatory environment with potential impact on the crypto industry.",
-    "text": "JUST IN: Nigeria’s VASPA urges regulators to harmonise crypto rules by Dec. 31.",
-    "url": "https://x.com/BSCNews/status/2129871537335652592",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796637179219-atdzdq",
     "source": "x",
     "ts": "2026-12-07T09:52:59.219Z",
@@ -7852,5 +7817,39 @@
     "reason": "No notable move, prices are within their recent ranges.",
     "text": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
     "url": "https://x.com/DecryptMedia/status/2130360766943408229"
+  },
+  {
+    "id": "x-1796753504630-yua6c8",
+    "source": "x",
+    "ts": "2026-12-08T18:11:44.630Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T18:05:57.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🇷🇺 TODAY: Russia's State Duma sends a warning to European parliaments, and its speaker says a security threat would be met with Russia's full arsenal.",
+    "url": "https://x.com/BSCNews/status/2130363265289277929"
+  },
+  {
+    "id": "x-1796753507590-li45w8",
+    "source": "x",
+    "ts": "2026-12-08T18:11:47.590Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-08T18:04:02.000Z",
+    "reason": "CEO warns of potential crypto hacks and emphasizes the importance of damage control and rapid response.",
+    "text": "⚡️ INSIGHT: @Bybit_Official CEO @benbybit warns crypto exchanges to assume they WILL get hacked, stressing damage control and rapid response to Lazarus.\n\nBen sat down with @ciaranlloyns on #CHAINREACTION.",
+    "url": "https://x.com/Cointelegraph/status/2130362782939759017",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130362703541612544/vid/avc1/1280x720/yzRQLGKOhaa_a_8M.mp4?tag=16",
+      "duration": 50,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130362703541612544/img/nMLlypowYnx0xWza.jpg"
+    }
   }
 ]
