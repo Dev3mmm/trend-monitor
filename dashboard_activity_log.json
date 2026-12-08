@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796625801643-4j5fnm",
-    "source": "x",
-    "ts": "2026-12-07T06:43:21.643Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T06:41:04.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🚨 JUST IN: Meta, the pioneers of social media addiction, are now releasing an app to get people off their phones.\n\nThe company is developing a new social app called \"IRL\" (In Real Life), designed to help users spend less time searching online and more time socializing in person.",
-    "url": "https://x.com/coinbureau/status/2129828519832359422"
-  },
-  {
-    "id": "x-1796625805570-237s3g",
-    "source": "x",
-    "ts": "2026-12-07T06:43:25.570Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T06:40:52.000Z",
-    "reason": "Vague opinion with no factual claim",
-    "text": "🚨 JUST IN: Vitalik Buterin predicts cryptography will survive AI, with the \"AI cryptography apocalypse\" a one-time event that leaves many hard problems \"wounded\" but few \"broken.\"",
-    "url": "https://x.com/Cointelegraph/status/2129828472126091653"
-  },
-  {
-    "id": "x-1796625808660-06tg7b",
-    "source": "x",
-    "ts": "2026-12-07T06:43:28.660Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 71,
-    "originTimestamp": "2026-12-07T05:32:03.000Z",
-    "reason": "No notable move or concrete event described.",
-    "text": "Well done!",
-    "url": "https://x.com/elonmusk/status/2129826412575990047"
-  },
-  {
     "id": "x-1796626919934-jx6tup",
     "source": "x",
     "ts": "2026-12-07T07:01:59.934Z",
@@ -7833,5 +7794,53 @@
     "reason": "No factual claim or significant news.",
     "text": "Elon Musk says communism is pushed by bitter trust fund kids, and that even Karl Marx’s own dad thought he was “full of sh*t.”\n\nMUSK: “Ironically, a lot of the people that complain about wealthy people are themselves wealthy people, especially if they grew up in wealthy",
     "url": "https://x.com/elonmusk/status/2130335814643061071"
+  },
+  {
+    "id": "x-1796747550199-0ibpzm",
+    "source": "x",
+    "ts": "2026-12-08T16:32:30.199Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-08T16:28:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨BITCOIN: @Blackrock's Bitcoin ETF added +$213.88M worth of $BTC on December 7.",
+    "url": "https://x.com/BSCNews/status/2130338614898757704",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796747554808-ocw0kq",
+    "source": "x",
+    "ts": "2026-12-08T16:32:34.808Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 50,
+    "originTimestamp": "2026-12-08T15:41:44.000Z",
+    "reason": "No notable move or specific event is indicated.",
+    "text": "Bitwise Head of Europe Bradley Duke on investors and the quantum question:\n\n\"There hasn't been an engagement with investors in the last six months that hasn't had a conversation about quantum threats.\"\n\n\"The investors are there, they're interested, they want to invest.\"",
+    "url": "https://x.com/BitcoinMagazine/status/2130338074781462906"
+  },
+  {
+    "id": "x-1796747560423-17nrck",
+    "source": "x",
+    "ts": "2026-12-08T16:32:40.423Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-08T16:23:28.000Z",
+    "reason": "Notifiable cryptocurrency-related legal development.",
+    "text": "🚨BREAKING: U.S. prosecutors have charged Chinese CEO Shuwei “Sam” Shao with conspiring to divert $NVDA AI chips to China on behalf of Megaspeed, AP reports.\n\nProsecutors say Shao helped finance purchases of Super Micro servers containing Nvidia chips and arranged shipments to",
+    "url": "https://x.com/coinbureau/status/2130337477063999649",
+    "images": [
+      "https://pbs.twimg.com/media/HZB6LKAaAAM2_mA.png",
+      "https://pbs.twimg.com/media/HZB6NgvaAAI351t.png"
+    ],
+    "video": null
   }
 ]
