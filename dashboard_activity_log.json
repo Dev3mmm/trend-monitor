@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796604740661-rx613i",
-    "source": "x",
-    "ts": "2026-12-07T00:52:20.661Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-07T00:43:46.000Z",
-    "reason": "No substantive content or action described.",
-    "text": "Yup",
-    "url": "https://x.com/elonmusk/status/2129738603026620554"
-  },
-  {
-    "id": "x-1796605337194-0kvoj4",
-    "source": "x",
-    "ts": "2026-12-07T01:02:17.194Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T01:00:59.000Z",
-    "reason": "Vitalik Buterin's comments on Ethereum security could impact user trust and development timelines.",
-    "text": "🚨 TODAY: Vitalik Buterin says Ethereum will speed up its shift to hash-based security after signs that elliptic curves like BN254 have been significantly weakened.",
-    "url": "https://x.com/Cointelegraph/status/2129742938003444021",
-    "images": [
-      "https://pbs.twimg.com/media/HY5d6U1X0AA4hmQ.jpg",
-      "https://pbs.twimg.com/media/HY5d6j5WoAAen5Y.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796605341686-7wav52",
-    "source": "x",
-    "ts": "2026-12-07T01:02:21.686Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-07T00:58:00.000Z",
-    "reason": "Prediction without evidence or basis",
-    "text": "📉 BEARISH: CoinEx founder Haipo Yang says $BTC will bottom between $20,000 and $30,000, most likely in Q3 2027. \"Wave C has only just begun.\"",
-    "url": "https://x.com/BSCNews/status/2129742184761147899",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796606537679-152zrx",
     "source": "x",
     "ts": "2026-12-07T01:22:17.679Z",
@@ -7802,5 +7754,44 @@
     "url": "https://x.com/BSCNews/status/2130275774108451255",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796733120342-3sfya3",
+    "source": "x",
+    "ts": "2026-12-08T12:32:00.342Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-08T12:31:04.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Zero Penny has outlined two tests for businesses considering an agency: whether it can deliver better returns than an in-house team and keep ad accounts running as spending grows.",
+    "url": "https://x.com/BSCNews/status/2130278989042483670"
+  },
+  {
+    "id": "x-1796733123874-v1p2ju",
+    "source": "x",
+    "ts": "2026-12-08T12:32:03.874Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T12:30:15.000Z",
+    "reason": "Vague opinion with no factual claim",
+    "text": "How I see crypto bros in 2026. \n\nWhich one are you?",
+    "url": "https://x.com/Cointelegraph/status/2130278785782276164"
+  },
+  {
+    "id": "x-1796733128468-2t0hmd",
+    "source": "x",
+    "ts": "2026-12-08T12:32:08.468Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T12:30:00.000Z",
+    "reason": "The tweet does not provide specific, verifiable crypto-related information.",
+    "text": "Trump Media Shares Close at a Record Low of $3.45.\n\nThe stock fell about 12% on Monday and has lost roughly 27% since closing at $4.725 last Tuesday.",
+    "url": "https://x.com/DecryptMedia/status/2130278723207499904"
   }
 ]
