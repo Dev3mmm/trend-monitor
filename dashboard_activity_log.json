@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796601750224-2bck1u",
-    "source": "x",
-    "ts": "2026-12-07T00:02:30.224Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T00:01:01.000Z",
-    "reason": "Generic quote without specific actionable information or data.",
-    "text": "⚡️ NOW: Coinbase CEO Brian Armstrong says AI will likely favor crypto over fiat.\n\n\"Cryptocurrency can be upgraded more quickly and you can reason about the risks since it's all transparent onchain.\"",
-    "url": "https://x.com/Cointelegraph/status/2129727843735044530"
-  },
-  {
     "id": "x-1796601754042-gtzxeu",
     "source": "x",
     "ts": "2026-12-07T00:02:34.042Z",
@@ -7772,6 +7759,24 @@
     "text": "🇪🇺LATEST: The European Commission proposes to ban transactions on Kucoin, part of its sanctions against Russia.",
     "url": "https://x.com/BSCNews/status/2130263052746654028",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796730142212-iuwhbz",
+    "source": "x",
+    "ts": "2026-12-08T11:42:22.212Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-08T11:42:00.000Z",
+    "reason": "This is an experimental quantum-resistant implementation for Avalanche platform.",
+    "text": "Avalanche is going Quantum-resistant \n\n@AvaLabs has released a proof-of-concept implementation of quantum-resistant signatures for the @avax platform, applicable to transactional, smart contract, validator communication, and interchain message signing.\n\nThis is an experimental",
+    "url": "https://x.com/BSCNews/status/2130266640822784416",
+    "images": [
+      "https://pbs.twimg.com/media/HZA4fMvXkAAtBNZ.jpg"
+    ],
     "video": null
   }
 ]
