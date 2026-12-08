@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796650387652-sf9iel",
-    "source": "x",
-    "ts": "2026-12-07T13:33:07.652Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T13:30:00.000Z",
-    "reason": "Cyberattack impact on global production noted.",
-    "text": "LG Energy Solution Restarts 7 of 15 Plants After Cyberattack Halted Global Production.\n\nThe South Korean battery maker said seven plants have resumed after system inspections, with the rest to restart in phases after safety checks.",
-    "url": "https://x.com/DecryptMedia/status/2129931432856637628",
-    "images": [
-      "https://pbs.twimg.com/media/HY7oSIJWoAEv7Uc.jpg",
-      "https://pbs.twimg.com/media/HY7oTTcWgAAYa5D.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796650391541-cvjl0h",
-    "source": "x",
-    "ts": "2026-12-07T13:33:11.541Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T13:29:23.000Z",
-    "reason": "Notable financial performance from a major DeFi platform",
-    "text": "NEW: Per DefiLlama, @aave made over $3M in revenue on December 6.",
-    "url": "https://x.com/BSCNews/status/2129931277117628605",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796650928215-mi9rr2",
     "source": "x",
     "ts": "2026-12-07T13:42:08.215Z",
@@ -7850,5 +7815,37 @@
     "reason": "No notable move in the crypto market is described, only a general statement about ETH's recent activity.",
     "text": "最近24小时的换手率已经明显下来了，虽然相比于正常时间还是较高的，但起码是比较正常的数据了，这也说明用户的恐慌在逐渐的平息，但就像我这两天一直在说的，目前的情况只能算是支线任务，主线仍然是美联储的货币政策。",
     "url": "https://x.com/PhyrexNi/status/2130400220966228282"
+  },
+  {
+    "id": "x-1796763137564-gtjmi9",
+    "source": "x",
+    "ts": "2026-12-08T20:52:17.564Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-08T20:51:37.000Z",
+    "reason": "Generic hype with no real content.",
+    "text": "Bitcoiners Are Back",
+    "url": "https://x.com/saylor/status/2130404956431651159"
+  },
+  {
+    "id": "x-1796763143042-ht46bu",
+    "source": "x",
+    "ts": "2026-12-08T20:52:23.042Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T20:45:40.000Z",
+    "reason": "Notable security exploit involving a cryptocurrency bounty.",
+    "text": "NEW: BitGo says CEO Mike Belshe’s 100 BTC bounty is still up for grabs for anyone who can steal it with AI or quantum computing 👀\n\n“Quantum and AI can’t move your bitcoin, yet. 100 BTC is still sitting at that public address.”",
+    "url": "https://x.com/BitcoinMagazine/status/2130403457932710291",
+    "images": [
+      "https://pbs.twimg.com/media/HZC2o8NXUAIV8ce.jpg",
+      "https://pbs.twimg.com/media/HZC2p2lWAAAzvDL.jpg"
+    ],
+    "video": null
   }
 ]
