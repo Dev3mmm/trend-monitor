@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1796641941344-skc0zs",
-    "source": "x",
-    "ts": "2026-12-07T11:12:21.344Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-07T11:11:52.000Z",
-    "reason": "Bitcoin treasury firm repays Coinbase credit facility with BTC.",
-    "text": "🚨 LATEST: Bitcoin treasury firm The Smarter Web Company sells 805 BTC for $35.7M to fully repay its Coinbase credit facility.\n\nThe company now holds 2,100 BTC with no collateralized debt.",
-    "url": "https://x.com/Cointelegraph/status/2129896669877600519",
-    "images": [
-      "https://pbs.twimg.com/media/HY7pupuXwAEfEkf.jpg",
-      "https://pbs.twimg.com/media/HY7pu4yWkAAePy9.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796641943289-nrle8x",
-    "source": "x",
-    "ts": "2026-12-07T11:12:23.289Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-07T11:01:48.000Z",
-    "reason": "No notable move or specific actionable information provided.",
-    "text": "How is Ripple (@Ripple) preparing XRP (@XRP) for the quantum era? \n\nFrom network security to future upgrades, here's what you need to know about XRP's $XRP quantum plan 👇",
-    "url": "https://x.com/BSCNews/status/2129894136673439805"
-  },
-  {
-    "id": "x-1796643218729-7ysvby",
-    "source": "x",
-    "ts": "2026-12-07T11:33:38.729Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T11:30:01.000Z",
-    "reason": "Regulator's roadmap for tokenized securities issuance.",
-    "text": "FCA and Bank of England Unveil 18-Initiative Roadmap for Tokenizing UK Wholesale Markets.\n\nThe joint roadmap targets a permanent regime for issuing and settling tokenized securities by mid-2028, and full integration of tokenized activity with central bank money in 2028.",
-    "url": "https://x.com/DecryptMedia/status/2129901239592710424",
-    "images": [
-      "https://pbs.twimg.com/media/HY7hA2bWoAA0W6H.png",
-      "https://pbs.twimg.com/media/HY7hB2KWsAAkx6x.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796643221683-occoot",
     "source": "x",
     "ts": "2026-12-07T11:33:41.683Z",
@@ -7864,5 +7813,53 @@
     "reason": "No notable move in crypto prices or events are mentioned.",
     "text": "真的是心病还须心药医，就在刚刚 Anthropic 宣布了禁止使用 Claude 开发破解密码学技术的新方法或改进方法。\n\nBitcoin 下跌也算是做出贡献了，虽然这贡献是用我钱包做的，但我真没有那么伟大。",
     "url": "https://x.com/PhyrexNi/status/2130367217921581408"
+  },
+  {
+    "id": "x-1796755389352-vfi93i",
+    "source": "x",
+    "ts": "2026-12-08T18:43:09.352Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T18:40:13.000Z",
+    "reason": "Exploit of Bitcoin's early transaction data",
+    "text": "🚨 ALERT: Someone is broadcasting fake Bitcoin transaction data onchain, attempting to move Satoshi’s early Bitcoin holdings.\n\nBitcoin researcher Mononaut confirms the signatures fail validation.",
+    "url": "https://x.com/Cointelegraph/status/2130371888803201219",
+    "images": [
+      "https://pbs.twimg.com/media/HZCZ8D-W8AAngTg.png",
+      "https://pbs.twimg.com/media/HZCZ8UTWkAECu7u.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796755391735-52hh2s",
+    "source": "x",
+    "ts": "2026-12-08T18:43:11.735Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T18:37:15.000Z",
+    "reason": "No crypto-related content.",
+    "text": "Microsoft Wants Governments to Put Legal Limits on AI Development",
+    "url": "https://x.com/DecryptMedia/status/2130371141734699520"
+  },
+  {
+    "id": "x-1796755395602-tf7jwr",
+    "source": "x",
+    "ts": "2026-12-08T18:43:15.603Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T18:37:00.000Z",
+    "reason": "Specific institutional collaboration with potential impact on financial markets.",
+    "text": "🏀TODAY: @SPGlobal and @Kalshi launch their first joint indices, tracking all 30 pro basketball teams with prediction market prices.",
+    "url": "https://x.com/BSCNews/status/2130371078711108031",
+    "images": [],
+    "video": null
   }
 ]
