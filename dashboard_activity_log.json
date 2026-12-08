@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796611347271-vpxyfg",
-    "source": "x",
-    "ts": "2026-12-07T02:42:27.271Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-07T02:21:20.000Z",
-    "reason": "No concrete news or price movement.",
-    "text": "Elon Musk on how superintelligence and robotics will transform humanity:\n\n“AI and robotics is a supersonic tsunami. This is really gonna be the most radical change that we’ve ever seen”",
-    "url": "https://x.com/elonmusk/status/2129765891638542573"
-  },
-  {
-    "id": "x-1796611958405-g0p9vr",
-    "source": "x",
-    "ts": "2026-12-07T02:52:38.405Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-07T02:45:00.000Z",
-    "reason": "Bitcoin miners selling large quantities of BTC to dump.",
-    "text": "Bitcoin miners are panic selling $BTC.\n\nBitcoin miner and treasury firm, Hut8, has sent ~$142.67M worth of $BTC to the @FalconXGlobal exchange, presumably to dump.\n\nBitcoin mining has never been less profitable than right now.",
-    "url": "https://x.com/BSCNews/status/2129769112805036096",
-    "images": [
-      "https://pbs.twimg.com/media/HY2SzslXIAAlHqB.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796611961904-123psz",
     "source": "x",
     "ts": "2026-12-07T02:52:41.905Z",
@@ -7818,5 +7787,39 @@
     "reason": "No notable move in ETH price.",
     "text": "We’re living through the Quantum Panic. The irony is that investors are fleeing Bitcoin, the world’s most secure monetary network, for less secure alternatives. For those with a long time horizon, the opportunity is to buy what fear is putting on sale.",
     "url": "https://x.com/saylor/status/2130304706975072369"
+  },
+  {
+    "id": "x-1796740487261-bidpyl",
+    "source": "x",
+    "ts": "2026-12-08T14:34:47.261Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-08T14:34:00.000Z",
+    "reason": "DBS's tokenized gold is a notable new use of a token.",
+    "text": "LATEST: Singapore banking powerhouse DBS has launched tokenized gold for retail customers.",
+    "url": "https://x.com/BSCNews/status/2130309926195261534",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796740493605-qbt2c7",
+    "source": "x",
+    "ts": "2026-12-08T14:34:53.605Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 34,
+    "originTimestamp": "2026-12-08T14:00:00.000Z",
+    "reason": "On-chain data point with specific, notable supply unlocks.",
+    "text": "Three supply unlocks are dated 15 Dec 2026: $STRK about 1.6% of supply, Arbitrum about 1.3%, Sei about 0.54%. That is 3 of 16 unlocks among 29 events for 14-20 Dec.\n\nElan Insights Crypto Calendar showed this on 7 Dec 2026.\n\nData only, not financial advice.",
+    "url": "https://x.com/BSCNews/status/2130308138297594199",
+    "images": [
+      "https://pbs.twimg.com/media/HY81iDwWkAI1Jfo.jpg"
+    ],
+    "video": null
   }
 ]
