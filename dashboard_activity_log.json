@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796575913131-ohci5g",
-    "source": "x",
-    "ts": "2026-12-06T16:51:53.131Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 99,
-    "originTimestamp": "2026-12-06T15:12:53.000Z",
-    "reason": "Noise: Generic hype with no real content.",
-    "text": "Hypocrite Hamilton",
-    "url": "https://x.com/elonmusk/status/2129619553705480507"
-  },
-  {
-    "id": "x-1796575916195-bunjxk",
-    "source": "x",
-    "ts": "2026-12-06T16:51:56.195Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 29,
-    "originTimestamp": "2026-12-06T16:22:13.000Z",
-    "reason": "No substantive information provided.",
-    "text": "Yeah, that’s real",
-    "url": "https://x.com/elonmusk/status/2129619436193685625"
-  },
-  {
     "id": "x-1796575920086-mna0sb",
     "source": "x",
     "ts": "2026-12-06T16:52:00.086Z",
@@ -7741,6 +7715,37 @@
     "url": "https://x.com/Cointelegraph/status/2130142886817661355",
     "images": [
       "https://pbs.twimg.com/media/HY_JqfiXUAA_KYF.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796701356161-vb79y3",
+    "source": "x",
+    "ts": "2026-12-08T03:42:36.161Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T03:40:52.000Z",
+    "reason": "No notable crypto-related information provided.",
+    "text": "🇨🇳 JUST IN: China reported a $117.5B trade surplus in November as exports rose 30.2%, slightly short of forecasts but still on pace to top last year's record of nearly $1.2T.",
+    "url": "https://x.com/Cointelegraph/status/2130145559587496263"
+  },
+  {
+    "id": "x-1796701362477-00et7t",
+    "source": "x",
+    "ts": "2026-12-08T03:42:42.477Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-08T03:33:40.000Z",
+    "reason": "Notable figure critique of a controversial proposal in the Bitcoin mining community.",
+    "text": "OKX Founder Star Xu Slams F2Pool Co-Founder Chun Wang's Proposal to Redistribute Satoshi's Bitcoin to Miners as \"Shortsighted and Selfish\"\n\nOKX founder Star Xu criticized a proposal by Chun Wang, co-founder of major Bitcoin mining pool F2Pool, to redistribute dormant Bitcoin as",
+    "url": "https://x.com/WuBlockchain/status/2130143749800132872",
+    "images": [
+      "https://pbs.twimg.com/media/HY--UeOaMAA-A2_.jpg"
     ],
     "video": null
   }
