@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796601764095-pv5zsd",
-    "source": "x",
-    "ts": "2026-12-07T00:02:44.095Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-06T23:52:00.000Z",
-    "reason": "Notable change in stablecoin holdings and value.",
-    "text": "💵 DATA: $14.7 BILLION has left stablecoins in 30 days, a 4.8% drop, per RootData. Tether's USDT shrank by $5.8 billion and USDC by $3.2 billion.",
-    "url": "https://x.com/BSCNews/status/2129725575354810718",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796602335814-wixr44",
-    "source": "x",
-    "ts": "2026-12-07T00:12:15.814Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 45,
-    "originTimestamp": "2026-12-06T23:26:42.000Z",
-    "reason": "No notable move or specific event, just a generic opinion.",
-    "text": "I was one of the first to take @elonmusk’s side. And have done so for eight years. Elon made the decision 10 years ago when he put cameras in the Model 3 and no LiDAR.\n\nReading the comments here and see how uninformed most still are.\n\nAnd proves again that most have no clue about",
-    "url": "https://x.com/elonmusk/status/2129730487601996118"
-  },
-  {
-    "id": "x-1796602923129-cqx66c",
-    "source": "x",
-    "ts": "2026-12-07T00:22:03.129Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 25,
-    "originTimestamp": "2026-12-06T23:56:23.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "“Nvidia has been a good corporate citizen.”\n\nTodd Blanche, Attorney General",
-    "url": "https://x.com/elonmusk/status/2129732350837723600"
-  },
-  {
     "id": "x-1796603552808-5iro3c",
     "source": "x",
     "ts": "2026-12-07T00:32:32.808Z",
@@ -7784,6 +7742,57 @@
     "url": "https://x.com/Cointelegraph/status/2130267060680761844",
     "images": [
       "https://pbs.twimg.com/media/HZA6mgdWkAAqRr7.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796731347196-tfgnaa",
+    "source": "x",
+    "ts": "2026-12-08T12:02:27.197Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-08T12:01:52.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Meet Binance Strategy Hub.\n\nA simpler way to explore ready-made trading strategies - from trend-following setups to signal alerts and research-based plays.\n\nBrowse, compare, and start faster.\n\nExplore now →",
+    "url": "https://x.com/binance/status/2130271641024225625"
+  },
+  {
+    "id": "x-1796731351131-3jbnfn",
+    "source": "x",
+    "ts": "2026-12-08T12:02:31.131Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T12:00:51.000Z",
+    "reason": "Ethereum developers plan to launch a quantum-resistant signature testnet.",
+    "text": "🔥 TODAY: Ethereum developers are set to launch their second post-quantum testnet, testing quantum-resistant signatures across 65,536 validators and 182 nodes.",
+    "url": "https://x.com/Cointelegraph/status/2130271387386360190",
+    "images": [
+      "https://pbs.twimg.com/media/HZA-hZnXQAAIAfn.png",
+      "https://pbs.twimg.com/media/HZA-h4LWgAAkIpa.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796731355005-wt0ici",
+    "source": "x",
+    "ts": "2026-12-08T12:02:35.005Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-08T11:55:37.000Z",
+    "reason": "Bitcoin developers unveil design to enhance security against quantum computers and AI",
+    "text": "🚨JUST IN: Bitcoin developers unveil a design to protect $BTC from quantum computers and AI-powered code-breaking.\n\nThe design for a Bitcoin cryptography upgrade follow an NSA warning that AI companies had found weaknesses in some of the cryptography used today.\n\nThe developers",
+    "url": "https://x.com/coinbureau/status/2130270069649285390",
+    "images": [
+      "https://pbs.twimg.com/media/HZA7oRTboAA7dnM.png",
+      "https://pbs.twimg.com/media/HZA74DiaEAAypvb.jpg"
     ],
     "video": null
   }
