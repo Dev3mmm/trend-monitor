@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796653996239-iz0ncc",
-    "source": "x",
-    "ts": "2026-12-07T14:33:16.239Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T14:30:00.000Z",
-    "reason": "No notable move or specific factual claim is made.",
-    "text": "Interlink Sets Out Plan for Post-Quantum Security \n\nThe @Inter_Link Foundation has created a special team of five researchers last year in order to create post-quantum cryptographic signatures.\n\nNow the foundation emphasizes that post-quantum security is the main priority within",
-    "url": "https://x.com/BSCNews/status/2129946534363934974"
-  },
-  {
-    "id": "x-1796654000803-5ls7t6",
-    "source": "x",
-    "ts": "2026-12-07T14:33:20.803Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-07T14:23:27.000Z",
-    "reason": "Potential security update affecting Telegram's voice message feature.",
-    "text": "⚡️ UPDATE: Telegram founder Pavel Durov confirms that a reported voice message vulnerability has been patched, adding that the flaw was not Telegram-specific.",
-    "url": "https://x.com/Cointelegraph/status/2129944885461708876",
-    "images": [
-      "https://pbs.twimg.com/media/HY8VjB7aEAAmf59.jpg",
-      "https://pbs.twimg.com/media/HY8Vk59b0AAWQmm.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796654649389-x1058l",
     "source": "x",
     "ts": "2026-12-07T14:44:09.389Z",
@@ -7846,5 +7814,34 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/media/HZDI-UVXgAAHNDU.jpg"
     }
+  },
+  {
+    "id": "x-1796768550894-8s4hc5",
+    "source": "x",
+    "ts": "2026-12-08T22:22:30.894Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T22:19:41.000Z",
+    "reason": "Exploit of airdropped tokens with significant value loss",
+    "text": "🦍 JUST IN: ApeChain restarts with the attacker's 130 million apecoin:native wiped to zero, says Yuga Labs' @0xQuit.",
+    "url": "https://x.com/BSCNews/status/2130427119695995390",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796768555556-0lrnm3",
+    "source": "x",
+    "ts": "2026-12-08T22:22:35.556Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-08T22:15:14.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "🚨 TODAY: Peter Schiff says quantum computing fears are merely the latest catalyst for Bitcoin’s decline, claiming the crypto bubble is finally bursting.",
+    "url": "https://x.com/Cointelegraph/status/2130425998755733651"
   }
 ]
