@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796643236710-q8lcz3",
-    "source": "x",
-    "ts": "2026-12-07T11:33:56.710Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-07T11:25:08.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Interest rates all over the world:\n\n🇺🇸 US: 4.00%\n🇬🇧 UK: 4.00%\n🇦🇪 UAE: 3.90%\n🇵🇪 Peru: 4.50%\n🇨🇱 Chile: 4.50%\n🇯🇵 Japan: 1.25%\n🇮🇳 India: 6.00%\n🇮🇱  Israel: 3.25%\n🇨🇳 China: 1.25%\n🇰🇪 Kenya: 8.75%\n🇧🇷 Brazil: 13.75%\n🇵🇱 Poland: 3.75%\n🇪🇬 Egypt: 20.00%\n🇲🇽 Mexico: 6.25%\n🇹🇷 Turkey: 36.00%\n🇨🇦",
-    "url": "https://x.com/coinbureau/status/2129900009097470423"
-  },
-  {
-    "id": "x-1796643239099-0p8lwk",
-    "source": "x",
-    "ts": "2026-12-07T11:33:59.099Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-07T11:24:45.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "听说是新加坡🇸🇬最好吃的牛肉面。\n\n基础价格7新币，加了肥肠和卤牛肉一碗 15 新币。",
-    "url": "https://x.com/PhyrexNi/status/2129899914218115126"
-  },
-  {
-    "id": "x-1796643721536-nnrrwv",
-    "source": "x",
-    "ts": "2026-12-07T11:42:01.536Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T11:40:00.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "JUST IN: Blue Origin raises over $10 billion in Series A led by $NVDA and OpenAI, per Bloomberg",
-    "url": "https://x.com/BSCNews/status/2129903749497844148"
-  },
-  {
     "id": "x-1796643724664-sh4jgh",
     "source": "x",
     "ts": "2026-12-07T11:42:04.664Z",
@@ -7863,6 +7824,48 @@
     "images": [
       "https://pbs.twimg.com/media/HZCemimWwAAAvLw.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796757767562-eamqq9",
+    "source": "x",
+    "ts": "2026-12-08T19:22:47.562Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T19:20:10.000Z",
+    "reason": "Vague opinion with no factual claim",
+    "text": "🎥 Could Bitcoin crash to $10K? Are more major crypto hacks inevitable? And will AI continue to drain capital from crypto in 2027?\n\n@Coinbase’s Head of Exchanges, Luuk Strijers (@LStrijers), breaks down the latest market meltdown and reveals his biggest fear for the industry.",
+    "url": "https://x.com/Cointelegraph/status/2130381944210739352"
+  },
+  {
+    "id": "x-1796757770659-epiynb",
+    "source": "x",
+    "ts": "2026-12-08T19:22:50.659Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T19:17:15.000Z",
+    "reason": "No concrete information about a specific event or move.",
+    "text": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
+    "url": "https://x.com/DecryptMedia/status/2130381208106213516"
+  },
+  {
+    "id": "x-1796757775145-uszs7r",
+    "source": "x",
+    "ts": "2026-12-08T19:22:55.145Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-08T19:12:40.000Z",
+    "reason": "Notable institutional tracking of a stablecoin network by a major financial institution.",
+    "text": "📊 TODAY: @Visa's stablecoin analytics dashboard now tracks @SeiNetwork, covering stablecoin supply, transactions and addresses on sei-network:native .",
+    "url": "https://x.com/BSCNews/status/2130380056056791272",
+    "images": [],
     "video": null
   }
 ]
