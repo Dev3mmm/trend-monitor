@@ -1,73 +1,5 @@
 [
   {
-    "id": "x-1796629943772-p98fey",
-    "source": "x",
-    "ts": "2026-12-07T07:52:23.772Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T07:49:00.000Z",
-    "reason": "No notable move in KASPA token; tweet discusses technical development without price impact.",
-    "text": "Kaspa May Have Found a Faster Path to Quantum Security\n\nKaspa (@kaspaunchained) $KAS community contributors including Ori Newman and Michael Sutton have developed a hash based alternative to MuHash for UTXO commitments.\n\nThe proposal is designed with future quantum computers in",
-    "url": "https://x.com/BSCNews/status/2129845616746619361",
-    "images": [
-      "https://pbs.twimg.com/media/HY60eaBaEAEF6Gh.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796630613783-x9zybo",
-    "source": "x",
-    "ts": "2026-12-07T08:03:33.783Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T08:01:16.000Z",
-    "reason": "Significant on-chain activity from dormant wallets.",
-    "text": "🚨 BIG: Dormant Bitcoin wallets woke up in record numbers three days in a row, moving 43,079 BTC ($2B) since Dec. 3, but only 9.7% has hit exchanges, according to Kairos Research.",
-    "url": "https://x.com/Cointelegraph/status/2129848704525902098",
-    "images": [
-      "https://pbs.twimg.com/media/HY6-G27WIAA0H_V.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796631198671-jc5kbq",
-    "source": "x",
-    "ts": "2026-12-07T08:13:18.671Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T08:11:01.000Z",
-    "reason": "Not applicable, no concrete news provided.",
-    "text": "🚨JUST IN: Anthropic CEO Dario Amodei admits he NEVER read a draft AI law his own company wrote.\n\nThe draft \"bill,\" which leaked in October, was meant to turn Anthropic's own AI safety framework, the AAIF, into national LAW.\n\nThe maker of Claude has long pushed for strict AI",
-    "url": "https://x.com/coinbureau/status/2129851158034612374",
-    "images": [
-      "https://pbs.twimg.com/media/HY6_i26bAAA52kR.jpg",
-      "https://pbs.twimg.com/media/HY7AT5QagAAP8-Z.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796631202602-vyogqr",
-    "source": "x",
-    "ts": "2026-12-07T08:13:22.602Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-07T08:06:00.000Z",
-    "reason": "No factual claim or specific event is stated.",
-    "text": "BREAKING: Elon Musk says Bitcoin $BTC has plenty of time before AI poses a serious threat to its cryptographic security.",
-    "url": "https://x.com/BSCNews/status/2129849894693126226"
-  },
-  {
     "id": "x-1796631207849-wxn2l3",
     "source": "x",
     "ts": "2026-12-07T08:13:27.849Z",
@@ -7859,5 +7791,77 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "Bitcoin is global Digital Capital. $BTC",
     "url": "https://x.com/saylor/status/2130347673349709886"
+  },
+  {
+    "id": "x-1796750558826-lulhc7",
+    "source": "x",
+    "ts": "2026-12-08T17:22:38.826Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T17:20:15.000Z",
+    "reason": "Crypto developer endorsement adds credibility to a potentially groundbreaking security system.",
+    "text": "🔥 UPDATE: Adam Back backs SHRINCS hash-based signatures as a long-term defense against both AI and quantum attacks.\n\nSHRINCS is a proposed digital signature system designed to secure Bitcoin transactions against future quantum computers.",
+    "url": "https://x.com/Cointelegraph/status/2130351764566081844",
+    "images": [
+      "https://pbs.twimg.com/media/HZCHojJXEAEfx_Y.png",
+      "https://pbs.twimg.com/media/HZCHo5RXkAEBj5P.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796750562677-r8qfvb",
+    "source": "x",
+    "ts": "2026-12-08T17:22:42.677Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T17:19:49.000Z",
+    "reason": "Notable institutional partnership involving a major bank and a crypto firm.",
+    "text": "JUST IN: 🇺🇸 UBS is teaming up with Galaxy to help eligible U.S. wealth clients move their Bitcoin into exchange traded products. 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2130351656696951160",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130350901986566144/vid/avc1/1280x720/6dUNTUxlLwIXZKoj.mp4?tag=29",
+      "duration": 16,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZCHlhvWYAADUlm.jpg"
+    }
+  },
+  {
+    "id": "x-1796750567404-i9y3b7",
+    "source": "x",
+    "ts": "2026-12-08T17:22:47.404Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T17:15:59.000Z",
+    "reason": "SEC proposes rules for broker oversight of customers' crypto holdings.",
+    "text": "NEW: 🇺🇸The SEC has proposed rules for how brokers safeguard customers’ crypto, track and report activity, and count their own holdings toward regulatory capital.\n\n1. Qualifying crypto assets that aren’t securities would get a 20% “haircut.” \n\nThat means a broker could count $80",
+    "url": "https://x.com/coinbureau/status/2130350690400977167",
+    "images": [
+      "https://pbs.twimg.com/media/HZCGVDGbgAAro5J.png",
+      "https://pbs.twimg.com/media/HZCGbhhbcAAv7nP.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796750570048-4b1iwj",
+    "source": "x",
+    "ts": "2026-12-08T17:22:50.048Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-08T17:12:00.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "🤖TODAY: Microsoft warns that AI agents are starting to talk to each other in a language that humans can't understand.",
+    "url": "https://x.com/BSCNews/status/2130349687882252430"
   }
 ]
