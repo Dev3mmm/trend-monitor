@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1795537943570-fcb22r",
-    "x-1795537948335-8hlq66",
     "x-1795538525028-tmvf5o",
     "x-1795538528756-uswud4",
     "x-1795540321878-lr2m6n",
@@ -1999,18 +1997,11 @@
     "x-1796685131394-xycd21",
     "x-1796685702329-bhdk8q",
     "x-1796687531909-sm7cb8",
-    "x-1796688713873-9ixyxn"
+    "x-1796688713873-9ixyxn",
+    "x-1796690022935-fpxic8",
+    "x-1796690026726-aty0ln"
   ],
   "queue": [
-    {
-      "text": "⚡️ NEW: Coinbase commits $1M to Localhost Research to accelerate Bitcoin’s post-quantum security development.",
-      "url": "https://x.com/Cointelegraph/status/2130063776674185338",
-      "images": [
-        "https://pbs.twimg.com/media/HY-BttuXsAA869I.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796682128326
-    },
     {
       "text": "🇺🇸 ALERT: Trump Media shares fell 12.4% to an all-time closing low of $3.45 after Bitcoin’s price decline reportedly triggered a margin call.",
       "url": "https://x.com/Cointelegraph/status/2130067593859829867",
@@ -2042,6 +2033,27 @@
       ],
       "video": null,
       "enqueuedAt": 1796688716203
+    },
+    {
+      "text": "🚨 TODAY: Bitcoin developers proposed a new output type to move Bitcoin off secp256k1 after a claimed cryptanalysis breakthrough.\n\nThe design uses hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.",
+      "url": "https://x.com/Cointelegraph/status/2130097590167327006",
+      "images": [
+        "https://pbs.twimg.com/media/HY-gd6qXsAAVzhK.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1796690030432
+    },
+    {
+      "text": "What you're about to read is NOT made up.\n\nChatGPT's $3 BILLION a year ad business is based on ONE day of sales, per OpenAI CFO Sarah Friar.\n\nIt took ChatGPT ads about 7 months to reach a $1 BILLION run rate, and 2.5 more months to hit $2 BILLION.\n\nThe $3 BILLION came less than a",
+      "url": "https://x.com/coinbureau/status/2130097528746250287",
+      "images": [],
+      "video": {
+        "url": "https://video.twimg.com/amplify_video/2130075902830903296/vid/avc1/1280x720/27MiH3MWYutqNCgW.mp4?tag=29",
+        "duration": 39,
+        "gif": false,
+        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130075902830903296/img/nJeJ2KTbZKBemjJp.jpg"
+      },
+      "enqueuedAt": 1796690030432
     }
   ],
   "posted": [
@@ -2617,7 +2629,16 @@
       "at": 1796688161508,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/396480402295486?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "⚡️ NEW: Coinbase commits $1M to Localhost Research to accelerate Bitcoin’s post-quantum security development.",
+      "final": "⚡️ NEW: Coinbase commits $1M to Localhost Research to accelerate Bitcoin’s post-quantum security development.\n\n#Bitcoin $BTC #Coinbase",
+      "images": [
+        "https://pbs.twimg.com/media/HY-BttuXsAA869I.jpg"
+      ],
+      "at": 1796690030432,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796688161508
+  "lastPostAt": 1796690030432
 }
