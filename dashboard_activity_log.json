@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796562801240-2x4eno",
-    "source": "x",
-    "ts": "2026-12-06T13:13:21.240Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 35,
-    "originTimestamp": "2026-12-06T12:37:33.000Z",
-    "reason": "No specific, verifiable event or news item.",
-    "text": "JUST IN: Over $124,000,000 in crypto shorts were liquidated in just one hour as Bitcoin hit $47,000.\n\nThat's 93% of all liquidations in that hour.",
-    "url": "https://x.com/coinbureau/status/2129559410011943174"
-  },
-  {
-    "id": "x-1796563334611-2hs0yz",
-    "source": "x",
-    "ts": "2026-12-06T13:22:14.611Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-06T13:19:21.000Z",
-    "reason": "New stablecoin for real-world assets settlement.",
-    "text": "ETR locks in a 200 million total supply as the settlement token for ASEAN RWA.\n\n@EquatorRwa has set its native token supply at 200 million, with ETR positioned to handle settlement for ASEAN real-world assets. The plan was implemented on June 25th, 2026.",
-    "url": "https://x.com/BSCNews/status/2129566365027651762",
-    "images": [
-      "https://pbs.twimg.com/media/HY29T5xWcAADFv9.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796563337766-nze2cr",
     "source": "x",
     "ts": "2026-12-06T13:22:17.766Z",
@@ -7716,5 +7685,37 @@
     "reason": "No notable move or specific event is described.",
     "text": "Quantus CEO:Why might Bitcoin be riskier than traditional banks with quantum computing?\n\nChristopher Smith @YuviLightman, founder and CEO of Quantus, told Wu Blockchain that banks rely on cryptography too, but they are already migrating to post-quantum. \n\nHe argues that a bank's",
     "url": "https://x.com/WuBlockchain/status/2130089982165741908"
+  },
+  {
+    "id": "x-1796688713873-9ixyxn",
+    "source": "x",
+    "ts": "2026-12-08T00:11:53.873Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T00:09:09.000Z",
+    "reason": "Specific development in Bitcoin's security protocols.",
+    "text": "JUST IN: Bitcoin developers release a comprehensive plan to add advanced cryptography to Bitcoin in order to counter threats from quantum and AI 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2130092280170057966",
+    "images": [
+      "https://pbs.twimg.com/media/HY-ajJjWoAAYntm.png",
+      "https://pbs.twimg.com/media/HY-aMdoXwAANl4o.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796688715609-5ckbxh",
+    "source": "x",
+    "ts": "2026-12-08T00:11:55.609Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T00:09:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "The Cloud tech offered by @dfinity $ICP is impressive, and it's about to get even more. Here's what we know...",
+    "url": "https://x.com/BSCNews/status/2130092241683173633"
   }
 ]
