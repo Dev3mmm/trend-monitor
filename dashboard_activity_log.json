@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796566343397-ejr4v7",
-    "source": "x",
-    "ts": "2026-12-06T14:12:23.397Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-06T14:03:49.000Z",
-    "reason": "No concrete event or news is provided.",
-    "text": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
-    "url": "https://x.com/DecryptMedia/status/2129577556357632240"
-  },
-  {
-    "id": "x-1796567555821-l44usc",
-    "source": "x",
-    "ts": "2026-12-06T14:32:35.821Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-06T14:30:55.000Z",
-    "reason": "Tornado Cash users are advised to withdraw, indicating potential security issues.",
-    "text": "🚨 WARNING: The Ethereum Foundation says BN254, the curve behind Tornado Cash, should now be treated as insecure, even against regular non-quantum attackers. \n\nTornado Cash users are told to calmly withdraw in the coming weeks, but who's waiting?",
-    "url": "https://x.com/Cointelegraph/status/2129584375293460565",
-    "images": [
-      "https://pbs.twimg.com/media/HY3NsmdXgAAtL-d.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796567558348-rus9w1",
-    "source": "x",
-    "ts": "2026-12-06T14:32:38.348Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-06T14:28:44.000Z",
-    "reason": "Ethereum Foundation highlights significant security issue with Tornado Cash token.",
-    "text": "🚨BREAKING: Ethereum Foundation says $492 MILLION Tornado Cash is now INSECURE, even without quantum computers.\n\nIt's telling users to withdraw: \"Do not panic and do not rush.\"\n\nRAILGUN and Privacy Pools, the tool built on Vitalik Buterin's research, hold nearly $100 MILLION more",
-    "url": "https://x.com/coinbureau/status/2129583827282751956",
-    "images": [
-      "https://pbs.twimg.com/media/HY3LsmNaEAA608w.jpg",
-      "https://pbs.twimg.com/media/HY3L7T8aQAAFnzy.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796568725774-rmqch0",
     "source": "x",
     "ts": "2026-12-06T14:52:05.774Z",
@@ -7722,5 +7672,55 @@
     "reason": "Noise: generic statement with no real content.",
     "text": "Exactly",
     "url": "https://x.com/elonmusk/status/2130100945577230821"
+  },
+  {
+    "id": "x-1796691752222-wpextb",
+    "source": "x",
+    "ts": "2026-12-08T01:02:32.222Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T01:00:22.000Z",
+    "reason": "Potential security breach affecting major cryptocurrencies and banking systems.",
+    "text": "🚨 NEW: Anthropic and OpenAI AI models found a weakness in elliptic curve cryptography, the encryption that secures Bitcoin and banking, which has alarmed the NSA, per the NYT.",
+    "url": "https://x.com/Cointelegraph/status/2130105168691650984",
+    "images": [
+      "https://pbs.twimg.com/media/HY-nW3SXAAAj_B0.jpg",
+      "https://pbs.twimg.com/media/HY-nXJUWkAAdzzM.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796691754962-exxrbf",
+    "source": "x",
+    "ts": "2026-12-08T01:02:34.962Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-08T00:55:18.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Shib to be protected @chainlink post quantum cryptography",
+    "url": "https://x.com/BSCNews/status/2130104973849702554"
+  },
+  {
+    "id": "x-1796691759294-f7444a",
+    "source": "x",
+    "ts": "2026-12-08T01:02:39.294Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T00:57:00.000Z",
+    "reason": "Notable institutional action in the crypto space with a potential impact on token holders.",
+    "text": "Qubic Announces Full Post-Quantum Migration.\n\n@_Qubic_ is moving fast amid quantum fears, announcing it is preparing a move to full post-quantum cryptography.\n\n$QUBIC holders may have to take action but details are TBD.",
+    "url": "https://x.com/BSCNews/status/2130104320951521605",
+    "images": [
+      "https://pbs.twimg.com/media/HY7zNB3XUAAEDqr.jpg"
+    ],
+    "video": null
   }
 ]
