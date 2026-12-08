@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1796404988365-iwn7y6",
-    "source": "x",
-    "ts": "2026-12-04T17:23:08.365Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-04T17:17:16.000Z",
-    "reason": "Standard Chartered downgrades BTC price forecast",
-    "text": "🚨 JUST IN: Standard Chartered (@StanChart) blames AI and quantum risks as it cuts its year-end $BTC forecast to $60,000.",
-    "url": "https://x.com/BSCNews/status/2128901464655606078",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796404992408-w1bacg",
-    "source": "x",
-    "ts": "2026-12-04T17:23:12.408Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-04T17:15:24.000Z",
-    "reason": "Notable regulatory stance on a historical Bitcoin transaction.",
-    "text": "⚡️ NEW: Tether CEO Paolo Ardoino opposes freezing Satoshi Nakamoto’s Bitcoin wallet, calling it “the prize of the quantum hackathon.”",
-    "url": "https://x.com/Cointelegraph/status/2128900992821297348",
-    "images": [
-      "https://pbs.twimg.com/media/HYtgKhuWwAAvYWF.jpg",
-      "https://pbs.twimg.com/media/HYtgK2wXUAA3kUE.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796405604065-0oqzj9",
-    "source": "x",
-    "ts": "2026-12-04T17:33:24.065Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-04T17:30:33.000Z",
-    "reason": "Establishing a research lab to protect users' assets is a notable institutional move in the crypto space.",
-    "text": "🔥 UPDATE: Bitget establishes a Quantum-Resilient Research Lab to protect users’ assets against emerging threats.",
-    "url": "https://x.com/Cointelegraph/status/2128904807280705930",
-    "images": [
-      "https://pbs.twimg.com/media/HYtjowGWsAABo4q.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796405608765-lis1hz",
     "source": "x",
     "ts": "2026-12-04T17:33:28.765Z",
@@ -7759,5 +7706,50 @@
     "url": "https://x.com/BSCNews/status/2130176993232822428",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796709716673-vhv6k7",
+    "source": "x",
+    "ts": "2026-12-08T06:01:56.673Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 92,
+    "originTimestamp": "2026-12-08T04:29:36.000Z",
+    "reason": "Noise: generic hype without real content.",
+    "text": "They are hiding a crime scene",
+    "url": "https://x.com/elonmusk/status/2130180854974730433"
+  },
+  {
+    "id": "x-1796709719533-pcueir",
+    "source": "x",
+    "ts": "2026-12-08T06:01:59.533Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T06:00:31.000Z",
+    "reason": "Vitalik Buterin's call for an urgent Ethereum upgrade is significant given the current state of the blockchain.",
+    "text": "⚡️ NOW: Vitalik Buterin calls for a fast-tracked Ethereum upgrade that would bring EIP-8288 and leanPCS to mainnet by June, since BN254’s weakness leaves no safe way to do large private transactions.",
+    "url": "https://x.com/Cointelegraph/status/2130180704998715508",
+    "images": [
+      "https://pbs.twimg.com/media/HY_sDrmWoAARVoa.jpg",
+      "https://pbs.twimg.com/media/HY_sD4JWUAAqvur.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796709721637-delmvf",
+    "source": "x",
+    "ts": "2026-12-08T06:02:01.638Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 105,
+    "originTimestamp": "2026-12-08T04:16:44.000Z",
+    "reason": "No notable move in crypto related to the tweet.",
+    "text": "SpaceX funds over $7 million in bonuses for Louisiana teachers and school staff.\n\nVermilion Parish is set to give every school district employee a one-time bonus equal to 12% of their base salary.\n\nThe board hopes to pay staff on Dec. 18, giving families a boost before Christmas.",
+    "url": "https://x.com/elonmusk/status/2130178826319921157"
   }
 ]
