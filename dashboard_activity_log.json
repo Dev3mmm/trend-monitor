@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796592724327-1mxxrn",
-    "source": "x",
-    "ts": "2026-12-06T21:32:04.327Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-06T21:28:00.000Z",
-    "reason": "Significant bearish indicator showing ETH stakers are more likely to exit than enter.",
-    "text": "⚠️ BEARISH: More $ETH is now queued to leave staking than to enter, for the first time since December 2025. About 666,000 ETH is waiting to exit against roughly 500,000 waiting to join.",
-    "url": "https://x.com/BSCNews/status/2129689336518230117",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796593343174-czdp39",
-    "source": "x",
-    "ts": "2026-12-06T21:42:23.174Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 91,
-    "originTimestamp": "2026-12-06T20:11:23.000Z",
-    "reason": "Generic hype with no real content.",
-    "text": "Grok Bot can preheat your oven for you while you’re on your way home",
-    "url": "https://x.com/elonmusk/status/2129691375545303187"
-  },
-  {
     "id": "x-1796595136143-h81sgi",
     "source": "x",
     "ts": "2026-12-06T22:12:16.143Z",
@@ -7770,6 +7741,35 @@
       "https://pbs.twimg.com/media/HZAeXcabIAAA18F.png",
       "https://pbs.twimg.com/media/HZAiWMpagAAaRn0.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796725338511-dekum7",
+    "source": "x",
+    "ts": "2026-12-08T10:22:18.511Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-08T10:18:21.000Z",
+    "reason": "No crypto-related content.",
+    "text": "🇺🇦🇷🇺NEW: Ukrainian President says Russia is giving Iran weapons.",
+    "url": "https://x.com/BSCNews/status/2130245591368073505"
+  },
+  {
+    "id": "x-1796725341830-5aa6hl",
+    "source": "x",
+    "ts": "2026-12-08T10:22:21.830Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-08T10:14:15.000Z",
+    "reason": "Notable institutional report on crypto security.",
+    "text": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+    "url": "https://x.com/DecryptMedia/status/2130244557614772350",
+    "images": [],
     "video": null
   }
 ]
