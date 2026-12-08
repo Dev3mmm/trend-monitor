@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796648530045-z3mgyf",
-    "source": "x",
-    "ts": "2026-12-07T13:02:10.045Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T13:00:03.000Z",
-    "reason": "Notable and specific comment from a prominent figure in the crypto space.",
-    "text": "Robert Kiyosaki Says He's '100% Out of Crypto' After Being Told AI Could Hack It.\n\nThe \"Rich Dad Poor Dad\" author wrote on X that he \"sold as a precaution,\" calling it \"Not a condemnation of crypto,\" and said he is holding real estate, oil wells, gold and silver.",
-    "url": "https://x.com/DecryptMedia/status/2129923895612305567",
-    "images": [
-      "https://pbs.twimg.com/media/HY7mHDEW4AAPdJD.jpg",
-      "https://pbs.twimg.com/media/HY7nFw7XwAEBuGk.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796648533860-g9uf2y",
-    "source": "x",
-    "ts": "2026-12-07T13:02:13.860Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T12:59:50.000Z",
-    "reason": "Coinbase's expansion into Europe is notable regulatory and operational news.",
-    "text": "Coinbase is gradually expanding its European footprint \n\n@Coinbase has managed to extend its EMI license in Luxembourg related to fiat business, putting it on track to consolidate its European business under one Luxembourg entity.\n\nThe company states that it will aim at",
-    "url": "https://x.com/BSCNews/status/2129923841983991915",
-    "images": [
-      "https://pbs.twimg.com/media/HY8CQr9WAAALUrZ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796649162897-3w9d1z",
-    "source": "x",
-    "ts": "2026-12-07T13:12:42.897Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T13:11:24.000Z",
-    "reason": "No notable move in Ethereum price. Price is within its recent range.",
-    "text": "The Four Blockchains Winning the Quantum Game.\n\nWe've selected four blockchains, and explained why they in particular are better positioned than every other network when it comes to quantum threat. \n\n(1) @Algorand $ALGO\n(2) @NEARProtocol $NEAR \n(3) @Starknet $STRK \n(4) @Aptos",
-    "url": "https://x.com/BSCNews/status/2129926751161647492"
-  },
-  {
     "id": "x-1796649166710-b9eyiz",
     "source": "x",
     "ts": "2026-12-07T13:12:46.710Z",
@@ -7850,6 +7800,59 @@
     "reason": "Notable institutional response to quantum computer threat on Ethereum mainnet.",
     "text": "🛡️ TODAY: @ethereumfndn declares \"war mode\" until ethereum:native is protected against quantum computers on mainnet.",
     "url": "https://x.com/BSCNews/status/2130392915386232854",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796761324044-ntlf24",
+    "source": "x",
+    "ts": "2026-12-08T20:22:04.044Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coinbase 🛡️",
+    "ageMin": 59,
+    "originTimestamp": "2026-12-08T19:22:30.000Z",
+    "reason": "Noteworthy institutional security upgrade announcement.",
+    "text": "Following last week’s quantum news, we saw a flight to quality into our custody platform.\n\nMost of our assets are already stored in a post-quantum way. Coinbase CFO Alesia Haas on why we keep upgrading our security.\n\nFrom the @GoldmanSachs Financial Services Conference ↓",
+    "url": "https://x.com/coinbase/status/2130397307611066537",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130381116540661760/vid/avc1/720x720/Ps2-yf6LXPrfBPkr.mp4?tag=29",
+      "duration": 90,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130381116540661760/img/uE4cNdvd1HaqTJ0e.jpg"
+    }
+  },
+  {
+    "id": "x-1796761328425-0jq9jc",
+    "source": "x",
+    "ts": "2026-12-08T20:22:08.425Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T20:20:12.000Z",
+    "reason": "Notable regulatory move regarding crypto legislation.",
+    "text": "🇺🇸 BIG: Outgoing House Financial Services Chairman French Hill urges the next Congress to work across the aisle on crypto market structure legislation.",
+    "url": "https://x.com/Cointelegraph/status/2130397049082241272",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796761333075-0ufnf7",
+    "source": "x",
+    "ts": "2026-12-08T20:22:13.075Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-08T20:17:13.000Z",
+    "reason": "New institutional TVL milestone in the DeFi space.",
+    "text": "📈 TODAY: @Ondo's Intelligent Portfolios passed $100 million in TVL in under 10 weeks.",
+    "url": "https://x.com/BSCNews/status/2130396299149385786",
     "images": [],
     "video": null
   }
