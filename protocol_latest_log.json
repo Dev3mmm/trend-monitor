@@ -5364,5 +5364,19 @@
     "fetchedAt": "2026-12-08T00:43:12.943Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-ac42562003ff2dd7",
+    "title": "Why some of your ADA looks \"locked\" when you hold Cardano native tokens",
+    "url": "https://forum.cardano.org/t/why-some-of-your-ada-looks-locked-when-you-hold-cardano-native-tokens/158768",
+    "description": "A support-side explainer, since this confuses a lot of people the first time. On Cardano, every unspent output that carries native tokens also has to carry a minimum amount of ADA. That minimum depends on the size of the token bundle, and for a typical output with a few tokens it’s usually somewhere around 1 to 1.5 ADA. What that means in practice: Your wallet may show part of your ADA as unavaila",
+    "publishedAt": "2026-12-08T02:05:12.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-08T02:13:24.194Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
