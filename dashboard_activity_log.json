@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796584980913-fssgc7",
-    "source": "x",
-    "ts": "2026-12-06T19:23:00.913Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 72,
-    "originTimestamp": "2026-12-06T18:10:57.000Z",
-    "reason": "No notable move or concrete information provided.",
-    "text": "💯",
-    "url": "https://x.com/elonmusk/status/2129656245493592539"
-  },
-  {
-    "id": "x-1796584984748-wu182p",
-    "source": "x",
-    "ts": "2026-12-06T19:23:04.748Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-06T19:11:00.000Z",
-    "reason": "Data shows significant loss by BTC holders, with a single day loss exceeding a peak level.",
-    "text": "📊 DATA: $BTC holders locked in about $9 BILLION of losses in two days, per Glassnode. Friday's $5 billion is the largest single day on record, above the June 2022 peak.",
-    "url": "https://x.com/BSCNews/status/2129654859343577214",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796585560597-4edsfa",
     "source": "x",
     "ts": "2026-12-06T19:32:40.597Z",
@@ -7758,5 +7729,34 @@
       "https://pbs.twimg.com/media/HY_wmHubsAAVgbR.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796716923042-y97sc8",
+    "source": "x",
+    "ts": "2026-12-08T08:02:03.042Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T07:57:08.000Z",
+    "reason": "Specific, verifiable institutional adoption event.",
+    "text": "BREAKING: DBS launches Singapore’s first tokenized physical gold for retail investors.",
+    "url": "https://x.com/BSCNews/status/2130210050623082859",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796716925326-dznzie",
+    "source": "x",
+    "ts": "2026-12-08T08:02:05.326Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T07:56:16.000Z",
+    "reason": "No notable move or verifiable event.",
+    "text": "CZ Donates $20,000 to Family of Slain NYC Chef; Musk Offers Support, Four Eyes Crypto Revenue Donation\n\nBinance co-founder Changpeng Zhao (CZ) said he had donated $20,000 through his lawyer to support the family of Liang Jie Cai, a 42-year-old Chinese chef who died after being",
+    "url": "https://x.com/WuBlockchain/status/2130209834066944411"
   }
 ]
