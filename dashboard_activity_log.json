@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796563337766-nze2cr",
-    "source": "x",
-    "ts": "2026-12-06T13:22:17.766Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-06T13:15:00.000Z",
-    "reason": "@Chainlink's Reserve crossing 7M $LINK tokens is a notable institutional adoption.",
-    "text": "🚨LATEST: @Chainlink's Reserve crosses 7M $LINK tokens.",
-    "url": "https://x.com/BSCNews/status/2129565269483986988",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796563935626-lsykub",
-    "source": "x",
-    "ts": "2026-12-06T13:32:15.626Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-06T13:30:30.000Z",
-    "reason": "Generic statement with no factual claim or concrete information.",
-    "text": "JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀  \n\n\"One dot at a time.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2129569170614276301"
-  },
-  {
-    "id": "x-1796563937490-mconln",
-    "source": "x",
-    "ts": "2026-12-06T13:32:17.490Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-06T13:29:52.000Z",
-    "reason": "No notable move, price well inside the recent range.",
-    "text": "🔥 UPDATE: The Total Crypto market added $100B in the past 24 hours.",
-    "url": "https://x.com/Cointelegraph/status/2129569013491446071"
-  },
-  {
     "id": "x-1796563939030-po63mh",
     "source": "x",
     "ts": "2026-12-06T13:32:19.030Z",
@@ -7717,5 +7675,57 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "The Cloud tech offered by @dfinity $ICP is impressive, and it's about to get even more. Here's what we know...",
     "url": "https://x.com/BSCNews/status/2130092241683173633"
+  },
+  {
+    "id": "x-1796690022935-fpxic8",
+    "source": "x",
+    "ts": "2026-12-08T00:33:42.935Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T00:30:15.000Z",
+    "reason": "Potential impact on Bitcoin's long-term security and scalability.",
+    "text": "🚨 TODAY: Bitcoin developers proposed a new output type to move Bitcoin off secp256k1 after a claimed cryptanalysis breakthrough.\n\nThe design uses hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.",
+    "url": "https://x.com/Cointelegraph/status/2130097590167327006",
+    "images": [
+      "https://pbs.twimg.com/media/HY-gd6qXsAAVzhK.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796690026726-aty0ln",
+    "source": "x",
+    "ts": "2026-12-08T00:33:46.726Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T00:30:00.000Z",
+    "reason": "Ad revenue milestone for ChatGPT reported by OpenAI CFO",
+    "text": "What you're about to read is NOT made up.\n\nChatGPT's $3 BILLION a year ad business is based on ONE day of sales, per OpenAI CFO Sarah Friar.\n\nIt took ChatGPT ads about 7 months to reach a $1 BILLION run rate, and 2.5 more months to hit $2 BILLION.\n\nThe $3 BILLION came less than a",
+    "url": "https://x.com/coinbureau/status/2130097528746250287",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130075902830903296/vid/avc1/1280x720/27MiH3MWYutqNCgW.mp4?tag=29",
+      "duration": 39,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130075902830903296/img/nJeJ2KTbZKBemjJp.jpg"
+    }
+  },
+  {
+    "id": "x-1796690030041-guak3o",
+    "source": "x",
+    "ts": "2026-12-08T00:33:50.041Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-08T00:24:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "BabyDoge Community Approaches 2,000,000 Holders.\n\nDespite a horrific market, @BabyDoge has continued to grow its holder base on @BNBChain.\n\nIts total now stands at 1,960,957, having grown steadily over the past two weeks.",
+    "url": "https://x.com/BSCNews/status/2130096016309273023"
   }
 ]
