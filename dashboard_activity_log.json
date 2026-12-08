@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796647363331-8yfsm5",
-    "source": "x",
-    "ts": "2026-12-07T12:42:43.331Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-07T12:35:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: $ZETA has surged over 50% in the past 24 hours.",
-    "url": "https://x.com/BSCNews/status/2129917591258825190"
-  },
-  {
-    "id": "x-1796647918539-pp3fz5",
-    "source": "x",
-    "ts": "2026-12-07T12:51:58.539Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-07T12:45:00.000Z",
-    "reason": "No notable move or specific event is mentioned.",
-    "text": "🚨BREAKING: SpaceX ($SPCX) has ended its evaluation of a potential merger with Tesla ($TSLA).",
-    "url": "https://x.com/BSCNews/status/2129920107187159090"
-  },
-  {
     "id": "x-1796648530045-z3mgyf",
     "source": "x",
     "ts": "2026-12-07T13:02:10.045Z",
@@ -7849,5 +7823,34 @@
     "reason": "Vague opinion with no factual claim",
     "text": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today!\n\nThat’s our goal with Grok and Optimus: making a future that you love.",
     "url": "https://x.com/elonmusk/status/2130391088187982112"
+  },
+  {
+    "id": "x-1796760768905-uuplip",
+    "source": "x",
+    "ts": "2026-12-08T20:12:48.905Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-08T19:52:50.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Bitcoin Policy Institute Executive Director Connor Brown on whether Bitcoin is slow to change:\n\n\"Within a week of these vulnerabilities becoming concrete, the community already put together what looks like a very promising proposal.\"\n\n\"Bitcoin is conservative, but to conserve",
+    "url": "https://x.com/BitcoinMagazine/status/2130394773433295133"
+  },
+  {
+    "id": "x-1796760773718-rqluut",
+    "source": "x",
+    "ts": "2026-12-08T20:12:53.718Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-08T20:03:46.000Z",
+    "reason": "Notable institutional response to quantum computer threat on Ethereum mainnet.",
+    "text": "🛡️ TODAY: @ethereumfndn declares \"war mode\" until ethereum:native is protected against quantum computers on mainnet.",
+    "url": "https://x.com/BSCNews/status/2130392915386232854",
+    "images": [],
+    "video": null
   }
 ]
