@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796568725774-rmqch0",
-    "source": "x",
-    "ts": "2026-12-06T14:52:05.774Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-06T14:47:00.000Z",
-    "reason": "Notable security issue affecting a popular privacy tool.",
-    "text": "🚨 BREAKING: The Ethereum Foundation says the BN254 curve should now be treated as insecure and tells Tornado Cash users to withdraw their funds. @ethereum L1 and ordinary $ETH wallets are not affected.",
-    "url": "https://x.com/BSCNews/status/2129588421777580087",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796569353750-1rr5z8",
     "source": "x",
     "ts": "2026-12-06T15:02:33.750Z",
@@ -7722,5 +7706,18 @@
       "https://pbs.twimg.com/media/HY7zNB3XUAAEDqr.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796692320487-51qaxo",
+    "source": "x",
+    "ts": "2026-12-08T01:12:00.487Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T01:07:00.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "🚨QUANTUM: @Dashpay promises to be quantum and AI resistant by March 15th, 2027.",
+    "url": "https://x.com/BSCNews/status/2130106837634884064"
   }
 ]
