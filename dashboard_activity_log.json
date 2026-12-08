@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796576497353-thkhxd",
-    "source": "x",
-    "ts": "2026-12-06T17:01:37.353Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 108,
-    "originTimestamp": "2026-12-06T15:12:53.000Z",
-    "reason": "Noise: generic hype with no real content.",
-    "text": "Hypocrite Hamilton",
-    "url": "https://x.com/elonmusk/status/2129619553705480507"
-  },
-  {
-    "id": "x-1796576499546-3i269u",
-    "source": "x",
-    "ts": "2026-12-06T17:01:39.546Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 39,
-    "originTimestamp": "2026-12-06T16:22:13.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Yeah, that’s real",
-    "url": "https://x.com/elonmusk/status/2129619436193685625"
-  },
-  {
-    "id": "x-1796576503238-rt8xyo",
-    "source": "x",
-    "ts": "2026-12-06T17:01:43.238Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-06T16:49:00.000Z",
-    "reason": "Labor market data impacting economic sentiment and potential Fed rate decisions.",
-    "text": "🇺🇸 JOBS: The US economy LOST 6,000 jobs in November when economists expected a gain. Unemployment fell to 4.0% as the labor force shrank. The Fed decides on rates Wednesday.",
-    "url": "https://x.com/BSCNews/status/2129619124116435445",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796576505505-jyo55x",
     "source": "x",
     "ts": "2026-12-06T17:01:45.505Z",
@@ -7753,5 +7711,58 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "LATEST: Adam Back says Bitcoin $BTC could introduce quantum-resistant SHRINCS signatures through a Taproot v2 upgrade in 2028.",
     "url": "https://x.com/BSCNews/status/2130154807457632645"
+  },
+  {
+    "id": "x-1796704384280-fkbpyq",
+    "source": "x",
+    "ts": "2026-12-08T04:33:04.280Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T04:30:40.000Z",
+    "reason": "Specific institutional action by a high-profile figure.",
+    "text": "CZ Has Been Buying Bitcoin Almost Every Day\n\nChangpeng Zhao (@cz_binance) says he has been buying Bitcoin $BTC almost every day for the past month.\n\nThe former Binance (@binance) CEO used an automated dollar cost averaging strategy to handle the purchases whenever he was not",
+    "url": "https://x.com/BSCNews/status/2130158092973478069",
+    "images": [
+      "https://pbs.twimg.com/media/HY_VHJibcAAbJn9.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796704387904-lz9zn2",
+    "source": "x",
+    "ts": "2026-12-08T04:33:07.904Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T04:30:10.000Z",
+    "reason": "Notable exploit affecting a significant decentralized finance protocol.",
+    "text": "🚨 NOW: Tornado Cash has lost a net $44M since Sunday, its largest outflows since the 2022 US sanctions, after the Ethereum Foundation warned that a key elliptic curve is no longer secure.",
+    "url": "https://x.com/Cointelegraph/status/2130157968658194646",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796704392632-vasu40",
+    "source": "x",
+    "ts": "2026-12-08T04:33:12.632Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T04:29:54.000Z",
+    "reason": "Nvidia's delayed 10-Q filing expectation represents a significant regulatory and financial development.",
+    "text": "🚨BREAKING: Nvidia expects to publish its delayed 10-Q filing on Wednesday, as its finance team reportedly \"rushes\" to finalize it.\n\nNvidia's $NVDA finance team expects to complete the delayed filing by Wednesday, December 9. \n\nHowever, some board members reportedly want more",
+    "url": "https://x.com/coinbureau/status/2130157900651962578",
+    "images": [
+      "https://pbs.twimg.com/media/HY_XOZJboAEPdi0.jpg",
+      "https://pbs.twimg.com/media/HY_XOY3agAAGrVa.jpg"
+    ],
+    "video": null
   }
 ]
