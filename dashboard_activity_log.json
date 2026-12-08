@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796649166710-b9eyiz",
-    "source": "x",
-    "ts": "2026-12-07T13:12:46.710Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T13:09:00.000Z",
-    "reason": "UK Treasury considers using stablecoins for settlement in the future.",
-    "text": "🇬🇧NEW: UK Treasury plans to allow stablecoins for settlement starting from 2027.",
-    "url": "https://x.com/BSCNews/status/2129926147094073730",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796649169506-pq0is2",
-    "source": "x",
-    "ts": "2026-12-07T13:12:49.506Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-07T13:06:13.000Z",
-    "reason": "No factual claim or price movement is specified.",
-    "text": "Bitcoin CRASHES, Quantum Panic &amp; Nvidia Meltdown",
-    "url": "https://x.com/coinbureau/status/2129925446292607019"
-  },
-  {
     "id": "x-1796649173304-iobitq",
     "source": "x",
     "ts": "2026-12-07T13:12:53.304Z",
@@ -7854,6 +7825,43 @@
     "text": "📈 TODAY: @Ondo's Intelligent Portfolios passed $100 million in TVL in under 10 weeks.",
     "url": "https://x.com/BSCNews/status/2130396299149385786",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796761914767-o0a6ak",
+    "source": "x",
+    "ts": "2026-12-08T20:31:54.767Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T20:29:00.000Z",
+    "reason": "Algorand CEO announces multi-chain post-quantum wallet for EVM chain assets, opening a sandbox for testing.",
+    "text": "@Algorand CEO William Herkelrath (@FinTechWilliam) says that custodians and banking partners are testing its multi-chain post-quantum wallet, built to hold assets from EVM chains. A sandbox is open for others to try it.\n\nThe push follows Algorand's December 1 move to open its",
+    "url": "https://x.com/BSCNews/status/2130399264560050552",
+    "images": [
+      "https://pbs.twimg.com/media/HZCdsVKXgAA53qW.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796761917421-2cnm9s",
+    "source": "x",
+    "ts": "2026-12-08T20:31:57.421Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T20:28:57.000Z",
+    "reason": "Unusually large sale of Bitcoin by a former Celsius miner.",
+    "text": "JUST IN: The Bitcoin miner born from Celsius's bankruptcy just sold ALL its remaining 2,991 Bitcoin $BTC for $175 MILLION.\n\nIonic Digital sold the coins since the end of September at an average of about $58,446 each.\n\nHad it held, those 2,991 $BTC would be worth about $143",
+    "url": "https://x.com/coinbureau/status/2130399252631470361",
+    "images": [
+      "https://pbs.twimg.com/media/HZCym12awAAIQ-p.jpg",
+      "https://pbs.twimg.com/media/HZCyqHYasAADJIp.png"
+    ],
     "video": null
   }
 ]
