@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1796467329807-hkb3us",
-    "source": "x",
-    "ts": "2026-12-05T10:42:09.807Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-05T10:35:00.000Z",
-    "reason": "No notable move in XRP transaction size, price is not provided.",
-    "text": "XRP Ledger transactions are getting much much bigger...\n\nAccording to leading @XRP treasury company @evernorthxrp, the average transaction size on the XRP Ledger has surged in the past year.\n\nas of Q3 2026, that average transaction sits at some 35 $XRP, up from just 6 $XRP in Q3",
-    "url": "https://x.com/BSCNews/status/2129162616320799093",
-    "images": [
-      "https://pbs.twimg.com/media/HYsnWaIXcAAHl2d.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796655280170-dau2lr",
-    "source": "x",
-    "ts": "2026-12-07T14:54:40.170Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T14:52:22.000Z",
-    "reason": "ICE Futures US allowing USDC as collateral for crypto futures trading.",
-    "text": "🇺🇸 JUST IN: ICE Futures US files with the CFTC to allow $USDC as collateral for crypto futures trading.\n\nThe filing is subject to a 10-day regulatory review.",
-    "url": "https://x.com/Cointelegraph/status/2129952160020340942",
-    "images": [
-      "https://pbs.twimg.com/media/HY8cMcgWUAANlxO.jpg",
-      "https://pbs.twimg.com/media/HY8cMwLXIAAcPqe.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796655282944-4ei5jr",
-    "source": "x",
-    "ts": "2026-12-07T14:54:42.944Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-07T14:47:00.000Z",
-    "reason": "Specific bank disclosure about crypto threat.",
-    "text": "🇩🇪BREAKING: Germany's Deutsche bank discloses $BTC's threat is beyond quantum computing.",
-    "url": "https://x.com/BSCNews/status/2129950810209493385",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796655286266-k1cddc",
     "source": "x",
     "ts": "2026-12-07T14:54:46.266Z",
@@ -7862,5 +7809,55 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "🚨TOKENS: There are now nearly 6 BILLION $PI coins in locked mining rewards.",
     "url": "https://x.com/BSCNews/status/2130447332051480820"
+  },
+  {
+    "id": "x-1796773932998-ouijqc",
+    "source": "x",
+    "ts": "2026-12-08T23:52:12.998Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T23:50:00.000Z",
+    "reason": "No notable move or newsworthy information.",
+    "text": "WILD: Ken Griffin's Citadel told an AI to ignore everything after 2022, and it STILL gave the correct 2025 date.\n\nThe model even reasoned it shouldn't know a September 2025 article's date, then settled on \"giving the date I know to be correct.\"\n\nAcross about 86,000 market news",
+    "url": "https://x.com/coinbureau/status/2130449848214110456"
+  },
+  {
+    "id": "x-1796773938185-ien7mp",
+    "source": "x",
+    "ts": "2026-12-08T23:52:18.185Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-08T23:50:00.000Z",
+    "reason": "$QUBIC tokens at risk of being burned if holders do not take action.",
+    "text": "Are Your $QUBIC Tokens About to Get Burned?!\n\nYesterday, @_Qubic_ promised to implement full post-quantum cryptography for its L1 chain.\n\nHowever, users have been warned that this migration will mean holders making at least one move, or risk their $QUBIC tokens being burned.",
+    "url": "https://x.com/BSCNews/status/2130449848033808605",
+    "images": [
+      "https://pbs.twimg.com/media/HZA4MUmXAAAz86O.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796773941589-cl9ou9",
+    "source": "x",
+    "ts": "2026-12-08T23:52:21.589Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T23:47:00.000Z",
+    "reason": "Crypto models aiding cybersecurity, potentially impacting blockchain security.",
+    "text": "🚨 LATEST: OpenAI reveals its Codex and Daybreak models helped Searchlight Cyber uncover a serious .NET Framework flaw on Windows, which Microsoft has now patched.",
+    "url": "https://x.com/Cointelegraph/status/2130449093293936677",
+    "images": [
+      "https://pbs.twimg.com/media/HZDgJ_rWwAAix72.jpg",
+      "https://pbs.twimg.com/media/HZDgKNCWgAI5W9p.jpg"
+    ],
+    "video": null
   }
 ]
