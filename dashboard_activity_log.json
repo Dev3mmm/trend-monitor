@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796570536023-w8ia7c",
-    "source": "x",
-    "ts": "2026-12-06T15:22:16.023Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-06T15:19:30.000Z",
-    "reason": "Ethereum Foundation flags potential exploit in Tornado Cash, suggesting users should prepare for a possible withdrawal.",
-    "text": "Tornado Cash Users Told to 'Calmly' Withdraw as Ethereum Foundation Flags BN254 Flaw",
-    "url": "https://x.com/DecryptMedia/status/2129596600653594804",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796570539195-8sumbq",
-    "source": "x",
-    "ts": "2026-12-06T15:22:19.195Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-06T15:15:00.000Z",
-    "reason": "No notable move in the tweet provided.",
-    "text": "🚨This is BIGGER than Bitcoin. \n\nCrypto took the hit, but the same kind of encryption protects your bank, your phone and 6 BILLION internet users.\n\nIt's called public-key cryptography, and you use it almost every time you go online without ever seeing it.\n\nIt's the math that",
-    "url": "https://x.com/coinbureau/status/2129595468636442627"
-  },
-  {
     "id": "x-1796571129220-t32gqa",
     "source": "x",
     "ts": "2026-12-06T15:32:09.220Z",
@@ -7718,6 +7689,43 @@
     "url": "https://x.com/BSCNews/status/2130112629368910095",
     "images": [
       "https://pbs.twimg.com/media/HY7zZNdWsAARcGI.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796695317660-oy106h",
+    "source": "x",
+    "ts": "2026-12-08T02:01:57.660Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T02:00:22.000Z",
+    "reason": "Potential regulatory or legal dispute affecting Nvidia and its chips.",
+    "text": "🇺🇸 LATEST: Nvidia's lawyer Tim Teter told Congress he informed Jensen Huang right away when the company blocked chip sales to Megaspeed.\n\nThat contradicts Huang's own testimony, where he said he only found out much later.",
+    "url": "https://x.com/Cointelegraph/status/2130120270828429344",
+    "images": [
+      "https://pbs.twimg.com/media/HY-1FalWsAAhWUf.jpg",
+      "https://pbs.twimg.com/media/HY-1GGiWsAA4Ye5.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796695320793-9c17zk",
+    "source": "x",
+    "ts": "2026-12-08T02:02:00.793Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-08T01:54:17.000Z",
+    "reason": "Notable institutional move with major players in crypto industry.",
+    "text": "🔥 JUST IN: Tempo announces a Post-Quantum Readiness Group with Coinbase, Stripe, Aave, Chainlink and others to move its stablecoin infrastructure to post-quantum security by Q1 2027.",
+    "url": "https://x.com/Cointelegraph/status/2130118739878089058",
+    "images": [
+      "https://pbs.twimg.com/media/HY-ztGMXgAEmuOV.png"
     ],
     "video": null
   }
