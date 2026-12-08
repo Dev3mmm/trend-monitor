@@ -1,63 +1,5 @@
 [
   {
-    "id": "x-1796620322460-hm90kz",
-    "source": "x",
-    "ts": "2026-12-07T05:12:02.460Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-07T05:11:31.000Z",
-    "reason": "Dormant Bitcoin wallets reactivating, potentially indicating increased interest in the asset.",
-    "text": "Bitcoin's Oldest Wallets Are Suddenly Active\n\nMore than 43,000 dormant $BTC have moved on-chain since December 3, according to Kairos Research.\n\nThis includes a single miner from 2009 who holds 14,450 BTC, which are valued at around $673 million.\n\nHowever, just 9.7% of the",
-    "url": "https://x.com/BSCNews/status/2129805987385340196",
-    "images": [
-      "https://pbs.twimg.com/media/HY6TqMPagAAlBIk.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796621555467-c2izct",
-    "source": "x",
-    "ts": "2026-12-07T05:32:35.468Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T05:30:00.000Z",
-    "reason": "Elon Musk's opinion on Bitcoin's cryptography is not considered a notable news event.",
-    "text": "🚨 LATEST: Elon Musk thinks Bitcoin has \"plenty of time\" to deal with the AI threat to its cryptography.",
-    "url": "https://x.com/Cointelegraph/status/2129810636552933612",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2129729024972779520/vid/avc1/1280x720/d1Us9QHpgR-6lME-.mp4?tag=29",
-      "duration": 5642,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129729024972779520/img/Ns0w3pQtKOfwr53w.jpg"
-    }
-  },
-  {
-    "id": "x-1796621561966-5w330k",
-    "source": "x",
-    "ts": "2026-12-07T05:32:41.966Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-07T05:29:31.000Z",
-    "reason": "Vitalik Buterin's announcement about quantum-resistant security upgrades for Ethereum is a significant development in the blockchain industry.",
-    "text": "🚨 BREAKING: Vitalik Buterin says Ethereum, $ETH, will accelerate its shift to quantum-resistant, hash-based security after warnings that elliptic curves like BN254 have been significantly weakened.\n\nA major quantum-resistance security test targeting 65,536 validators is expected",
-    "url": "https://x.com/coinbureau/status/2129810514721272138",
-    "images": [
-      "https://pbs.twimg.com/media/HY6a7xvbIAACFTQ.png",
-      "https://pbs.twimg.com/media/HY6bA9AaYAEvk4y.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796621565888-1zsm8f",
     "source": "x",
     "ts": "2026-12-07T05:32:45.888Z",
@@ -7852,5 +7794,53 @@
       "https://pbs.twimg.com/media/HZBwyYOXMAAUFsM.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796745234356-18kc8s",
+    "source": "x",
+    "ts": "2026-12-08T15:53:54.356Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T15:50:12.000Z",
+    "reason": "The rule opens retirement plans to crypto, affecting 90M+ Americans.",
+    "text": "🇺🇸 JUST IN: The US Labor Department has finalized its 401(k) investment selection rule, giving plan fiduciaries a legal safe harbor to add alternative assets.\n\nThe rule is asset-neutral, so it doesn't ban crypto. 90M+ Americans' retirement plans are in scope.",
+    "url": "https://x.com/Cointelegraph/status/2130329104419377557",
+    "images": [
+      "https://pbs.twimg.com/media/HZBzBnjXMAArhzW.jpg",
+      "https://pbs.twimg.com/media/HZBzB6TXIAAEiMZ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796745237536-oedrfz",
+    "source": "x",
+    "ts": "2026-12-08T15:53:57.536Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-08T15:48:00.000Z",
+    "reason": "Notable institutional partnership with potential real-world adoption impacts.",
+    "text": "🇧🇷🇺🇸JUST IN: @Metamask &amp; @Moonpay partner to enable users in U.S. and Brazil users to receive salaries, client payments and bank transfers directly into MetaMask Money.",
+    "url": "https://x.com/BSCNews/status/2130328548778844398",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796745240425-lnifhc",
+    "source": "x",
+    "ts": "2026-12-08T15:54:00.425Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-08T15:43:10.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "New York Times Sues Musk's SpaceXSI, Seeks Destruction of Grok Models That Incorporate Its Work.\n\nThe complaint, filed Dec. 7 in California federal court, alleges the Grok chatbot \"recites Times content verbatim, closely summarizes it, and mimics its expressive style.\"",
+    "url": "https://x.com/DecryptMedia/status/2130327333873586454"
   }
 ]

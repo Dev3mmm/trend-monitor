@@ -5476,5 +5476,33 @@
     "fetchedAt": "2026-12-08T14:45:49.483Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-9de028946f09a386",
+    "title": "PQAI #2: Cryptographic War Mode",
+    "url": "https://blog.ethereum.org/en/2026/12/08/pqai-2",
+    "description": "Recent cryptanalysis and frontier AI capability developments have substantially increased the urgency of Ethereum reaching post-quantum and post-AI security (PQAI). New information is emerging daily, and EF priorities have shifted accordingly. The direction of travel is clear even if the precise forms of the threats have not emerged. The actions...",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "source": "Ethereum",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-08T15:54:10.348Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-bc1b26861feff9e1",
+    "title": "Inside Curation: How Sentora Runs Risk on Kamino Vaults",
+    "url": "https://kamino.com/blog/inside-curation-how-sentora-runs-risk-on-kamino-vaults",
+    "description": "Sentora has deployed more than $3B onchain and curates over $100M in its PYUSD vault on Kamino. Here's how each allocation moves from due diligence and exposure limits to live controls and block-by-block monitoring through Risk Radar.",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "source": "Kamino",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-08T15:54:18.328Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
