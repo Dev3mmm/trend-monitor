@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796611332844-k6lzqu",
-    "source": "x",
-    "ts": "2026-12-07T02:42:12.844Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 36,
-    "originTimestamp": "2026-12-07T02:05:48.000Z",
-    "reason": "No notable move in the tweet provided.",
-    "text": "Elon Musk warns that forcing AI to lie will make it go crazy:\n\n\"What I think is probably most important for AI safety is that you want to maximize truth. You don't want to force AI to believe things that are mutually inconsistent, because that will make it crazy.\"\n\n\"Which is why",
-    "url": "https://x.com/elonmusk/status/2129768033581207906"
-  },
-  {
-    "id": "x-1796611338817-rtpwwl",
-    "source": "x",
-    "ts": "2026-12-07T02:42:18.817Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-07T02:37:52.000Z",
-    "reason": "Nasdaq and NYSE Arca introduce new extended trading hours.",
-    "text": "🇺🇸 JUST IN:  Nasdaq and NYSE Arca have officially launched 23-hour stock trading, 5 days a week.\n\nFor the first time, US stocks will trade from Sunday at 9 PM ET through Friday at 8 PM ET, with just a one-hour daily maintenance break.\n\nThis means investors no longer have to wait",
-    "url": "https://x.com/coinbureau/status/2129767318742036783",
-    "images": [
-      "https://pbs.twimg.com/media/HY50EutbcAArzXR.jpg",
-      "https://pbs.twimg.com/media/HY50Eu8a8AEaDKy.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796611343222-76ccis",
-    "source": "x",
-    "ts": "2026-12-07T02:42:23.222Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 29,
-    "originTimestamp": "2026-12-07T02:12:49.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Stay curious. Every day I’m setting up something new with Grok @bot, and it’s helping me in ways I couldn’t imagine.\n\nToday I set up my messages and phone number. I can’t wait to become more efficient and flexible.",
-    "url": "https://x.com/elonmusk/status/2129765921942028424"
-  },
-  {
     "id": "x-1796611347271-vpxyfg",
     "source": "x",
     "ts": "2026-12-07T02:42:27.271Z",
@@ -7821,5 +7776,47 @@
     "url": "https://x.com/DecryptMedia/status/2130303042926891130",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796739778023-getruq",
+    "source": "x",
+    "ts": "2026-12-08T14:22:58.023Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-08T14:22:00.000Z",
+    "reason": "Notable institution adoption of Sui tokens",
+    "text": "🇵🇭NOW: Philippines's most widely used app GCash (@gcashofficial) incorporates $SUI and $USDsui.",
+    "url": "https://x.com/BSCNews/status/2130306906082132302",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796739780698-txfplq",
+    "source": "x",
+    "ts": "2026-12-08T14:23:00.698Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T14:20:07.000Z",
+    "reason": "Generic statement without specific verifiable information.",
+    "text": "⚡️ JUST IN: Michael Saylor says investors are fleeing the world’s most secure monetary network over quantum fears.\n\nCalls it a buying opportunity for long-term Bitcoin holders.",
+    "url": "https://x.com/Cointelegraph/status/2130306434466234864"
+  },
+  {
+    "id": "x-1796739783573-oh3q58",
+    "source": "x",
+    "ts": "2026-12-08T14:23:03.573Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-08T14:13:15.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "We’re living through the Quantum Panic. The irony is that investors are fleeing Bitcoin, the world’s most secure monetary network, for less secure alternatives. For those with a long time horizon, the opportunity is to buy what fear is putting on sale.",
+    "url": "https://x.com/saylor/status/2130304706975072369"
   }
 ]
