@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796563939030-po63mh",
-    "source": "x",
-    "ts": "2026-12-06T13:32:19.030Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-06T13:24:28.000Z",
-    "reason": "No notable move or specific event is mentioned.",
-    "text": "One dot at a time.",
-    "url": "https://x.com/saylor/status/2129567654449225801"
-  },
-  {
-    "id": "x-1796564521969-frovzl",
-    "source": "x",
-    "ts": "2026-12-06T13:42:01.969Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "PeckShieldAlert",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-06T13:41:17.000Z",
-    "reason": "Exploit of the ERC-20 token DORY reported.",
-    "text": "#PeckShieldAlert $DORY has been exploited, resulting in 1M $DORY being minted. The exploiter swapped the stolen $DORY for 2.23M USDC and is holding it at 0xDD4e2...DaF3.\n$DORY is down -99.9%.",
-    "url": "https://x.com/PeckShieldAlert/status/2129571882710221062",
-    "images": [
-      "https://pbs.twimg.com/media/HY3CTZMbwAAx6-3.jpg",
-      "https://pbs.twimg.com/media/HY3CU0Sa0AE639g.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796565113600-71y4mc",
     "source": "x",
     "ts": "2026-12-06T13:51:53.600Z",
@@ -7727,5 +7695,34 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "BabyDoge Community Approaches 2,000,000 Holders.\n\nDespite a horrific market, @BabyDoge has continued to grow its holder base on @BNBChain.\n\nIts total now stands at 1,960,957, having grown steadily over the past two weeks.",
     "url": "https://x.com/BSCNews/status/2130096016309273023"
+  },
+  {
+    "id": "x-1796690574364-c42pfe",
+    "source": "x",
+    "ts": "2026-12-08T00:42:54.364Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-08T00:39:00.000Z",
+    "reason": "Significant on-chain transaction volume for XRP Ledger",
+    "text": "🚨ONCHAIN: @Ripple's $XRP Ledger has now processed more than 5.3 billion transactions.",
+    "url": "https://x.com/BSCNews/status/2130099791187398815",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796690579035-fi26fa",
+    "source": "x",
+    "ts": "2026-12-08T00:42:59.035Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-08T00:35:28.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "JUST IN: Anthropic's AI found an encryption weakness in OCTOBER that needs NO quantum computer to attack.\n\nThe weakness is in elliptic curve cryptography, which secures Bitcoin, banking transactions and some messaging apps.\n\nIt appears to only affect a weaker version of the",
+    "url": "https://x.com/coinbureau/status/2130098901286105447"
   }
 ]

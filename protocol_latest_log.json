@@ -5350,5 +5350,19 @@
     "fetchedAt": "2026-12-07T16:43:01.469Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-577a6ce04e6b0c8e",
+    "title": "Blog: Security Advisory: Pull Request Previews Cache Poisoning Attack",
+    "url": "https://ethereumclassic.org/blog/2026-12-05-security-advisory-website-build-pipeline-incident",
+    "description": "A pull request does not need to be merged to run code in a project's build pipeline. We are sharing what happened to this website on 30 November 2026, what we changed, and what other open source projects can check. ethereumclassic.org was not changed and no action is needed from users.",
+    "publishedAt": "2026-12-05T00:00:00.000Z",
+    "source": "Ethereum Classic",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-08T00:43:12.943Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
