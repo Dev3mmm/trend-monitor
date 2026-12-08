@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796654670003-qfefe0",
-    "source": "x",
-    "ts": "2026-12-07T14:44:30.003Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-07T14:30:01.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Standard Chartered Restores Mobile Banking in Most Markets After Security Suspension.\n\nThe London-based bank said it temporarily suspended mobile and online banking in a number of markets as a precaution, citing \"the evolving cyber security environment.\"",
-    "url": "https://x.com/DecryptMedia/status/2129946534771134886"
-  },
-  {
-    "id": "x-1796654673179-5pvjvk",
-    "source": "x",
-    "ts": "2026-12-07T14:44:33.179Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-07T14:30:00.000Z",
-    "reason": "No notable move or specific action related to crypto is mentioned.",
-    "text": "Interlink Sets Out Plan for Post-Quantum Security \n\nThe @Inter_Link Foundation has created a special team of five researchers last year in order to create post-quantum cryptographic signatures.\n\nNow the foundation emphasizes that post-quantum security is the main priority within",
-    "url": "https://x.com/BSCNews/status/2129946534363934974"
-  },
-  {
     "id": "x-1796654676108-g0bq0b",
     "source": "x",
     "ts": "2026-12-07T14:44:36.108Z",
@@ -7856,6 +7830,43 @@
     "text": "🚨JUST IN: Whale sends $SOL worth $58M to exchanges including @Binance, @Coinbase and @Bybit_Official.",
     "url": "https://x.com/BSCNews/status/2130437516935434360",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796772137743-v9q3ri",
+    "source": "x",
+    "ts": "2026-12-08T23:22:17.743Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T23:17:16.000Z",
+    "reason": "GameStop sold significant Bitcoin holdings.",
+    "text": "🚨 BIG: GameStop $GME sold about 3,858 bitcoin:native for $328.7 million in Q3 and now holds zero Bitcoin, per its latest filing.",
+    "url": "https://x.com/Cointelegraph/status/2130441612497178793",
+    "images": [
+      "https://pbs.twimg.com/media/HZDZUDkakAAuK_8.jpg",
+      "https://pbs.twimg.com/media/HZDZUFNbkAAiORE.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796772141944-ygyvbs",
+    "source": "x",
+    "ts": "2026-12-08T23:22:21.944Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-08T23:17:00.000Z",
+    "reason": "Drop below 1.7M holders is a notable on-chain data point.",
+    "text": "SHIB's Holder Count Drops Below 1.7M\n\nStill one of the widest held memecoins, $SHIB has seen its non-empty wallet count drop below 1.7M on @Ethereum per @etherscan.\n\nWith that said, this does not account for holders on other chains or exchanges, so @Shibtoken's community is",
+    "url": "https://x.com/BSCNews/status/2130441543349649494",
+    "images": [
+      "https://pbs.twimg.com/media/HZA4JWoW0AAnAlu.jpg"
+    ],
     "video": null
   }
 ]
