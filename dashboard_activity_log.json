@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796668358490-flcape",
-    "source": "x",
-    "ts": "2026-12-07T18:32:38.490Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-07T18:17:15.000Z",
-    "reason": "The tweet is about Tesla's stock crash unrelated to Bitcoin.",
-    "text": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-    "url": "https://x.com/DecryptMedia/status/2130003721396396243"
-  },
-  {
-    "id": "x-1796668363086-h2ayla",
-    "source": "x",
-    "ts": "2026-12-07T18:32:43.087Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 95,
-    "originTimestamp": "2026-12-07T16:56:56.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "A lot of people have been asking about this, so I put together an article about cleaning up my X timeline. I unfollowed 3,369 accounts in five days, but IMO how I felt was more interesting than how I did it.\n\nCheck it out 👇",
-    "url": "https://x.com/elonmusk/status/2130002442838475065"
-  },
-  {
-    "id": "x-1796668927303-yujvs2",
-    "source": "x",
-    "ts": "2026-12-07T18:42:07.303Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T18:41:00.000Z",
-    "reason": "Notable institutional move with potential regulatory impact.",
-    "text": "🇰🇷 TODAY: @Securitize and South Korea's Hanwha Asset Management sign an MOU to explore tokenizing ETFs and money market funds.",
-    "url": "https://x.com/BSCNews/status/2130009697734602914",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796668932569-5n4sgy",
     "source": "x",
     "ts": "2026-12-07T18:42:12.569Z",
@@ -7872,5 +7830,49 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "BREAKING: The Fed is set to announce its final rate decision of 2026 today at 19:00 UTC.",
     "url": "https://x.com/BSCNews/status/2130608259115647473"
+  },
+  {
+    "id": "x-1796812382924-wvc7c1",
+    "source": "x",
+    "ts": "2026-12-09T10:33:02.924Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T10:31:49.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Vitalik Wants Ethereum's Quantum Upgrade Before it's Too Late\n\nEthereum (@ethereum) $ETH co-founder Vitalik Buterin (@VitalikButerin) has proposed a narrow hard fork by June 2027 to address quantum security and privacy concerns.\n\nThe update would concentrate on EIP-8288 and",
+    "url": "https://x.com/BSCNews/status/2130611365941481630"
+  },
+  {
+    "id": "x-1796812387132-tefd1v",
+    "source": "x",
+    "ts": "2026-12-09T10:33:07.132Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T10:30:52.000Z",
+    "reason": "On-chain data point and potential regulatory/regulatory concern.",
+    "text": "⚡️ UPDATE: XRP Ledger developers propose a fix for a flaw that could charge borrowers late interest multiple times for the same overdue period. The lending protocol remains on hold.",
+    "url": "https://x.com/Cointelegraph/status/2130611126584988024",
+    "images": [
+      "https://pbs.twimg.com/media/HZFzhYpWEAEO-DV.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796812390209-k8fobg",
+    "source": "x",
+    "ts": "2026-12-09T10:33:10.209Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T10:30:27.000Z",
+    "reason": "No notable crypto-related event or price movement mentioned.",
+    "text": "🇯🇵🇰🇵BREAKING: Japanese PM's Office says North Korea has launched a SUSPECTED BALLISTIC MISSILE.",
+    "url": "https://x.com/BSCNews/status/2130611022297813317"
   }
 ]
