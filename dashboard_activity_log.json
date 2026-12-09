@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796681534714-kyql9k",
-    "source": "x",
-    "ts": "2026-12-07T22:12:14.714Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 27,
-    "originTimestamp": "2026-12-07T21:44:45.000Z",
-    "reason": "Noise: meme without content.",
-    "text": "😂",
-    "url": "https://x.com/elonmusk/status/2130060511383568688"
-  },
-  {
-    "id": "x-1796682121529-auxfjz",
-    "source": "x",
-    "ts": "2026-12-07T22:22:01.529Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-07T22:15:53.000Z",
-    "reason": "Coinbase's commitment to research could impact Bitcoin's security in the future.",
-    "text": "⚡️ NEW: Coinbase commits $1M to Localhost Research to accelerate Bitcoin’s post-quantum security development.",
-    "url": "https://x.com/Cointelegraph/status/2130063776674185338",
-    "images": [
-      "https://pbs.twimg.com/media/HY-BttuXsAA869I.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796682127509-1c3ri9",
     "source": "x",
     "ts": "2026-12-07T22:22:07.509Z",
@@ -7864,5 +7833,36 @@
       "https://pbs.twimg.com/media/HZGiW2uWsAACv8O.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796825553050-gmb5b6",
+    "source": "x",
+    "ts": "2026-12-09T14:12:33.050Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-09T14:04:00.000Z",
+    "reason": "Specific, verifiable institutional and technological development in crypto infrastructure.",
+    "text": "InterLink Plans Post-Quantum Cryptography Across Its Base Layer\n\n@Inter_Link is developing post-quantum cryptographic primitives to integrate into the base layer infrastructure and safeguard ledger state against future quantum decryption techniques. \n\nThis roadmap involves",
+    "url": "https://x.com/BSCNews/status/2130664764720435301",
+    "images": [
+      "https://pbs.twimg.com/media/HZGjh2AXEAENmTp.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796825557921-77r44r",
+    "source": "x",
+    "ts": "2026-12-09T14:12:37.921Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-09T14:02:06.000Z",
+    "reason": "No notable move or specific event is indicated.",
+    "text": "New bStocks Listing.\n\nTrade: COSTB/USDT\n\n24/7 access. 1:1 free and instant exchange for actual stocks on Binance\n\nExchange the World, one market at a time.\n\nRead more 👉",
+    "url": "https://x.com/binance/status/2130664287886594539"
   }
 ]
