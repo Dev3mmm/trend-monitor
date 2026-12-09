@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1796739783573-oh3q58",
-    "source": "x",
-    "ts": "2026-12-08T14:23:03.573Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-08T14:13:15.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "We’re living through the Quantum Panic. The irony is that investors are fleeing Bitcoin, the world’s most secure monetary network, for less secure alternatives. For those with a long time horizon, the opportunity is to buy what fear is putting on sale.",
-    "url": "https://x.com/saylor/status/2130304706975072369"
-  },
-  {
-    "id": "x-1796740487261-bidpyl",
-    "source": "x",
-    "ts": "2026-12-08T14:34:47.261Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-08T14:34:00.000Z",
-    "reason": "DBS's tokenized gold is a notable new use of a token.",
-    "text": "LATEST: Singapore banking powerhouse DBS has launched tokenized gold for retail customers.",
-    "url": "https://x.com/BSCNews/status/2130309926195261534",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796740493605-qbt2c7",
-    "source": "x",
-    "ts": "2026-12-08T14:34:53.605Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 34,
-    "originTimestamp": "2026-12-08T14:00:00.000Z",
-    "reason": "On-chain data point with specific, notable supply unlocks.",
-    "text": "Three supply unlocks are dated 15 Dec 2026: $STRK about 1.6% of supply, Arbitrum about 1.3%, Sei about 0.54%. That is 3 of 16 unlocks among 29 events for 14-20 Dec.\n\nElan Insights Crypto Calendar showed this on 7 Dec 2026.\n\nData only, not financial advice.",
-    "url": "https://x.com/BSCNews/status/2130308138297594199",
-    "images": [
-      "https://pbs.twimg.com/media/HY81iDwWkAI1Jfo.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796741102794-n3c1dq",
     "source": "x",
     "ts": "2026-12-08T14:45:02.794Z",
@@ -7836,6 +7789,55 @@
     "text": "📈 NOW: @trondao ($TRX) is closing in on 420 million accounts, with about 218,000 added in the past 24 hours, per Tronscan.",
     "url": "https://x.com/BSCNews/status/2130797639461736631",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796858544964-2owsfm",
+    "source": "x",
+    "ts": "2026-12-09T23:22:24.964Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-09T23:21:30.000Z",
+    "reason": "The tweet is about a political act and not a relevant development in the crypto space.",
+    "text": "🇺🇸 BREAKING: US House passes the Stop Insider Trading Act, which would ban President Trump from buying individual stocks.\n\nIt passed 296 to 126, and also covers Vice President JD Vance, members of Congress and Supreme Court justices, plus their spouses and dependent children.",
+    "url": "https://x.com/coinbureau/status/2130805063161626702"
+  },
+  {
+    "id": "x-1796858549945-6sziky",
+    "source": "x",
+    "ts": "2026-12-09T23:22:29.945Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T23:20:27.000Z",
+    "reason": "Notable price movement of Bitcoin affecting Cloudflare's share price.",
+    "text": "🚨 UPDATE: Cloudflare shares retreat as Bitcoin recovers following last week’s quantum scare.\n\nSince last week, Cloudflare is up 10%, while Bitcoin is down 15%, per Glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2130804802405740765",
+    "images": [
+      "https://pbs.twimg.com/media/HZIjrNUXkAAk6fy.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796858555223-gumpzu",
+    "source": "x",
+    "ts": "2026-12-09T23:22:35.223Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-09T23:18:00.000Z",
+    "reason": "New AI development tool for Pi Network applications.",
+    "text": "Pi Network Founder Shows Off AI Development.\n\n@PiCoreTeam's own @nkokkalis has showcased and demo'd $PI's new AI Developer Console.\n\nThe new platform allows builders to leverage AI support and is designed to make building Pi Network applications easier than ever.",
+    "url": "https://x.com/BSCNews/status/2130804182634594772",
+    "images": [
+      "https://pbs.twimg.com/media/HZF6rdFWkAAobgg.jpg"
+    ],
     "video": null
   }
 ]
