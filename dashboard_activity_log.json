@@ -1,60 +1,5 @@
 [
   {
-    "id": "x-1796656980845-2njmk7",
-    "source": "x",
-    "ts": "2026-12-07T15:23:00.845Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-07T15:22:17.000Z",
-    "reason": "Bitcoin's security is debated, but not news given the context.",
-    "text": "⚡️ THROWBACK: In June, @saylor told @itsciaranlyons that quantum computing fears were an “imaginary problem,” arguing that Bitcoin had overcome every other major threat.\n\n“The reason we're talking about quantum computers is cause there's nothing else threatens Bitcoin.”",
-    "url": "https://x.com/Cointelegraph/status/2129959689047666746",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2129959659956064257/vid/avc1/1280x720/et_5U2hWP_-1a2UZ.mp4?tag=16",
-      "duration": 61,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129959659956064257/img/HDZIC4sL66mtxgqe.jpg"
-    }
-  },
-  {
-    "id": "x-1796656986211-qixqz1",
-    "source": "x",
-    "ts": "2026-12-07T15:23:06.211Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T15:21:39.000Z",
-    "reason": "Notable move in Bitcoin security and potential impact on future Bitcoin development.",
-    "text": "JUST IN: The Bitcoin Security Consortium now supports \"the plan to prioritize availability of post-quantum signatures in Bitcoin.\" 👀\n\n\"Members will help fund, review, and test these proposals, while respecting the independence of Bitcoin contributors\" 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2129959531237249043",
-    "images": [
-      "https://pbs.twimg.com/media/HY8iZhQWQAAjuTQ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796656991040-t5m64n",
-    "source": "x",
-    "ts": "2026-12-07T15:23:11.040Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-07T15:18:00.000Z",
-    "reason": "ICE allowing USD Coin (USDC) as collateral for crypto futures trading.",
-    "text": "🇺🇸NOW: ICE Futures U.S. has filed with the CFTC to allow $USDC to be used as collateral for Crypto Futures trading.",
-    "url": "https://x.com/BSCNews/status/2129958611053097100",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796657614022-f6arwa",
     "source": "x",
     "ts": "2026-12-07T15:33:34.022Z",
@@ -7857,6 +7802,53 @@
     "reason": "New number of holders for FET token on Ethereum revealed.",
     "text": "🚨JUST IN: The $FET token now has 169,347 holders on @Ethereum per Etherscan data.",
     "url": "https://x.com/BSCNews/status/2130471238749638735",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796779822383-we4v3x",
+    "source": "x",
+    "ts": "2026-12-09T01:30:22.383Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T01:29:00.000Z",
+    "reason": "New quantum-resistant wallet for KAS token launched",
+    "text": "Kaspa is Getting a Quantum-Resistant Wallet.\n\nBuilt by @asaefstroem, the upcoming \"Shorless\" wallet is a quantum-safe wallet built specifically for @kaspaunchained $KAS.\n\nAccording to @KASPAglobal, it uses a new hash-based one-time key instead of elliptic curves for transactions.",
+    "url": "https://x.com/BSCNews/status/2130474761981751342",
+    "images": [
+      "https://pbs.twimg.com/media/HZA4XoFXoAAPJ0O.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796779826879-ehnre5",
+    "source": "x",
+    "ts": "2026-12-09T01:30:26.879Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T01:27:50.000Z",
+    "reason": "No notable move or verifiable information provided.",
+    "text": "🇺🇸 JUST IN: The CIA is reportedly giving America's top AI companies top-secret intelligence to keep them ahead of China.\n\nThe briefings cover China's AI work and had never been reported before.\n\nUS spy agencies have a long-standing policy of not handing foreign trade secrets to",
+    "url": "https://x.com/coinbureau/status/2130474470813130856"
+  },
+  {
+    "id": "x-1796779832056-9ge644",
+    "source": "x",
+    "ts": "2026-12-09T01:30:32.056Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-09T01:19:15.000Z",
+    "reason": "Significant migration of tokens to new network mainnet.",
+    "text": "More than half of all the pi-network:native migrated to Pi Network's (@PiCoreTeam) Mainnet is locked away in mining rewards 🔒\n\nExplorer data puts the total migrated to Mainnet at 11.41 billion PI.\n\nAll the details ⬇️\nRead more:",
+    "url": "https://x.com/BSCNews/status/2130473951436407295",
     "images": [],
     "video": null
   }
