@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796674382607-35uzi8",
-    "source": "x",
-    "ts": "2026-12-07T20:13:02.607Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-07T20:00:50.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Bitcoin's post-quantum future will be written in open-source code, by people who show up because they believe in it.\n\nToday we're backing @lclhostresearch with $1M and direct support from Coinbase engineers and cryptographers, including @LindellYehuda.\n\nMost of this work started",
-    "url": "https://x.com/coinbase/status/2130030340135600263"
-  },
-  {
-    "id": "x-1796674930755-5qo6kt",
-    "source": "x",
-    "ts": "2026-12-07T20:22:10.755Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T20:20:51.000Z",
-    "reason": "Specific institutional adoption of Bitcoin.",
-    "text": "JUST IN: 🇸🇬 Singapore public company BitFuFu disclosed adding 347 Bitcoin to their treasury through mining operations. 👀    \n\nThey now hold 1,801 Bitcoin 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2130034826035990770",
-    "images": [
-      "https://pbs.twimg.com/media/HY9mE_-XcAEmtkI.png",
-      "https://pbs.twimg.com/media/HY9mE_VXsAAj3MN.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796674936041-kocl6t",
     "source": "x",
     "ts": "2026-12-07T20:22:16.041Z",
@@ -7858,5 +7826,40 @@
     "reason": "No notable move or specific event is described.",
     "text": "The @QuantNetwork Partnerships You Should Really Know About.\n\n$QNT's new partnership with @TCHtweets dominated headlines when it was announced. But don't let that detract from the platform's other vital collaborations...",
     "url": "https://x.com/BSCNews/status/2130644631591231511"
+  },
+  {
+    "id": "x-1796821944001-cgyrl1",
+    "source": "x",
+    "ts": "2026-12-09T13:12:24.001Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-09T13:06:58.000Z",
+    "reason": "Labor Department opening crypto access to 401(k)s is noteworthy regulatory news.",
+    "text": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+    "url": "https://x.com/DecryptMedia/status/2130650411145040117",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796821946987-zle84f",
+    "source": "x",
+    "ts": "2026-12-09T13:12:26.987Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-09T13:06:06.000Z",
+    "reason": "Quantum computing breakthrough impacting cryptocurrency security.",
+    "text": "JUST IN: Google Quantum AI researchers estimate it would take 13 quantum computers (which do not currently exist) to crack a single Bitcoin key in about 21 seconds. 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2130650193112477887",
+    "images": [
+      "https://pbs.twimg.com/media/HZGWjAJXoAAyLEv.png",
+      "https://pbs.twimg.com/media/HZGWpU-WcAAjdjt.png"
+    ],
+    "video": null
   }
 ]
