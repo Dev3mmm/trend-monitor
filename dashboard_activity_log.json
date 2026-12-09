@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796665397529-p09fmk",
-    "source": "x",
-    "ts": "2026-12-07T17:43:17.529Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-07T17:27:08.000Z",
-    "reason": "CZ's statement about quantum computing in crypto security is noteworthy but not breaking news without more context or specific action.",
-    "text": "🚨️️️️ JUST IN: CZ said quantum computing could cause short-term disruptions but ultimately strengthen cryptocurrency security.\n\n“Long term, I’m not worried at all.”",
-    "url": "https://x.com/Cointelegraph/status/2129991110407881061",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2129990972134363136/vid/avc1/1280x720/sVS_r6llLwqrml6Z.mp4?tag=29",
-      "duration": 51,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2129990972134363136/img/QUS1tFySx1RpR9t0.jpg"
-    }
-  },
-  {
-    "id": "x-1796665400046-6w5xpj",
-    "source": "x",
-    "ts": "2026-12-07T17:43:20.046Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-07T17:26:00.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "🇺🇸 JUST IN: Nvidia hires a recruiter to find its first chief compliance officer, per Bloomberg.",
-    "url": "https://x.com/BSCNews/status/2129990823555023100"
-  },
-  {
     "id": "x-1796665403729-ssiwdl",
     "source": "x",
     "ts": "2026-12-07T17:43:23.729Z",
@@ -7856,6 +7822,35 @@
     "images": [
       "https://pbs.twimg.com/media/HZFDq1bbYAA0L8D.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796800926587-guvror",
+    "source": "x",
+    "ts": "2026-12-09T07:22:06.587Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-09T07:21:27.000Z",
+    "reason": "Noise: generic news without specific actionable information.",
+    "text": "JUST IN: China dodges calls to pause AI alongside the US.\n\nThis comes after Anthropic CEO Dario Amodei said the US AI industry should pause if there's a \"truly global, verifiable pause that included China.\"\n\nWhen asked whether China would join such a pause, foreign ministry",
+    "url": "https://x.com/coinbureau/status/2130563459918319659"
+  },
+  {
+    "id": "x-1796800933113-ccpw6t",
+    "source": "x",
+    "ts": "2026-12-09T07:22:13.113Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-09T07:17:15.000Z",
+    "reason": "Liquidity index hit its lowest level since 2019, indicating potential market weakness.",
+    "text": "JUST IN: $XRP’s liquidity index on Binance hit its lowest level since 2019, per CryptoQuant.",
+    "url": "https://x.com/BSCNews/status/2130562401707930024",
+    "images": [],
     "video": null
   }
 ]
