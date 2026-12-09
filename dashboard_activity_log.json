@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796690030041-guak3o",
-    "source": "x",
-    "ts": "2026-12-08T00:33:50.041Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-08T00:24:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "BabyDoge Community Approaches 2,000,000 Holders.\n\nDespite a horrific market, @BabyDoge has continued to grow its holder base on @BNBChain.\n\nIts total now stands at 1,960,957, having grown steadily over the past two weeks.",
-    "url": "https://x.com/BSCNews/status/2130096016309273023"
-  },
-  {
-    "id": "x-1796690574364-c42pfe",
-    "source": "x",
-    "ts": "2026-12-08T00:42:54.364Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-08T00:39:00.000Z",
-    "reason": "Significant on-chain transaction volume for XRP Ledger",
-    "text": "🚨ONCHAIN: @Ripple's $XRP Ledger has now processed more than 5.3 billion transactions.",
-    "url": "https://x.com/BSCNews/status/2130099791187398815",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796690579035-fi26fa",
     "source": "x",
     "ts": "2026-12-08T00:42:59.035Z",
@@ -7863,5 +7834,39 @@
     "reason": "No notable move, no specific price mentioned.",
     "text": "🔑UPDATE: $ZEC, $NEAR, $TAO, $ALGO, and $INJ lead the Quantum-resistant category by market cap on Coingecko.",
     "url": "https://x.com/BSCNews/status/2130686412273951110"
+  },
+  {
+    "id": "x-1796830987807-qauze8",
+    "source": "x",
+    "ts": "2026-12-09T15:43:07.807Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-09T15:39:00.000Z",
+    "reason": "Vague opinion without a factual claim.",
+    "text": "🚨Michael Saylor: AI will take your job long before it takes your Bitcoin ($BTC)",
+    "url": "https://x.com/BSCNews/status/2130688671406022930"
+  },
+  {
+    "id": "x-1796830993310-tcxw9r",
+    "source": "x",
+    "ts": "2026-12-09T15:43:13.310Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-09T15:35:14.000Z",
+    "reason": "Notable historical Bitcoin miner activity and potential security concerns.",
+    "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2130687726211252236",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130687694116102144/vid/avc1/1280x720/tzySJOfiuKPXwPrI.mp4?tag=29",
+      "duration": 17,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130687694116102144/img/_hX_3oQVv7cMWrf1.jpg"
+    }
   }
 ]
