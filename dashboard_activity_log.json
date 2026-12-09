@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1796688713873-9ixyxn",
-    "source": "x",
-    "ts": "2026-12-08T00:11:53.873Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-08T00:09:09.000Z",
-    "reason": "Specific development in Bitcoin's security protocols.",
-    "text": "JUST IN: Bitcoin developers release a comprehensive plan to add advanced cryptography to Bitcoin in order to counter threats from quantum and AI 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2130092280170057966",
-    "images": [
-      "https://pbs.twimg.com/media/HY-ajJjWoAAYntm.png",
-      "https://pbs.twimg.com/media/HY-aMdoXwAANl4o.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796688715609-5ckbxh",
     "source": "x",
     "ts": "2026-12-08T00:11:55.609Z",
@@ -7869,6 +7850,22 @@
     "reason": "Exploit of a CertiK-inspected smart contract leading to loss of USDT.",
     "text": "#CertiKInsight 🚨        \n\nOn 7 Dec, Mobius MST was exploited via a flawed reward refill mechanism, resulting in a loss of ~1.18M USDT.\n\nRead our full analysis here👇\n\n\nCertiK Report Security Dashboard 👇",
     "url": "https://x.com/CertiKAlert/status/2130676947147424107",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796829122265-ofboms",
+    "source": "x",
+    "ts": "2026-12-09T15:12:02.265Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-09T15:07:49.000Z",
+    "reason": "Specific announcement of a new feature for a cryptocurrency mainnet.",
+    "text": "TODAY: @SuiNetwork advances quantum readiness as post-quantum signatures goes live on $SUI mainnet.",
+    "url": "https://x.com/BSCNews/status/2130680825104547887",
     "images": [],
     "video": null
   }
