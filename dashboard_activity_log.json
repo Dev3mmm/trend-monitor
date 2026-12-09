@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796733123874-v1p2ju",
-    "source": "x",
-    "ts": "2026-12-08T12:32:03.874Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-08T12:30:15.000Z",
-    "reason": "Vague opinion with no factual claim",
-    "text": "How I see crypto bros in 2026. \n\nWhich one are you?",
-    "url": "https://x.com/Cointelegraph/status/2130278785782276164"
-  },
-  {
-    "id": "x-1796733128468-2t0hmd",
-    "source": "x",
-    "ts": "2026-12-08T12:32:08.468Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-08T12:30:00.000Z",
-    "reason": "The tweet does not provide specific, verifiable crypto-related information.",
-    "text": "Trump Media Shares Close at a Record Low of $3.45.\n\nThe stock fell about 12% on Monday and has lost roughly 27% since closing at $4.725 last Tuesday.",
-    "url": "https://x.com/DecryptMedia/status/2130278723207499904"
-  },
-  {
-    "id": "x-1796733741219-kj97ml",
-    "source": "x",
-    "ts": "2026-12-08T12:42:21.219Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-08T12:36:43.000Z",
-    "reason": "Vague opinion without factual claim.",
-    "text": "How I see crypto bros in 2026. \n\nWhich one are you?",
-    "url": "https://x.com/Cointelegraph/status/2130280410567577763"
-  },
-  {
     "id": "x-1796733744462-k4rt8c",
     "source": "x",
     "ts": "2026-12-08T12:42:24.462Z",
@@ -7856,5 +7817,49 @@
     "url": "https://x.com/coinbureau/status/2130774008325095657",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796851983738-qxt54w",
+    "source": "x",
+    "ts": "2026-12-09T21:33:03.738Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-09T21:30:00.000Z",
+    "reason": "No concrete price or specific event mentioned.",
+    "text": "\"For the first time, I personally see a path where we actually get past that.\"\n\n@Tyler_Did_It on why the quantum overhang no longer looks set to hang over crypto through 2027, with the Ethereum Foundation in \"war mode\" and Bitcoin devs shifting gears.",
+    "url": "https://x.com/DecryptMedia/status/2130777006065529178"
+  },
+  {
+    "id": "x-1796851989994-pxqc8z",
+    "source": "x",
+    "ts": "2026-12-09T21:33:09.994Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-09T21:29:00.000Z",
+    "reason": "Leios demonstrates high transaction throughput, potentially signaling future scalability improvements for Cardano.",
+    "text": "Cardano's Leios testnet moves from load tests to attack drills\n\nInput Output (@IOGroup) says Leios, the planned scaling upgrade for @Cardano ($ADA), handled transaction data at over 30 times the mainnet rate in one load test.\n\nThe result came from the \"Fire\" phase of the Musashi",
+    "url": "https://x.com/BSCNews/status/2130776752687353864",
+    "images": [
+      "https://pbs.twimg.com/media/HZHt8gRWgAAU5eM.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796851995338-2klgd7",
+    "source": "x",
+    "ts": "2026-12-09T21:33:15.338Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-09T21:27:28.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "BREAKING: Broadcom $AVGO rises 3% after hours while Adobe $ADBE plunges nearly 9%, even though both posted RECORD revenue.\n\nBroadcom:\n\nAI chip sales hit $22.3 BILLION, up 245% from a year ago and above its own $21.7 BILLION target.\n\nIt expects $26 BILLION in AI chip sales and",
+    "url": "https://x.com/coinbureau/status/2130776365360353448"
   }
 ]
