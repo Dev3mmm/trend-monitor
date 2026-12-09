@@ -1,75 +1,5 @@
 [
   {
-    "id": "x-1796733744462-k4rt8c",
-    "source": "x",
-    "ts": "2026-12-08T12:42:24.462Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-08T12:35:44.000Z",
-    "reason": "New use of a token with technological innovation.",
-    "text": "⏰UPDATE: The $XRP Ledger foundation is testing 3 quantum-resistant signing systems in five days.",
-    "url": "https://x.com/BSCNews/status/2130280165481869754",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796733748322-83bguu",
-    "source": "x",
-    "ts": "2026-12-08T12:42:28.323Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "ZachXBT",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-08T12:30:27.000Z",
-    "reason": "Notable legal/regulatory action against an individual in the crypto space.",
-    "text": "@Martin_Mander @BlueManFamily @BlueManIP POV you launch a new NFT grift after being charged earlier this year by the Estonian law enforcement for operating the alleged Ponzi scheme Matrix Banking which defrauded $1.6M from people.",
-    "url": "https://x.com/zachxbt/status/2130280083466358994",
-    "images": [
-      "https://pbs.twimg.com/media/HZBEt8kaIAETn9h.jpg",
-      "https://pbs.twimg.com/media/HZBEuJMa0AAQKLU.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796734329282-w9tp95",
-    "source": "x",
-    "ts": "2026-12-08T12:52:09.282Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-08T12:46:53.000Z",
-    "reason": "New feature for TAO token holders using a post-quantum wallet.",
-    "text": "NEW: @Opentensor just disclosed that $TAO holders can go post-quantum with the @taostats wallet.",
-    "url": "https://x.com/BSCNews/status/2130282969088577675",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796734922664-c438xp",
-    "source": "x",
-    "ts": "2026-12-08T13:02:02.664Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-08T13:00:25.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🇺🇸 JUST IN: Microsoft urges US Congress to pass comprehensive AI safety legislation in H1 2027, proposing restrictions on private companies developing AI capable of breaking encryption.",
-    "url": "https://x.com/Cointelegraph/status/2130286375874289834",
-    "images": [
-      "https://pbs.twimg.com/media/HZBMKbEXMAAzf3Q.jpg",
-      "https://pbs.twimg.com/media/HZBMKpsXgAEmKef.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796734929821-3m7ioj",
     "source": "x",
     "ts": "2026-12-08T13:02:09.821Z",
@@ -7861,5 +7791,60 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "BREAKING: Broadcom $AVGO rises 3% after hours while Adobe $ADBE plunges nearly 9%, even though both posted RECORD revenue.\n\nBroadcom:\n\nAI chip sales hit $22.3 BILLION, up 245% from a year ago and above its own $21.7 BILLION target.\n\nIt expects $26 BILLION in AI chip sales and",
     "url": "https://x.com/coinbureau/status/2130776365360353448"
+  },
+  {
+    "id": "x-1796852537554-mc79fw",
+    "source": "x",
+    "ts": "2026-12-09T21:42:17.554Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 27,
+    "originTimestamp": "2026-12-09T21:15:00.000Z",
+    "reason": "No notable move in USDC yields within the recent range.",
+    "text": "INSIGHT: Highest $USDC yields in pools with $20M+ in deposits, by chain: Ethereum 10.16%, Monad 9.50%, Solana 8.30%.\n\nData only, not financial advice.",
+    "url": "https://x.com/BSCNews/status/2130779707809669167"
+  },
+  {
+    "id": "x-1796852540919-jd4ezj",
+    "source": "x",
+    "ts": "2026-12-09T21:42:20.919Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T21:40:28.000Z",
+    "reason": "No notable move in crypto-related news.",
+    "text": "🇺🇸 SHUTDOWN UPDATE: The US House voted 344-74 to extend government funding through March 19, 2027, amid Senate delays.",
+    "url": "https://x.com/Cointelegraph/status/2130779640780259671"
+  },
+  {
+    "id": "x-1796852545258-6vhplh",
+    "source": "x",
+    "ts": "2026-12-09T21:42:25.258Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T21:40:00.000Z",
+    "reason": "Notable developer event and reward for Litecoin Core release testers.",
+    "text": "🧪 NOW: @LitecoinVM opens a public test of the next @litecoin Core release, with $1,000 in $LTC rewards for 10 selected testers.",
+    "url": "https://x.com/BSCNews/status/2130779520315883536",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796852548407-y8bg67",
+    "source": "x",
+    "ts": "2026-12-09T21:42:28.407Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-09T21:37:15.000Z",
+    "reason": "No concrete price movement or significant event is mentioned.",
+    "text": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+    "url": "https://x.com/DecryptMedia/status/2130778828125388936"
   }
 ]
