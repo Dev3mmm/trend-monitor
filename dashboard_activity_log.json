@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796664716760-8fhl5p",
-    "source": "x",
-    "ts": "2026-12-07T17:31:56.760Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 38,
-    "originTimestamp": "2026-12-07T16:53:55.000Z",
-    "reason": "Noise: Generic statement with no factual claim.",
-    "text": "True",
-    "url": "https://x.com/elonmusk/status/2129992160548446663"
-  },
-  {
-    "id": "x-1796664721058-78uy5w",
-    "source": "x",
-    "ts": "2026-12-07T17:32:01.058Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-07T17:31:15.000Z",
-    "reason": "Specific analyst commentary on crypto assets.",
-    "text": "🚨 INSIGHT: Bloomberg Intelligence’s Mike McGlone says the decline in Dogecoin and Shiba Inu could signal further weakness in Bitcoin and other risk assets.",
-    "url": "https://x.com/Cointelegraph/status/2129992145616457785",
-    "images": [
-      "https://pbs.twimg.com/media/HY9AkVRX0AAAA9Q.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796664724050-mjrybt",
     "source": "x",
     "ts": "2026-12-07T17:32:04.050Z",
@@ -7832,5 +7801,41 @@
     "reason": "No notable move or concrete, specific information.",
     "text": "JUST IN: Clavicular claims he will reveal Satoshi Nakamoto’s identity within two weeks.",
     "url": "https://x.com/BSCNews/status/2130523385306489088"
+  },
+  {
+    "id": "x-1796792558013-qbo28c",
+    "source": "x",
+    "ts": "2026-12-09T05:02:38.013Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T05:00:35.000Z",
+    "reason": "Ethereum Foundation taking significant action to secure the network.",
+    "text": "🚨 LATEST: Ethereum Foundation enters \"war mode\" to make Ethereum post-quantum secure, and backs a Q1 2027 Mainnet launch for the Hegotá upgrade.",
+    "url": "https://x.com/Cointelegraph/status/2130528008964284747",
+    "images": [
+      "https://pbs.twimg.com/media/HZEn7kbXEAAXMf1.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796792561489-a0imwv",
+    "source": "x",
+    "ts": "2026-12-09T05:02:41.489Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-09T04:57:00.000Z",
+    "reason": "New DeFi integration on a major finance app.",
+    "text": "Sui Lands on the Philippines' Biggest Finance App\n\n$SUI (@SuiNetwork) and $USDsui are now available on GCrypto, the crypto service inside the Philippines' leading finance app, GCash (@gcashofficial).\n\nThe integration also brings a new remittance route for overseas Filipinos. They",
+    "url": "https://x.com/BSCNews/status/2130527107130556789",
+    "images": [
+      "https://pbs.twimg.com/media/HZEeLx9bgAAjUfF.png"
+    ],
+    "video": null
   }
 ]
