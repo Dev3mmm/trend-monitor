@@ -1,41 +1,5 @@
 [
   {
-    "id": "x-1796659410944-cgmhc3",
-    "source": "x",
-    "ts": "2026-12-07T16:03:30.944Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-07T15:56:00.000Z",
-    "reason": "Notable institutional adoption of Chainlink in a prediction market context.",
-    "text": "Outcome Selects Chainlink as the Verifier for Its Hyperliquid Price Markets\n\nOutcome (@Outcomexyz), a prediction market based on HIP-4 from Hyperliquid (@Hyperliquidx), reports it now employs Chainlink Runtime Environment (CRE) as the official verification layer for price binary",
-    "url": "https://x.com/BSCNews/status/2129968174443413748",
-    "images": [
-      "https://pbs.twimg.com/media/HY8g5zEXsAAa3pG.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796660550020-dkw0uu",
-    "source": "x",
-    "ts": "2026-12-07T16:22:30.020Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T16:20:55.000Z",
-    "reason": "New functionality announcement for Zcash addresses.",
-    "text": "⚡️ NEW: Zcash Labs says post-quantum transparent addresses are expected to launch on Zcash’s public testnet within 48 hours.",
-    "url": "https://x.com/Cointelegraph/status/2129974444080726167",
-    "images": [
-      "https://pbs.twimg.com/media/HY8wd7dWAAAt5qC.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796660556090-ncagek",
     "source": "x",
     "ts": "2026-12-07T16:22:36.090Z",
@@ -7849,6 +7813,35 @@
     "images": [
       "https://pbs.twimg.com/media/HZEMcumXoAAppUP.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796785966797-cioayz",
+    "source": "x",
+    "ts": "2026-12-09T03:12:46.797Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-09T03:12:04.000Z",
+    "reason": "No notable crypto-related event mentioned.",
+    "text": "🇺🇸 BREAKING: Apple hit by a widespread outage affecting the App Store, Apple Music, Apple TV, iTunes Store and Podcasts.\n\nApple has confirmed the disruptions on its system status page and stated: \"We are investigating this issue.\"\n\nUsers across multiple countries have reported",
+    "url": "https://x.com/coinbureau/status/2130500699482107967"
+  },
+  {
+    "id": "x-1796785970725-t1g11m",
+    "source": "x",
+    "ts": "2026-12-09T03:12:50.725Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-09T03:05:00.000Z",
+    "reason": "Specific institutional move with potential security implications for LINK holders.",
+    "text": "The @chainlink team is making quantum security a top priority. Here's what every $LINK holder needs to know...",
+    "url": "https://x.com/BSCNews/status/2130498922330374500",
+    "images": [],
     "video": null
   }
 ]
