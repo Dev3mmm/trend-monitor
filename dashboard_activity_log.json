@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796690579035-fi26fa",
-    "source": "x",
-    "ts": "2026-12-08T00:42:59.035Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-08T00:35:28.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "JUST IN: Anthropic's AI found an encryption weakness in OCTOBER that needs NO quantum computer to attack.\n\nThe weakness is in elliptic curve cryptography, which secures Bitcoin, banking transactions and some messaging apps.\n\nIt appears to only affect a weaker version of the",
-    "url": "https://x.com/coinbureau/status/2130098901286105447"
-  },
-  {
     "id": "x-1796691167068-8up2fn",
     "source": "x",
     "ts": "2026-12-08T00:52:47.068Z",
@@ -7868,5 +7855,21 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130687694116102144/img/_hX_3oQVv7cMWrf1.jpg"
     }
+  },
+  {
+    "id": "x-1796831555706-9fjay0",
+    "source": "x",
+    "ts": "2026-12-09T15:52:35.706Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-09T15:45:27.000Z",
+    "reason": "Potential impact on Bitcoin's security and consensus mechanism",
+    "text": "⚡ INSIGHT: Just two weeks after the AI threat to encryption emerged, 10 leading Bitcoin devs have drafted proposals for a soft fork. Will the community be able to agree on an upgrade in time?",
+    "url": "https://x.com/Cointelegraph/status/2130690294421062003",
+    "images": [],
+    "video": null
   }
 ]
