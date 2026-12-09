@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796665386471-vh16tn",
-    "source": "x",
-    "ts": "2026-12-07T17:43:06.471Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-07T17:31:15.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 INSIGHT: Bloomberg Intelligence’s Mike McGlone says the decline in Dogecoin and Shiba Inu could signal further weakness in Bitcoin and other risk assets.",
-    "url": "https://x.com/Cointelegraph/status/2129992145616457785"
-  },
-  {
-    "id": "x-1796665389157-jyelsm",
-    "source": "x",
-    "ts": "2026-12-07T17:43:09.157Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 79,
-    "originTimestamp": "2026-12-07T16:23:28.000Z",
-    "reason": "Noise: generic hype with no real content.",
-    "text": "Good one",
-    "url": "https://x.com/elonmusk/status/2129991219065352367"
-  },
-  {
     "id": "x-1796665392426-as7nhg",
     "source": "x",
     "ts": "2026-12-07T17:43:12.426Z",
@@ -7849,5 +7823,34 @@
     "reason": "No concrete, specific claim or move.",
     "text": "NEW: Trump aide Natalie Harp urges Fed officials to cut interest rates, per CNBC",
     "url": "https://x.com/BSCNews/status/2130554845920936431"
+  },
+  {
+    "id": "x-1796799738995-p50cel",
+    "source": "x",
+    "ts": "2026-12-09T07:02:18.995Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T07:00:55.000Z",
+    "reason": "Hack compromising validator servers for a popular crypto network.",
+    "text": "🚨 LATEST: Megaport confirms hackers compromised five servers at its Solana validator host Latitude(.)sh, after customers reported crypto drained from their wallets.",
+    "url": "https://x.com/Cointelegraph/status/2130558294242554109",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796799744384-wgwy96",
+    "source": "x",
+    "ts": "2026-12-09T07:02:24.384Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T07:00:55.000Z",
+    "reason": "No notable move or specific event, just a claim without supporting information.",
+    "text": "Clavicular Claims he Will Reveal Satoshi Nakamoto in Two Weeks\n\nBraden Peters, known as Clavicular (@clavicular), says he will reveal Bitcoin $BTC creator Satoshi Nakamoto's identity within two weeks.\n\nSpeaking on Rasmr's (@rasmr_eth) livestream, he claimed he already knows who",
+    "url": "https://x.com/BSCNews/status/2130558291096764796"
   }
 ]
