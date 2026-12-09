@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796665372032-v46pii",
-    "source": "x",
-    "ts": "2026-12-07T17:42:52.032Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 63,
-    "originTimestamp": "2026-12-07T16:39:41.000Z",
-    "reason": "No factual claim or notable event described.",
-    "text": "Lazy fraudsters!",
-    "url": "https://x.com/elonmusk/status/2129992819083448719"
-  },
-  {
-    "id": "x-1796665376802-fzxey7",
-    "source": "x",
-    "ts": "2026-12-07T17:42:56.802Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Elon Musk",
-    "ageMin": 94,
-    "originTimestamp": "2026-12-07T16:09:02.000Z",
-    "reason": "Concrete and specific price milestone well outside recent trading range.",
-    "text": "𝕏",
-    "url": "https://x.com/elonmusk/status/2129992308913225769",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796665380396-rthu72",
-    "source": "x",
-    "ts": "2026-12-07T17:43:00.396Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 94,
-    "originTimestamp": "2026-12-07T16:09:02.000Z",
-    "reason": "No notable move in cryptocurrency prices or adoption events.",
-    "text": "X was the only website among the global top 10 to record traffic growth in November 2026, according to Similarweb data.\n\nX traffic increased 1.53% to 4.446 billion visits, placing it sixth among the world's most-visited websites.\n\nOther top platforms, including Google, YouTube,",
-    "url": "https://x.com/elonmusk/status/2129992227409805617"
-  },
-  {
     "id": "x-1796665383005-7l4b4m",
     "source": "x",
     "ts": "2026-12-07T17:43:03.005Z",
@@ -7841,5 +7799,55 @@
     "url": "https://x.com/BSCNews/status/2130546484508762271",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796797932198-ktwr0s",
+    "source": "x",
+    "ts": "2026-12-09T06:32:12.198Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T06:30:34.000Z",
+    "reason": "Notable institutional adoption by a major financial institution.",
+    "text": "🔥 NEW: Ripple becomes a founding member of Blue Access, a global coalition backed by the World Bank to fund water access for 100 million people.",
+    "url": "https://x.com/Cointelegraph/status/2130550653265002593",
+    "images": [
+      "https://pbs.twimg.com/media/HZE8hKoXoAEAkcL.jpg",
+      "https://pbs.twimg.com/media/HZE8hpyWAAARX4m.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796797937583-eeibe6",
+    "source": "x",
+    "ts": "2026-12-09T06:32:17.583Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-09T06:28:00.000Z",
+    "reason": "Notable institutional investment and development commitment in Avalanche.",
+    "text": "Avalanche Lands $1.4B in Institutional Asset Commitments\n\nReal Finance (@RealFinOfficial) plans to build a dedicated Avalanche (@avax) $AVAX Layer 1 network for institutional real-world assets.\n\nThe project claims $1.4 billion worth of assets have already been committed prior to",
+    "url": "https://x.com/BSCNews/status/2130550008026222989",
+    "images": [
+      "https://pbs.twimg.com/media/HZEuZJaaEAA1bCD.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796797942458-sn8p8n",
+    "source": "x",
+    "ts": "2026-12-09T06:32:22.458Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-09T06:24:53.000Z",
+    "reason": "No notable crypto event or news event is clearly described.",
+    "text": "🚨 A full-blown Crypto vs. Cloudflare WAR erupts, crashing $NET down -5% after hours.\n\nCEO Matthew Prince has faced accusations of fearmongering about Bitcoin after a series of vague, unsubstantiated comments rattled the crypto market.\n\nNow, targeted rumours of a major breach and",
+    "url": "https://x.com/coinbureau/status/2130549225562005817"
   }
 ]
