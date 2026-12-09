@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796688155274-bgclvz",
-    "source": "x",
-    "ts": "2026-12-08T00:02:35.274Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-08T00:00:01.000Z",
-    "reason": "No notable move in price, ETH is within its recent range.",
-    "text": "🔎 \"Vibe coding\" on the Internet Computer, explained: a plain-English guide to Caffeine, canisters, cycles and more. 🤖 $ICP\n\n\n\n#ICP #VibeCoding",
-    "url": "https://x.com/BSCNews/status/2130090387356221859"
-  },
-  {
-    "id": "x-1796688157667-dddff3",
-    "source": "x",
-    "ts": "2026-12-08T00:02:37.668Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-08T00:00:28.000Z",
-    "reason": "Generic prediction with no basis given",
-    "text": "⚡️ BRIAN ARMSTRONG: “BTC will be quantum/AI ready before it’s needed.”",
-    "url": "https://x.com/Cointelegraph/status/2130090096753807404"
-  },
-  {
-    "id": "x-1796688160773-xtcyuj",
-    "source": "x",
-    "ts": "2026-12-08T00:02:40.773Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-08T00:00:01.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Quantus CEO:Why might Bitcoin be riskier than traditional banks with quantum computing?\n\nChristopher Smith @YuviLightman, founder and CEO of Quantus, told Wu Blockchain that banks rely on cryptography too, but they are already migrating to post-quantum. \n\nHe argues that a bank's",
-    "url": "https://x.com/WuBlockchain/status/2130089982165741908"
-  },
-  {
     "id": "x-1796688713873-9ixyxn",
     "source": "x",
     "ts": "2026-12-08T00:11:53.873Z",
@@ -7857,6 +7818,57 @@
     "reason": "Bitcoin price back above $50,000 within its recent range, no significant breakout.",
     "text": "🔥 NOW: Bitcoin is back above $50,000.",
     "url": "https://x.com/Cointelegraph/status/2130674634815402185",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796828614408-ie1fim",
+    "source": "x",
+    "ts": "2026-12-09T15:03:34.408Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T15:02:21.000Z",
+    "reason": "Specific mention of FOMC and AI/DEC, potential regulatory or market-moving news.",
+    "text": "BTC Rips on Inflows &amp; 401ks, Post Quantum Plans Accelerate, FOMC and AI/DEC with Stats",
+    "url": "https://x.com/DecryptMedia/status/2130679449771270254",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796828620153-plgzh6",
+    "source": "x",
+    "ts": "2026-12-09T15:03:40.153Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T15:01:25.000Z",
+    "reason": "Regulatory move affecting central bank digital currency (CBDC) development.",
+    "text": "🇺🇸 JUST IN: The US Senate’s FY2027 defense bill proposes extending the Fed’s CBDC ban to June 12, 2031.\n\nThe bill would also authorize the Pentagon to test blockchain technology for inventory management.",
+    "url": "https://x.com/Cointelegraph/status/2130679214852493711",
+    "images": [
+      "https://pbs.twimg.com/media/HZGxcgyWoAESb6_.png",
+      "https://pbs.twimg.com/media/HZGxc2_W0AA_ruz.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796828626537-gcwg9i",
+    "source": "x",
+    "ts": "2026-12-09T15:03:46.538Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "CertiK Alert",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-09T14:52:24.000Z",
+    "reason": "Exploit of a CertiK-inspected smart contract leading to loss of USDT.",
+    "text": "#CertiKInsight 🚨        \n\nOn 7 Dec, Mobius MST was exploited via a flawed reward refill mechanism, resulting in a loss of ~1.18M USDT.\n\nRead our full analysis here👇\n\n\nCertiK Report Security Dashboard 👇",
+    "url": "https://x.com/CertiKAlert/status/2130676947147424107",
     "images": [],
     "video": null
   }
