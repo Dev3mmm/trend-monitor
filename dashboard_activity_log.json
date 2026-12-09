@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796672244077-320pqe",
-    "source": "x",
-    "ts": "2026-12-07T19:37:24.077Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 7,
-    "author": "Bitcoin Magazine",
-    "ageMin": 22,
-    "originTimestamp": "2026-12-07T19:13:55.000Z",
-    "reason": "The tweet references a significant Bitcoin purchase by a public company, which is noteworthy.",
-    "text": "JUST IN: 🇯🇵 Japan public company Remixpoint bought 127.5 Bitcoin worth $6 million 👀\n\nThey now hold 1,641 BTC 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2130017983032705293",
-    "images": [
-      "https://pbs.twimg.com/media/HY9YERFXEAAnuPZ.jpg",
-      "https://pbs.twimg.com/media/HY9YERSW8AAxbRW.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796672876521-mr49bk",
-    "source": "x",
-    "ts": "2026-12-07T19:47:56.521Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T19:45:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨Think about it\n\nNet change in holdings over the past 12 months:\n\n• Businesses: +275,006 BTC\n• Governments: +33,695 BTC\n• Funds &amp; ETFs: −10,612 BTC\n• Individuals: −323,986 BTC\n\nBusinesses and governments increased their holdings while individuals’ estimated holdings",
-    "url": "https://x.com/coinbureau/status/2130025803899711913",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796672880265-2iklwl",
-    "source": "x",
-    "ts": "2026-12-07T19:48:00.265Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 101,
-    "originTimestamp": "2026-12-07T18:06:49.000Z",
-    "reason": "Meme tweet without crypto or blockchain content",
-    "text": "The ECHR system has been abused to a catastrophic level. All countries should leave it.",
-    "url": "https://x.com/elonmusk/status/2130025618704421222"
-  },
-  {
     "id": "x-1796672884852-kiciw2",
     "source": "x",
     "ts": "2026-12-07T19:48:04.852Z",
@@ -7864,5 +7816,44 @@
       "https://pbs.twimg.com/media/HZGJl7hXMAAqO2y.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796819511441-3d2ngi",
+    "source": "x",
+    "ts": "2026-12-09T12:31:51.441Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T12:30:00.000Z",
+    "reason": "No concrete price or event is mentioned, and the tweet seems speculative and unverifiable.",
+    "text": "Arthur Hayes Says AI Labs \"Vagueposted\" Encryption Risks and Bitcoin \"Likely Bottomed at $41,000.\"\n\nIn a new essay, the BitMEX co-founder argues AI-driven cyber threats to banks will \"eventually green light Fed money printing\" and calls Zcash \"high beta Bitcoin.\"",
+    "url": "https://x.com/DecryptMedia/status/2130641110997282976"
+  },
+  {
+    "id": "x-1796819513208-pdxkoz",
+    "source": "x",
+    "ts": "2026-12-09T12:31:53.209Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T12:29:27.000Z",
+    "reason": "No notable move or concrete information provided.",
+    "text": "JUST IN: Experts estimate that machines capable of cracking $BTC cryptography may not be developed until the 2030s.",
+    "url": "https://x.com/BSCNews/status/2130640969167216659"
+  },
+  {
+    "id": "x-1796819515603-rltn6h",
+    "source": "x",
+    "ts": "2026-12-09T12:31:55.603Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-09T12:24:39.000Z",
+    "reason": "No notable move in cryptocurrency, the tweet is speculative and lacks concrete evidence.",
+    "text": "🚨BREAKING: New Google-led research shows a QUANTUM attack could break Bitcoin's cryptography FASTER in just 21 seconds.\n\nGoogle Quantum AI researchers found that linking around 13 quantum machines (or around 37 on a classical network) could speed up Shor's algorithm against",
+    "url": "https://x.com/coinbureau/status/2130639763455762465"
   }
 ]
