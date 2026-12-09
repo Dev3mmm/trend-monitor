@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796708532551-hcooep",
-    "source": "x",
-    "ts": "2026-12-08T05:42:12.551Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-08T05:34:03.000Z",
-    "reason": "The tweet provides specific, concrete information about a significant financial policy event.",
-    "text": "🚨 HUGE: The Fed is expected to hike interest rates again on Wednesday, December 9, at the worst possible time.\n\nAll 93 economists surveyed by Reuters expect a 25-basis-point increase, taking the federal funds rate to 4.00%–4.25%. It would be the second hike since September.\n\nBut",
-    "url": "https://x.com/coinbureau/status/2130174042540016122",
-    "images": [
-      "https://pbs.twimg.com/media/HY_lK6ZaMAElImb.png",
-      "https://pbs.twimg.com/media/HY_lNa6bwAAWDYm.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796709149108-gnuygh",
-    "source": "x",
-    "ts": "2026-12-08T05:52:29.108Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 91,
-    "originTimestamp": "2026-12-08T04:20:58.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Yes. True to life.",
-    "url": "https://x.com/elonmusk/status/2130177258312675393"
-  },
-  {
-    "id": "x-1796709152474-42qe1k",
-    "source": "x",
-    "ts": "2026-12-08T05:52:32.474Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 33,
-    "originTimestamp": "2026-12-08T05:19:15.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🚨MLGW PRESIDENT DOUG MCGOWEN: SpaceXSI's Colossus 2 barely uses any water, Colossus 1 uses less than 1% of Memphis's supply, and SpaceXSI joined the city to build a recycling plant that will take 10 million gallons a day less out of the aquifer\n\n“The good news for us is…",
-    "url": "https://x.com/elonmusk/status/2130177165383840093"
-  },
-  {
     "id": "x-1796709155961-g50g3n",
     "source": "x",
     "ts": "2026-12-08T05:52:35.961Z",
@@ -7861,5 +7816,52 @@
     "reason": "No notable move or newsworthy information provided.",
     "text": "Chains like @Ethereum and @Solana are known for their vibrant community token ecosystems.\n\nWe looked more closely at four memes from four chains that are not...\n\n- @snek on @Cardano \n- @fuzzy_xrp on @XRP Ledger\n- @coqinuavax on @Avax \n- @lofitheyeti on @SuiNetwork \n\nDo they have",
     "url": "https://x.com/BSCNews/status/2130725162433556521"
+  },
+  {
+    "id": "x-1796840517653-hdn8bq",
+    "source": "x",
+    "ts": "2026-12-09T18:21:57.653Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T18:20:28.000Z",
+    "reason": "New feature enhancing security for Sui wallets.",
+    "text": "🔥 NEW: Sui wallets can now switch to quantum-resistant keys without changing address or moving funds.\n\nIt's opt-in today, with plans to make them the default for new wallets in January.",
+    "url": "https://x.com/Cointelegraph/status/2130729307345408286",
+    "images": [
+      "https://pbs.twimg.com/media/HZHfA0IXQAAosm9.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796840519533-bswg2t",
+    "source": "x",
+    "ts": "2026-12-09T18:21:59.533Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-09T18:15:53.000Z",
+    "reason": "New use of a token/stablecoin",
+    "text": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
+    "url": "https://x.com/DecryptMedia/status/2130728152347394532",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796840521269-ikd9b2",
+    "source": "x",
+    "ts": "2026-12-09T18:22:01.269Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-09T18:12:56.000Z",
+    "reason": "No notable crypto-related event mentioned.",
+    "text": "🇺🇸🇬🇧 TODAY: The US objects to the UK's social media ban for under-16s and calls for stronger tools for parents instead.",
+    "url": "https://x.com/BSCNews/status/2130727410752516423"
   }
 ]
