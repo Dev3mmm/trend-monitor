@@ -1,72 +1,5 @@
 [
   {
-    "id": "x-1796661152602-u5ma68",
-    "source": "x",
-    "ts": "2026-12-07T16:32:32.602Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T16:31:00.000Z",
-    "reason": "Specific on-chain data point with notable price movement.",
-    "text": "🚨LATEST: @Aptos' stablecoin supply tanks -17.63% in one week.",
-    "url": "https://x.com/BSCNews/status/2129976982377206030",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796661155296-r8tc2r",
-    "source": "x",
-    "ts": "2026-12-07T16:32:35.296Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-07T16:30:00.000Z",
-    "reason": "Notable bank launch of a digital asset wallet on a public blockchain.",
-    "text": "Lloyds Launches Private Digital Asset Wallet on Public Blockchain.\n\nLloyds called itself \"the first UK bank\" to do so. Clients can fund tokenized deposits and buy tokenized money market funds, opening to a select number of clients first and more businesses in the new year.",
-    "url": "https://x.com/DecryptMedia/status/2129976732396478731",
-    "images": [
-      "https://pbs.twimg.com/media/HY7xVNYX0AArpdA.png",
-      "https://pbs.twimg.com/media/HY7yolDWUAEboRx.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796661157434-rhbthu",
-    "source": "x",
-    "ts": "2026-12-07T16:32:37.434Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Decrypt",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-07T16:26:30.000Z",
-    "reason": "Specific institutional action with notable impact on the market.",
-    "text": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-    "url": "https://x.com/DecryptMedia/status/2129975849881379130",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796661742996-2sotnp",
-    "source": "x",
-    "ts": "2026-12-07T16:42:22.996Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-07T16:40:55.000Z",
-    "reason": "Notable outflow from emerging markets impacting potential investor interest in crypto.",
-    "text": "🚨 BIG: Foreign investors withdrew $22.8 billion from emerging markets in November, marking the fourth consecutive month of outflows and the longest streak since 2022, per IIF.",
-    "url": "https://x.com/Cointelegraph/status/2129979479992705491",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796661748477-0nzoxv",
     "source": "x",
     "ts": "2026-12-07T16:42:28.477Z",
@@ -7838,5 +7771,63 @@
     "reason": "No specific price or actionable information provided.",
     "text": "NEW: Strategy sees Bitcoin’s $BTC quantum upgrade taking until mid-2027.",
     "url": "https://x.com/BSCNews/status/2130507456384286832"
+  },
+  {
+    "id": "x-1796788988720-24kjhf",
+    "source": "x",
+    "ts": "2026-12-09T04:03:08.720Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-09T04:00:34.000Z",
+    "reason": "Notable impact on a high-profile figure's wealth due to a crypto selloff.",
+    "text": "🚨 LATEST: Trump's family fortune fell more than $100 million on Tuesday to $6.1 billion, its lowest level this year, as the crypto selloff hits their wealth, per Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2130512904361328838",
+    "images": [
+      "https://pbs.twimg.com/media/HZEaL4RXQAABB59.jpg",
+      "https://pbs.twimg.com/media/HZEaMVJXwAAQ8NS.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796788992539-y6f4tt",
+    "source": "x",
+    "ts": "2026-12-09T04:03:12.539Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-09T04:00:01.000Z",
+    "reason": "No notable move in price, price is within the recent range.",
+    "text": "Elon Musk: Bitcoin Has Plenty of Time to Address Cryptographic Security Risks\n\nIn an interview with @Timcast released on December 7, Elon Musk @elonmusk pushed back on claims that vulnerabilities had been found in Bitcoin's cryptography, saying he believes Bitcoin still has",
+    "url": "https://x.com/WuBlockchain/status/2130512768382222717"
+  },
+  {
+    "id": "x-1796788996030-4iyrs7",
+    "source": "x",
+    "ts": "2026-12-09T04:03:16.031Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-09T03:56:03.000Z",
+    "reason": "No notable crypto-related news in the tweet provided.",
+    "text": "🇺🇸 BREAKING: President Trump's aide Natalie Harp emailed members of the Federal Reserve Board, delivering Trump's demand that they lower interest rates, CNBC reports.\n\nThe move comes less than 24 hours before the Fed's expected 25-basis-point rate decision.\n\nThis is quite",
+    "url": "https://x.com/coinbureau/status/2130511767738732650"
+  },
+  {
+    "id": "x-1796788999255-izepfa",
+    "source": "x",
+    "ts": "2026-12-09T04:03:19.255Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-09T03:55:52.000Z",
+    "reason": "No notable move or specific news event.",
+    "text": "Cardano Founder Calls Microsoft The 'Enemy Of Humanity'\n\nCardano (@Cardano) $ADA founder Charles Hoskinson (@IOHK_Charles) has attacked Microsoft over its proposed AI safety rules.\n\nHe accused the company of backing government control over AI development. Hoskinson also",
+    "url": "https://x.com/BSCNews/status/2130511723350376491"
   }
 ]
