@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796672884852-kiciw2",
-    "source": "x",
-    "ts": "2026-12-07T19:48:04.852Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-07T19:35:02.000Z",
-    "reason": "Notable hack involving a major company and cryptocurrencies",
-    "text": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-    "url": "https://x.com/DecryptMedia/status/2130023297978941542",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796672890863-lndu2g",
     "source": "x",
     "ts": "2026-12-07T19:48:10.863Z",
@@ -7855,5 +7839,23 @@
     "reason": "No notable move in cryptocurrency, the tweet is speculative and lacks concrete evidence.",
     "text": "🚨BREAKING: New Google-led research shows a QUANTUM attack could break Bitcoin's cryptography FASTER in just 21 seconds.\n\nGoogle Quantum AI researchers found that linking around 13 quantum machines (or around 37 on a classical network) could speed up Shor's algorithm against",
     "url": "https://x.com/coinbureau/status/2130639763455762465"
+  },
+  {
+    "id": "x-1796820155694-plynqp",
+    "source": "x",
+    "ts": "2026-12-09T12:42:35.694Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-09T12:40:55.000Z",
+    "reason": "Notable increase in transaction speed on Algorand blockchain.",
+    "text": "Algorand Is Busier Than It Has Been All Quarter\n\n@Algorand processed 21,800,603 on-chain transactions verified in the past 30 days.\n\nThe blockchain platform ended December 7, hitting the quarter's highest transaction speed.\n\nThe data shows an average daily execution speed of",
+    "url": "https://x.com/BSCNews/status/2130643856794284479",
+    "images": [
+      "https://pbs.twimg.com/media/HZGRLr0XQAA4dEp.jpg"
+    ],
+    "video": null
   }
 ]
