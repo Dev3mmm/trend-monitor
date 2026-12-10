@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796743033290-abmp7b",
-    "source": "x",
-    "ts": "2026-12-08T15:17:13.290Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 6,
-    "author": "BSCN",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-08T14:56:00.000Z",
-    "reason": "New use of a token/stablecoin for mainstream financial products.",
-    "text": "Chainlink Unlocks 24/7 Oracle Pricing for Stocks &amp; Commodities \n\n@Chainlink formally launches Chainlink 24/7, providing constant on-chain price feeds for mainstream equities and commodities that run nonstop including weekends and holidays.\n\nLeading decentralized finance lending",
-    "url": "https://x.com/BSCNews/status/2130315462646833426",
-    "images": [
-      "https://pbs.twimg.com/media/HZBe1kAXQAARElq.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796743359435-2m8fkf",
-    "source": "x",
-    "ts": "2026-12-08T15:22:39.435Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-08T15:18:12.000Z",
-    "reason": "No notable move in crypto market mentioned.",
-    "text": "🇺🇸 JUST IN: Financial officials from five US states are urging Nasdaq and FTSE Russell to delay Anthropic’s inclusion in stock indexes, citing SpaceX’s post-IPO volatility.",
-    "url": "https://x.com/Cointelegraph/status/2130321051120738503"
-  },
-  {
     "id": "x-1796743928785-41uizt",
     "source": "x",
     "ts": "2026-12-08T15:32:08.785Z",
@@ -7852,6 +7821,37 @@
     "images": [
       "https://pbs.twimg.com/media/HZJIUKbXsAAna_a.jpg",
       "https://pbs.twimg.com/media/HZJIUdeXUAAkpDX.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796868743889-3ylsjq",
+    "source": "x",
+    "ts": "2026-12-10T02:12:23.889Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T02:10:00.000Z",
+    "reason": "No notable crypto-related event.",
+    "text": "🇺🇸 ALERT: CYBERATTACKS hit unemployment systems in at least 17 US states, with claims spiking from DEAD people, per AP.\n\nJobless claims have been filed in the names of people who have died.\n\nThe email and bank details on people's unemployment accounts have also been changed in",
+    "url": "https://x.com/coinbureau/status/2130847468040458699"
+  },
+  {
+    "id": "x-1796868748969-06frea",
+    "source": "x",
+    "ts": "2026-12-10T02:12:28.969Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-10T02:03:00.000Z",
+    "reason": "New chain implementing advanced cryptographic techniques.",
+    "text": "Oasis The Latest Chain to Make Quantum Promises.\n\n@OasisProtocol transitioning to post-quantum cryptography and will update its roadmap.\n\n$ROSE's plans begin with adding ML-DSA and/or leanSPHINCS schemes to account authentication, but extend far beyond that.",
+    "url": "https://x.com/BSCNews/status/2130845706650849543",
+    "images": [
+      "https://pbs.twimg.com/media/HZF6_XqW8AEiNRK.jpg"
     ],
     "video": null
   }
