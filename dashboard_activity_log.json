@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796813543253-7ovj3u",
-    "source": "x",
-    "ts": "2026-12-09T10:52:23.253Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-09T10:48:00.000Z",
-    "reason": "Notable exploit involving stolen cryptocurrency.",
-    "text": "UPDATE: @Binance Hacker has dumped $24.8M worth of $ETH in the past 24 hours.",
-    "url": "https://x.com/BSCNews/status/2130615439051165808",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796814212240-dfxm7a",
-    "source": "x",
-    "ts": "2026-12-09T11:03:32.240Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T11:01:08.000Z",
-    "reason": "Vague opinion with no factual claim",
-    "text": "🔥 TOM LEE: The entire global economy needs quantum-resistant encryption, and the crypto industry could be a year ahead of everyone else.",
-    "url": "https://x.com/Cointelegraph/status/2130618743340343637"
-  },
-  {
     "id": "x-1796814216549-08nx6q",
     "source": "x",
     "ts": "2026-12-09T11:03:36.549Z",
@@ -7840,5 +7811,34 @@
       "https://pbs.twimg.com/media/HZM32cFbAAAk1Lo.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796932319919-1jo14r",
+    "source": "x",
+    "ts": "2026-12-10T19:51:59.919Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-10T19:47:15.000Z",
+    "reason": "Coinbase aims to secure its stored Bitcoin against quantum computing threats.",
+    "text": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+    "url": "https://x.com/DecryptMedia/status/2131113533911761243",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796932324672-iz6gws",
+    "source": "x",
+    "ts": "2026-12-10T19:52:04.672Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-10T19:46:00.000Z",
+    "reason": "No notable move or specific event, price is well within recent range.",
+    "text": "🗡️ NOW: Memecoin cat wif sword $SWORDCAT is up about 300% in 24 hours and tops the trending list on CoinGecko. NFA",
+    "url": "https://x.com/BSCNews/status/2131113219045634067"
   }
 ]
