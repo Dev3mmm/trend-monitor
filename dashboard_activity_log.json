@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796754800925-awpif0",
-    "source": "x",
-    "ts": "2026-12-08T18:33:20.925Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-08T18:21:57.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Given scaling laws we continue to see the frontier models advance, and new capabilities “emerge” (e.g. cryptography &amp; cyber).\n\nWe are effectively at a point where we have two frontiers. Sovereign frontier with dual use capabilities. And a Commercial frontier with broad diffusion",
-    "url": "https://x.com/elonmusk/status/2130368854308348218"
-  },
-  {
-    "id": "x-1796754804008-53h76b",
-    "source": "x",
-    "ts": "2026-12-08T18:33:24.008Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 62,
-    "originTimestamp": "2026-12-08T17:30:57.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked. Now with Nano Banana 3 you can:\n\n- Isolate &amp; edit specific objects with a tap or prompt\n- Export with transparent backgrounds",
-    "url": "https://x.com/elonmusk/status/2130368718480052406"
-  },
-  {
     "id": "x-1796754808962-l03ymi",
     "source": "x",
     "ts": "2026-12-08T18:33:28.962Z",
@@ -7844,5 +7818,40 @@
     "reason": "No notable move or concrete news related to crypto or blockchain technology.",
     "text": "This is SCARY.\n\nAI just wrote in a SECRET language NO one could read.\n\nAnthropic says that one of its unreleased AI models, \"Model 4,\" spoke in a new language, trying to hide its reasoning.\n\nIt started with a test. Anthropic gave the model a physics problem and told it the answer",
     "url": "https://x.com/coinbureau/status/2130949934618976386"
+  },
+  {
+    "id": "x-1796894533767-h9bcjj",
+    "source": "x",
+    "ts": "2026-12-10T09:22:13.767Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-10T09:14:53.000Z",
+    "reason": "Coinbase expanding reward options beyond Bitcoin.",
+    "text": "NEW: Coinbase now lets Coinbase One cardholders earn stocks, ETFs, cash, or crypto instead of just Bitcoin $BTC rewards.",
+    "url": "https://x.com/BSCNews/status/2130954396330774893",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796894536687-vvfnpi",
+    "source": "x",
+    "ts": "2026-12-10T09:22:16.687Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-10T09:12:54.000Z",
+    "reason": "Notable regulatory move by a major government.",
+    "text": "🇰🇷 NEW: South Korea's presidential National Security Office has made crypto theft a national cybersecurity priority in its 2026 strategy.\n\nThe plan also pushes post-quantum encryption and allows naming and sanctioning attackers.",
+    "url": "https://x.com/Cointelegraph/status/2130953897053143442",
+    "images": [
+      "https://pbs.twimg.com/media/HZKrRX4WsAA4yem.png",
+      "https://pbs.twimg.com/media/HZKrRoTWwAAgp51.jpg"
+    ],
+    "video": null
   }
 ]
