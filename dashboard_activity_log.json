@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796802751047-1mtvj1",
-    "source": "x",
-    "ts": "2026-12-09T07:52:31.047Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-09T07:43:17.000Z",
-    "reason": "Notable ETF flows showing inflows for BTC and outflows for ETH, SOL, and XRP.",
-    "text": "🇺🇸 ETF FLOWS: BTC spot ETFs saw net inflows on Dec. 8, while ETH, SOL and XRP spot ETFs saw net outflows.\n\nBTC: $418.13M\nETH: -$10.4M\nSOL: -$12.22M\nXRP: -$17.62M",
-    "url": "https://x.com/Cointelegraph/status/2130568953755779244",
-    "images": [
-      "https://pbs.twimg.com/media/HZFNKq4W8AAtoFe.jpg",
-      "https://pbs.twimg.com/media/HZFNK2mWYAAbblw.jpg",
-      "https://pbs.twimg.com/media/HZFNLCkWcAAo6vJ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796803366113-6vcg21",
-    "source": "x",
-    "ts": "2026-12-09T08:02:46.113Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-09T08:02:11.000Z",
-    "reason": "A notable change in a major AI company's policy affecting cryptography.",
-    "text": "Anthropic Updates Usage Policy to Prohibit Using Claude to Develop Methods for Breaking Widely Used Cryptographic Mechanisms\n\nAccording to Bloomberg, Anthropic updated its usage policy on December 8 to prohibit users from utilizing Claude to develop new methods for breaking",
-    "url": "https://x.com/WuBlockchain/status/2130573710511763878",
-    "images": [
-      "https://pbs.twimg.com/media/HZFRdDyakAAvx5M.jpg",
-      "https://pbs.twimg.com/media/HZFReD_bUAAFfsJ.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796803372215-yevcmj",
     "source": "x",
     "ts": "2026-12-09T08:02:52.215Z",
@@ -7853,6 +7814,35 @@
     "reason": "On-chain data point with specific token movement and quantity.",
     "text": "📈 NOW: The @Cardano treasury has grown for 110 days in a row and now holds 1.44 billion $ADA.",
     "url": "https://x.com/BSCNews/status/2131082265048600908",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796925743618-j0rqiz",
+    "source": "x",
+    "ts": "2026-12-10T18:02:23.618Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T18:01:09.000Z",
+    "reason": "Noise: Generic news without crypto-specific implications.",
+    "text": "🚨 BIG: A foreign adversary has breached two US Cyber Command networks, according to NBC News.",
+    "url": "https://x.com/Cointelegraph/status/2131086833622634525"
+  },
+  {
+    "id": "x-1796925746504-oo7cpx",
+    "source": "x",
+    "ts": "2026-12-10T18:02:26.504Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-10T17:55:00.000Z",
+    "reason": "Stablecoin supply reaching a significant milestone.",
+    "text": "💵 JUST IN: @Ripple's stablecoin $RLUSD passed $3 billion in supply for the first time, per DefiLlama.",
+    "url": "https://x.com/BSCNews/status/2131085284691341454",
     "images": [],
     "video": null
   }
