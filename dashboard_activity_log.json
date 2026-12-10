@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796777557159-ngz78j",
-    "source": "x",
-    "ts": "2026-12-09T00:52:37.159Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T00:50:33.000Z",
-    "reason": "No notable crypto-related event or use of crypto mentioned.",
-    "text": "🇺🇸 BIG: The CIA is giving top-secret intelligence on China's AI work to leading US AI firms, per the Washington Post.",
-    "url": "https://x.com/Cointelegraph/status/2130465086099583083"
-  },
-  {
-    "id": "x-1796778164056-mkvfux",
-    "source": "x",
-    "ts": "2026-12-09T01:02:44.056Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T01:00:55.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🇺🇸 NOW: President Trump calls on the Federal Reserve to cut rates and says the US should pay the lowest interest rate of any country in the world.\n\n\"Every point of Interest costs 660 Billion Dollars.\"",
-    "url": "https://x.com/Cointelegraph/status/2130467696324104383"
-  },
-  {
-    "id": "x-1796778167917-ryztzk",
-    "source": "x",
-    "ts": "2026-12-09T01:02:47.917Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-09T00:56:00.000Z",
-    "reason": "Significant staking event with high value tokens.",
-    "text": "64% of All $TAO Tokens Are Now Staked.\n\n@opentensor's holder base has high conviction, with some 64% of all $TAO tokens now staked on the network.\n\nThis works out to around 7.5M $TAO tokens worth some $1.16B at time of writing.\n\nData: @Coinbase",
-    "url": "https://x.com/BSCNews/status/2130466457280717069",
-    "images": [
-      "https://pbs.twimg.com/media/HZA4Sw1XYAAt6uu.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796778170373-v7ny1f",
     "source": "x",
     "ts": "2026-12-09T01:02:50.373Z",
@@ -7836,5 +7792,49 @@
     "url": "https://x.com/BSCNews/status/2131035959777263654",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796914353741-ki4u2s",
+    "source": "x",
+    "ts": "2026-12-10T14:52:33.741Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-10T14:47:29.000Z",
+    "reason": "Notable institutional support for a stablecoin on Solana network.",
+    "text": "Zebec Adds Global Dollar (USDG) Support on Solana\n\nThe US dollar global (USDG) stablecoin is now available on the @Solana network on both @Zebec_HQ enterprise and SuperApp.\n\nThe company claims to have 300 enterprise customers and payroll worth over $50M per month and further",
+    "url": "https://x.com/BSCNews/status/2131038094988067059",
+    "images": [
+      "https://pbs.twimg.com/media/HZL2eFNXcAASnAX.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796914356248-g2dpqi",
+    "source": "x",
+    "ts": "2026-12-10T14:52:36.248Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-10T14:45:30.000Z",
+    "reason": "No notable crypto-specific news mentioned.",
+    "text": "🇺🇸 JUST IN: President Trump says the US will extend its trade truce with China.",
+    "url": "https://x.com/Cointelegraph/status/2131037597111599267"
+  },
+  {
+    "id": "x-1796914358912-jynh5r",
+    "source": "x",
+    "ts": "2026-12-10T14:52:38.912Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-10T14:42:19.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "LIVE: Bitcoin's Post-Quantum Plan | BMTV Dec 10, 2026",
+    "url": "https://x.com/BitcoinMagazine/status/2131036797383680023"
   }
 ]
