@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1796754812556-dcwfxm",
-    "source": "x",
-    "ts": "2026-12-08T18:33:32.556Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-08T18:23:40.000Z",
-    "reason": "Regulatory move impacting AI capabilities and cryptography.",
-    "text": "⚡JUST IN: Anthropic now bans users from using Claude to develop new or better ways to break widely used cryptography.\n\nThe ban also covers attempts to solve the math problems those protections rely on.\n\nAnthropic says it tightened the rules as AI models grow more capable at",
-    "url": "https://x.com/coinbureau/status/2130367722752254036",
-    "images": [
-      "https://pbs.twimg.com/media/HZCVYYzasAAsLQa.png",
-      "https://pbs.twimg.com/media/HZCVZfOa8AAdxpp.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796754815708-vm7dkw",
     "source": "x",
     "ts": "2026-12-08T18:33:35.708Z",
@@ -7853,5 +7834,26 @@
       "https://pbs.twimg.com/media/HZKriMwaYAAssTo.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796895808395-0x1xs9",
+    "source": "x",
+    "ts": "2026-12-10T09:43:28.395Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-10T09:40:35.000Z",
+    "reason": "Notable quote about the resilience of Bitcoin to quantum computing threats.",
+    "text": "In June, @saylor told @itsciaranlyons that quantum computing fears were an “imaginary problem,” arguing that Bitcoin had overcome every other major threat.\n\n“The reason we're talking about quantum computers is cause there's nothing else threatens Bitcoin.”",
+    "url": "https://x.com/Cointelegraph/status/2130960862986797059",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130960829688225792/vid/avc1/1280x720/q_6BthMFJVw7r6fj.mp4?tag=16",
+      "duration": 74,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130960829688225792/img/33eEvLzzBpD2Nmoy.jpg"
+    }
   }
 ]
