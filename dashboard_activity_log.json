@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796741112590-6e3dt2",
-    "source": "x",
-    "ts": "2026-12-08T14:45:12.590Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-08T14:34:00.000Z",
-    "reason": "Specific institutional launch of a novel financial product.",
-    "text": "LATEST: Singapore banking powerhouse DBS has launched tokenized gold for retail customers.",
-    "url": "https://x.com/BSCNews/status/2130309926195261534",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796741116378-73rdas",
-    "source": "x",
-    "ts": "2026-12-08T14:45:16.378Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 45,
-    "originTimestamp": "2026-12-08T14:00:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "Three supply unlocks are dated 15 Dec 2026: $STRK about 1.6% of supply, Arbitrum about 1.3%, Sei about 0.54%. That is 3 of 16 unlocks among 29 events for 14-20 Dec.\n\nElan Insights Crypto Calendar showed this on 7 Dec 2026.\n\nData only, not financial advice.",
-    "url": "https://x.com/BSCNews/status/2130308138297594199"
-  },
-  {
-    "id": "x-1796613181236-4u7fq7",
-    "source": "x",
-    "ts": "2026-12-07T03:13:01.236Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-07T02:59:42.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "@elonmusk to Tim Pool on what Neuralink's Telepathy implant already does for people who are paralyzed:\n\n\"Now they can control a computer at high speed, like interact with their phone and computer. So it's getting to the point where you'll be able to play like a fast reaction",
-    "url": "https://x.com/elonmusk/status/2129775357205139683"
-  },
-  {
     "id": "x-1796741743770-1j1qfc",
     "source": "x",
     "ts": "2026-12-08T14:55:43.770Z",
@@ -7846,5 +7804,47 @@
     "reason": "No notable move or specific event reported.",
     "text": "\"Decentralization is great when the thing works.\"\n\n@punk9059 on why Bitcoin's post-quantum fix may be as much a philosophy problem as a technical one, from the Satoshi coins debate to getting a vast holder base to agree.",
     "url": "https://x.com/DecryptMedia/status/2130810978023690572"
+  },
+  {
+    "id": "x-1796860954444-tx9pqf",
+    "source": "x",
+    "ts": "2026-12-10T00:02:34.444Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T00:01:00.000Z",
+    "reason": "Ethereum Foundation announces accelerated upgrade to combat quantum threats.",
+    "text": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade\n\nThe Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology.",
+    "url": "https://x.com/DecryptMedia/status/2130815004287078581",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796860958918-0kakth",
+    "source": "x",
+    "ts": "2026-12-10T00:02:38.918Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T00:00:36.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🇺🇸 NOW: President Trump says the Fed is \"doing everything possible to kill\" the US economy and calls for lower interest rates.\n\n“We should pay the lowest interest rate in the world.”",
+    "url": "https://x.com/Cointelegraph/status/2130814905318093100"
+  },
+  {
+    "id": "x-1796860963640-rw59lu",
+    "source": "x",
+    "ts": "2026-12-10T00:02:43.640Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T00:00:02.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Quantus CEO: Why Is the Bitcoin Community's Response to the Quantum Threat So Slow?\n\nChristopher Smith @YuviLightman, founder and CEO of Quantus, told Wu Blockchain that the Bitcoin community's response to the quantum threat has been relatively slow, and that this is tied to the",
+    "url": "https://x.com/WuBlockchain/status/2130814762887897380"
   }
 ]
