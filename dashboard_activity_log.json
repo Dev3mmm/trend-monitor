@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1796818925878-d86u5o",
-    "source": "x",
-    "ts": "2026-12-09T12:22:05.878Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-09T12:19:05.000Z",
-    "reason": "Saturn Foundation's stablecoin is being listed on a major crypto exchange.",
-    "text": "JUST IN: Saturn Foundation's $STRN is now live on @Okx exchange.",
-    "url": "https://x.com/BSCNews/status/2130638361857544424",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796818929139-1whdzz",
-    "source": "x",
-    "ts": "2026-12-09T12:22:09.139Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-09T12:13:32.000Z",
-    "reason": "New information from Bitcoin developers on cryptographic upgrades.",
-    "text": "JUST IN: Bitcoin developers release a revised quantum upgrade plan, to keep the original secp256k1 curve in hybrid signatures for \"additive security\" 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2130636965905412555",
-    "images": [
-      "https://pbs.twimg.com/media/HZGJl7hXMAAqO2y.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796819511441-3d2ngi",
-    "source": "x",
-    "ts": "2026-12-09T12:31:51.441Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T12:30:00.000Z",
-    "reason": "No concrete price or event is mentioned, and the tweet seems speculative and unverifiable.",
-    "text": "Arthur Hayes Says AI Labs \"Vagueposted\" Encryption Risks and Bitcoin \"Likely Bottomed at $41,000.\"\n\nIn a new essay, the BitMEX co-founder argues AI-driven cyber threats to banks will \"eventually green light Fed money printing\" and calls Zcash \"high beta Bitcoin.\"",
-    "url": "https://x.com/DecryptMedia/status/2130641110997282976"
-  },
-  {
     "id": "x-1796819513208-pdxkoz",
     "source": "x",
     "ts": "2026-12-09T12:31:53.209Z",
@@ -7837,6 +7790,50 @@
     "text": "📈 NOW: @tinymanorg handled about $14 million of the $16.8 million traded on @Algorand ($ALGO) DEXs in the past week, per DefiLlama.",
     "url": "https://x.com/BSCNews/status/2131130583170551871",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796937194589-x8m7vg",
+    "source": "x",
+    "ts": "2026-12-10T21:13:14.589Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-10T21:08:30.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+    "url": "https://x.com/DecryptMedia/status/2131133980950839391"
+  },
+  {
+    "id": "x-1796937200760-c6wv8j",
+    "source": "x",
+    "ts": "2026-12-10T21:13:20.760Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-10T21:08:20.000Z",
+    "reason": "Tweet is about the US stock market and not about crypto.",
+    "text": "🇺🇸 BREAKING: Over $2,000,000,000,000 has been wiped off the US stock market at today's close.\n\nThe Dow plunged 1,587 points to close below 50,000, a day after the Fed's rate hike.\n\nMajor stocks in the red today:\n\n$AMAT: -8.92%\n$MSTR: -8.23%\n$CAT: -7.82%\n$INTC: -7.42%\n$AMD: -6.94%",
+    "url": "https://x.com/coinbureau/status/2131133940413178088"
+  },
+  {
+    "id": "x-1796937206618-3mo64t",
+    "source": "x",
+    "ts": "2026-12-10T21:13:26.618Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Michael Saylor",
+    "ageMin": 31,
+    "originTimestamp": "2026-12-10T20:41:49.000Z",
+    "reason": "The tweet is about trading volume but lacks specifics to verify or quantify as noteworthy news.",
+    "text": "STRC averages $245M in daily trading volume, more than the 35 most-traded US preferreds combined. $MSTR $STRC",
+    "url": "https://x.com/saylor/status/2131132614987911253",
+    "images": [
+      "https://pbs.twimg.com/media/HZNI2ItWMAAPlfm.jpg"
+    ],
     "video": null
   }
 ]
