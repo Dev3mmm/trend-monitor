@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796815949668-c7pgle",
-    "source": "x",
-    "ts": "2026-12-09T11:32:29.668Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-09T11:29:00.000Z",
-    "reason": "Specific blockchain application launch on a popular platform.",
-    "text": "BREAKING: The @Polkadot application is now live on Android, offering private messaging and payments.",
-    "url": "https://x.com/BSCNews/status/2130625756946412028",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796815953807-j6nt5z",
-    "source": "x",
-    "ts": "2026-12-09T11:32:33.807Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-09T11:25:12.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Growth doesn’t come with a perfect playbook, especially when markets evolve faster than regulation.\n\nAt @ADFinanceWeek, @_RichardTeng discussed how founders can balance intelligent risk-taking with trust, compliance and long-term commercial momentum.",
-    "url": "https://x.com/binance/status/2130624801354236039"
-  },
-  {
-    "id": "x-1796816519855-gsiq16",
-    "source": "x",
-    "ts": "2026-12-09T11:41:59.855Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-09T11:39:00.000Z",
-    "reason": "Prediction/price call with no basis given",
-    "text": "💡INSIGHT: Google Quantum AI says 13 quantum computers using tech that doesn't EXIST YET will be required to crack a single Bitcoin ($BTC) key.",
-    "url": "https://x.com/BSCNews/status/2130628273516200000"
-  },
-  {
     "id": "x-1796817118616-9hcy4o",
     "source": "x",
     "ts": "2026-12-09T11:51:58.616Z",
@@ -7839,6 +7797,55 @@
     "url": "https://x.com/WuBlockchain/status/2131119873673806252",
     "images": [
       "https://pbs.twimg.com/media/HZNCOara0AAFDp5.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796934742218-7vwfow",
+    "source": "x",
+    "ts": "2026-12-10T20:32:22.218Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-10T20:32:00.000Z",
+    "reason": "Upcoming interoperability in 2027 with interop contracts shipped.",
+    "text": "Optimism's Upgrade 21 clears the way for interop in 2027\n\nUpgrade 21 went live on OP Mainnet on Nov 16. Each chain that adopts it holds its bridged ETH in one contract, which doubles as the single emergency pause switch for its bridge.\n\nIt also shipped the contracts for interop,",
+    "url": "https://x.com/BSCNews/status/2131124795412733953",
+    "images": [
+      "https://pbs.twimg.com/media/HZM8bDgWMAAlqX6.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796934744244-7delaq",
+    "source": "x",
+    "ts": "2026-12-10T20:32:24.244Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T20:30:33.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "NEW: Google searches for the word “Bitcoin” have reached the highest level since 2021 👀\n\n“Historically, the final bottoms have come after the crowd left and stopped paying attention”, according to BMTV Analyst Sean Hagan",
+    "url": "https://x.com/BitcoinMagazine/status/2131124432597029108"
+  },
+  {
+    "id": "x-1796934746401-xqay5s",
+    "source": "x",
+    "ts": "2026-12-10T20:32:26.401Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T20:30:32.000Z",
+    "reason": "Notable move involving institutional support for cryptographic standards.",
+    "text": "🔥 LATEST: 22 crypto firms and projects issue a joint statement supporting the transition to post-quantum cryptography.\n\nThe group commits to network upgrades, secure wallet migration, user protection and open industry collaboration.",
+    "url": "https://x.com/Cointelegraph/status/2131124428251496628",
+    "images": [
+      "https://pbs.twimg.com/media/HZNGXjhWwAAZ87r.jpg"
     ],
     "video": null
   }
