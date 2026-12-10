@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796749903370-qbns2r",
-    "source": "x",
-    "ts": "2026-12-08T17:11:43.370Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-08T16:58:01.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Bitcoin is global Digital Capital. $BTC",
-    "url": "https://x.com/saylor/status/2130347673349709886"
-  },
-  {
-    "id": "x-1796750558826-lulhc7",
-    "source": "x",
-    "ts": "2026-12-08T17:22:38.826Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-08T17:20:15.000Z",
-    "reason": "Crypto developer endorsement adds credibility to a potentially groundbreaking security system.",
-    "text": "🔥 UPDATE: Adam Back backs SHRINCS hash-based signatures as a long-term defense against both AI and quantum attacks.\n\nSHRINCS is a proposed digital signature system designed to secure Bitcoin transactions against future quantum computers.",
-    "url": "https://x.com/Cointelegraph/status/2130351764566081844",
-    "images": [
-      "https://pbs.twimg.com/media/HZCHojJXEAEfx_Y.png",
-      "https://pbs.twimg.com/media/HZCHo5RXkAEBj5P.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796750562677-r8qfvb",
     "source": "x",
     "ts": "2026-12-08T17:22:42.677Z",
@@ -7857,5 +7825,39 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Satoshi is Giving Interviews to Address Bitcoin's Quantum Fears?!\n\nInvestigative journalist John Carreyrou claims Satoshi Nakamoto is already discussing Bitcoin's $BTC quantum risks in a series of interviews.\n\nThe Pulitzer-winning journalist tagged Blockstream CEO Adam Back",
     "url": "https://x.com/BSCNews/status/2130915626042696124"
+  },
+  {
+    "id": "x-1796886187210-7zcgp7",
+    "source": "x",
+    "ts": "2026-12-10T07:03:07.210Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T07:01:26.000Z",
+    "reason": "One-week volatility is well outside the recent volatility range, indicating a significant event.",
+    "text": "🚨 UPDATE: Bitcoin's one-week volatility hit 145% during last week's selloff, the highest since the 2021 China mining ban, per @glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2130920811200413841",
+    "images": [
+      "https://pbs.twimg.com/media/HZKNLmnWUAAbKFY.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796886190187-vqj56d",
+    "source": "x",
+    "ts": "2026-12-10T07:03:10.187Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-10T07:00:01.000Z",
+    "reason": "Noteworthy Senate action on crypto regulation.",
+    "text": "LATEST: Sen. Cynthia Lummis introduced the HOLD Act to protect crypto ETF investors if quantum threats trigger a blockchain fork.",
+    "url": "https://x.com/BSCNews/status/2130920455053975948",
+    "images": [],
+    "video": null
   }
 ]
