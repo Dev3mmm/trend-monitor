@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796760151356-x5j0jg",
-    "source": "x",
-    "ts": "2026-12-08T20:02:31.357Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-08T19:56:30.000Z",
-    "reason": "Vague opinion with no factual claim",
-    "text": "What I mean by super intelligence and robotics enabling universal epic income is that everyone can live a better life than any billionaire can today!\n\nThat’s our goal with Grok and Optimus: making a future that you love.",
-    "url": "https://x.com/elonmusk/status/2130391088187982112"
-  },
-  {
-    "id": "x-1796760768905-uuplip",
-    "source": "x",
-    "ts": "2026-12-08T20:12:48.905Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-08T19:52:50.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Bitcoin Policy Institute Executive Director Connor Brown on whether Bitcoin is slow to change:\n\n\"Within a week of these vulnerabilities becoming concrete, the community already put together what looks like a very promising proposal.\"\n\n\"Bitcoin is conservative, but to conserve",
-    "url": "https://x.com/BitcoinMagazine/status/2130394773433295133"
-  },
-  {
-    "id": "x-1796760773718-rqluut",
-    "source": "x",
-    "ts": "2026-12-08T20:12:53.718Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-08T20:03:46.000Z",
-    "reason": "Notable institutional response to quantum computer threat on Ethereum mainnet.",
-    "text": "🛡️ TODAY: @ethereumfndn declares \"war mode\" until ethereum:native is protected against quantum computers on mainnet.",
-    "url": "https://x.com/BSCNews/status/2130392915386232854",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796761324044-ntlf24",
     "source": "x",
     "ts": "2026-12-08T20:22:04.044Z",
@@ -7878,5 +7836,55 @@
     "reason": "No notable move or specific event identified.",
     "text": "As part of our post-incident operational management and restoration efforts, we are transferring funds from previously impacted hot wallet to our new wallets. \n\nThese transfers were intentionally not carried out earlier in order to maintain a full shutdown of the relevant hot",
     "url": "https://x.com/binance/status/2130991668203598177"
+  },
+  {
+    "id": "x-1796904170356-8kzvwi",
+    "source": "x",
+    "ts": "2026-12-10T12:02:50.356Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T12:01:00.000Z",
+    "reason": "Notable ETF flows for BTC and ETH, with SOL showing outflows.",
+    "text": "🇺🇸 ETF FLOWS: BTC and ETH spot ETFs saw net inflows on Dec. 8, while SOL spot ETFs recorded net outflows.\n\nBTC: $177.11M\nETH: $6.14M\nSOL: -$9.39M",
+    "url": "https://x.com/Cointelegraph/status/2130996198563541334",
+    "images": [
+      "https://pbs.twimg.com/media/HZLRvmiXUAAZPMf.png",
+      "https://pbs.twimg.com/media/HZLRv2QW0AAzOJm.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796904173926-nq36xk",
+    "source": "x",
+    "ts": "2026-12-10T12:02:53.926Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-10T12:00:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Before you commit to a strategy, check how it performed.\n\nBinance AI Pro gives you access to 30-day backtest insights to support your decision-making.\n\nMore on this →",
+    "url": "https://x.com/binance/status/2130995947253723610"
+  },
+  {
+    "id": "x-1796904178023-pjet5k",
+    "source": "x",
+    "ts": "2026-12-10T12:02:58.023Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-10T11:55:00.000Z",
+    "reason": "Noteworthy regulatory move affecting cryptocurrency investments.",
+    "text": "Hong Kong Passes Crypto Tax Breaks for Funds and Family Offices\n\nHong Kong passes law granting tax exemption from profits on qualifying cryptocurrency investments to private funds and family offices.\n\nThe law has retroactive effect and takes effect from tax year starting April 1,",
+    "url": "https://x.com/BSCNews/status/2130994688312087026",
+    "images": [
+      "https://pbs.twimg.com/media/HZLO8aYWgAAztwE.jpg"
+    ],
+    "video": null
   }
 ]
