@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796755907027-63pqir",
-    "source": "x",
-    "ts": "2026-12-08T18:51:47.027Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-08T18:48:00.000Z",
-    "reason": "Specific, verifiable development on a major blockchain network.",
-    "text": "🔐 TODAY: @trondao's (tron:native) post-quantum signatures stay in testing on Tron's Nile test network in the new v4.8.3 build. Mainnet upgrade expected in late December.",
-    "url": "https://x.com/BSCNews/status/2130373847782248815",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796756538525-w8w152",
-    "source": "x",
-    "ts": "2026-12-08T19:02:18.525Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-08T19:01:11.000Z",
-    "reason": "Notable move involving a significant exploit on a blockchain.",
-    "text": "🦍 JUST IN: @apecoin (apecoin:native) tells node operators to get ready for ApeChain's restart, six days after an exploit paused the chain.",
-    "url": "https://x.com/BSCNews/status/2130377163870249125",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796756542550-nevao3",
-    "source": "x",
-    "ts": "2026-12-08T19:02:22.550Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-08T19:00:35.000Z",
-    "reason": "Specific institutional action in crypto markets.",
-    "text": "🔥 JUST IN: Robinhood launches crypto perpetual futures trading, offering 24/7 access to contracts with no expiration dates.",
-    "url": "https://x.com/Cointelegraph/status/2130377013915537688",
-    "images": [
-      "https://pbs.twimg.com/media/HZCemimWwAAAvLw.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796757767562-eamqq9",
     "source": "x",
     "ts": "2026-12-08T19:22:47.562Z",
@@ -7864,6 +7814,51 @@
     "images": [
       "https://pbs.twimg.com/media/HZKtY3fa8AAzZQ0.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796898249927-3gwvkq",
+    "source": "x",
+    "ts": "2026-12-10T10:24:09.927Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-10T10:20:39.000Z",
+    "reason": "Tron leads in yearly stablecoin market cap growth.",
+    "text": "UPDATE: Tron (@trondao) $TRX leads yearly stablecoin market cap growth with a $10.5B increase, outpacing HyperEVM at $5.5B.",
+    "url": "https://x.com/BSCNews/status/2130970944793669983",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796898252101-g9d9v9",
+    "source": "x",
+    "ts": "2026-12-10T10:24:12.101Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-10T10:16:31.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "JUST IN: 🇪🇺 EU to let consumers pay in DIGITAL EURO under new deal, setting up a rival to US payment giants Visa and Mastercard.\n\nShoppers would be able to pay across the euro area using a digital wallet funded from their bank account.\n\nFor context, the digital euro is simply",
+    "url": "https://x.com/coinbureau/status/2130969905080181127"
+  },
+  {
+    "id": "x-1796898254577-td0ymr",
+    "source": "x",
+    "ts": "2026-12-10T10:24:14.577Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-10T10:12:27.000Z",
+    "reason": "Semafor reports Binance restricting staff travel with work laptops.",
+    "text": "LATEST: According to Semafor, @Binance has banned its staff from traveling with primary work laptops.",
+    "url": "https://x.com/BSCNews/status/2130968882324082735",
+    "images": [],
     "video": null
   }
 ]
