@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796743029526-omu2rs",
-    "source": "x",
-    "ts": "2026-12-08T15:17:09.526Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-08T14:56:26.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Stablecoins, tokenization, institutions coming onchain. A lot is changing fast.\n\nOne thing that doesn't change, according to @_RichardTeng: do your own research, not the rumor mill.",
-    "url": "https://x.com/binance/status/2130315571770384796"
-  },
-  {
     "id": "x-1796743033290-abmp7b",
     "source": "x",
     "ts": "2026-12-08T15:17:13.290Z",
@@ -7847,6 +7834,25 @@
     "text": "🚨QUANTUM: @XDCNetwork says that \"Post-quantum readiness is an important part of the long-term evolution of blockchain\".",
     "url": "https://x.com/BSCNews/status/2130841428041281781",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796868140618-2ro6xj",
+    "source": "x",
+    "ts": "2026-12-10T02:02:20.618Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T02:00:34.000Z",
+    "reason": "Vitalik Buterin's proposal for Ethereum security upgrades is noteworthy but does not qualify as a breaking news item without more specific details or action.",
+    "text": "⚡️ NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure and state tree.\n\nHe's proposing the execution and consensus layers upgrade to SHA3-384, part of a big round of changes he wants finalized in",
+    "url": "https://x.com/Cointelegraph/status/2130845093825307065",
+    "images": [
+      "https://pbs.twimg.com/media/HZJIUKbXsAAna_a.jpg",
+      "https://pbs.twimg.com/media/HZJIUdeXUAAkpDX.jpg"
+    ],
     "video": null
   }
 ]
