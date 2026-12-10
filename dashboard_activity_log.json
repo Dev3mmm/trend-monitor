@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796810519202-b7dnmq",
-    "source": "x",
-    "ts": "2026-12-09T10:01:59.202Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T10:01:06.000Z",
-    "reason": "Notable panel discussion on digital finance infrastructure.",
-    "text": "Adoption is no longer the question. What infrastructure does digital finance need to work at global scale?\n\nOn stage:\n• @thoughtsofsteve Chief Strategy Officer at @FireblocksHQ \n• Iskandar Vanblarcum, Managing Director at @cryptocom \n• @Quynh__Ho, Managing Director, Ventures",
-    "url": "https://x.com/Cointelegraph/status/2130603637751623776",
-    "images": [
-      "https://pbs.twimg.com/media/HZFstaNXsAAdh_o.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796810521146-n8l81j",
-    "source": "x",
-    "ts": "2026-12-09T10:02:01.146Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-09T09:55:43.000Z",
-    "reason": "No notable move or specific event with concrete data.",
-    "text": "Crypto buying activity picked up on Cyber Monday, with @paybis recording purchases 17.18% above a normal Monday in 2026. However, activity across the full five-day shopping period was weaker than in 2025.",
-    "url": "https://x.com/BSCNews/status/2130602281381077006"
-  },
-  {
     "id": "x-1796810523096-z4nyeu",
     "source": "x",
     "ts": "2026-12-09T10:02:03.096Z",
@@ -7816,5 +7785,42 @@
     "url": "https://x.com/BSCNews/status/2131100635932348815",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796929944946-tn7xno",
+    "source": "x",
+    "ts": "2026-12-10T19:12:24.946Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-10T19:08:00.000Z",
+    "reason": "Notable institution appointing a CTO focused on crypto security threats",
+    "text": "🛡️ JUST IN: @AptosLabs names @SashaSpiegelman as CTO, with a focus on protecting @Aptos ($APT) from AI and quantum threats.",
+    "url": "https://x.com/BSCNews/status/2131103656137122219",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796929949420-eb9kh3",
+    "source": "x",
+    "ts": "2026-12-10T19:12:29.420Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-10T19:02:46.000Z",
+    "reason": "Notable financial institution Franklin Templeton discusses crypto and quantum computing.",
+    "text": "🎙️ INSIGHT: Franklin Templeton's @perkinscr97 sees parallels between quantum computing and blockchain ecosystems, highlighting crypto’s potential role in the financialization of quantum compute and AI.\n\nHe joins @itsciaranlyons at @proofoftalk in Abu Dhabi. #TRADESECRETS",
+    "url": "https://x.com/Cointelegraph/status/2131102339922620822",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2131102299414011904/vid/avc1/1280x720/RZW0fmYh3LyjWaaP.mp4?tag=16",
+      "duration": 47,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131102299414011904/img/23FwJefJ8lBP6eJb.jpg"
+    }
   }
 ]
