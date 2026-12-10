@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796751744004-57dyq1",
-    "source": "x",
-    "ts": "2026-12-08T17:42:24.004Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-08T17:37:13.000Z",
-    "reason": "Launch of an account recovery page by Telegram's CEO suggests potential issues with Telegram's messaging app.",
-    "text": "📱 JUST IN: @telegram CEO @durov launches an account recovery page and says his DMs can finally retire from the job.",
-    "url": "https://x.com/BSCNews/status/2130356033436717099",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796751747017-urfzfw",
     "source": "x",
     "ts": "2026-12-08T17:42:27.017Z",
@@ -7856,5 +7840,24 @@
     "reason": "No notable move in the token's price or relevant institutional news.",
     "text": "⚡️ NEW: Ripple's David Schwartz says it is plausible that he could be Satoshi Nakamoto, but denies being him.\n\n“There's no real evidence I can provide to show I'm not, and I'd deny it if it were true.”",
     "url": "https://x.com/Cointelegraph/status/2130929838147932669"
+  },
+  {
+    "id": "x-1796889151200-lhjcr8",
+    "source": "x",
+    "ts": "2026-12-10T07:52:31.200Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Elon Musk",
+    "ageMin": 75,
+    "originTimestamp": "2026-12-10T06:37:02.000Z",
+    "reason": "This tweet is too vague and lacks specific details to verify.",
+    "text": "BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion, 6 GW data center in Arizona.\n\nThis marks a major milestone for what would become the largest AI compute facility in the world:\n\n• 6 GW of compute",
+    "url": "https://x.com/elonmusk/status/2130932695723311325",
+    "images": [
+      "https://pbs.twimg.com/media/HZKHNcjXAAAOJTd.jpg",
+      "https://pbs.twimg.com/media/HZKHONVW0AA-X7x.jpg"
+    ],
+    "video": null
   }
 ]
