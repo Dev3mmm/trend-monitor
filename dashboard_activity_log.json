@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796676151969-ssvl4i",
-    "source": "x",
-    "ts": "2026-12-07T20:42:31.969Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-07T20:36:03.000Z",
-    "reason": "SOL Strategies used Solana tokens for a significant financial transaction.",
-    "text": "🚨 JUST IN: SOL Strategies (@solstrategies) $STKE sold 23,037 $SOL and took a $900K loan on @kamino to help fund a $2.875M payment on its HoudiniSwap deal.",
-    "url": "https://x.com/BSCNews/status/2130038653355175988",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796822698042-3naif2",
-    "source": "x",
-    "ts": "2026-12-09T13:24:58.042Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-09T13:12:12.000Z",
-    "reason": "Generic question with no factual claim.",
-    "text": "Who is Satoshi Nakamoto?",
-    "url": "https://x.com/Cointelegraph/status/2130651730111275043"
-  },
-  {
     "id": "x-1796822702690-lubu0g",
     "source": "x",
     "ts": "2026-12-09T13:25:02.690Z",
@@ -7835,5 +7806,34 @@
       "https://pbs.twimg.com/media/HZLaFRfWsAE5VTx.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796945523555-g6r3xk",
+    "source": "x",
+    "ts": "2026-12-10T23:32:03.555Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-10T23:26:00.000Z",
+    "reason": "Notable development in the Polkadot ecosystem准备工作以应对后量子时代。",
+    "text": "🚨TODAY: @paritytech publishes article on \"Preparing @Polkadot for the Post-Quantum Era\".",
+    "url": "https://x.com/BSCNews/status/2131168583686508603",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796945527377-o62gmt",
+    "source": "x",
+    "ts": "2026-12-10T23:32:07.377Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-10T23:23:43.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨 BREAKING: Vitalik Buterin, Bill Gates and Sam Altman's passports were exposed alongside 5 MILLION travel records in 6 countries' border systems.\n\nThe researcher who found it called it \"God Mode at the Border\": no login needed, and he could even approve visas.\n\nEthiopia's",
+    "url": "https://x.com/coinbureau/status/2131168010207645742"
   }
 ]
