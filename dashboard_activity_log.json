@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1796810523096-z4nyeu",
-    "source": "x",
-    "ts": "2026-12-09T10:02:03.096Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-09T09:54:55.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Tokenization is moving from experimentation to real-world adoption.\n\nAt #ADFW2026, Karl Mohan, Global Head of RWA and Tokenization at Binance, joined a discussion on how liquidity, custody and market connectivity can help digital asset markets operate at institutional scale and",
-    "url": "https://x.com/binance/status/2130602082487185877"
-  },
-  {
-    "id": "x-1796811134258-k2l2h0",
-    "source": "x",
-    "ts": "2026-12-09T10:12:14.258Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-09T10:04:57.000Z",
-    "reason": "No notable move, no specific price mentioned.",
-    "text": "Arthur Hayes Thinks Bitcoin's Worst Days May Be Over\n\nBitMEX co-founder Arthur Hayes (@CryptoHayes) believes Bitcoin $BTC may have bottomed near $41,000 after its latest crash.\n\nHe believes fear regarding AI and quantum computing contributed to the market sell-off. These fears",
-    "url": "https://x.com/BSCNews/status/2130604605449072959"
-  },
-  {
-    "id": "x-1796811723282-gxqg64",
-    "source": "x",
-    "ts": "2026-12-09T10:22:03.282Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T10:21:07.000Z",
-    "reason": "The tweet appears to be misinformation or a hoax without verifiable sources.",
-    "text": "⚠️Australia is under CYBERATTACK.\n\nUp to 19 MILLION Australians may have now their personal data EXPOSED.\n\nThe attacks have become so serious that the government called an EMERGENCY meeting.\n\nAustralians are now being told to WITHDRAW two weeks of cash, in case hackers take down",
-    "url": "https://x.com/coinbureau/status/2130608672925778423"
-  },
-  {
-    "id": "x-1796811725911-tth49t",
-    "source": "x",
-    "ts": "2026-12-09T10:22:05.911Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T10:19:28.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "BREAKING: The Fed is set to announce its final rate decision of 2026 today at 19:00 UTC.",
-    "url": "https://x.com/BSCNews/status/2130608259115647473"
-  },
-  {
     "id": "x-1796812382924-wvc7c1",
     "source": "x",
     "ts": "2026-12-09T10:33:02.924Z",
@@ -7822,5 +7770,65 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131102299414011904/img/23FwJefJ8lBP6eJb.jpg"
     }
+  },
+  {
+    "id": "x-1796930580461-o9fxld",
+    "source": "x",
+    "ts": "2026-12-10T19:23:00.461Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T19:21:00.000Z",
+    "reason": "New largest tokenized Treasury product announcement",
+    "text": "🏦 NOW: $USYC from @circle passes @Ondo's $USDY as the largest tokenized Treasury product, per rwa.​xyz.",
+    "url": "https://x.com/BSCNews/status/2131106927358668823",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796930584020-h8jjn2",
+    "source": "x",
+    "ts": "2026-12-10T19:23:04.020Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-10T19:18:33.000Z",
+    "reason": "Specific crypto development news",
+    "text": "JUST IN: A Bitcoin Improvement Proposal for the post-quantum signature scheme SHRINCS has been submitted 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2131106312100454561",
+    "images": [
+      "https://pbs.twimg.com/media/HZM1oDHX0AAIJnm.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796930587214-qs3gq8",
+    "source": "x",
+    "ts": "2026-12-10T19:23:07.214Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-10T19:17:15.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins",
+    "url": "https://x.com/DecryptMedia/status/2131105983707459706"
+  },
+  {
+    "id": "x-1796930591493-pzad8f",
+    "source": "x",
+    "ts": "2026-12-10T19:23:11.493Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-10T19:15:00.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "🚨BREAKING: US Air Force has locked down its 'Platform One' software after finding Chinese code in it, Reuters reports.\n\nAmerican Intelligence, an AI firm focused on national security, found Chinese-made code in several programs on the Air Force’s flagship software delivery",
+    "url": "https://x.com/coinbureau/status/2131105417639997769"
   }
 ]
