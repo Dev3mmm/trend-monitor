@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1796743023045-wbwzd5",
-    "source": "x",
-    "ts": "2026-12-08T15:17:03.045Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Bitcoin Magazine",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-08T15:04:55.000Z",
-    "reason": "Specific development in cryptocurrency cryptography upgrades.",
-    "text": "JUST IN: Bitcoin developers have published a design to upgrade the network's cryptography against AI and quantum threats 👀\n\n\"The proposal would add stronger digital signatures and a required quantum resistant backup.\" 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2130317708982194412",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2130316962836226049/vid/avc1/1280x720/NSMtHH15wqkwSM6F.mp4?tag=29",
-      "duration": 16,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/media/HZBovksWUAARqM2.jpg"
-    }
-  },
-  {
-    "id": "x-1796743026758-06ng06",
-    "source": "x",
-    "ts": "2026-12-08T15:17:06.758Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 5,
-    "author": "BSCN",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-08T15:02:11.000Z",
-    "reason": "Notable institution (Visa) integrating with a crypto network (Injective)",
-    "text": "Visa Adds Injective to Its Onchain Analytics Platform\n\n@Visa has added @Injective to its on-chain analytics dashboard, where the network is ranked among blockchains by stablecoin supply.\n\nThe dashboard analyzes the chain's dollar liquidity depth, transaction velocity, and",
-    "url": "https://x.com/BSCNews/status/2130317019664773183",
-    "images": [
-      "https://pbs.twimg.com/media/HZBn3QLWQAAyXxC.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796743029526-omu2rs",
     "source": "x",
     "ts": "2026-12-08T15:17:09.526Z",
@@ -7855,5 +7816,37 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "🇺🇸 JUST IN: Trump says the Fed is \"doing everything possible to kill\" the economy after his emails failed to stop a 12 to 0 rate HIKE.\n\nTrump's office emailed Fed board members on Saturday demanding lower rates, per Politico.\n\nFour days later, all 12 voting Fed officials raised",
     "url": "https://x.com/coinbureau/status/2130835985248428191"
+  },
+  {
+    "id": "x-1796867583105-111yhf",
+    "source": "x",
+    "ts": "2026-12-10T01:53:03.105Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-10T01:46:36.000Z",
+    "reason": "Cyberattacks impact state unemployment systems.",
+    "text": "🚨 NOW: Cyberattacks have hit at least 17 states' unemployment systems over the past six days, forcing at least seven to take their portals offline, per AP.",
+    "url": "https://x.com/Cointelegraph/status/2130841578566566318",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796867588296-0d9eek",
+    "source": "x",
+    "ts": "2026-12-10T01:53:08.296Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-10T01:46:00.000Z",
+    "reason": "Notable statement about the importance of post-quantum cryptography in blockchain technology.",
+    "text": "🚨QUANTUM: @XDCNetwork says that \"Post-quantum readiness is an important part of the long-term evolution of blockchain\".",
+    "url": "https://x.com/BSCNews/status/2130841428041281781",
+    "images": [],
+    "video": null
   }
 ]
