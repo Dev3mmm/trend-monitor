@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796757770659-epiynb",
-    "source": "x",
-    "ts": "2026-12-08T19:22:50.659Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-08T19:17:15.000Z",
-    "reason": "No concrete information about a specific event or move.",
-    "text": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-    "url": "https://x.com/DecryptMedia/status/2130381208106213516"
-  },
-  {
-    "id": "x-1796757775145-uszs7r",
-    "source": "x",
-    "ts": "2026-12-08T19:22:55.145Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-08T19:12:40.000Z",
-    "reason": "Notable institutional tracking of a stablecoin network by a major financial institution.",
-    "text": "📊 TODAY: @Visa's stablecoin analytics dashboard now tracks @SeiNetwork, covering stablecoin supply, transactions and addresses on sei-network:native .",
-    "url": "https://x.com/BSCNews/status/2130380056056791272",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796758308351-27ls4u",
     "source": "x",
     "ts": "2026-12-08T19:31:48.351Z",
@@ -7860,5 +7831,37 @@
     "reason": "No notable move or newsworthy information provided.",
     "text": "⚡️ THROWBACK: In June, @saylor told @itsciaranlyons that quantum fears gain traction during a Bitcoin bear market as people look for something to argue about.\n\n\"It's a hypothetical problem that people imagine so that they can generate engagement on X.\"",
     "url": "https://x.com/Cointelegraph/status/2130973560524902507"
+  },
+  {
+    "id": "x-1796899336317-jxzuzk",
+    "source": "x",
+    "ts": "2026-12-10T10:42:16.317Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T10:40:45.000Z",
+    "reason": "The tweet provides specific and recent information about a price change.",
+    "text": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of 'Material' Fines Over Taiwan Deliveries",
+    "url": "https://x.com/DecryptMedia/status/2130976003056889988",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796899339299-9o61v7",
+    "source": "x",
+    "ts": "2026-12-10T10:42:19.299Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-10T10:35:00.000Z",
+    "reason": "Notable institutional action in response to security concerns.",
+    "text": "🇰🇷UPDATE: South Korea's leading exchange Upbit moved its $BTC holdings to new cold wallets amid quantum fears.",
+    "url": "https://x.com/BSCNews/status/2130974555405422666",
+    "images": [],
+    "video": null
   }
 ]
