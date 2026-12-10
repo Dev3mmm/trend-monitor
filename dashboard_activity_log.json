@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796812382924-wvc7c1",
-    "source": "x",
-    "ts": "2026-12-09T10:33:02.924Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T10:31:49.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Vitalik Wants Ethereum's Quantum Upgrade Before it's Too Late\n\nEthereum (@ethereum) $ETH co-founder Vitalik Buterin (@VitalikButerin) has proposed a narrow hard fork by June 2027 to address quantum security and privacy concerns.\n\nThe update would concentrate on EIP-8288 and",
-    "url": "https://x.com/BSCNews/status/2130611365941481630"
-  },
-  {
-    "id": "x-1796812387132-tefd1v",
-    "source": "x",
-    "ts": "2026-12-09T10:33:07.132Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T10:30:52.000Z",
-    "reason": "On-chain data point and potential regulatory/regulatory concern.",
-    "text": "⚡️ UPDATE: XRP Ledger developers propose a fix for a flaw that could charge borrowers late interest multiple times for the same overdue period. The lending protocol remains on hold.",
-    "url": "https://x.com/Cointelegraph/status/2130611126584988024",
-    "images": [
-      "https://pbs.twimg.com/media/HZFzhYpWEAEO-DV.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796812390209-k8fobg",
-    "source": "x",
-    "ts": "2026-12-09T10:33:10.209Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T10:30:27.000Z",
-    "reason": "No notable crypto-related event or price movement mentioned.",
-    "text": "🇯🇵🇰🇵BREAKING: Japanese PM's Office says North Korea has launched a SUSPECTED BALLISTIC MISSILE.",
-    "url": "https://x.com/BSCNews/status/2130611022297813317"
-  },
-  {
     "id": "x-1796813543253-7ovj3u",
     "source": "x",
     "ts": "2026-12-09T10:52:23.253Z",
@@ -7830,5 +7786,59 @@
     "reason": "No notable crypto-related news.",
     "text": "🚨BREAKING: US Air Force has locked down its 'Platform One' software after finding Chinese code in it, Reuters reports.\n\nAmerican Intelligence, an AI firm focused on national security, found Chinese-made code in several programs on the Air Force’s flagship software delivery",
     "url": "https://x.com/coinbureau/status/2131105417639997769"
+  },
+  {
+    "id": "x-1796931130491-aheyms",
+    "source": "x",
+    "ts": "2026-12-10T19:32:10.491Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T19:30:32.000Z",
+    "reason": "Exploit of a significant amount of Bitcoin addresses without public keys",
+    "text": "🚨 UPDATE: Galaxy Research reports that at least 600,000 $BTC has been moved to addresses with no exposed public keys since the NSA alert on December 2.",
+    "url": "https://x.com/Cointelegraph/status/2131109329717584254",
+    "images": [
+      "https://pbs.twimg.com/media/HZM4ot9XsAAgGIO.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796931136255-9it0qg",
+    "source": "x",
+    "ts": "2026-12-10T19:32:16.255Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T19:30:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "XRP holders on Uphold can now borrow without selling\n\n@UpholdInc has launched $XRP backed loans. Users in eligible US states can borrow $RLUSD, Ripple's dollar stablecoin, in the mobile app.\n\nThere is no credit check and no fixed repayment date. Uphold's existing XRP loans pay",
+    "url": "https://x.com/BSCNews/status/2131109194065449208",
+    "images": [
+      "https://pbs.twimg.com/media/HZMvKiMWgAAHrP8.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796931142001-upwg3b",
+    "source": "x",
+    "ts": "2026-12-10T19:32:22.001Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-10T19:27:07.000Z",
+    "reason": "The tweet is about a political figure's opinion but lacks concrete, specific information to be considered newsworthy in the crypto space.",
+    "text": "🇺🇸 LATEST: President Trump calls the Fed’s interest rate policy “INSANE,” blaming it for a $2.3 trillion stock market loss.",
+    "url": "https://x.com/Cointelegraph/status/2131108468463657433",
+    "images": [
+      "https://pbs.twimg.com/media/HZM32cFbAAAk1Lo.jpg"
+    ],
+    "video": null
   }
 ]
