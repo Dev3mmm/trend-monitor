@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796764311943-dhky19",
-    "source": "x",
-    "ts": "2026-12-08T21:11:51.943Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-08T21:07:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "🇪🇺 JUST IN: ECB (@ecb) Vice President Boris Vujcic says in an interview with Euronews that gradual rate hikes are enough to bring inflation back to 2%.",
-    "url": "https://x.com/BSCNews/status/2130408827602317499"
-  },
-  {
-    "id": "x-1796764314392-2hr17o",
-    "source": "x",
-    "ts": "2026-12-08T21:11:54.392Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-08T21:02:58.000Z",
-    "reason": "Suspicious activity leads to systems offline for a week.",
-    "text": "🇺🇸 JUST IN: 401(k) giant Principal, overseeing $625 BILLION, has kept systems offline for nearly a WEEK after suspicious activity.\n\nPrincipal took its website, app, customer portals and call centers offline after spotting the activity on December 2.\n\nIts latest update: \"We have",
-    "url": "https://x.com/coinbureau/status/2130407814380355792",
-    "images": [
-      "https://pbs.twimg.com/media/HZC4FKbbgAAsUAt.png",
-      "https://pbs.twimg.com/media/HZC4HGObUAEj_V7.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796764960342-seqy8r",
-    "source": "x",
-    "ts": "2026-12-08T21:22:40.342Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-08T21:19:00.000Z",
-    "reason": "Notable regulatory move affecting cryptocurrency security.",
-    "text": "🇨🇦 JUST IN: Canada's bank regulator plans a statement this week to \"express greater urgency in upgrading cryptographic protections,\" per Bloomberg.",
-    "url": "https://x.com/BSCNews/status/2130411847585022065",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796765556854-zdlm35",
     "source": "x",
     "ts": "2026-12-08T21:32:36.854Z",
@@ -7885,5 +7837,44 @@
       "https://pbs.twimg.com/media/HZLdgmfbAAAWtnf.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796908356172-d9tff3",
+    "source": "x",
+    "ts": "2026-12-10T13:12:36.172Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-10T13:09:40.000Z",
+    "reason": "No notable move in the given price range.",
+    "text": "💡INSIGHT: @Coinbase expectation is for $BTC to be fully quantum-resistant by January 19.",
+    "url": "https://x.com/BSCNews/status/2131013480232910897"
+  },
+  {
+    "id": "x-1796908361908-zhpiix",
+    "source": "x",
+    "ts": "2026-12-10T13:12:41.908Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-10T13:08:15.000Z",
+    "reason": "No notable move, Vitalik's statement is speculative and not a concrete event.",
+    "text": "Vitalik: Quantum-Proofing Bitcoin Signatures Needs No Heavy Overhaul—Two Moves Can Counter the Quantum Threat\n\nEthereum co-founder Vitalik Buterin stated that a non-paternalistic Bitcoin quantum-resistance upgrade needs only a new Taproot version without the elliptic-curve",
+    "url": "https://x.com/WuBlockchain/status/2131013123595501788"
+  },
+  {
+    "id": "x-1796908366528-j2c3gs",
+    "source": "x",
+    "ts": "2026-12-10T13:12:46.528Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-10T13:02:04.000Z",
+    "reason": "Vague opinion with no factual claim",
+    "text": "Let's separate FACT from FEAR.\n\nCracking a single Bitcoin wallet today is IMPOSSIBLE.\n\nNO supercomputers can do it.\nNO quantum computers can do it.\nNO AI can do it.\n\nNOTHING that exists today.\n\nThe reason is simpler than you'd think.\n\nYour entire Bitcoin balance is protected by",
+    "url": "https://x.com/coinbureau/status/2131011567626154355"
   }
 ]
