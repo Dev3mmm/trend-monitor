@@ -1,6 +1,5 @@
 {
   "seen": [
-    "x-1795769525637-ltez98",
     "x-1795771323085-x8lp1e",
     "x-1795771953062-whz7nb",
     "x-1795773736034-3fu1hr",
@@ -1999,7 +1998,8 @@
     "x-1796866336025-pu4grv",
     "x-1796866339854-1gj2mm",
     "x-1796867583105-111yhf",
-    "x-1796867588296-0d9eek"
+    "x-1796867588296-0d9eek",
+    "x-1796868140618-2ro6xj"
   ],
   "queue": [
     {
@@ -2020,20 +2020,19 @@
       ],
       "video": null,
       "enqueuedAt": 1796863930603
+    },
+    {
+      "text": "⚡️ NOW: Vitalik Buterin says Ethereum should push beyond 128-bit security to harden its hardest-to-change parts, like the block structure and state tree.\n\nHe's proposing the execution and consensus layers upgrade to SHA3-384, part of a big round of changes he wants finalized in",
+      "url": "https://x.com/Cointelegraph/status/2130845093825307065",
+      "images": [
+        "https://pbs.twimg.com/media/HZJIUKbXsAAna_a.jpg",
+        "https://pbs.twimg.com/media/HZJIUdeXUAAkpDX.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1796868141180
     }
   ],
   "posted": [
-    {
-      "text": "JUST IN: Bitcoin developers release a comprehensive plan to add advanced cryptography to Bitcoin in order to counter threats from quantum and AI 👀",
-      "final": "JUST IN: Bitcoin developers release a comprehensive plan to add advanced cryptography to Bitcoin in order to counter threats from quantum and AI 👀\n\n#Bitcoin $BTC",
-      "images": [
-        "https://pbs.twimg.com/media/HY-ajJjWoAAYntm.png",
-        "https://pbs.twimg.com/media/HY-aMdoXwAANl4o.jpg"
-      ],
-      "at": 1796695321581,
-      "status": "posted",
-      "link": "https://app.binance.com/uni-qr/cpos/396509792832097?r=XAQZ06ZX&l=en"
-    },
     {
       "text": "🚨 TODAY: Bitcoin developers proposed a new output type to move Bitcoin off secp256k1 after a claimed cryptanalysis breakthrough.\n\nThe design uses hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.",
       "final": "🚨 TODAY: Bitcoin developers proposed a new output type to move Bitcoin off secp256k1 after a claimed cryptanalysis breakthrough.\n\nThe design uses hash-based SHRINCS signatures, with P-521 as a fallback that can be switched off later.\n\n#Bitcoin $BTC",
