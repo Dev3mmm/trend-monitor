@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796746935464-n5uqz2",
-    "source": "x",
-    "ts": "2026-12-08T16:22:15.464Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 40,
-    "originTimestamp": "2026-12-08T15:41:48.000Z",
-    "reason": "No factual claim or significant news.",
-    "text": "Elon Musk says communism is pushed by bitter trust fund kids, and that even Karl Marx’s own dad thought he was “full of sh*t.”\n\nMUSK: “Ironically, a lot of the people that complain about wealthy people are themselves wealthy people, especially if they grew up in wealthy",
-    "url": "https://x.com/elonmusk/status/2130335814643061071"
-  },
-  {
-    "id": "x-1796747550199-0ibpzm",
-    "source": "x",
-    "ts": "2026-12-08T16:32:30.199Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-08T16:28:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨BITCOIN: @Blackrock's Bitcoin ETF added +$213.88M worth of $BTC on December 7.",
-    "url": "https://x.com/BSCNews/status/2130338614898757704",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796747554808-ocw0kq",
     "source": "x",
     "ts": "2026-12-08T16:32:34.808Z",
@@ -7847,6 +7818,43 @@
     "text": "LATEST: Another 500 $BTC from Irish drug dealer Clifton Collins' wallets lands at Coinbase Prime, per Lookonchain.",
     "url": "https://x.com/BSCNews/status/2130890954815295713",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796880158291-hkmbz0",
+    "source": "x",
+    "ts": "2026-12-10T05:22:38.291Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-10T05:16:22.000Z",
+    "reason": "Quantum computing threat to Bitcoin security highlighted.",
+    "text": "Bitcoin's Quantum Nightmare Could Take Just 21 Seconds, But Not Yet...\n\nResearchers from Google Quantum AI and Sweden's KTH estimate that 13 connected quantum computers could crack a Bitcoin $BTC key in 21 seconds.\n\nBut the machines do not exist today. The Bitcoin Security",
+    "url": "https://x.com/BSCNews/status/2130894369893093584",
+    "images": [
+      "https://pbs.twimg.com/media/HZJ1E-2aAAAMioP.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796880161253-hmxcvt",
+    "source": "x",
+    "ts": "2026-12-10T05:22:41.253Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-10T05:15:28.000Z",
+    "reason": "Chinese tech firms seeking alternative sources to evade export controls.",
+    "text": "🇨🇳 LATEST: Chinese tech firms are seeking to rent access to Nvidia AI chips inside the US to skirt tighter export controls, per WSJ.",
+    "url": "https://x.com/Cointelegraph/status/2130894145094881512",
+    "images": [
+      "https://pbs.twimg.com/media/HZJ07alWEAAnUea.png",
+      "https://pbs.twimg.com/media/HZJ07l7WIAA24yy.jpg"
+    ],
     "video": null
   }
 ]
