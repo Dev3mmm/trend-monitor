@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796759469191-yp6ppp",
-    "source": "x",
-    "ts": "2026-12-08T19:51:09.191Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 120,
-    "originTimestamp": "2026-12-08T17:51:05.000Z",
-    "reason": "No notable move or significant news in the tweet.",
-    "text": "These billionaires are really good people, and they know how hard it is to build a company from ground up and succeed\n\nGiving away money is easy, but making sure it actually reaches the people you’re trying to help and creates a lasting impact is soo much harder\n\nHere, they’re",
-    "url": "https://x.com/elonmusk/status/2130385870029201891"
-  },
-  {
-    "id": "x-1796759471711-2x9s4r",
-    "source": "x",
-    "ts": "2026-12-08T19:51:11.711Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 68,
-    "originTimestamp": "2026-12-08T18:43:10.000Z",
-    "reason": "Generic opinion with no factual claim.",
-    "text": "I know so many people who have bought Teslas recently, and the biggest thing they’ve all said is “wow, I should’ve bought one sooner”",
-    "url": "https://x.com/elonmusk/status/2130385747089957292"
-  },
-  {
     "id": "x-1796759475331-911e8t",
     "source": "x",
     "ts": "2026-12-08T19:51:15.331Z",
@@ -7871,5 +7845,42 @@
     "reason": "No notable move or specific event described.",
     "text": "Monad's Quantum Upgrade Could Also Make Finality Faster\n\nMonad (@monad) $MON has outlined a roadmap to bring quantum-resistant accounts and consensus to its network in 2027.\n\nPost-quantum signature verification is targeted for January, followed by account upgrades in Q1. Users",
     "url": "https://x.com/BSCNews/status/2130979476133855442"
+  },
+  {
+    "id": "x-1796901162247-ojtbsf",
+    "source": "x",
+    "ts": "2026-12-10T11:12:42.247Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T11:11:00.000Z",
+    "reason": "Newsworthy on-chain data point with significant transaction volume.",
+    "text": "Sui just dropped a HUGE number you can't ignore. \n\nHere's a number worth noticing. @SuiNetwork has handled more than 10 million transactions every single day for 31 days straight, according to Chainspect.\n\nEven on its slowest days, that works out to at least 310 million",
+    "url": "https://x.com/BSCNews/status/2130983615286690119",
+    "images": [
+      "https://pbs.twimg.com/media/HZK-pw0W8AApzOh.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796901165966-g3kuv0",
+    "source": "x",
+    "ts": "2026-12-10T11:12:45.966Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-10T11:03:15.000Z",
+    "reason": "EU lawmakers have reached a political deal for the digital euro.",
+    "text": "🇪🇺 NEW: EU lawmakers have reached a political deal to create the digital euro. Basic use will be free and it will work offline, the EU Council said.\n\nThe same deal also forces EU shops to keep accepting cash.",
+    "url": "https://x.com/Cointelegraph/status/2130981665975456203",
+    "images": [
+      "https://pbs.twimg.com/media/HZLEgtlW0AAbr9N.jpg",
+      "https://pbs.twimg.com/media/HZLEhomXcAEPBh6.jpg"
+    ],
+    "video": null
   }
 ]
