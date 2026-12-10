@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796754819166-8mv13j",
-    "source": "x",
-    "ts": "2026-12-08T18:33:39.166Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-08T18:21:39.000Z",
-    "reason": "No notable move in crypto prices or events are mentioned.",
-    "text": "真的是心病还须心药医，就在刚刚 Anthropic 宣布了禁止使用 Claude 开发破解密码学技术的新方法或改进方法。\n\nBitcoin 下跌也算是做出贡献了，虽然这贡献是用我钱包做的，但我真没有那么伟大。",
-    "url": "https://x.com/PhyrexNi/status/2130367217921581408"
-  },
-  {
-    "id": "x-1796755389352-vfi93i",
-    "source": "x",
-    "ts": "2026-12-08T18:43:09.352Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-08T18:40:13.000Z",
-    "reason": "Exploit of Bitcoin's early transaction data",
-    "text": "🚨 ALERT: Someone is broadcasting fake Bitcoin transaction data onchain, attempting to move Satoshi’s early Bitcoin holdings.\n\nBitcoin researcher Mononaut confirms the signatures fail validation.",
-    "url": "https://x.com/Cointelegraph/status/2130371888803201219",
-    "images": [
-      "https://pbs.twimg.com/media/HZCZ8D-W8AAngTg.png",
-      "https://pbs.twimg.com/media/HZCZ8UTWkAECu7u.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796755391735-52hh2s",
     "source": "x",
     "ts": "2026-12-08T18:43:11.735Z",
@@ -7851,6 +7819,43 @@
     "text": "BREAKING: SEC prioritizes new rules to protect self-custodial crypto wallets from being treated as regulated brokers.",
     "url": "https://x.com/BSCNews/status/2130962223950692609",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796896939711-1moe8r",
+    "source": "x",
+    "ts": "2026-12-10T10:02:19.711Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T10:01:01.000Z",
+    "reason": "Notable regulatory move affecting crypto taxation.",
+    "text": "🇭🇰 NEW: Hong Kong passes a bill granting crypto tax exemptions to eligible private funds and family offices, retroactive to April 1, 2025.",
+    "url": "https://x.com/Cointelegraph/status/2130966003357983171",
+    "images": [
+      "https://pbs.twimg.com/media/HZK2RHKXAAE51I6.jpg",
+      "https://pbs.twimg.com/media/HZK2SPcXMAACCRn.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796896943243-qfi17i",
+    "source": "x",
+    "ts": "2026-12-10T10:02:23.243Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-10T09:58:00.000Z",
+    "reason": "Notable institution and industry collaboration to enhance security against quantum threats.",
+    "text": "Avalanche And Plume Back Industrywide Effort To Counter Quantum Threats\n\nMore than 80 crypto organizations have pledged to strengthen security against future quantum threats.\n\nAvalanche (@avax) $AVAX and Plume (@plumenetwork) plume:native are among the signatories, alongside",
+    "url": "https://x.com/BSCNews/status/2130965244042518697",
+    "images": [
+      "https://pbs.twimg.com/media/HZKtY3fa8AAzZQ0.png"
+    ],
     "video": null
   }
 ]
