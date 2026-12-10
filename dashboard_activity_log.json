@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796741747675-8mdhnb",
-    "source": "x",
-    "ts": "2026-12-08T14:55:47.675Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-08T14:40:10.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "LIVE: How Bitcoin Is Preparing for Quantum Risk | BMTV Dec. 8, 2026",
-    "url": "https://x.com/BitcoinMagazine/status/2130311480260145525"
-  },
-  {
-    "id": "x-1796741753405-juej7k",
-    "source": "x",
-    "ts": "2026-12-08T14:55:53.405Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 95,
-    "originTimestamp": "2026-12-08T13:20:22.000Z",
-    "reason": "Kraken's expansion into the UAE is a notable institutional adoption in the crypto market.",
-    "text": "Kraken Goes Live in the UAE Following Full Market Approval From Dubai's VARA.\n\nKraken said retail and professional clients can trade spot and margin on AED pairs and fund and withdraw in dirhams, with services rolling out over the coming days.",
-    "url": "https://x.com/DecryptMedia/status/2130311480150995269",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796741758276-waxcck",
     "source": "x",
     "ts": "2026-12-08T14:55:58.276Z",
@@ -7848,6 +7819,43 @@
     "text": "The @SUPRA_Labs ecosystem's top wallet, @Starkey_wallet, implemented a major upgrade to its platform. Catch up now...",
     "url": "https://x.com/BSCNews/status/2130815759253483734",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796862765923-mn9930",
+    "source": "x",
+    "ts": "2026-12-10T00:32:45.923Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T00:30:30.000Z",
+    "reason": "Notable institutional response to quantum computing threats in crypto industry.",
+    "text": "🔥 BIG: The Blockchain Association says 83 crypto firms have pledged to prepare for quantum computing threats.\n\nThe group including Coinbase, Ripple, PayPal and Block will adopt NIST post-quantum standards and publish roadmaps.",
+    "url": "https://x.com/Cointelegraph/status/2130822430096502823",
+    "images": [
+      "https://pbs.twimg.com/media/HZIztA1XAAAEpYS.jpg",
+      "https://pbs.twimg.com/media/HZIztQWW4AAslhZ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796862769062-ek1vv8",
+    "source": "x",
+    "ts": "2026-12-10T00:32:49.062Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-10T00:24:00.000Z",
+    "reason": "Uber implements on-chain liquidity solution using Canton Network token.",
+    "text": "Uber Is Using Canton Network!\n\n@Uber used @CantonNetwork to implement its first pilot of an onchain liquidity and settlement solution.\n\nThrough $CC, it was able to liquidate holdings on a weekend while simultaneously earning yield.",
+    "url": "https://x.com/BSCNews/status/2130820791990202682",
+    "images": [
+      "https://pbs.twimg.com/media/HZF6zFdWMAAsEur.jpg"
+    ],
     "video": null
   }
 ]
