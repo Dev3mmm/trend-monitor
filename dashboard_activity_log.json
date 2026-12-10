@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796807579224-fwom13",
-    "source": "x",
-    "ts": "2026-12-09T09:12:59.224Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-09T09:06:37.000Z",
-    "reason": "No notable move, price is well within the recent trading range.",
-    "text": "JUST IN: Arthur Hayes says Bitcoin $BTC may have bottomed at $41,000.",
-    "url": "https://x.com/BSCNews/status/2130589927511617735"
-  },
-  {
-    "id": "x-1796808138354-rpskwr",
-    "source": "x",
-    "ts": "2026-12-09T09:22:18.354Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-09T09:17:20.000Z",
-    "reason": "Specific institutional move related to a significant developer and community figure.",
-    "text": "JUST IN: Vitalik Buterin wants a narrow Ethereum $ETH fork by June, as concerns grow over AI-assisted attacks.",
-    "url": "https://x.com/BSCNews/status/2130592623794803075",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796808143307-5zhrn4",
-    "source": "x",
-    "ts": "2026-12-09T09:22:23.307Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 43,
-    "originTimestamp": "2026-12-09T08:38:38.000Z",
-    "reason": "Tweet is in Chinese and lacks concrete, specific information to be considered news.",
-    "text": "这次的抗量子事件倒是让这个行业更加团结了一些，毕竟都是在一个锅里吃饭的，平时可能互相之间会有一些小摩擦，但在可能会“砸锅”的情况下，抱团给市场信心还是非常有必要的。",
-    "url": "https://x.com/PhyrexNi/status/2130591393278235101"
-  },
-  {
     "id": "x-1796808747664-uolky9",
     "source": "x",
     "ts": "2026-12-09T09:32:27.664Z",
@@ -7824,6 +7782,48 @@
       "https://pbs.twimg.com/media/HZMq6QbW4AAxGE_.jpg",
       "https://pbs.twimg.com/media/HZMq6u1XEAAy6wL.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796928147650-bks5w7",
+    "source": "x",
+    "ts": "2026-12-10T18:42:27.650Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-10T18:41:57.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "🔥HUGE: TIME named Anthropic co-founder and CEO Dario Amodei its \"2026 Person of the Year\".\n\nAt OpenAI, Amodei helped show how researchers could predict gains in AI performance from more data and computing power. \n\nThat work helped spark the race to build larger models.\n\nIn",
+    "url": "https://x.com/coinbureau/status/2131097103191638050"
+  },
+  {
+    "id": "x-1796928150999-m3ivnn",
+    "source": "x",
+    "ts": "2026-12-10T18:42:30.999Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 99,
+    "originTimestamp": "2026-12-10T17:03:07.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "If you had invested $10,000 in Apple at their IPO 46 years ago, your investment would now be worth $35.6 million — a 20% annualized return. \n\nSo why do we see so few millionaires who got rich holding generational companies this way? Why is it far more common to hear stories about",
+    "url": "https://x.com/elonmusk/status/2131096705743589825"
+  },
+  {
+    "id": "x-1796928154366-emribe",
+    "source": "x",
+    "ts": "2026-12-10T18:42:34.366Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-10T18:37:15.000Z",
+    "reason": "Specific event about a crypto bill threat mitigation.",
+    "text": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+    "url": "https://x.com/DecryptMedia/status/2131095917910532503",
+    "images": [],
     "video": null
   }
 ]
