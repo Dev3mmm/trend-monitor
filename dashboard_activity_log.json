@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796753504630-yua6c8",
-    "source": "x",
-    "ts": "2026-12-08T18:11:44.630Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-08T18:05:57.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🇷🇺 TODAY: Russia's State Duma sends a warning to European parliaments, and its speaker says a security threat would be met with Russia's full arsenal.",
-    "url": "https://x.com/BSCNews/status/2130363265289277929"
-  },
-  {
-    "id": "x-1796753507590-li45w8",
-    "source": "x",
-    "ts": "2026-12-08T18:11:47.590Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-08T18:04:02.000Z",
-    "reason": "CEO warns of potential crypto hacks and emphasizes the importance of damage control and rapid response.",
-    "text": "⚡️ INSIGHT: @Bybit_Official CEO @benbybit warns crypto exchanges to assume they WILL get hacked, stressing damage control and rapid response to Lazarus.\n\nBen sat down with @ciaranlloyns on #CHAINREACTION.",
-    "url": "https://x.com/Cointelegraph/status/2130362782939759017",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2130362703541612544/vid/avc1/1280x720/yzRQLGKOhaa_a_8M.mp4?tag=16",
-      "duration": 50,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130362703541612544/img/nMLlypowYnx0xWza.jpg"
-    }
-  },
-  {
     "id": "x-1796754110469-7zv9g5",
     "source": "x",
     "ts": "2026-12-08T18:21:50.469Z",
@@ -7860,6 +7826,40 @@
     "images": [
       "https://pbs.twimg.com/media/HZKKZ17aoAA5sa8.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796890925734-tur1pm",
+    "source": "x",
+    "ts": "2026-12-10T08:22:05.735Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T08:20:27.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🔎 INSIGHT: A six-year backtest of @TheRiskProtocol's RiskOFF BTC and ETH tokens showed annualized volatility of 15.9% and 17.2%, respectively, below both gold and the S&amp;P 500.\n\nThe mechanism reduces volatility by exchanging potential upside for downside protection.",
+    "url": "https://x.com/Cointelegraph/status/2130940696764817835",
+    "images": [
+      "https://pbs.twimg.com/media/HZKfRQZWEAATANy.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796890928321-ohxosf",
+    "source": "x",
+    "ts": "2026-12-10T08:22:08.321Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-10T08:12:00.000Z",
+    "reason": "Specific regulatory move affecting the crypto industry.",
+    "text": "🇭🇰 JUST IN: Hong Kong passes crypto tax break to attract global funds.",
+    "url": "https://x.com/BSCNews/status/2130938568117731690",
+    "images": [],
     "video": null
   }
 ]
