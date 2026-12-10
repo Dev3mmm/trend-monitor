@@ -5742,5 +5742,61 @@
     "fetchedAt": "2026-12-10T12:13:18.159Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-1d8bb99f96f188bb",
+    "title": "New L1 devnet reset on Monday, 14 December",
+    "url": "https://forum.bnbchain.org/t/new-l1-devnet-reset-on-monday-14-december/5834",
+    "description": "We’ll reset New L1 Devnet-2 on Monday, 14 December 2026 at 02:00 UTC as part of the Devnet-3 rollout. If you hold tBNB on Devnet-2, please bridge it back to BSC Testnet before the reset. Any tBNB left on Devnet-2 may be lost. Allow time for the transfer to complete and check that your tBNB has arrived on BSC Testnet. Cross-chain bridge guide 1 post - 1 participant Read full topic",
+    "publishedAt": "2026-12-10T12:26:57.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-10T12:32:41.586Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-b5f8e8488e339d9a",
+    "title": "monitoring for when New L1 mainnet goes live, did I miss anything?",
+    "url": "https://forum.bnbchain.org/t/monitoring-for-when-new-l1-mainnet-goes-live-did-i-miss-anything/5836",
+    "description": "I build on BSC and want to know the second New L1 mainnet is live, not hours later off a tweet. So I made a monitor that watches for it, and I'm curious what I'm not checking that I should be. Right now it watches: • mainnet RPC endpoints for a chain answering on a non-devnet chain id (not 1105) • the bridge predeploys (TokenHub, CrossChainHub, BridgeGovHub) for deployed bytecode • new bnbchain.or",
+    "publishedAt": "2026-12-10T12:27:23.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-10T12:32:41.586Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-ee51efc0fb0c2525",
+    "title": "Request for Assistance – 50 USDT Transfer via opBNB Network to FXTM Deposit Address",
+    "url": "https://forum.bnbchain.org/t/request-for-assistance-50-usdt-transfer-via-opbnb-network-to-fxtm-deposit-address/5839",
+    "description": "Hello opBNB Community and Support Team, I am requesting technical guidance and assistance regarding a cryptocurrency transaction made through the opBNB Mainnet. Transaction details: Asset: 50 USDT Network: opBNB Mainnet Transaction status: Successful Transaction date: 18 November 2026 Transaction hash: 0x794e3ba90d1ab872c085cf31cf706fa26b654a617d6e33935a1e1b8debf6e43a Issue: I transferred 50 USDT ",
+    "publishedAt": "2026-12-10T12:28:03.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-10T12:32:41.586Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-513d82f56811eb07",
+    "title": "Blockfrost IPFS closes December 30: how to move your pins without changing CIDs",
+    "url": "https://forum.cardano.org/t/blockfrost-ipfs-closes-december-30-how-to-move-your-pins-without-changing-cids/158826",
+    "description": "Demeter replaces the Blockfrost API, but not IPFS. If your NFT images or metadata are pinned only on Blockfrost, they need a new home before December 30. The main trap: do not just download the files and upload them somewhere else. The new service may give them a different CID, and your on-chain metadata will still point to the old one. What to do: Export the list of your pinned CIDs from the Bloc",
+    "publishedAt": "2026-12-10T12:32:39.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-10T12:32:40.917Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
