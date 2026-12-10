@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796759463270-wii2c8",
-    "source": "x",
-    "ts": "2026-12-08T19:51:03.270Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-08T19:40:12.000Z",
-    "reason": "No notable move in cryptocurrency prices related to the US home sales data.",
-    "text": "🇺🇸 LATEST: US pending home sales fell to 300,860 in November, the lowest level since April 2020, according to Redfin.",
-    "url": "https://x.com/Cointelegraph/status/2130386984979894388"
-  },
-  {
-    "id": "x-1796759466011-nhvwnd",
-    "source": "x",
-    "ts": "2026-12-08T19:51:06.011Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-08T19:40:00.000Z",
-    "reason": "No notable move in token price or significant event.",
-    "text": "🤖 JUST IN: @Cardano founder @IOHK_Charles calls Microsoft \"the enemy of humanity\" over its AI safety plan and says he will ditch its products.",
-    "url": "https://x.com/BSCNews/status/2130386933146927222"
-  },
-  {
     "id": "x-1796759469191-yp6ppp",
     "source": "x",
     "ts": "2026-12-08T19:51:09.191Z",
@@ -7866,5 +7840,36 @@
     "reason": "No notable move or specific event, price is within the recent range.",
     "text": "Spot Trading Tournament Season 16 is live!\n\nJoin Binance Spot Trading Tournament Season 16 and trade to share a total prize pool of up to 400 BNB in token vouchers.\n\nKnow more 👉",
     "url": "https://x.com/binance/status/2130976456784466081"
+  },
+  {
+    "id": "x-1796900561505-vne5um",
+    "source": "x",
+    "ts": "2026-12-10T11:02:41.505Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T11:00:05.000Z",
+    "reason": "New use of a token/stablecoin by a notable protocol.",
+    "text": "Is Cetus the Go-To Home for Yield on $SUI ...?\n\nUsing @ElanInsights' Income Dashboard, we mapped the entire @SuiNetwork yield landscape, eliminating pools with &lt;$500,000 in TVL.\n\nTry now: \n\nWe found that @CetusProtocol boasts the three highest yield pools",
+    "url": "https://x.com/BSCNews/status/2130980869221572909",
+    "images": [
+      "https://pbs.twimg.com/media/HZK2_PRXsAACW-e.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796900564572-9hx6yw",
+    "source": "x",
+    "ts": "2026-12-10T11:02:44.572Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-10T10:54:33.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Monad's Quantum Upgrade Could Also Make Finality Faster\n\nMonad (@monad) $MON has outlined a roadmap to bring quantum-resistant accounts and consensus to its network in 2027.\n\nPost-quantum signature verification is targeted for January, followed by account upgrades in Q1. Users",
+    "url": "https://x.com/BSCNews/status/2130979476133855442"
   }
 ]
