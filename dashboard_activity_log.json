@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796751747017-urfzfw",
-    "source": "x",
-    "ts": "2026-12-08T17:42:27.017Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 45,
-    "originTimestamp": "2026-12-08T16:57:13.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "22V Research's Jordi Visser on whether Bitcoin can go to zero:\n\n\"For something to go to zero, everyone, not just a few, would have to bail on it.\"\n\n\"It is really the strength of the community, the belief in it, and the ability for it to be adaptable.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2130355858966007864"
-  },
-  {
-    "id": "x-1796752395789-jzcqe9",
-    "source": "x",
-    "ts": "2026-12-08T17:53:15.789Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-08T17:49:42.000Z",
-    "reason": "Specific institutional adoption of Ethereum.",
-    "text": "☁️ TODAY: @MoneyGram has finished its move to the cloud, with its last mainframe systems now migrated.",
-    "url": "https://x.com/BSCNews/status/2130359174441882051",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796752948220-nj4mqj",
-    "source": "x",
-    "ts": "2026-12-08T18:02:28.220Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-08T18:00:02.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Michael Saylor: Short-Term Traders Often Treat Bitcoin's Long-Term Positives as Bad News\n\nStrategy Executive Chairman Michael Saylor @saylor  said in a December 3 interview with RiskReversal Media that short-term trading often overshadows Bitcoin's long-term value. He explained",
-    "url": "https://x.com/WuBlockchain/status/2130361775812145401"
-  },
-  {
     "id": "x-1796752954710-usdw3n",
     "source": "x",
     "ts": "2026-12-08T18:02:34.710Z",
@@ -7857,6 +7815,53 @@
     "images": [
       "https://pbs.twimg.com/media/HZKHNcjXAAAOJTd.jpg",
       "https://pbs.twimg.com/media/HZKHONVW0AA-X7x.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796889764029-cbndrt",
+    "source": "x",
+    "ts": "2026-12-10T08:02:44.029Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-10T08:00:57.000Z",
+    "reason": "Notable regulatory move affecting crypto investments.",
+    "text": "🇭🇰 NOW: Hong Kong lawmakers have passed a bill extending a tax exemption to profits on qualifying crypto investments by private funds and family offices, as the city courts global wealth managers.",
+    "url": "https://x.com/Cointelegraph/status/2130935790121136437",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796889765487-3n4m1i",
+    "source": "x",
+    "ts": "2026-12-10T08:02:45.487Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 52,
+    "originTimestamp": "2026-12-10T07:10:46.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "特斯拉辅助驾驶，现已可在中国大陆所有特斯拉门店体验！🎉",
+    "url": "https://x.com/elonmusk/status/2130935520440336405"
+  },
+  {
+    "id": "x-1796889768362-ce8jht",
+    "source": "x",
+    "ts": "2026-12-10T08:02:48.362Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-10T07:55:00.000Z",
+    "reason": "Specific, verifiable action from a high-ranking government official in the crypto space.",
+    "text": "Sen. Lummis Introduces New Bill to Shield Crypto ETFs From Quantum Threats\n\nSen. Cynthia Lummis (@SenLummis) has introduced the Hard Fork Oversight and Limited Disposition Act (HOLD) Act amid growing concerns over quantum threats to crypto security.\n\nThe bill would require",
+    "url": "https://x.com/BSCNews/status/2130934290074763275",
+    "images": [
+      "https://pbs.twimg.com/media/HZKKZ17aoAA5sa8.png"
     ],
     "video": null
   }
