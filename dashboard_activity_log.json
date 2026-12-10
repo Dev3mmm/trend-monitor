@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796820736630-bvfaaq",
-    "source": "x",
-    "ts": "2026-12-09T12:52:16.630Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-09T12:48:35.000Z",
-    "reason": "Price well outside recent range suggests breakout.",
-    "text": "🚨NOW: $BTC is back above $49,000",
-    "url": "https://x.com/BSCNews/status/2130645784148246972",
-    "images": [
-      "https://pbs.twimg.com/media/HZGTCZ1XoAAOcMv.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796820743045-0c6y2s",
-    "source": "x",
-    "ts": "2026-12-09T12:52:23.045Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-09T12:44:12.000Z",
-    "reason": "No existing technology is capable of executing such an attack, highlighting potential security risks in quantum computing and cryptography.",
-    "text": "⚡️ JUST IN: Google Quantum AI researchers estimate that a fleet of up to 37 advanced quantum computers working in parallel could recover crypto private keys in just 21 seconds.\n\nNo existing technology is capable of executing such an attack.",
-    "url": "https://x.com/Cointelegraph/status/2130644684792091024",
-    "images": [
-      "https://pbs.twimg.com/media/HZGSB4Jb0AA7P2j.jpg",
-      "https://pbs.twimg.com/media/HZGSCjkagAENWzD.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796820747473-5x6qpv",
     "source": "x",
     "ts": "2026-12-09T12:52:27.473Z",
@@ -7838,5 +7801,39 @@
     "reason": "No notable move or specific event is mentioned.",
     "text": "Pyth Network contributor Douro Labs is cited in an industry letter to the SEC\n\nThe Digital Chamber (@DigitalChamber), a trade group with over 250 member companies, has asked @SECGov to make its temporary relief for tokenized stock venues permanent.\n\nIts letter says brokers on",
     "url": "https://x.com/BSCNews/status/2131140146737168855"
+  },
+  {
+    "id": "x-1796940113130-3e31ny",
+    "source": "x",
+    "ts": "2026-12-10T22:01:53.130Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-10T22:00:39.000Z",
+    "reason": "Bitcoin's bear market extends for 431 days, surpassing previous durations.",
+    "text": "🚨UPDATE: Bitcoin’s bear market enters day 431, outlasting the previous three bear markets before their bottoms, per Glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2131147105058082826",
+    "images": [
+      "https://pbs.twimg.com/media/HZNa_wOWAAERTgM.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796940116482-v8x96d",
+    "source": "x",
+    "ts": "2026-12-10T22:01:56.482Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-10T21:50:00.000Z",
+    "reason": "Price jump is significant but not breaking news, price is still within recent range.",
+    "text": "📈 NOW: Avalanche (@avax) $AVAX is closing in on $1 billion in stablecoins after a 9% jump this week, per DefiLlama.",
+    "url": "https://x.com/BSCNews/status/2131144424654852599",
+    "images": [],
+    "video": null
   }
 ]
