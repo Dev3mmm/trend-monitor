@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796834578731-ravce0",
-    "source": "x",
-    "ts": "2026-12-09T16:42:58.731Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-09T16:38:16.000Z",
-    "reason": "U.S. ETFs recorded significant inflows, boosting Bitcoin above $50,000.",
-    "text": "JUST IN: 🇺🇸 U.S. Spot Bitcoin ETFs recorded $632 million in net inflows over the past two trading sessions, as BTC jumps back above $50,000. 👀\n\nBullish! 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2130703588384977346",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2130703553354199040/vid/avc1/1280x720/X2lxy-TNUM0nmDlB.mp4?tag=29",
-      "duration": 16,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/media/HZHHsOZXwAAFPpm.jpg"
-    }
-  },
-  {
-    "id": "x-1796834580623-tssfmz",
-    "source": "x",
-    "ts": "2026-12-09T16:43:00.623Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-09T16:38:15.000Z",
-    "reason": "Concrete, verifiable price milestone.",
-    "text": "🚨BREAKING: $BTC is now worth more than $50,000",
-    "url": "https://x.com/BSCNews/status/2130703584274829437",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796835190384-2dpv5s",
     "source": "x",
     "ts": "2026-12-09T16:53:10.384Z",
@@ -7822,6 +7785,35 @@
     "images": [
       "https://pbs.twimg.com/media/HZOy5iyaMAAfpF3.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796966533191-h12i2j",
+    "source": "x",
+    "ts": "2026-12-11T05:22:13.191Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-11T05:18:53.000Z",
+    "reason": "No notable crypto-related news or impact on crypto markets.",
+    "text": "🚨 BREAKING: $1.8 TRILLION retirement plan provider $PFG has entered its 9th consecutive day of system outages, leaving millions of Americans unable to access their 401(k) accounts.\n\nPrincipal Financial Group detected \"suspicious activity\" on December 2 and took its systems",
+    "url": "https://x.com/coinbureau/status/2131257389714391043"
+  },
+  {
+    "id": "x-1796966535699-3jqlov",
+    "source": "x",
+    "ts": "2026-12-11T05:22:15.699Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-11T05:18:00.000Z",
+    "reason": "Vitalik Buterin's statement about Ethereum consensus priorities is notable and specific.",
+    "text": "LATEST: Vitalik Buterin says Ethereum $ETH developers are prioritizing post-quantum consensus over non-essential Hegotá upgrades.",
+    "url": "https://x.com/BSCNews/status/2131257167374131304",
+    "images": [],
     "video": null
   }
 ]
