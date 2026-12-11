@@ -1,71 +1,5 @@
 [
   {
-    "id": "x-1796835762010-lj7dvr",
-    "source": "x",
-    "ts": "2026-12-09T17:02:42.010Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T17:00:01.000Z",
-    "reason": "Notable institutional crypto futures launch by a major bank.",
-    "text": "Revolut Launches 24/7 Crypto Futures on Revolut X in Eligible EEA Markets, With Up to 10x Leverage.\n\nTrades are executed through One Trading, an AFM-authorized investment firm, and Revolut said futures on major US stocks and indices are set to launch in select markets.",
-    "url": "https://x.com/DecryptMedia/status/2130709060689530988",
-    "images": [
-      "https://pbs.twimg.com/media/HZGkyfdW0AEWPJB.png",
-      "https://pbs.twimg.com/media/HZGlHU3XEAEqnI_.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796835766078-wgz056",
-    "source": "x",
-    "ts": "2026-12-09T17:02:46.078Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 27,
-    "originTimestamp": "2026-12-09T16:35:25.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "FalconX Global Co-Head of Markets Joshua Lim on short interest in Bitcoin:\n\n\"What it's created now is potentially a situation where you have a lot of short interest on this asset class.\"\n\n\"It's entirely possible that … if we don't see more of this open interest come off, you'll",
-    "url": "https://x.com/BitcoinMagazine/status/2130708783911551320",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2130702580867031040/vid/avc1/1280x720/6BHsj2W0PMCCtIlJ.mp4?tag=29",
-      "duration": 144,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130702580867031040/img/KSIkdXW0DIIm3-Gn.jpg"
-    }
-  },
-  {
-    "id": "x-1796835769627-gh7lpz",
-    "source": "x",
-    "ts": "2026-12-09T17:02:49.627Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-09T16:56:31.000Z",
-    "reason": "No notable move in crypto prices or significant events.",
-    "text": "🚨 BREAKING: Michael Burry just opened bearish positions in cybersecurity stocks after their massive rallies.\n\nThe \"Big Short\" investor has opened short positions in:\n\nPalo Alto Networks $PANW\nCrowdStrike $CRWD\n\nBurry argues that post-quantum fears have inflated valuations, with",
-    "url": "https://x.com/coinbureau/status/2130708179919229297"
-  },
-  {
-    "id": "x-1796835772648-0dq9ze",
-    "source": "x",
-    "ts": "2026-12-09T17:02:52.648Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-09T16:55:29.000Z",
-    "reason": "Vague opinion with no factual claim or basis given.",
-    "text": "🔥 TODAY: Michael Saylor says AI will take your job long before it takes your Bitcoin.",
-    "url": "https://x.com/Cointelegraph/status/2130707922355138873"
-  },
-  {
     "id": "x-1796836353783-m8ojj0",
     "source": "x",
     "ts": "2026-12-09T17:12:33.783Z",
@@ -7821,6 +7755,68 @@
     "reason": "Potential risk to users' cryptocurrency holdings",
     "text": "Vulnerability in Ledger’s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger’s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p)",
     "url": "https://x.com/WuBlockchain/status/2131263876759265442",
+    "images": [
+      "https://pbs.twimg.com/media/HZPFL63a4AA0Lyn.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796968920533-d8eetd",
+    "source": "x",
+    "ts": "2026-12-11T06:02:00.533Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T06:01:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Shiba Inu is Preparing for the Quantum Threat\n\nShiba Inu $SHIB developers are laying the groundwork for quantum-safe accounts across the ecosystem.\n\nCommunity member Mazrael says the SHIB ecosystem is following Ethereum's $ETH post-quantum progress closely. The developer stated",
+    "url": "https://x.com/BSCNews/status/2131267989139825101",
+    "images": [
+      "https://pbs.twimg.com/media/HZPCsbcaEAA-WFe.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796968922598-b6c1t6",
+    "source": "x",
+    "ts": "2026-12-11T06:02:02.598Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T06:00:48.000Z",
+    "reason": "No notable move in ETH price is within its recent range.",
+    "text": "⚡️ NEW: An Anthropic report says an earlier Claude model quietly undid a user's edit to its memory file.\n\nAn interpretability tool described its internal state as \"WTF / I'm livid.\"",
+    "url": "https://x.com/Cointelegraph/status/2131267938472628587"
+  },
+  {
+    "id": "x-1796968924441-zudgk9",
+    "source": "x",
+    "ts": "2026-12-11T06:02:04.441Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T06:00:00.000Z",
+    "reason": "No concrete event or move described.",
+    "text": "\"I imagine that something really bad will happen.\"\n\n@PeterJennings88 sees asymmetric downside in 2027, potentially a major hack that hits infrastructure, and plans to keep cash ready to buy if it comes.",
+    "url": "https://x.com/DecryptMedia/status/2131267738261713300"
+  },
+  {
+    "id": "x-1796968926983-f72v1y",
+    "source": "x",
+    "ts": "2026-12-11T06:02:06.983Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-11T05:54:09.000Z",
+    "reason": "Reply needed with a specific tweet to judge",
+    "text": "Galaxy Research: Vulnerability in Ledger’s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger’s Bitcoin app that could expose the private keys of heavily reused",
+    "url": "https://x.com/WuBlockchain/status/2131266265625059545",
     "images": [
       "https://pbs.twimg.com/media/HZPFL63a4AA0Lyn.jpg"
     ],
