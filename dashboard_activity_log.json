@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796826162562-9a078r",
-    "source": "x",
-    "ts": "2026-12-09T14:22:42.562Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coinbase 🛡️",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-09T14:06:04.000Z",
-    "reason": "Coinbase's involvement with Solana's Post-Quantum Working Group indicates a significant institutional interest in the blockchain ecosystem.",
-    "text": "Coinbase is joining Solana’s Post-Quantum Working Group.\n\nWe’ll be supporting chains and projects across the industry to accelerate quantum readiness for all users.\n\nMore to come.",
-    "url": "https://x.com/coinbase/status/2130667542205366322",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796826167062-lu9l90",
-    "source": "x",
-    "ts": "2026-12-09T14:22:47.062Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-09T14:14:35.000Z",
-    "reason": "Specific institutional adoption in the DeFi space.",
-    "text": "🚨JUST IN: @Chainlink's Stablecoin Stability Assesments (SSAs) are now live on @CantonNetwork.",
-    "url": "https://x.com/BSCNews/status/2130667427755114798",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796826171161-xh6o3e",
-    "source": "x",
-    "ts": "2026-12-09T14:22:51.161Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-09T14:12:00.000Z",
-    "reason": "Chinese company builds enterprise apps on Avalanche.",
-    "text": "🇨🇳NOW: Chinese Fortune Global 500 company JINGDONG Technology is building enterprise apps on @avax.",
-    "url": "https://x.com/BSCNews/status/2130666777365627184",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796826822371-lq5rx5",
     "source": "x",
     "ts": "2026-12-09T14:33:42.371Z",
@@ -7832,5 +7784,53 @@
     "reason": "No notable move in Cardano's fundamentals or metrics is mentioned.",
     "text": "Cardano's Fundamentals Still Strong...?\n\nIt's been an interesting year for the @Cardano ecosystem, but metrics from @chainspect_app seem to point at robust fundamentals.\n\nNot only has $ADA processed 128M txns in its life, but it also boasts some 2,060 validators, making it one of",
     "url": "https://x.com/BSCNews/status/2131190478011875562"
+  },
+  {
+    "id": "x-1796951589944-5yxiul",
+    "source": "x",
+    "ts": "2026-12-11T01:13:09.944Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-11T01:07:00.000Z",
+    "reason": "Specific, verifiable institutional investment.",
+    "text": "🚨TODAY: Investors have poured +$39.68M into @Grayscale's @Zcash ETF in December.",
+    "url": "https://x.com/BSCNews/status/2131194001151705407",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796951592149-dclcog",
+    "source": "x",
+    "ts": "2026-12-11T01:13:12.149Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-11T01:05:10.000Z",
+    "reason": "No notable move in cryptocurrency prices or activities.",
+    "text": "🇺🇸BREAKING: US House votes 213-208 ordering President Trump to end the Iran war.\n\nIt's the 4th time the House has voted to end the war, which is now in its 10th month.\n\nTrump hits back, saying \"We're in the process of winning the war with Iran.\"\n\nBut it's a concurrent resolution,",
+    "url": "https://x.com/coinbureau/status/2131193539300323720"
+  },
+  {
+    "id": "x-1796951594662-hyuw51",
+    "source": "x",
+    "ts": "2026-12-11T01:13:14.662Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-11T01:03:59.000Z",
+    "reason": "Regulatory action involving high-profile crypto figure Justin Sun",
+    "text": "🇺🇸 JUST IN: Tron founder Justin Sun says a California federal court ordered WLFI and its lawyers to pay some of his legal costs for failing to disclose the firm's foreign ownership.\n\nSun says he has refiled his claims in state court.",
+    "url": "https://x.com/Cointelegraph/status/2131193242129490353",
+    "images": [
+      "https://pbs.twimg.com/media/HZOE9N1WwAA9vnO.jpg",
+      "https://pbs.twimg.com/media/HZOE9ZOXAAA_9fY.jpg"
+    ],
+    "video": null
   }
 ]
