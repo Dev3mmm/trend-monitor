@@ -1,72 +1,5 @@
 [
   {
-    "id": "x-1796823263321-t4ndwp",
-    "source": "x",
-    "ts": "2026-12-09T13:34:23.321Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T13:33:31.000Z",
-    "reason": "Notable figure commentating on Bitcoin's quantum security advances.",
-    "text": "🔥 LATEST: Adam Back says Bitcoin is ahead in quantum security, with quantum-resistant signatures already live on a Bitcoin layer 2 for nine months.",
-    "url": "https://x.com/Cointelegraph/status/2130657093413741010",
-    "images": [
-      "https://pbs.twimg.com/media/HZGdTpwW4AA8d-D.jpg",
-      "https://pbs.twimg.com/media/HZGdUe4XwAAwrED.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796823267381-vo7xku",
-    "source": "x",
-    "ts": "2026-12-09T13:34:27.381Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-09T13:30:01.000Z",
-    "reason": "Notable protocol upgrade for enhanced security and future-proofing.",
-    "text": "Sui Switches On Quantum-Resistant Signatures on Mainnet With Protocol 145\n\nProtocol version 145 lets accounts sign transactions with ML-DSA-65, the post-quantum standard NIST published in 2024, after the scheme had run on Sui's testnet since November.",
-    "url": "https://x.com/DecryptMedia/status/2130656212144594981",
-    "images": [
-      "https://pbs.twimg.com/media/HZGGiR4WMAES4Um.png",
-      "https://pbs.twimg.com/media/HZGHX9CWwAAOp5v.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796823271044-ozs1cu",
-    "source": "x",
-    "ts": "2026-12-09T13:34:31.044Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-09T13:25:01.000Z",
-    "reason": "Crypto fraud conviction highlights regulatory and security concerns in the industry.",
-    "text": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
-    "url": "https://x.com/DecryptMedia/status/2130654953664286788",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796823745631-sd7ntt",
-    "source": "x",
-    "ts": "2026-12-09T13:42:25.631Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-09T13:41:37.000Z",
-    "reason": "No specific new information or event is described.",
-    "text": "TODAY: Nvidia's 10-Q will show if $NVDA keeps dropping.\n\nSince the report was delayed, NVDA is down -13%.\n\nNow, could this 10-Q send NVDA lower?\n\nIt depends on 4 things:\n\n1. If its record $115.8B quarter is confirmed, selling eases. If numbers change, the drop deepens.\n\n2. If the",
-    "url": "https://x.com/coinbureau/status/2130659130952278034"
-  },
-  {
     "id": "x-1796823750292-lkagp0",
     "source": "x",
     "ts": "2026-12-09T13:42:30.292Z",
@@ -7832,5 +7765,71 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "Today was a big day for financial markets.   \n\nHere are the 10 headlines you need to know ↓\n\n1. U.S inflation remains at 3.7%.\n\n2. Coinbase announces quantum roadmap, aiming to make all stored Bitcoin quantum-proof by January 19.\n\n3. SpaceX wins key zoning vote for its $50",
     "url": "https://x.com/coinbase/status/2131172977492341141"
+  },
+  {
+    "id": "x-1796947411565-nji1ap",
+    "source": "x",
+    "ts": "2026-12-11T00:03:31.565Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-11T00:00:00.000Z",
+    "reason": "Potential security risk if upgrade is rushed",
+    "text": "Adam Back: Rushing Bitcoin's Post-Quantum Upgrade Could Introduce New Security Vulnerabilities\n\nOn December 5, Blockstream CEO Adam Back @adam3us said that Bitcoin's post-quantum upgrade requires careful planning. Rushing to adopt cryptographic schemes that have not been",
+    "url": "https://x.com/WuBlockchain/status/2131177142457192573",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2130916339938406400/vid/avc1/1280x720/yzN2MlhiwFF4itU8.mp4?tag=29",
+      "duration": 114,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130916339938406400/img/iI6b_XwiaGRNH4go.jpg"
+    }
+  },
+  {
+    "id": "x-1796947414791-xn3z2t",
+    "source": "x",
+    "ts": "2026-12-11T00:03:34.791Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-10T23:59:00.000Z",
+    "reason": "Vague opinion without factual claim or basis.",
+    "text": "\"Where else am I going to try to get a three to four X in a three to four year time horizon?\"\n\n@Tyler_Did_It says a $180K Bitcoin target wasn't exciting from $80K-$100K, but looks more enticing from here, if crypto gets past the quantum overhang.",
+    "url": "https://x.com/DecryptMedia/status/2131176888341029144"
+  },
+  {
+    "id": "x-1796947417934-wf1n8n",
+    "source": "x",
+    "ts": "2026-12-11T00:03:37.934Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 18,
+    "originTimestamp": "2026-12-10T23:45:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "INSIGHT: The $USDC vault on Hyperliquid (HLP) shows 4.09% APY on $140M in deposits, down from a 30-day average of 15.25%.\n\nData only, not financial advice.",
+    "url": "https://x.com/BSCNews/status/2131176431723950386"
+  },
+  {
+    "id": "x-1796947421733-sm8zao",
+    "source": "x",
+    "ts": "2026-12-11T00:03:41.733Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-10T23:54:59.000Z",
+    "reason": "Nvidia CEO plans to change chip sales strategy affecting crypto mining.",
+    "text": "🚨 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
+    "url": "https://x.com/Cointelegraph/status/2131175880483328126",
+    "images": [
+      "https://pbs.twimg.com/media/HZN1KmUWEAAGKrI.jpg",
+      "https://pbs.twimg.com/media/HZN1K0NXAAAKsci.jpg"
+    ],
+    "video": null
   }
 ]
