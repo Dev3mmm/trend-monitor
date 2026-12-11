@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796844227411-kglttv",
-    "source": "x",
-    "ts": "2026-12-09T19:23:47.411Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-09T19:04:11.000Z",
-    "reason": "No notable crypto-related news or move mentioned.",
-    "text": "\"Warsh is literally one-twelfth of the votes.\"\n\nThe Fed just raised rates 25 bps to 4.00%–4.25% despite Trump's push for cuts. @punk9059 argues the pressure is counterproductive for a committee that prizes its independence.",
-    "url": "https://x.com/DecryptMedia/status/2130740308103282755"
-  },
-  {
-    "id": "x-1796844230549-v2phcu",
-    "source": "x",
-    "ts": "2026-12-09T19:23:50.549Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 7,
-    "author": "Coinbase 🛡️",
-    "ageMin": 21,
-    "originTimestamp": "2026-12-09T19:01:42.000Z",
-    "reason": "Specific financial news impacting crypto markets.",
-    "text": "BREAKING: The Fed raises interest rates 25 bps to 4.00-4.25%.",
-    "url": "https://x.com/coinbase/status/2130740067022803072",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2130739608598016001/vid/avc1/1280x720/xWnCefyFA3cC0IEB.mp4?tag=29",
-      "duration": 5,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130739608598016001/img/JDZ-h5cFcYWgqMxs.jpg"
-    }
-  },
-  {
     "id": "x-1796844780499-7v3whe",
     "source": "x",
     "ts": "2026-12-09T19:33:00.499Z",
@@ -7863,6 +7829,40 @@
     "text": "⚠️ALERT: @Ledger warns that investors that use Bitcoin Taproot (bc1p) and a Ledger Bitcoin app older than 2.6.0 should treat their accounts as \"at risk\".",
     "url": "https://x.com/BSCNews/status/2131350532623360265",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796989346953-b42102",
+    "source": "x",
+    "ts": "2026-12-11T11:42:26.953Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-11T11:36:30.000Z",
+    "reason": "Price and regulatory move with institutional implications.",
+    "text": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+    "url": "https://x.com/DecryptMedia/status/2131352420009533666",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796989350381-fklq6z",
+    "source": "x",
+    "ts": "2026-12-11T11:42:30.381Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-11T11:34:34.000Z",
+    "reason": "Price is well outside the recent trading range.",
+    "text": "Bitcoin Wipes Out Wednesday's Run to $51,000, Sliding Back Toward $46,000.\n\nThe world's largest cryptocurrency now sits about 63% below its October 2025 record near $126,000.",
+    "url": "https://x.com/DecryptMedia/status/2131351933894242634",
+    "images": [
+      "https://pbs.twimg.com/media/HZQVSBNXsAAl3Xt.jpg"
+    ],
     "video": null
   }
 ]
