@@ -1,6 +1,5 @@
 {
   "seen": [
-    "x-1795946551434-0b6b5m",
     "x-1795948330959-p4tsao",
     "x-1795948922877-1kya20",
     "x-1795950129643-etf2kv",
@@ -1999,19 +1998,10 @@
     "x-1796951589944-5yxiul",
     "x-1796951594662-hyuw51",
     "x-1796952737170-qhdqry",
-    "x-1796952742710-vww8nw"
+    "x-1796952742710-vww8nw",
+    "x-1796954541452-iyaf8o"
   ],
   "queue": [
-    {
-      "text": "🚨 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
-      "url": "https://x.com/Cointelegraph/status/2131175880483328126",
-      "images": [
-        "https://pbs.twimg.com/media/HZN1KmUWEAAGKrI.jpg",
-        "https://pbs.twimg.com/media/HZN1K0NXAAAKsci.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796947422212
-    },
     {
       "text": "🚨 ALERT: Satflow co-founder Robert Clarke urges Ledger users to update their devices after several Bitcoin Taproot addresses were drained.\n\nLedger has yet to confirm the flaw.",
       "url": "https://x.com/Cointelegraph/status/2131182937613689265",
@@ -2050,20 +2040,21 @@
       ],
       "video": null,
       "enqueuedAt": 1796952743434
+    },
+    {
+      "text": "🎙️ INSIGHT: Franklin Templeton's @perkinscr97 tells @itsciaranlyons that exchanges should take responsibility and make users whole after hacks, emphasizing faster response times and industry-wide coordination.\n\n#TRADESECRETS",
+      "url": "https://x.com/Cointelegraph/status/2131207759206940833",
+      "images": [],
+      "video": {
+        "url": "https://video.twimg.com/amplify_video/2131207716513214465/vid/avc1/1280x720/UsfbwS73KQ6U0fhS.mp4?tag=16",
+        "duration": 53,
+        "gif": false,
+        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131207716513214465/img/YvkQ35S63p2JezlY.jpg"
+      },
+      "enqueuedAt": 1796954546912
     }
   ],
   "posted": [
-    {
-      "text": "🚨 LATEST: OpenAI reveals its Codex and Daybreak models helped Searchlight Cyber uncover a serious .NET Framework flaw on Windows, which Microsoft has now patched.",
-      "final": "🚨 LATEST: OpenAI reveals its Codex and Daybreak models helped Searchlight Cyber uncover a serious .NET Framework flaw on Windows, which Microsoft has now patched.\n\n#Crypto",
-      "images": [
-        "https://pbs.twimg.com/media/HZDgJ_rWwAAix72.jpg",
-        "https://pbs.twimg.com/media/HZDgKNCWgAI5W9p.jpg"
-      ],
-      "at": 1796781740272,
-      "status": "posted",
-      "link": "https://app.binance.com/uni-qr/cpos/396863699145049?r=XAQZ06ZX&l=en"
-    },
     {
       "text": "Michael Saylor: Bitcoin's Quantum Panic Is a Successful Marketing Campaign\n\nStrategy Executive Chairman Michael Saylor @saylor  said in a December 3 interview with RiskReversal Media that the recent panic over Bitcoin's quantum security feels like a marketing campaign benefiting",
       "final": "Michael Saylor: Bitcoin's Quantum Panic Is a Successful Marketing Campaign\n\nStrategy Executive Chairman Michael Saylor @saylor said in a December 3 interview with RiskReversal Media that the recent panic over Bitcoin's quantum security feels like a marketing campaign benefiting\n\n#Bitcoin $BTC",
@@ -2697,7 +2688,17 @@
       "at": 1796952743434,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/397564168043876?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.",
+      "final": "🚨 JUST IN: Nvidia CEO Jensen Huang plans to end direct chip sales to overseas middlemen and lease out the supercomputers they build instead, in a bid to curb smuggling to China, per NYT.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HZN1KmUWEAAGKrI.jpg",
+        "https://pbs.twimg.com/media/HZN1K0NXAAAKsci.jpg"
+      ],
+      "at": 1796954546912,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796952743434
+  "lastPostAt": 1796954546912
 }
