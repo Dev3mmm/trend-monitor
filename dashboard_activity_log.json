@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796899336317-jxzuzk",
-    "source": "x",
-    "ts": "2026-12-10T10:42:16.317Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T10:40:45.000Z",
-    "reason": "The tweet provides specific and recent information about a price change.",
-    "text": "Nvidia Cuts Jensen Huang's Pay to $1, Warns of 'Material' Fines Over Taiwan Deliveries",
-    "url": "https://x.com/DecryptMedia/status/2130976003056889988",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796899339299-9o61v7",
-    "source": "x",
-    "ts": "2026-12-10T10:42:19.299Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-10T10:35:00.000Z",
-    "reason": "Notable institutional action in response to security concerns.",
-    "text": "🇰🇷UPDATE: South Korea's leading exchange Upbit moved its $BTC holdings to new cold wallets amid quantum fears.",
-    "url": "https://x.com/BSCNews/status/2130974555405422666",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796899977743-s4t3mh",
     "source": "x",
     "ts": "2026-12-10T10:52:57.743Z",
@@ -7803,5 +7771,31 @@
       "https://pbs.twimg.com/media/HZSOeguWsAA3s9p.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797025361195-7zj12z",
+    "source": "x",
+    "ts": "2026-12-11T21:42:41.195Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T21:40:00.000Z",
+    "reason": "No notable crypto-related event mentioned.",
+    "text": "🛸 TODAY: The Pentagon releases its ninth batch of UFO files, including a letter claiming an alien body was held at a US air base.",
+    "url": "https://x.com/BSCNews/status/2131504295862563208"
+  },
+  {
+    "id": "x-1797025364408-rvbqhn",
+    "source": "x",
+    "ts": "2026-12-11T21:42:44.408Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 72,
+    "originTimestamp": "2026-12-11T20:30:25.000Z",
+    "reason": "No notable move in price or event described.",
+    "text": "A fortress balance sheet, built on Bitcoin. $45B of liquid assets against $6.7B of debt, a higher ratio than any Mag 7 company. $MSTR",
+    "url": "https://x.com/saylor/status/2131502939680518237"
   }
 ]
