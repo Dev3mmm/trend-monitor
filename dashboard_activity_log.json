@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796880733232-dqlgzn",
-    "source": "x",
-    "ts": "2026-12-10T05:32:13.232Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-10T05:22:44.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: Shiba Inu's Shytoshi Kusama launches solana:BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump on Pumpfun, calling it a “defensive meme” with no utility.",
-    "url": "https://x.com/BSCNews/status/2130895972012359742"
-  },
-  {
-    "id": "x-1796881337333-22akin",
-    "source": "x",
-    "ts": "2026-12-10T05:42:17.333Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T05:41:02.000Z",
-    "reason": "No notable move in oil prices mentioned.",
-    "text": "JUST IN: Brent slips below $90 as Gulf oil shipments rebound despite tanker attacks.\n\nBrent fell 1.2% to $89.70 on Wednesday, its lowest close in more than two weeks, then slipped to $89.55 in Thursday’s Asian trading. U.S. crude fell to $81.74.\n\nGoldman Sachs estimates Gulf oil",
-    "url": "https://x.com/coinbureau/status/2130900576284430679"
-  },
-  {
     "id": "x-1796881340713-4640uz",
     "source": "x",
     "ts": "2026-12-10T05:42:20.713Z",
@@ -7853,5 +7827,39 @@
     "reason": "No notable move or specific event.",
     "text": "OpenAI CEO: AI May Find Flaws in Current Encryption\n\nOn December 7, OpenAI CEO Sam Altman @sama said on the a16z podcast @a16z that AI models are getting better at math fast and could find serious flaws in cryptographic systems, so OpenAI has called for a faster shift to",
     "url": "https://x.com/WuBlockchain/status/2131448932618338446"
+  },
+  {
+    "id": "x-1797012743407-rh6dg1",
+    "source": "x",
+    "ts": "2026-12-11T18:12:23.407Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T18:10:00.000Z",
+    "reason": "Notable burn event for a significant portion of a stablecoin's supply.",
+    "text": "🔥 TODAY: Terra Classic's total $LUNC burn crossed 470 billion tokens, which is 6.8% of the starting supply.",
+    "url": "https://x.com/BSCNews/status/2131451447522783420",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797012748319-3rqqty",
+    "source": "x",
+    "ts": "2026-12-11T18:12:28.319Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Binance",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-11T18:01:48.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Your USDC can earn while you hold it.\n\nGet up to 5% APR with Binance Earn USDC Flexible Products, and redeem whenever you like.\n\nDetails 👉",
+    "url": "https://x.com/binance/status/2131449384969597306",
+    "images": [
+      "https://pbs.twimg.com/media/HZRt6wkWIAAp9Zl.jpg"
+    ],
+    "video": null
   }
 ]
