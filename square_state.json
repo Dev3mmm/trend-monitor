@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1796045537196-c3v0i8",
-    "x-1796045539644-id8hwx",
     "x-1796046119503-zjsavs",
     "x-1796046124761-f7hf4m",
     "x-1796047346833-plhelh",
@@ -1999,21 +1997,11 @@
     "x-1797006755653-gwie07",
     "x-1797007402433-w0def3",
     "x-1797009127120-3zxkpa",
-    "x-1797009748310-wly75b"
+    "x-1797009748310-wly75b",
+    "x-1797010327548-k2e5ks",
+    "x-1797010335400-78ya8e"
   ],
   "queue": [
-    {
-      "text": "NEW: Bitcoin developers, including Blockstream's Jonas Nick, have formally submitted a proposal for SHRINCS, a quantum-resistant signature built on SHA-256, a hash function Bitcoin already relies on.\n\nThe trade-off is size: the smallest signature is 548 bytes, more than eight",
-      "url": "https://x.com/BitcoinMagazine/status/2131425775387893766",
-      "images": [],
-      "video": {
-        "url": "https://video.twimg.com/amplify_video/2131421949418979328/vid/avc1/1280x720/e0UqyGpkhsgI9T0g.mp4?tag=29",
-        "duration": 128,
-        "gif": false,
-        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131421949418979328/img/kDEwMBCooaAlpChz.jpg"
-      },
-      "enqueuedAt": 1797006756258
-    },
     {
       "text": "🔥 NEW: Goldman Sachs is asking the SEC to withdraw registration for its proposed Bitcoin Premium Income ETF.",
       "url": "https://x.com/Cointelegraph/status/2131436519495770308",
@@ -2023,6 +2011,15 @@
       ],
       "video": null,
       "enqueuedAt": 1797009131742
+    },
+    {
+      "text": "🔥 UPDATE: Exchanges record net outflows of 28K $BTC since its Dec. 5 low, reversing the largest exchange inflows since July 2022.",
+      "url": "https://x.com/Cointelegraph/status/2131441643077140661",
+      "images": [
+        "https://pbs.twimg.com/media/HZRm3f-W8AAWAwn.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1797010335981
     }
   ],
   "posted": [
@@ -2641,7 +2638,14 @@
       "at": 1797008502850,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/397792520600833?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "NEW: Bitcoin developers, including Blockstream's Jonas Nick, have formally submitted a proposal for SHRINCS, a quantum-resistant signature built on SHA-256, a hash function Bitcoin already relies on.\n\nThe trade-off is size: the smallest signature is 548 bytes, more than eight",
+      "final": "NEW: Bitcoin developers, including Blockstream's Jonas Nick, have formally submitted a proposal for SHRINCS, a quantum-resistant signature built on SHA-256, a hash function Bitcoin already relies on.\n\nThe trade-off is size: the smallest signature is 548 bytes, more than eight\n\n#Bitcoin $BTC",
+      "images": [],
+      "at": 1797010335981,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797008502850
+  "lastPostAt": 1797010335981
 }
