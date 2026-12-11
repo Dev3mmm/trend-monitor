@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1796844780499-7v3whe",
-    "source": "x",
-    "ts": "2026-12-09T19:33:00.499Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T19:32:00.000Z",
-    "reason": "On-chain data showing significant increase in transaction fees.",
-    "text": "Pi Network's fee pool has more than tripled since November 2025\n\nThe transaction fee pool on the Pi Network (@PiCoreTeam) mainnet holds about 13.85 million $PI today, per the chain's public ledger data. On November 24, 2025, it held about 4.02 million.\n\nThat is 3.4 times as much",
-    "url": "https://x.com/BSCNews/status/2130747308165959842",
-    "images": [
-      "https://pbs.twimg.com/media/HZHcGkkWsAA367q.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796844783732-suc75q",
     "source": "x",
     "ts": "2026-12-09T19:33:03.732Z",
@@ -7863,6 +7845,22 @@
     "images": [
       "https://pbs.twimg.com/media/HZQVSBNXsAAl3Xt.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796989970945-6ky6pp",
+    "source": "x",
+    "ts": "2026-12-11T11:52:50.945Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-11T11:43:00.000Z",
+    "reason": "$ETH price anomaly detected with a significant value transfer.",
+    "text": "🚨NOW: Whale sends $236 MILLION worth of $ETH to @Binance.",
+    "url": "https://x.com/BSCNews/status/2131354056111145400",
+    "images": [],
     "video": null
   }
 ]
