@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796826827700-ygty8k",
-    "source": "x",
-    "ts": "2026-12-09T14:33:47.700Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-09T14:28:00.000Z",
-    "reason": "Coinbase's participation in the Post-Quantum Working Group is a notable move in the crypto regulatory landscape.",
-    "text": "NEW: @Coinbase joins $SOL Post-Quantum Working Group, supporting chains and projects to accelerate quantum readiness.",
-    "url": "https://x.com/BSCNews/status/2130670803742343313",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796826831895-0dp9ih",
-    "source": "x",
-    "ts": "2026-12-09T14:33:51.895Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-09T14:27:59.000Z",
-    "reason": "Notable institutional investment in Bitcoin ETFs.",
-    "text": "JUST IN: 🇺🇸 U.S. Spot Bitcoin ETFs took in $418.2 million in net inflows yesterday 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2130670799656772093",
-    "images": [
-      "https://pbs.twimg.com/media/HZGpzKIXsAAopaF.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796827347960-5w6hdq",
     "source": "x",
     "ts": "2026-12-09T14:42:27.960Z",
@@ -7832,5 +7798,42 @@
     "reason": "Generic, speculative meme without factual backing",
     "text": "🇺🇸 TRUMP: “THE FED IS KILLING THE MARKET!!!”",
     "url": "https://x.com/Cointelegraph/status/2131196181929701437"
+  },
+  {
+    "id": "x-1796952737170-qhdqry",
+    "source": "x",
+    "ts": "2026-12-11T01:32:17.170Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T01:30:42.000Z",
+    "reason": "Regulatory move impacting crypto recordkeeping requirements.",
+    "text": "🇺🇸 TODAY: The SEC proposed changes to its investment adviser recordkeeping rule.\n\nThe update would let advisers use onchain data, tokenized securities included, to meet certain record requirements instead of separate offchain copies, per Eleanor Terrett.",
+    "url": "https://x.com/Cointelegraph/status/2131199965712060627",
+    "images": [
+      "https://pbs.twimg.com/media/HZOLEaeWkAAO-r2.jpg",
+      "https://pbs.twimg.com/media/HZOLEuHWYAEHWZ_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796952742710-vww8nw",
+    "source": "x",
+    "ts": "2026-12-11T01:32:22.710Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-11T01:26:00.000Z",
+    "reason": "Notable new geographic expansion for a stablecoin.",
+    "text": "You Might Have Missed Hedera's $5.5 TRILLION Expansion Plan...\n\nOvershadowed by crypto's quantum-driven collapse, @Hedera announced just a few days ago that it was expanding its ambassador program to...\n\n- The UK\n- Singapore\n- Thailand\n\nSplit across Developer/Community",
+    "url": "https://x.com/BSCNews/status/2131198782775935285",
+    "images": [
+      "https://pbs.twimg.com/media/HZLacrMWkAA1pWw.jpg"
+    ],
+    "video": null
   }
 ]
