@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796885608245-3z5gl2",
-    "source": "x",
-    "ts": "2026-12-10T06:53:28.245Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-10T06:40:50.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Satoshi is Giving Interviews to Address Bitcoin's Quantum Fears?!\n\nInvestigative journalist John Carreyrou claims Satoshi Nakamoto is already discussing Bitcoin's $BTC quantum risks in a series of interviews.\n\nThe Pulitzer-winning journalist tagged Blockstream CEO Adam Back",
-    "url": "https://x.com/BSCNews/status/2130915626042696124"
-  },
-  {
-    "id": "x-1796886187210-7zcgp7",
-    "source": "x",
-    "ts": "2026-12-10T07:03:07.210Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T07:01:26.000Z",
-    "reason": "One-week volatility is well outside the recent volatility range, indicating a significant event.",
-    "text": "🚨 UPDATE: Bitcoin's one-week volatility hit 145% during last week's selloff, the highest since the 2021 China mining ban, per @glassnode.",
-    "url": "https://x.com/Cointelegraph/status/2130920811200413841",
-    "images": [
-      "https://pbs.twimg.com/media/HZKNLmnWUAAbKFY.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796886190187-vqj56d",
     "source": "x",
     "ts": "2026-12-10T07:03:10.187Z",
@@ -7858,6 +7827,37 @@
     "url": "https://x.com/Cointelegraph/status/2131464270990688301",
     "images": [
       "https://pbs.twimg.com/media/HZR7dVGW4AAjIZJ.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797016404285-np1r7b",
+    "source": "x",
+    "ts": "2026-12-11T19:13:24.285Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-11T19:09:38.000Z",
+    "reason": "No notable move in ETH price within its recent range.",
+    "text": "🤖 JUST IN: OpenAI rolls out GPT-6.3 Astra with triple the usage limits for Plus, Pro and Business users, while keeping API pricing unchanged.",
+    "url": "https://x.com/Cointelegraph/status/2131466454826393856"
+  },
+  {
+    "id": "x-1797016409881-aam56a",
+    "source": "x",
+    "ts": "2026-12-11T19:13:29.881Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Phyrex",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-11T19:06:22.000Z",
+    "reason": "Notable regulatory move from SEC, CFTC, and other agencies regarding crypto custody rules.",
+    "text": "美国监管机构 2027 年到底要出哪些加密货币规则？\n\n众所周知的 CLARITY 法案在参议院没过，所以近日 SEC、CFTC、银行监管机构和劳工部已经准备出台自己的规则，目前披露的一共有七条。\n\n1. SEC 券商规则（12月8日 提案）：同一家券商可以同时帮客户保管股票、代币化证券和 bitcoin:native  。",
+    "url": "https://x.com/PhyrexNi/status/2131465632164331785",
+    "images": [
+      "https://pbs.twimg.com/media/HZR8q6zbQAA9dqM.jpg"
     ],
     "video": null
   }
