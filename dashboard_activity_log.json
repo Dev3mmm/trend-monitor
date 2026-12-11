@@ -1,59 +1,5 @@
 [
   {
-    "id": "x-1796850162167-zrnsfz",
-    "source": "x",
-    "ts": "2026-12-09T21:02:42.167Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T21:00:01.000Z",
-    "reason": "Crypto markets saw significant short-term movement following FOMC announcement.",
-    "text": "🚨UPDATE: Markets FELL within minutes of the FOMC announcing a 25 bps rate hike and signaling TWO more hikes in 2027\n\n🔻Bitcoin −2.5%\n🔻 Nasdaq −0.98%\n🔻 S&amp;P 500 −0.75%\n\nWhile the hike was widely expected, markets quickly repriced the prospect of further tightening in 2027.",
-    "url": "https://x.com/coinbureau/status/2130769460013441173",
-    "images": [
-      "https://pbs.twimg.com/media/HZH8E9pboAA2YIN.jpg",
-      "https://pbs.twimg.com/media/HZH8LyfbsAIyxFk.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796850167819-r8m2ip",
-    "source": "x",
-    "ts": "2026-12-09T21:02:47.819Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T21:00:00.000Z",
-    "reason": "Notable security vulnerability disclosed",
-    "text": "Binance Flaw Let Outsiders Read Users' Live Alerts Without an Account, Researchers Say.\n\nThe Global Cybersecurity Alliance says it pulled 63,485 notifications in 200 seconds through the push-notification bug, which Binance says is fixed, with no user funds affected.",
-    "url": "https://x.com/DecryptMedia/status/2130769456096063789",
-    "images": [
-      "https://pbs.twimg.com/media/HZHrt7NWEAACcmz.png",
-      "https://pbs.twimg.com/media/HZHrzuSXQAAUYIS.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796850173209-3jojv7",
-    "source": "x",
-    "ts": "2026-12-09T21:02:53.209Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-09T20:57:00.000Z",
-    "reason": "Abu Dhabi's adoption of crypto ETFs is notable regulatory and institutional move.",
-    "text": "🇦🇪 JUST IN: Abu Dhabi gets its first crypto ETFs as @Grayscale lists its Bitcoin and Ethereum funds on the @ADX_AE exchange.",
-    "url": "https://x.com/BSCNews/status/2130768698726092954",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796850720538-tpp96v",
     "source": "x",
     "ts": "2026-12-09T21:12:00.538Z",
@@ -7872,6 +7818,56 @@
     "ageMin": 7,
     "originTimestamp": "2026-12-11T13:35:03.000Z",
     "reason": "No notable move or specific event described.",
+    "text": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+    "url": "https://x.com/DecryptMedia/status/2131382255968760111"
+  },
+  {
+    "id": "x-1796997144873-ccu74l",
+    "source": "x",
+    "ts": "2026-12-11T13:52:24.873Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-11T13:45:20.000Z",
+    "reason": "Binance confirms quantum computing does not affect Bitcoin security",
+    "text": "JUST IN: World's largest crypto exchange Binance says \"there is no public evidence that today's quantum computers can break the signatures that secure Bitcoin\" 👀\n\n\"Users do not need to move their assets\"",
+    "url": "https://x.com/BitcoinMagazine/status/2131384841950077192",
+    "images": [
+      "https://pbs.twimg.com/media/HZQx6rBWEAAzJri.png",
+      "https://pbs.twimg.com/media/HZQzNkjW4AAB0rn.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796997147636-nt0hck",
+    "source": "x",
+    "ts": "2026-12-11T13:52:27.636Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-11T13:38:00.000Z",
+    "reason": "Tyson Fury's promotion of an AI platform is noteworthy in the crypto space.",
+    "text": "Tyson Fury is Promoting $FET's ASI:One Product!\n\nBritish boxing legend @Tyson_Fury has posted in promotion of @Fetch_ai's @asi1_official personal, agentic AI platform.\n\n\"Training, grafting, sleeping,,, it never clocks off.\"",
+    "url": "https://x.com/BSCNews/status/2131382996724838594",
+    "images": [
+      "https://pbs.twimg.com/media/HZQb2idW4AABwrf.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796997149499-f5221i",
+    "source": "x",
+    "ts": "2026-12-11T13:52:29.499Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-11T13:35:03.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
     "text": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
     "url": "https://x.com/DecryptMedia/status/2131382255968760111"
   }
