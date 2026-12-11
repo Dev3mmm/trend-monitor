@@ -2003,16 +2003,6 @@
   ],
   "queue": [
     {
-      "text": "🔥 NEW: Vitalik Buterin wants 51% of Ethereum staking to come from solo or highly distributed stakers, calling it \"the ideal bar.\"",
-      "url": "https://x.com/Cointelegraph/status/2131419064920572075",
-      "images": [
-        "https://pbs.twimg.com/media/HZRSVp5WAAAnp5D.png",
-        "https://pbs.twimg.com/media/HZRSV86WIAAu2Oz.png"
-      ],
-      "video": null,
-      "enqueuedAt": 1797004989787
-    },
-    {
       "text": "NEW: Bitcoin developers, including Blockstream's Jonas Nick, have formally submitted a proposal for SHRINCS, a quantum-resistant signature built on SHA-256, a hash function Bitcoin already relies on.\n\nThe trade-off is size: the smallest signature is 548 bytes, more than eight",
       "url": "https://x.com/BitcoinMagazine/status/2131425775387893766",
       "images": [],
@@ -2630,7 +2620,17 @@
       "at": 1797006756258,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/397785421437605?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🔥 NEW: Vitalik Buterin wants 51% of Ethereum staking to come from solo or highly distributed stakers, calling it \"the ideal bar.\"",
+      "final": "🔥 NEW: Vitalik Buterin wants 51% of Ethereum staking to come from solo or highly distributed stakers, calling it \"the ideal bar.\"\n\n#Ethereum $ETH",
+      "images": [
+        "https://pbs.twimg.com/media/HZRSVp5WAAAnp5D.png",
+        "https://pbs.twimg.com/media/HZRSV86WIAAu2Oz.png"
+      ],
+      "at": 1797008502850,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797006756258
+  "lastPostAt": 1797008502850
 }
