@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796833935479-dlf3re",
-    "source": "x",
-    "ts": "2026-12-09T16:32:15.479Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T16:29:28.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 UPDATE: GCSA uncovers a Binance security vulnerability that  exposed users’ private trading and financial information.\n\nBinance says the issue has been fixed and no user funds were affected.",
-    "url": "https://x.com/Cointelegraph/status/2130701373771542682",
-    "images": [
-      "https://pbs.twimg.com/media/HZHFmq-XoAECDC_.jpg",
-      "https://pbs.twimg.com/media/HZHFm3_XcAAnKxJ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796833937667-ageat0",
-    "source": "x",
-    "ts": "2026-12-09T16:32:17.667Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-09T16:29:00.000Z",
-    "reason": "DeFi protocols see significant weekly TVL drops, indicating potential instability.",
-    "text": "🚨TODAY: $SUI DeFi protocols @suilendprotocol and @navi_protocol both see weekly TVL drops of more than -30%.",
-    "url": "https://x.com/BSCNews/status/2130701254363902168",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796834575634-mfyhrv",
     "source": "x",
     "ts": "2026-12-09T16:42:55.634Z",
@@ -7821,5 +7786,40 @@
     "reason": "No notable move, no specific action or price change mentioned.",
     "text": "Vitalik Has a Two-Step Plan to Save Bitcoin From Quantum Attacks\n\nEthereum (@ethereum) $ETH co-founder Vitalik Buterin (@VitalikButerin) has proposed two changes to strengthen Bitcoin $BTC against future quantum threats. \n\nHe recommended restricting the expenditure of keys from",
     "url": "https://x.com/BSCNews/status/2131246320996536601"
+  },
+  {
+    "id": "x-1796965321522-swn3cl",
+    "source": "x",
+    "ts": "2026-12-11T05:02:01.523Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T05:00:47.000Z",
+    "reason": "Jack Dorsey's company plans security upgrades for users.",
+    "text": "⚡️ NEW: Jack Dorsey's Block lays out its post-quantum security plan, with upgrades to its apps and outbound network traffic first.\n\nThe goal is to protect users from \"harvest now, decrypt later\" attacks.",
+    "url": "https://x.com/Cointelegraph/status/2131252834347692192",
+    "images": [
+      "https://pbs.twimg.com/media/HZO7Jw1XoAAKFeT.jpg",
+      "https://pbs.twimg.com/media/HZO7KExXwAAhEBF.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796965324645-j7oo52",
+    "source": "x",
+    "ts": "2026-12-11T05:02:04.645Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-11T04:52:35.000Z",
+    "reason": "Notable ransom demand involving a major company and cryptocurrency.",
+    "text": "JUST IN: Nestlé faces $80M crypto ransom demand in Bitcoin $BTC and Monero $XMR after data breach.",
+    "url": "https://x.com/BSCNews/status/2131250770733597019",
+    "images": [],
+    "video": null
   }
 ]
