@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796843991728-mei3j4",
-    "source": "x",
-    "ts": "2026-12-09T19:19:51.728Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-09T19:08:19.000Z",
-    "reason": "Federal Reserve's interest rate hike and economic projections.",
-    "text": "🇺🇸 UPDATE: The Federal Reserve unanimously raised interest rates by 25 bps to 4.00%-4.25%, with a 12-0 vote.\n\nThe Fed raised its 2026 GDP growth forecast from 2.3% to 2.9% and projects PCE inflation at 3.7%.\n\n17 of 18 Fed officials expect further rate hikes in 2027, with the",
-    "url": "https://x.com/Cointelegraph/status/2130741347598696661",
-    "images": [
-      "https://pbs.twimg.com/media/HZHp9Q0bQAAhD-z.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796843996520-kvj17q",
-    "source": "x",
-    "ts": "2026-12-09T19:19:56.520Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-09T19:08:08.000Z",
-    "reason": "No notable move in crypto news context.",
-    "text": "🚨BREAKING: The Fed unanimously raises interest rates by 25 bps to 4.00%–4.25%, as expected.\n\nPolicymakers project another 50 bps of rate hikes in 2027, equivalent to two quarter-point increases.",
-    "url": "https://x.com/coinbureau/status/2130741304808415454"
-  },
-  {
     "id": "x-1796844001041-vpb8gy",
     "source": "x",
     "ts": "2026-12-09T19:20:01.041Z",
@@ -7862,6 +7831,38 @@
     "reason": "Notable exploit of dormant cryptocurrency wallet deposits.",
     "text": "🚨BREAKING: Wallets dormant for 10+ years wake up and move $128M in $ETH.",
     "url": "https://x.com/BSCNews/status/2131327379955908973",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796983920785-ly0aur",
+    "source": "x",
+    "ts": "2026-12-11T10:12:00.786Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T10:10:00.000Z",
+    "reason": "On-chain activity involving a significant token transfer.",
+    "text": "🚨ONCHAIN: Unknown whale transfers 385,000,000 $XRP tokens worth over $310M.",
+    "url": "https://x.com/BSCNews/status/2131330651697656211",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796983922804-vu8i0p",
+    "source": "x",
+    "ts": "2026-12-11T10:12:02.804Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-11T10:04:14.000Z",
+    "reason": "Key exposure flaw in Ledger Users' Taproot Bitcoin.",
+    "text": "Ledger Users Urged to Move Taproot Bitcoin After Researcher Flags Key Exposure Flaw",
+    "url": "https://x.com/DecryptMedia/status/2131329200535597487",
     "images": [],
     "video": null
   }
