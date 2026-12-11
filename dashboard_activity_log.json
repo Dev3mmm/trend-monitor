@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796827930441-ht0pxa",
-    "source": "x",
-    "ts": "2026-12-09T14:52:10.441Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "CertiK Alert",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-09T14:51:36.000Z",
-    "reason": "Exploit of a reward refill mechanism resulting in a loss of USDT.",
-    "text": "#CertiKInsight 🚨        \n\nOn 7 Dec, Mobius MST was exploited via a flawed reward refill mechanism, resulting in a loss of ~1.18M USDT.\n\nRead our full analysis here👇\n \n\nCertiK Report Security Dashboard 👇",
-    "url": "https://x.com/CertiKAlert/status/2130676742121783409",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796827932597-65cndi",
-    "source": "x",
-    "ts": "2026-12-09T14:52:12.597Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-09T14:49:00.000Z",
-    "reason": "No notable move or specific action related to crypto mentioned.",
-    "text": "UNDP Türkiye Is Building an AI Grant Platform on ICP\n\n@UNDP Türkiye is creating an AI-based grants management platform as part of the third cohort of UNDP’s SDG Blockchain Accelerator.\n\nThe platform is designed to assess applications and manage the approval process, shortening",
-    "url": "https://x.com/BSCNews/status/2130676088896643559"
-  },
-  {
     "id": "x-1796827934283-f51953",
     "source": "x",
     "ts": "2026-12-09T14:52:14.283Z",
@@ -7835,5 +7806,36 @@
     "url": "https://x.com/BSCNews/status/2131210610641871299",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1796956422173-taicat",
+    "source": "x",
+    "ts": "2026-12-11T02:33:42.173Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T02:32:00.000Z",
+    "reason": "Notable institutional adoption and environmental impact initiative.",
+    "text": "BULLISH: Render Community Cuts Token Emissions.\n\n@rendernetwork governance proposal RNP-025 has passed with a 99.88% approval rate.\n\nThe proposal will see solana:rndrizKT3MK1iimdxRdWabcF7Zg7AR5T4nud4EkHBof emissions cut by roughly 23%, setting a Year 4 budget of 4.56 million",
+    "url": "https://x.com/BSCNews/status/2131215392396005485",
+    "images": [
+      "https://pbs.twimg.com/media/HZLar5yWEAAcNX3.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796956426065-yhb340",
+    "source": "x",
+    "ts": "2026-12-11T02:33:46.065Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T02:30:44.000Z",
+    "reason": "No notable crypto-related event or data point.",
+    "text": "🚨 NEW: Google Senior Software Engineer Jeff Klingner resigns over the company's broken pledge on AI for autonomous weapons and the breakneck speed of frontier AI development.",
+    "url": "https://x.com/Cointelegraph/status/2131215075813818580"
   }
 ]
