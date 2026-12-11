@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1796835195257-g5ltkr",
-    "source": "x",
-    "ts": "2026-12-09T16:53:15.257Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-09T16:43:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Meet the #1 spot holder of @PiCoreTeam $PI's 2026 Hackathon...",
-    "url": "https://x.com/BSCNews/status/2130704777629814862"
-  },
-  {
-    "id": "x-1796835753173-b89g95",
-    "source": "x",
-    "ts": "2026-12-09T17:02:33.173Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 50,
-    "originTimestamp": "2026-12-09T16:12:15.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "In an age of abundance, the hardest asset prevails. $BTC",
-    "url": "https://x.com/saylor/status/2130709562919407986"
-  },
-  {
-    "id": "x-1796835758104-drmsjm",
-    "source": "x",
-    "ts": "2026-12-09T17:02:38.104Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T17:01:28.000Z",
-    "reason": "Notable FTX/Alameda Research transaction in the context of liquidation process.",
-    "text": "JUST IN: FTX/Alameda Research moved 258,450 solana:So11111111111111111111111111111111111111112 ($15.65M) to Binance. The address is part of the FTX liquidation process.",
-    "url": "https://x.com/BSCNews/status/2130709425123967334",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796835762010-lj7dvr",
     "source": "x",
     "ts": "2026-12-09T17:02:42.010Z",
@@ -7815,5 +7773,57 @@
     "reason": "The tweet is unrelated to cryptocurrencies and does not contain any specific crypto-related news.",
     "text": "🇺🇸 BIG: The House passes a measure 213-208 to direct President Trump to end the war in Iran, with four Republicans joining all Democrats.\n\nIt's the fourth time the chamber has voted to rein in the conflict.",
     "url": "https://x.com/Cointelegraph/status/2131260365354778740"
+  },
+  {
+    "id": "x-1796968324656-cave6l",
+    "source": "x",
+    "ts": "2026-12-11T05:52:04.656Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-11T05:51:27.000Z",
+    "reason": "New Zealand central bank takes precautionary measures against cyber exploit.",
+    "text": "🇳🇿 NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
+    "url": "https://x.com/Cointelegraph/status/2131265588500537579",
+    "images": [
+      "https://pbs.twimg.com/media/HZPGweXWMAANsXZ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796968327633-qq0jqk",
+    "source": "x",
+    "ts": "2026-12-11T05:52:07.633Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-11T05:48:00.000Z",
+    "reason": "Notable company action related to AI, potentially regulatory or public relations impact.",
+    "text": "JUST IN: Anthropic halts Model 7 rollout after concealed actions and internal control bypasses.",
+    "url": "https://x.com/BSCNews/status/2131264717176070363",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796968330800-1wrkp2",
+    "source": "x",
+    "ts": "2026-12-11T05:52:10.800Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Wu Blockchain",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-11T05:44:39.000Z",
+    "reason": "Potential risk to users' cryptocurrency holdings",
+    "text": "Vulnerability in Ledger’s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger’s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p)",
+    "url": "https://x.com/WuBlockchain/status/2131263876759265442",
+    "images": [
+      "https://pbs.twimg.com/media/HZPFL63a4AA0Lyn.jpg"
+    ],
+    "video": null
   }
 ]
