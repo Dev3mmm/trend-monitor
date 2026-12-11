@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796849522199-q48nxn",
-    "source": "x",
-    "ts": "2026-12-09T20:52:02.199Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-09T20:45:00.000Z",
-    "reason": "Notable upgrade for halted Ethereum, Avalanche, and Base trading.",
-    "text": "🛠️ NOW: @THORChain ($RUNE) nodes approve upgrade 3.22 for Friday, with a fix that lets halted Ethereum, Avalanche, and Base trading be switched back on.",
-    "url": "https://x.com/BSCNews/status/2130765679372784008",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796850155690-lovv07",
-    "source": "x",
-    "ts": "2026-12-09T21:02:35.690Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T21:00:40.000Z",
-    "reason": "No notable financial analysis or news event is reported.",
-    "text": "🚨 UPDATE: Bitcoin held for 12–18 months, totaling 2.61 million BTC, has an average cost basis of $102,282, more than double its Dec. 7 closing price of $47,404. \n\nCoins held for three to five years remain in profit, with an average cost basis of $27,237.",
-    "url": "https://x.com/Cointelegraph/status/2130769624081768888"
-  },
-  {
     "id": "x-1796850162167-zrnsfz",
     "source": "x",
     "ts": "2026-12-09T21:02:42.167Z",
@@ -7872,5 +7843,36 @@
     "reason": "No notable move; RSI and MVRV ratio do not constitute news without context or recent range reference.",
     "text": "Bitcoin's RSI Recently Reached Its Lowest Level Since 2018, CoinShares Says.\n\nCoinShares Head of Research James Butterfill wrote that Bitcoin's MVRV ratio is around 0.92, meaning the market values it below the aggregate price at which existing supply was last acquired.",
     "url": "https://x.com/DecryptMedia/status/2131379352830923182"
+  },
+  {
+    "id": "x-1796996536255-74qx3g",
+    "source": "x",
+    "ts": "2026-12-11T13:42:16.255Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-11T13:38:00.000Z",
+    "reason": "Tyson Fury's promotion of a crypto-related AI platform is notable.",
+    "text": "Tyson Fury is Promoting $FET's ASI:One Product!\n\nBritish boxing legend @Tyson_Fury has posted in promotion of @Fetch_ai's @asi1_official personal, agentic AI platform.\n\n\"Training, grafting, sleeping,,, it never clocks off.\"",
+    "url": "https://x.com/BSCNews/status/2131382996724838594",
+    "images": [
+      "https://pbs.twimg.com/media/HZQb2idW4AABwrf.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796996537825-8xk40y",
+    "source": "x",
+    "ts": "2026-12-11T13:42:17.825Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-11T13:35:03.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+    "url": "https://x.com/DecryptMedia/status/2131382255968760111"
   }
 ]
