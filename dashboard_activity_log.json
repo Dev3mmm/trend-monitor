@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1796827939268-21u8bn",
-    "source": "x",
-    "ts": "2026-12-09T14:52:19.268Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-09T14:43:13.000Z",
-    "reason": "Bitcoin price back above $50,000 within its recent range, no significant breakout.",
-    "text": "🔥 NOW: Bitcoin is back above $50,000.",
-    "url": "https://x.com/Cointelegraph/status/2130674634815402185",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796828614408-ie1fim",
-    "source": "x",
-    "ts": "2026-12-09T15:03:34.408Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T15:02:21.000Z",
-    "reason": "Specific mention of FOMC and AI/DEC, potential regulatory or market-moving news.",
-    "text": "BTC Rips on Inflows &amp; 401ks, Post Quantum Plans Accelerate, FOMC and AI/DEC with Stats",
-    "url": "https://x.com/DecryptMedia/status/2130679449771270254",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796828620153-plgzh6",
-    "source": "x",
-    "ts": "2026-12-09T15:03:40.153Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T15:01:25.000Z",
-    "reason": "Regulatory move affecting central bank digital currency (CBDC) development.",
-    "text": "🇺🇸 JUST IN: The US Senate’s FY2027 defense bill proposes extending the Fed’s CBDC ban to June 12, 2031.\n\nThe bill would also authorize the Pentagon to test blockchain technology for inventory management.",
-    "url": "https://x.com/Cointelegraph/status/2130679214852493711",
-    "images": [
-      "https://pbs.twimg.com/media/HZGxcgyWoAESb6_.png",
-      "https://pbs.twimg.com/media/HZGxc2_W0AA_ruz.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796828626537-gcwg9i",
     "source": "x",
     "ts": "2026-12-09T15:03:46.538Z",
@@ -7838,5 +7787,49 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "\"Those will become more liquid in my mind because of perps.\"\n\n@PeterJennings88 sees pre-IPO perps on venues like Hyperliquid and Lighter opening up mature private companies, after SpaceX and Anthropic traded heavily before their IPOs.",
     "url": "https://x.com/DecryptMedia/status/2131222455461314785"
+  },
+  {
+    "id": "x-1796958729043-svwtqs",
+    "source": "x",
+    "ts": "2026-12-11T03:12:09.043Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-11T03:06:14.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "⚠️ CYBER ALERT: Microsoft issues emergency security fix as hackers exploit two critical flaws in 48 hours\n\nMicrosoft $MSFT has released an emergency security update after discovering hackers are actively exploiting a vulnerability in its Windows web server software.\n\nThe flaw",
+    "url": "https://x.com/coinbureau/status/2131224006489755925"
+  },
+  {
+    "id": "x-1796958731522-93el9m",
+    "source": "x",
+    "ts": "2026-12-11T03:12:11.522Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-11T03:03:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "So what actually happened at @PiCoreTeam's first $Pi Ecosystem Summit in history?\n\nHere's what you don't want to miss:",
+    "url": "https://x.com/BSCNews/status/2131223194279280927"
+  },
+  {
+    "id": "x-1796958734947-fgcasm",
+    "source": "x",
+    "ts": "2026-12-11T03:12:14.947Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-11T03:02:34.000Z",
+    "reason": "Regulatory clarity on staking services ending years-long dispute",
+    "text": "Washington State Rules Coinbase’s Staking Services Are Not Securities, Ending 3.5-Year Dispute\n\nCoinbase General Counsel Molly Abraham said Washington state’s adjudicating authority has ruled in favor of Coinbase, finding that its staking services do not constitute securities.",
+    "url": "https://x.com/WuBlockchain/status/2131223083768000769",
+    "images": [
+      "https://pbs.twimg.com/media/HZOgCaTa8AA-Bbe.jpg"
+    ],
+    "video": null
   }
 ]
