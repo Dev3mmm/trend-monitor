@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796827351461-i9v7jr",
-    "source": "x",
-    "ts": "2026-12-09T14:42:31.461Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T14:41:20.000Z",
-    "reason": "Widespread Cloudflare outages could impact cryptocurrency infrastructure and lead to unexpected movements.",
-    "text": "LIVE: Widespread Cloudflare Outages “Reported”, Bitcoin Goes Guerilla Mode | BMTV Dec. 9",
-    "url": "https://x.com/BitcoinMagazine/status/2130674158887383260",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796827354739-74sthr",
-    "source": "x",
-    "ts": "2026-12-09T14:42:34.739Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T14:41:12.000Z",
-    "reason": "Bitcoin reclaims a significant price milestone within its recent range, no news beyond confirmation of a price point.",
-    "text": "JUST IN: Bitcoin reclaims $50,000 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2130674126650044435",
-    "images": [
-      "https://pbs.twimg.com/media/HZGstuiWcAAsliw.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796827357477-pie6g3",
     "source": "x",
     "ts": "2026-12-09T14:42:37.477Z",
@@ -7835,5 +7801,39 @@
     "reason": "No notable crypto-related event or use of crypto mentioned.",
     "text": "🚨BREAKING: Asia's stock markets ERASED over $500,000,000,000 this morning as Wall Street's selloff spreads.\n\n🇹🇼 Taiwan (TAIEX) −4.73%\n🇰🇷 South Korea (KOSPI) −3.59%\n🇯🇵 Japan (Nikkei 225) −3.11%\n🇭🇰 Hong Kong (Hang Seng) −2.21%\n🇨🇳 China (Shenzhen Component) −2.03%\n🇨🇳 China",
     "url": "https://x.com/coinbureau/status/2131203417234403579"
+  },
+  {
+    "id": "x-1796954541452-iyaf8o",
+    "source": "x",
+    "ts": "2026-12-11T02:02:21.452Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-11T02:01:40.000Z",
+    "reason": "A notable regulatory move regarding crypto exchanges and security response.",
+    "text": "🎙️ INSIGHT: Franklin Templeton's @perkinscr97 tells @itsciaranlyons that exchanges should take responsibility and make users whole after hacks, emphasizing faster response times and industry-wide coordination.\n\n#TRADESECRETS",
+    "url": "https://x.com/Cointelegraph/status/2131207759206940833",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2131207716513214465/vid/avc1/1280x720/UsfbwS73KQ6U0fhS.mp4?tag=16",
+      "duration": 53,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131207716513214465/img/YvkQ35S63p2JezlY.jpg"
+    }
+  },
+  {
+    "id": "x-1796954546278-yn3nel",
+    "source": "x",
+    "ts": "2026-12-11T02:02:26.278Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-11T01:59:00.000Z",
+    "reason": "No notable move or specific event is mentioned.",
+    "text": "Filecoin Has Been Preparing for Quantum Threats for Over 6 Months.\n\nIn a recent announcement, @Filecoin shared that its core devs and researchers started quantum-safe plans as much as half a year ago.\n\nIt says there is \"no known practical attack that threatens the cryptographic",
+    "url": "https://x.com/BSCNews/status/2131207087455605113"
   }
 ]
