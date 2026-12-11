@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1796889151200-lhjcr8",
-    "source": "x",
-    "ts": "2026-12-10T07:52:31.200Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Elon Musk",
-    "ageMin": 75,
-    "originTimestamp": "2026-12-10T06:37:02.000Z",
-    "reason": "This tweet is too vague and lacks specific details to verify.",
-    "text": "BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion, 6 GW data center in Arizona.\n\nThis marks a major milestone for what would become the largest AI compute facility in the world:\n\n• 6 GW of compute",
-    "url": "https://x.com/elonmusk/status/2130932695723311325",
-    "images": [
-      "https://pbs.twimg.com/media/HZKHNcjXAAAOJTd.jpg",
-      "https://pbs.twimg.com/media/HZKHONVW0AA-X7x.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796889764029-cbndrt",
     "source": "x",
     "ts": "2026-12-10T08:02:44.029Z",
@@ -7852,5 +7833,26 @@
     "reason": "No notable crypto-related event or market move mentioned.",
     "text": "🇳🇱 NOW: The Dutch cybersecurity agency NCSC warns that hackers are exploiting a new flaw in Microsoft IIS web servers and urges users to install the Microsoft fix now.",
     "url": "https://x.com/BSCNews/status/2131467553776058370"
+  },
+  {
+    "id": "x-1797018128410-gn156j",
+    "source": "x",
+    "ts": "2026-12-11T19:42:08.410Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-11T19:38:53.000Z",
+    "reason": "Significant move in Bitcoin transactions triggered by security warning.",
+    "text": "JUST IN: More than 600,000 BTC have moved to addresses with hidden public keys since the NSA’s December 2nd encryption warning, according to Galaxy Research 👀\n\nThat’s more than 3% of all Bitcoin 💥",
+    "url": "https://x.com/BitcoinMagazine/status/2131473815972827501",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2131473784246779904/vid/avc1/1280x720/T_sJ8U-jcvJz036B.mp4?tag=29",
+      "duration": 21,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZSENPdWsAAjwoI.jpg"
+    }
   }
 ]
