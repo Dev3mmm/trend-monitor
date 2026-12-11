@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796844216244-2hz20n",
-    "source": "x",
-    "ts": "2026-12-09T19:23:36.244Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-09T19:08:08.000Z",
-    "reason": "No concrete price or significant market move mentioned.",
-    "text": "🚨BREAKING: The Fed unanimously raises interest rates by 25 bps to 4.00%–4.25%, as expected.\n\nPolicymakers project another 50 bps of rate hikes in 2027, equivalent to two quarter-point increases.",
-    "url": "https://x.com/coinbureau/status/2130741304808415454"
-  },
-  {
     "id": "x-1796844220105-vbfcwb",
     "source": "x",
     "ts": "2026-12-09T19:23:40.105Z",
@@ -7864,5 +7851,23 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131344168408481792/img/tOnj3M09hcbDBcpb.jpg"
     }
+  },
+  {
+    "id": "x-1796988124085-53gofv",
+    "source": "x",
+    "ts": "2026-12-11T11:22:04.085Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-11T11:19:00.000Z",
+    "reason": "Notable institutional advancement in blockchain technology with quantum-resistant security.",
+    "text": "MASSIVE: Bittensor $TAO Will Go Quantum Resistant on December 17.\n\n@opentensor has announced that, on December 17, Bittensor will become quantum-resistant at the chain level.\n\nMore specifically, all keys responsible for producing and finalising blocks will adopt post-quantum",
+    "url": "https://x.com/BSCNews/status/2131348016238088575",
+    "images": [
+      "https://pbs.twimg.com/media/HZP8_p0W0AAvHDF.jpg"
+    ],
+    "video": null
   }
 ]
