@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796903516564-s1c9nw",
-    "source": "x",
-    "ts": "2026-12-10T11:51:56.564Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-10T11:43:00.000Z",
-    "reason": "No notable move or specific event identified.",
-    "text": "As part of our post-incident operational management and restoration efforts, we are transferring funds from previously impacted hot wallet to our new wallets. \n\nThese transfers were intentionally not carried out earlier in order to maintain a full shutdown of the relevant hot",
-    "url": "https://x.com/binance/status/2130991668203598177"
-  },
-  {
     "id": "x-1796904170356-8kzvwi",
     "source": "x",
     "ts": "2026-12-10T12:02:50.356Z",
@@ -7789,6 +7776,22 @@
     "images": [
       "https://pbs.twimg.com/media/HZRLUTuWMAAQr3M.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797032604026-0vtq66",
+    "source": "x",
+    "ts": "2026-12-11T23:43:24.026Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T23:41:00.000Z",
+    "reason": "Potential ecosystem impact from venture capital investment.",
+    "text": "The decision from @PiCoreTeam's $PI Ventures to invest in @axisrobotics and @openmind_agi could have a long-term impact on the ecosystem. Here's why...",
+    "url": "https://x.com/BSCNews/status/2131534746417078472",
+    "images": [],
     "video": null
   }
 ]
