@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796844001041-vpb8gy",
-    "source": "x",
-    "ts": "2026-12-09T19:20:01.041Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-09T19:07:00.000Z",
-    "reason": "Stripe now supports more local currencies for USDC payouts.",
-    "text": "💳 JUST IN: Stripe (@StripeCrypto) now pays out $USDC balances to bank accounts in 51 local currencies, up from 9.",
-    "url": "https://x.com/BSCNews/status/2130741016353440014",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796844007724-zmmlrd",
     "source": "x",
     "ts": "2026-12-09T19:20:07.724Z",
@@ -7863,6 +7847,22 @@
     "reason": "Key exposure flaw in Ledger Users' Taproot Bitcoin.",
     "text": "Ledger Users Urged to Move Taproot Bitcoin After Researcher Flags Key Exposure Flaw",
     "url": "https://x.com/DecryptMedia/status/2131329200535597487",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796984549655-2bnqq7",
+    "source": "x",
+    "ts": "2026-12-11T10:22:29.656Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "CertiK Alert",
+    "ageMin": 41,
+    "originTimestamp": "2026-12-11T09:40:52.000Z",
+    "reason": "Security warning related to Taproot address users",
+    "text": "#CertiKInsight 🚨\n\n@Ledger warns Taproot (bc1p) users who sent BTC with a Bitcoin app below 2.6.0: treat the account as at risk👇\n\n\n\nUpdate to app 2.6.0, then move funds to a new seed or bc1q account.\n\nSeed phrases are not affected.\n\nStay vigilant!",
+    "url": "https://x.com/CertiKAlert/status/2131332870580940806",
     "images": [],
     "video": null
   }
