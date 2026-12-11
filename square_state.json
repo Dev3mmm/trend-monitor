@@ -1,6 +1,5 @@
 {
   "seen": [
-    "x-1795940549608-yhj1k6",
     "x-1795940553545-0xrccg",
     "x-1795940556820-n1vqq3",
     "x-1795941131977-0a0x5l",
@@ -1999,18 +1998,10 @@
     "x-1796947411565-nji1ap",
     "x-1796947421733-sm8zao",
     "x-1796947986920-qsta30",
-    "x-1796948546617-b6iw92"
+    "x-1796948546617-b6iw92",
+    "x-1796949149102-u78ep2"
   ],
   "queue": [
-    {
-      "text": "JUST IN: 🇺🇸 The Labor Department's final rule that allows more exposure to Bitcoin and crypto assets through 401(k) plans takes effect in February 2027 🚀",
-      "url": "https://x.com/BitcoinMagazine/status/2131139729420669318",
-      "images": [
-        "https://pbs.twimg.com/media/HZNUSgWWgAAFupe.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796938364927
-    },
     {
       "text": "🚨 UPDATE: Binance seeks Optimism governance approval to recover 44.23M OP tokens frozen following its October hack.",
       "url": "https://x.com/Cointelegraph/status/2131139530971390327",
@@ -2058,6 +2049,15 @@
       ],
       "video": null,
       "enqueuedAt": 1796947422212
+    },
+    {
+      "text": "🚨 ALERT: Satflow co-founder Robert Clarke urges Ledger users to update their devices after several Bitcoin Taproot addresses were drained.\n\nLedger has yet to confirm the flaw.",
+      "url": "https://x.com/Cointelegraph/status/2131182937613689265",
+      "images": [
+        "https://pbs.twimg.com/media/HZN7lmAXMAAjLIo.png"
+      ],
+      "video": null,
+      "enqueuedAt": 1796949149888
     }
   ],
   "posted": [
@@ -2702,7 +2702,16 @@
       "at": 1796947422212,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/397542360339710?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "JUST IN: 🇺🇸 The Labor Department's final rule that allows more exposure to Bitcoin and crypto assets through 401(k) plans takes effect in February 2027 🚀",
+      "final": "JUST IN: 🇺🇸 The Labor Department's final rule that allows more exposure to Bitcoin and crypto assets through 401(k) plans takes effect in February 2027 🚀\n\n#Bitcoin $BTC",
+      "images": [
+        "https://pbs.twimg.com/media/HZNUSgWWgAAFupe.jpg"
+      ],
+      "at": 1796949149888,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796947422212
+  "lastPostAt": 1796949149888
 }
