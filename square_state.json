@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1795975305531-t0rami",
-    "x-1795975309066-iwphep",
     "x-1795977759425-h22fah",
     "x-1795978960847-cwyqb7",
     "x-1795978964312-y5jl1w",
@@ -1999,18 +1997,11 @@
     "x-1796970185083-u5hhp9",
     "x-1796970765983-1edds8",
     "x-1796970768977-a8eur6",
-    "x-1796971937875-5v5v5j"
+    "x-1796971937875-5v5v5j",
+    "x-1796972549583-laqoar",
+    "x-1796972558659-zo5j8f"
   ],
   "queue": [
-    {
-      "text": "🇳🇿 NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
-      "url": "https://x.com/Cointelegraph/status/2131265588500537579",
-      "images": [
-        "https://pbs.twimg.com/media/HZPGweXWMAANsXZ.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1796968331257
-    },
     {
       "text": "Vulnerability in Ledger’s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger’s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p)",
       "url": "https://x.com/WuBlockchain/status/2131263876759265442",
@@ -2031,6 +2022,16 @@
         "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131023100246376449/img/LolXmyrNawY8GcQ1.jpg"
       },
       "enqueuedAt": 1796970771963
+    },
+    {
+      "text": "🚨 LATEST: GameStop files to sell up to 600 million shares, and part of the cash could go toward its proposed eBay acquisition.\n\nThe retailer already owns about 9.9% of eBay.",
+      "url": "https://x.com/Cointelegraph/status/2131283079419384202",
+      "images": [
+        "https://pbs.twimg.com/media/HZPWqaRWcAAB_Fj.jpg",
+        "https://pbs.twimg.com/media/HZPWqmhXUAA2N2P.png"
+      ],
+      "video": null,
+      "enqueuedAt": 1796972559171
     }
   ],
   "posted": [
@@ -2678,7 +2679,16 @@
       "at": 1796970771963,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/397637964821755?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🇳🇿 NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.",
+      "final": "🇳🇿 NOW: New Zealand's central bank takes its website offline as a precaution against a possible cyber exploit.\n\n#Crypto #Hack",
+      "images": [
+        "https://pbs.twimg.com/media/HZPGweXWMAANsXZ.jpg"
+      ],
+      "at": 1796972559171,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1796970771963
+  "lastPostAt": 1796972559171
 }
