@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796839396975-y5zpo1",
-    "source": "x",
-    "ts": "2026-12-09T18:03:16.975Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-09T17:50:29.000Z",
-    "reason": "The tweet mentions upcoming new products, but no specific move or news is provided.",
-    "text": "🇺🇸 NEW: Volatility Shares is set to launch 3x leveraged Bitcoin, Ether and four commodity ETFs tomorrow, per Eric Balchunas.",
-    "url": "https://x.com/Cointelegraph/status/2130721762677547046",
-    "images": [
-      "https://pbs.twimg.com/media/HZHYJafW0AAR7Ot.png",
-      "https://pbs.twimg.com/media/HZHYJpfXMAEB7c-.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796839399501-9n8omp",
-    "source": "x",
-    "ts": "2026-12-09T18:03:19.501Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-09T17:50:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "7 quotes that captured crypto’s biggest ideas in 2026.\n\nWhich one stands out to you?",
-    "url": "https://x.com/Cointelegraph/status/2130721639025238023"
-  },
-  {
     "id": "x-1796839402039-0sfv42",
     "source": "x",
     "ts": "2026-12-09T18:03:22.039Z",
@@ -7843,6 +7811,43 @@
     "ageMin": 4,
     "originTimestamp": "2026-12-11T07:37:37.000Z",
     "reason": "Notable regulatory and tech integration in the cryptocurrency space.",
+    "text": "Chainlink Now Powers UAE's Dirham Stablecoin\n\nChainlink (@chainlink) $LINK is integrating with DDSC, the UAE Central Bank licensed dirham stablecoin.\n\nIts Proof of Reserve solution will be making reserve information available on chain, enabling users to verify the reserves of the",
+    "url": "https://x.com/BSCNews/status/2131292305462313017",
+    "images": [
+      "https://pbs.twimg.com/media/HZPZ2vbaAAAFm9S.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796975569632-4fhacn",
+    "source": "x",
+    "ts": "2026-12-11T07:52:49.632Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-11T07:45:52.000Z",
+    "reason": "Ledger wallet flaw exposing BTC addresses to theft.",
+    "text": "🚨BREAKING: Ledger wallets running older Bitcoin app versions may have exposed 1,211 $BTC to theft, per Galaxy Research.\n\nLedger fixed the flaw in version 2.6.0 on Nov12, but the fix doesn't protect addresses that were already exposed.\n\nThe flaw could reveal the private keys of",
+    "url": "https://x.com/coinbureau/status/2131294378891059354",
+    "images": [
+      "https://pbs.twimg.com/media/HZPdSniaUAAVSey.png",
+      "https://pbs.twimg.com/media/HZPdWbAaIAEv1lc.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796975573618-034csi",
+    "source": "x",
+    "ts": "2026-12-11T07:52:53.618Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 15,
+    "originTimestamp": "2026-12-11T07:37:37.000Z",
+    "reason": "Noteworthy institutional adoption and integration with a central bank licensed stablecoin.",
     "text": "Chainlink Now Powers UAE's Dirham Stablecoin\n\nChainlink (@chainlink) $LINK is integrating with DDSC, the UAE Central Bank licensed dirham stablecoin.\n\nIts Proof of Reserve solution will be making reserve information available on chain, enabling users to verify the reserves of the",
     "url": "https://x.com/BSCNews/status/2131292305462313017",
     "images": [
