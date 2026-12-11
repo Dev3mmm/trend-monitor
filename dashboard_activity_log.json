@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796828626537-gcwg9i",
-    "source": "x",
-    "ts": "2026-12-09T15:03:46.538Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "CertiK Alert",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-09T14:52:24.000Z",
-    "reason": "Exploit of a CertiK-inspected smart contract leading to loss of USDT.",
-    "text": "#CertiKInsight 🚨        \n\nOn 7 Dec, Mobius MST was exploited via a flawed reward refill mechanism, resulting in a loss of ~1.18M USDT.\n\nRead our full analysis here👇\n\n\nCertiK Report Security Dashboard 👇",
-    "url": "https://x.com/CertiKAlert/status/2130676947147424107",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796829122265-ofboms",
-    "source": "x",
-    "ts": "2026-12-09T15:12:02.265Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-09T15:07:49.000Z",
-    "reason": "Specific announcement of a new feature for a cryptocurrency mainnet.",
-    "text": "TODAY: @SuiNetwork advances quantum readiness as post-quantum signatures goes live on $SUI mainnet.",
-    "url": "https://x.com/BSCNews/status/2130680825104547887",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796829760428-2u57an",
     "source": "x",
     "ts": "2026-12-09T15:22:40.428Z",
@@ -7831,5 +7799,37 @@
       "https://pbs.twimg.com/media/HZOgCaTa8AA-Bbe.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1796959930043-y4uqxe",
+    "source": "x",
+    "ts": "2026-12-11T03:32:10.043Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T03:30:42.000Z",
+    "reason": "Regulatory crackdown on crypto use in the UK targeting Russia and others.",
+    "text": "🇬🇧 NOW: The UK launches a crackdown on criminal crypto use to tighten sanctions on Russia and others, per Bloomberg.\n\nA four-day Treasury operation has already traced over 100 suspicious transactions.",
+    "url": "https://x.com/Cointelegraph/status/2131230167024517533",
+    "images": [
+      "https://pbs.twimg.com/media/HZOmiWbXQAA2DCQ.jpg",
+      "https://pbs.twimg.com/media/HZOmir9WwAAPWNy.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796959934622-6djtec",
+    "source": "x",
+    "ts": "2026-12-11T03:32:14.622Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-11T03:22:41.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "BREAKING: South Korea's KOSPI plunges nearly 5% as the global AI selloff continues.\n\n₩206 TRILLION wiped out from South Korea's stock market as the index drops -4.56%, triggering a circuit-breaking sidecar.",
+    "url": "https://x.com/coinbureau/status/2131228149832913069"
   }
 ]
