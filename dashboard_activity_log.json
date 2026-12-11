@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796839390226-sihqbx",
-    "source": "x",
-    "ts": "2026-12-09T18:03:10.226Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-09T18:00:00.000Z",
-    "reason": "No notable move or breaking news, it's a vague opinion without factual claim.",
-    "text": "Bybit CEO's 2027 Outlook: Most Bearish on Existing Altcoins\n\nBybit CEO Ben Zhou @benbybit said in a December 8 interview with Cointelegraph that he is most bearish on many existing altcoins heading into 2027. He noted that many project teams have left, development and maintenance",
-    "url": "https://x.com/WuBlockchain/status/2130724155385364855"
-  },
-  {
     "id": "x-1796839393601-zini23",
     "source": "x",
     "ts": "2026-12-09T18:03:13.601Z",
@@ -7841,6 +7828,24 @@
     "text": "JUST IN: CoinW launches CWC token as it builds an 'AI powered Super App.'",
     "url": "https://x.com/BSCNews/status/2131288188157395420",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796974445375-x45uby",
+    "source": "x",
+    "ts": "2026-12-11T07:34:05.375Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-11T07:30:44.000Z",
+    "reason": "Potential security risk affecting Bitcoin addresses.",
+    "text": "🚨 UPDATE: About 1,200 $BTC could be at risk from the Ledger Taproot flaw, which can expose keys for heavily reused Taproot addresses on older Bitcoin app versions, per Galaxy Research.",
+    "url": "https://x.com/Cointelegraph/status/2131290573810139169",
+    "images": [
+      "https://pbs.twimg.com/media/HZPdeaYXwAALlek.jpg"
+    ],
     "video": null
   }
 ]
