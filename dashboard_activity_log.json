@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796871772143-4tugj2",
-    "source": "x",
-    "ts": "2026-12-10T03:02:52.143Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-10T03:00:04.000Z",
-    "reason": "No notable financial or regulatory move mentioned.",
-    "text": "\"The asset that they sell is FOMO.\"\n\nWith 401(k)s opening up to crypto and private markets, former Goldman Sachs analyst @punk9059 says private funds are built to lose to a basic S&amp;P 500 fund, even his winners.",
-    "url": "https://x.com/DecryptMedia/status/2130860068589691066"
-  },
-  {
-    "id": "x-1796872376323-stv1li",
-    "source": "x",
-    "ts": "2026-12-10T03:12:56.323Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-10T03:09:00.000Z",
-    "reason": "Specific event about a new project's plans.",
-    "text": "The @Zebec_HQ team has shared some BIG plans for the project's official Super App. Here's what you need to know...",
-    "url": "https://x.com/BSCNews/status/2130862315733950786",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796872946985-1xxiln",
     "source": "x",
     "ts": "2026-12-10T03:22:26.985Z",
@@ -7851,5 +7822,36 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131421949418979328/img/kDEwMBCooaAlpChz.jpg"
     }
+  },
+  {
+    "id": "x-1797007399616-f3j1vm",
+    "source": "x",
+    "ts": "2026-12-11T16:43:19.616Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T16:40:37.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "What if AI, not quantum computing, is the real threat to Bitcoin?\n\n@eToro founder and CEO @yoniassia explains why Bitcoin could emerge stronger from the quantum scare, why the market bottom may already be in, and how tech giants could make trillions from the panic.\n\nWatch the",
+    "url": "https://x.com/Cointelegraph/status/2131428955559235768"
+  },
+  {
+    "id": "x-1797007402433-w0def3",
+    "source": "x",
+    "ts": "2026-12-11T16:43:22.433Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-11T16:37:14.000Z",
+    "reason": "Regulatory move affecting crypto finance.",
+    "text": "JUST IN: 🇺🇸 FDIC Board has approved a final rule to implement requirements of the GENIUS Act, taking effect January 18 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2131428103562142065",
+    "images": [
+      "https://pbs.twimg.com/media/HZRakC6W8AAwG-Q.jpg"
+    ],
+    "video": null
   }
 ]
