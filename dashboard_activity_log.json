@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1796840519533-bswg2t",
-    "source": "x",
-    "ts": "2026-12-09T18:21:59.533Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-09T18:15:53.000Z",
-    "reason": "New use of a token/stablecoin",
-    "text": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
-    "url": "https://x.com/DecryptMedia/status/2130728152347394532",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796840521269-ikd9b2",
-    "source": "x",
-    "ts": "2026-12-09T18:22:01.269Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-09T18:12:56.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🇺🇸🇬🇧 TODAY: The US objects to the UK's social media ban for under-16s and calls for stronger tools for parents instead.",
-    "url": "https://x.com/BSCNews/status/2130727410752516423"
-  },
-  {
-    "id": "x-1796841147581-a927dz",
-    "source": "x",
-    "ts": "2026-12-09T18:32:27.581Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T18:31:00.000Z",
-    "reason": "New use of HBAR with AI agent spending accounts is noteworthy.",
-    "text": "Hedera is looking for testers for its AI agent spending accounts\n\n@hedera Agent Accounts give an AI agent a spending allowance in $HBAR or USDC. Users set daily and per-payment caps and approved merchants, and a smart contract enforces them.\n\nSpeaking on The HBAR Bull today,",
-    "url": "https://x.com/BSCNews/status/2130731957868724622",
-    "images": [
-      "https://pbs.twimg.com/media/HZHYr-EXgAEHVYQ.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796842342833-n3pjix",
     "source": "x",
     "ts": "2026-12-09T18:52:22.833Z",
@@ -7854,6 +7807,54 @@
     "url": "https://x.com/BSCNews/status/2131301139413168226",
     "images": [
       "https://pbs.twimg.com/media/HZPa7MfaMAAnFpS.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796977938832-f2csik",
+    "source": "x",
+    "ts": "2026-12-11T08:32:18.832Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-11T08:31:49.000Z",
+    "reason": "Noteworthy government action involving cryptocurrency payments.",
+    "text": "🇺🇸 LATEST: The U.S. government moved $2.04M in crypto, including 34.49 $BTC, 256.55 $ETH and 25,425 $USDC, per Lookonchain.",
+    "url": "https://x.com/BSCNews/status/2131305943791194594",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796977942078-vtslo2",
+    "source": "x",
+    "ts": "2026-12-11T08:32:22.078Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-11T08:31:37.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "最近我说钱包说的还是挺多的，我一直认为对于钱包来说，最最要重的是能给用户提供便利或者是给用户提供赚钱的机会，尤其是后者才是现在钱包最卷的地方。",
+    "url": "https://x.com/PhyrexNi/status/2131305893321183744"
+  },
+  {
+    "id": "x-1796977946475-1rnwyq",
+    "source": "x",
+    "ts": "2026-12-11T08:32:26.475Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T08:30:44.000Z",
+    "reason": "Notable ETF inflows/outflows with specific coin amounts and dates.",
+    "text": "🇺🇸 ETF FLOWS: ETH and SOL spot ETFs saw net inflows on Dec. 8, while BTC spot ETFs recorded net outflows.\n\nBTC: -$41.05M\nETH: $19.04M\nSOL: $6.80M",
+    "url": "https://x.com/Cointelegraph/status/2131305669986848845",
+    "images": [
+      "https://pbs.twimg.com/media/HZPrMzLXoAAHQsC.png",
+      "https://pbs.twimg.com/media/HZPrNWPWoAA6lFu.jpg"
     ],
     "video": null
   }
