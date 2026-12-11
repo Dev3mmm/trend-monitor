@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796878946865-3lf9m3",
-    "source": "x",
-    "ts": "2026-12-10T05:02:26.865Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T05:00:38.000Z",
-    "reason": "No notable move in cryptocurrency price or activity mentioned.",
-    "text": "🚨 JUST IN: NVIDIA awards CFO Colette Kress a $20.25M package for her ~11 days as interim CEO.\n\nThat's a $250K cash stipend plus $20M in stock, for the stretch she led the company after Jensen Huang resigned and before his reinstatement.",
-    "url": "https://x.com/Cointelegraph/status/2130890409299611959"
-  },
-  {
-    "id": "x-1796878950766-mo1pa2",
-    "source": "x",
-    "ts": "2026-12-10T05:02:30.766Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-10T05:00:00.000Z",
-    "reason": "Potential security concern affecting Bitcoin's cryptographic integrity.",
-    "text": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If\n\nGoogle researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack",
-    "url": "https://x.com/DecryptMedia/status/2130890251673448490",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796879565498-wk4wbl",
-    "source": "x",
-    "ts": "2026-12-10T05:12:45.498Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-10T05:02:48.000Z",
-    "reason": "No notable move, price is well within the recent range.",
-    "text": "LATEST: Another 500 $BTC from Irish drug dealer Clifton Collins' wallets lands at Coinbase Prime, per Lookonchain.",
-    "url": "https://x.com/BSCNews/status/2130890954815295713",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796880158291-hkmbz0",
     "source": "x",
     "ts": "2026-12-10T05:22:38.291Z",
@@ -7852,6 +7807,58 @@
     "images": [
       "https://pbs.twimg.com/media/HZRlaEqXwAANenB.jpg",
       "https://pbs.twimg.com/media/HZRlddPWUAA3leN.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797011204155-0zt7w2",
+    "source": "x",
+    "ts": "2026-12-11T17:46:44.155Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T17:45:41.000Z",
+    "reason": "Generic hype with no factual claim.",
+    "text": "🚨 ALERT: Bill Gates predicts a sharp rise in cyberattacks in 2027, warning that AI-powered threats could become a weekly occurrence.",
+    "url": "https://x.com/Cointelegraph/status/2131445331124519114"
+  },
+  {
+    "id": "x-1797011209477-l2yac8",
+    "source": "x",
+    "ts": "2026-12-11T17:46:49.477Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-11T17:38:18.000Z",
+    "reason": "Potential regulatory and algorithmic impact on Bitcoin mentioned by influential figures.",
+    "text": "NEW: Bill Gates says AI has “made it possible” to break into Bitcoin’s algorithm…\n\nMeanwhile, the US government says recent AI advances “do not present an immediate and widespread threat” 🤔",
+    "url": "https://x.com/BitcoinMagazine/status/2131443469398991314",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2131443338695802880/vid/avc1/1280x720/wpIC4qsyoJK02k3s.mp4?tag=29",
+      "duration": 302,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZRooGEXQAEz1NS.jpg"
+    }
+  },
+  {
+    "id": "x-1797011216658-6wtz95",
+    "source": "x",
+    "ts": "2026-12-11T17:46:56.658Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-11T17:35:00.000Z",
+    "reason": "Nasdaq plans to launch tokenized stocks on Canton Network, marking a significant move in the adoption of blockchain technology in financial markets.",
+    "text": "Nasdaq's tokenized stocks will start out on Canton Network\n\n@Nasdaq said Thursday it plans to open Latitude ATS, a trading venue for tokenized stocks and ETFs, in Q2 2027. The launch still needs regulatory approval.\n\nThe tokens will first be created on @CantonNetwork ($CC).",
+    "url": "https://x.com/BSCNews/status/2131442640222552301",
+    "images": [
+      "https://pbs.twimg.com/media/HZRjA-CXUAARFCW.jpg"
     ],
     "video": null
   }
