@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796836353783-m8ojj0",
-    "source": "x",
-    "ts": "2026-12-09T17:12:33.783Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-09T17:12:00.000Z",
-    "reason": "Unusual large-scale withdrawal by a significant user.",
-    "text": "BREAKING: A whale has pulled 2,500 bitcoin:native ($118.5M) off Binance over the past 5 days",
-    "url": "https://x.com/BSCNews/status/2130712075634938361",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796836991005-kct5ah",
     "source": "x",
     "ts": "2026-12-09T17:23:11.006Z",
@@ -7819,6 +7803,25 @@
     "url": "https://x.com/WuBlockchain/status/2131266265625059545",
     "images": [
       "https://pbs.twimg.com/media/HZPFL63a4AA0Lyn.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796969530952-enb84y",
+    "source": "x",
+    "ts": "2026-12-11T06:12:10.952Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-11T06:07:26.000Z",
+    "reason": "The tweet mentions a potential cyber exploit by a central bank, which could affect financial systems and regulations.",
+    "text": "⚠️ ALERT: New Zealand's central bank takes its website offline as a precaution over a possible cyber exploit.\n\nThe country’s Reserve Bank is also urging customers to consider maintaining accounts with a second lender as a precaution against disruptions, including cyberattacks.",
+    "url": "https://x.com/coinbureau/status/2131269607076061677",
+    "images": [
+      "https://pbs.twimg.com/media/HZPKUdobwAAMjr7.jpg",
+      "https://pbs.twimg.com/media/HZPKQaBaUAAHEyJ.jpg"
     ],
     "video": null
   }
