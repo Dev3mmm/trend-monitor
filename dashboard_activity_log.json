@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796837010248-mpa8vs",
-    "source": "x",
-    "ts": "2026-12-09T17:23:30.248Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-09T17:12:49.000Z",
-    "reason": "Bitcoin surges to a price far outside its recent range.",
-    "text": "JUST IN: Bitcoin surges to $51,000 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2130712282263072996",
-    "images": [
-      "https://pbs.twimg.com/media/HZHPbzvXsAADm7g.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796837717218-x7v2oa",
-    "source": "x",
-    "ts": "2026-12-09T17:35:17.218Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-09T17:31:22.000Z",
-    "reason": "No notable move or specific information provided.",
-    "text": "I'll be monitoring the situation later with @MTSlive.\n\nLooking forward to chatting about quantum. See you there!",
-    "url": "https://x.com/coinbase/status/2130717808954589308"
-  },
-  {
-    "id": "x-1796837720705-k6tdz7",
-    "source": "x",
-    "ts": "2026-12-09T17:35:20.705Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-09T17:30:00.000Z",
-    "reason": "No notable move in the crypto market related to the given tweet.",
-    "text": "Google Quantum AI Signs Its First Commercial On-Premises Quantum Computer Deal, With MIT.\n\nUnder the multi-year deal, Google Quantum AI will operate a system at MIT's new Quantum Systems Laboratory, with installation starting in 2027 and use expected in 2028.",
-    "url": "https://x.com/DecryptMedia/status/2130716607219450113"
-  },
-  {
     "id": "x-1796838192413-8fzdn7",
     "source": "x",
     "ts": "2026-12-09T17:43:12.413Z",
@@ -7834,6 +7790,54 @@
     "images": [
       "https://pbs.twimg.com/media/HZPOk59asAA4vzy.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1796972549583-laqoar",
+    "source": "x",
+    "ts": "2026-12-11T07:02:29.583Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T07:00:58.000Z",
+    "reason": "GameStop's share sale could impact eBay acquisition.",
+    "text": "🚨 LATEST: GameStop files to sell up to 600 million shares, and part of the cash could go toward its proposed eBay acquisition.\n\nThe retailer already owns about 9.9% of eBay.",
+    "url": "https://x.com/Cointelegraph/status/2131283079419384202",
+    "images": [
+      "https://pbs.twimg.com/media/HZPWqaRWcAAB_Fj.jpg",
+      "https://pbs.twimg.com/media/HZPWqmhXUAA2N2P.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796972554311-tygzkd",
+    "source": "x",
+    "ts": "2026-12-11T07:02:34.311Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T07:00:02.000Z",
+    "reason": "No notable move in the tweet provided.",
+    "text": "🇺🇸 JUST IN: Kroger, the largest traditional supermarket chain in the U.S, faces congressional scrutiny over plans to cut 3,000 American jobs while hiring in India.\n\nKroger $KR plans to eliminate approximately 37% of its corporate workforce over the next three years and has",
+    "url": "https://x.com/coinbureau/status/2131282845423255890"
+  },
+  {
+    "id": "x-1796972558659-zo5j8f",
+    "source": "x",
+    "ts": "2026-12-11T07:02:38.659Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-11T06:52:17.000Z",
+    "reason": "Specific institutional move with potential impact on the token economy.",
+    "text": "LATEST: Cardano proposes to raise its treasury cap to 520M $ADA.",
+    "url": "https://x.com/BSCNews/status/2131280894027878648",
+    "images": [],
     "video": null
   }
 ]
