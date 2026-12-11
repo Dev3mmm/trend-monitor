@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796827934283-f51953",
-    "source": "x",
-    "ts": "2026-12-09T14:52:14.283Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-09T14:48:58.000Z",
-    "reason": "Vague opinion with no factual claim",
-    "text": "AI will take your job long before it takes your Bitcoin.",
-    "url": "https://x.com/saylor/status/2130676081732788502"
-  },
-  {
-    "id": "x-1796827936825-l3jt81",
-    "source": "x",
-    "ts": "2026-12-09T14:52:16.825Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-09T14:47:10.000Z",
-    "reason": "Price is well outside the recent trading range, a genuine breakout.",
-    "text": "JUST IN: Bitcoin surges back above $50,000.\n\nMore than $250,000,000,000 worth of crypto shorts liquidated in the past 24 hours.",
-    "url": "https://x.com/coinbureau/status/2130675626491461942",
-    "images": [
-      "https://pbs.twimg.com/media/HZGuLCDakAAdp66.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796827939268-21u8bn",
     "source": "x",
     "ts": "2026-12-09T14:52:19.268Z",
@@ -7837,5 +7806,37 @@
     "reason": "No notable crypto-related event or data point.",
     "text": "🚨 NEW: Google Senior Software Engineer Jeff Klingner resigns over the company's broken pledge on AI for autonomous weapons and the breakneck speed of frontier AI development.",
     "url": "https://x.com/Cointelegraph/status/2131215075813818580"
+  },
+  {
+    "id": "x-1796958130908-e8qruy",
+    "source": "x",
+    "ts": "2026-12-11T03:02:10.908Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T03:00:44.000Z",
+    "reason": "No notable news, the tweet is just a list of headlines without specific details.",
+    "text": "🗞️ Need to catch up on the news? Here's our top 10 from today:\n\n🔸 Tron founder Justin Sun says a California federal court ordered WLFI and its lawyers to pay some of his legal costs for failing to disclose the firm's foreign ownership.\n\n🔹 Microsoft rushes out an emergency fix",
+    "url": "https://x.com/Cointelegraph/status/2131222624768327790",
+    "images": [
+      "https://pbs.twimg.com/media/HZOfrFXXwAACBwF.jpg",
+      "https://pbs.twimg.com/media/HZOfreWXwAAIflg.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796958135795-qw7mhx",
+    "source": "x",
+    "ts": "2026-12-11T03:02:15.795Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T03:00:04.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "\"Those will become more liquid in my mind because of perps.\"\n\n@PeterJennings88 sees pre-IPO perps on venues like Hyperliquid and Lighter opening up mature private companies, after SpaceX and Anthropic traded heavily before their IPOs.",
+    "url": "https://x.com/DecryptMedia/status/2131222455461314785"
   }
 ]
