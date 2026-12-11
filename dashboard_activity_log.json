@@ -1,43 +1,5 @@
 [
   {
-    "id": "x-1796883785000-ve8il3",
-    "source": "x",
-    "ts": "2026-12-10T06:23:05.000Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-10T06:15:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🇺🇸 LATEST: Senator Cynthia Lummis introduce a bill called the Hard Fork Oversight and Limited Disposition Act, or \"HOLD\".\n\nThe bill aims to protect crypto ETP investors if a blockchain network ever splits. \n\nIt would require single-asset spot ETP issuers to disclose their fork",
-    "url": "https://x.com/coinbureau/status/2130909124292423718",
-    "images": [
-      "https://pbs.twimg.com/media/HZJ87X2bwAAibwU.jpg",
-      "https://pbs.twimg.com/media/HZJ9gyxaoAAMzWV.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796884312752-bammi1",
-    "source": "x",
-    "ts": "2026-12-10T06:31:52.752Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T06:30:41.000Z",
-    "reason": "Crypto-related news, but insufficient information for verification.",
-    "text": "🚨 LATEST: Nscale halts work on a crucial Anthropic data center in West Virginia amid a worsening cash crunch, per Bloomberg.",
-    "url": "https://x.com/Cointelegraph/status/2130913071463870806",
-    "images": [
-      "https://pbs.twimg.com/media/HZKGI0FW4AA61z7.png",
-      "https://pbs.twimg.com/media/HZKGJM2XgAASVRC.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796884314740-jl9ndb",
     "source": "x",
     "ts": "2026-12-10T06:31:54.740Z",
@@ -7866,5 +7828,37 @@
       "https://pbs.twimg.com/media/HZRt6wkWIAAp9Zl.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797013920711-tbunmy",
+    "source": "x",
+    "ts": "2026-12-11T18:32:00.711Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T18:30:44.000Z",
+    "reason": "Specific and notable statement from a key figure in the crypto industry.",
+    "text": "🔥 UPDATE: Binance CEO Richard Teng says quantum computing is not an immediate threat to users.",
+    "url": "https://x.com/Cointelegraph/status/2131456665677402487",
+    "images": [
+      "https://pbs.twimg.com/media/HZR0iG7XIAEthes.png",
+      "https://pbs.twimg.com/media/HZR0ihEXQAENUYo.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797013925693-69jiws",
+    "source": "x",
+    "ts": "2026-12-11T18:32:05.693Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T18:30:01.000Z",
+    "reason": "No notable crypto-related news or use of crypto mentioned.",
+    "text": "DeepMind's New AI Model Cut Line Overloads 31% on a Synthetic Power Grid, Matching a Traditional Optimizer 100 to 1,000 Times Faster.\n\nIt tested the models on synthetic data modeled on realistic US grids and says they need expert offline testing before control-room use.",
+    "url": "https://x.com/DecryptMedia/status/2131456484525720034"
   }
 ]
