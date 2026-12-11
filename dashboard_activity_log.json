@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1796876520476-qj9m4f",
-    "source": "x",
-    "ts": "2026-12-10T04:22:00.476Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T04:20:12.000Z",
-    "reason": "No notable move, Vitalik's warning is a vague opinion without a price or specific event.",
-    "text": "LATEST: Vitalik Buterin warns Ethereum $ETH must harden its core for the next 100 years.",
-    "url": "https://x.com/BSCNews/status/2130880236497879544"
-  },
-  {
-    "id": "x-1796877134285-sc5j3i",
-    "source": "x",
-    "ts": "2026-12-10T04:32:14.285Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T04:30:32.000Z",
-    "reason": "No notable move in the price or any specific event is mentioned.",
-    "text": "🔥 NEW: Bitwise CIO Matt Hougan says last week's AI cryptography breakthrough actually leaves crypto in \"the best of all possible worlds.\"\n\nHis view: leading blockchains that deliver post-quantum upgrades over the next 6-12 months will emerge stronger than ever and push the",
-    "url": "https://x.com/Cointelegraph/status/2130882833967137048"
-  },
-  {
-    "id": "x-1796878341733-f48wf4",
-    "source": "x",
-    "ts": "2026-12-10T04:52:21.733Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-10T04:46:16.000Z",
-    "reason": "XRP-backed business financing pilot on Canton Network.",
-    "text": "XRP And Canton Bring a New $1T Market Into Focus\n\nZeconomy (@zeconomy_x) says it has completed the first XRP-backed business financing pilot on Canton Network (@CantonNetwork) canton-network:native.\n\nA U.S. subcontractor received funding against an unpaid invoice, with $XRP",
-    "url": "https://x.com/BSCNews/status/2130886794493522305",
-    "images": [
-      "https://pbs.twimg.com/media/HZJuBpIb0AAiSQ9.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796878946865-3lf9m3",
     "source": "x",
     "ts": "2026-12-10T05:02:26.865Z",
@@ -7848,5 +7804,55 @@
     "reason": "No notable move or specific event described.",
     "text": "@elonmusk @cb_doge 😈",
     "url": "https://x.com/elonmusk/status/2131437179297841634"
+  },
+  {
+    "id": "x-1797010327548-k2e5ks",
+    "source": "x",
+    "ts": "2026-12-11T17:32:07.548Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-11T17:31:02.000Z",
+    "reason": "Price movement outside recent range indicates a significant change in market sentiment.",
+    "text": "🔥 UPDATE: Exchanges record net outflows of 28K $BTC since its Dec. 5 low, reversing the largest exchange inflows since July 2022.",
+    "url": "https://x.com/Cointelegraph/status/2131441643077140661",
+    "images": [
+      "https://pbs.twimg.com/media/HZRm3f-W8AAWAwn.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797010331281-a8gdtt",
+    "source": "x",
+    "ts": "2026-12-11T17:32:11.281Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T17:30:00.000Z",
+    "reason": "No notable move or specific, verifiable information provided.",
+    "text": "BlackRock Paper Says Ethereum and Its Layer 2s Account for Just Over Half of Stablecoins and Tokenized RWAs.\n\nIt puts tokenized real-world assets at about $31 billion and stablecoins at about $300 billion as of October 2026, only a small fraction of traditional markets.",
+    "url": "https://x.com/DecryptMedia/status/2131441383416234248"
+  },
+  {
+    "id": "x-1797010335400-78ya8e",
+    "source": "x",
+    "ts": "2026-12-11T17:32:15.400Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-11T17:24:52.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨 BREAKING: Crypto casino @MetaWin currently has the best Fury vs Joshua odds\n\nThey also have Super Boost odds on Fury to win\n\nA $20 bet on Fury would usually win you $12.60, with the Super Boost it wins $40!",
+    "url": "https://x.com/BSCNews/status/2131440088751960541",
+    "images": [
+      "https://pbs.twimg.com/media/HZRlaEqXwAANenB.jpg",
+      "https://pbs.twimg.com/media/HZRlddPWUAA3leN.jpg"
+    ],
+    "video": null
   }
 ]
