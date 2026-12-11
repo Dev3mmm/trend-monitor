@@ -1,67 +1,5 @@
 [
   {
-    "id": "x-1796824328149-ny8z94",
-    "source": "x",
-    "ts": "2026-12-09T13:52:08.149Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-09T13:51:00.000Z",
-    "reason": "No notable move or specific event is clearly stated.",
-    "text": "PI is bracing for large unlocks... \n\nPi Network (@PiCoreTeam) has set the unlock schedule for 17.42 million $PI coins: 5.40 million Pi on December 10, 6.59 million Pi on December 11, and 5.43 million Pi on December 12.\n\nThe asset will be spendable only after users claim it in",
-    "url": "https://x.com/BSCNews/status/2130661492601356362"
-  },
-  {
-    "id": "x-1796824913740-j1r44k",
-    "source": "x",
-    "ts": "2026-12-09T14:01:53.740Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-09T14:00:03.000Z",
-    "reason": "No notable crypto-related news.",
-    "text": "Samsung Agrees to Buy Data Center Cooling Firm Modexus for About $14.5 Billion.\n\nThe deal is expected to close in mid-2027, subject to Modexus shareholder and regulatory approvals, and pairs Modexus in North America with FläktGroup in Europe.",
-    "url": "https://x.com/DecryptMedia/status/2130663770171277666"
-  },
-  {
-    "id": "x-1796824917848-gb3cwi",
-    "source": "x",
-    "ts": "2026-12-09T14:01:57.848Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-09T13:55:28.000Z",
-    "reason": "Starknet's announcement of a testnet launch is a notable move in the blockchain space.",
-    "text": "🔥 JUST IN: Starknet announces its L1 testnet will launch in 40 days, making its L1 code publicly available.",
-    "url": "https://x.com/Cointelegraph/status/2130662617169506410",
-    "images": [
-      "https://pbs.twimg.com/media/HZGiW2uWsAACv8O.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796825553050-gmb5b6",
-    "source": "x",
-    "ts": "2026-12-09T14:12:33.050Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-09T14:04:00.000Z",
-    "reason": "Specific, verifiable institutional and technological development in crypto infrastructure.",
-    "text": "InterLink Plans Post-Quantum Cryptography Across Its Base Layer\n\n@Inter_Link is developing post-quantum cryptographic primitives to integrate into the base layer infrastructure and safeguard ledger state against future quantum decryption techniques. \n\nThis roadmap involves",
-    "url": "https://x.com/BSCNews/status/2130664764720435301",
-    "images": [
-      "https://pbs.twimg.com/media/HZGjh2AXEAENmTp.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796825557921-77r44r",
     "source": "x",
     "ts": "2026-12-09T14:12:37.921Z",
@@ -7822,6 +7760,71 @@
     "ageMin": 9,
     "originTimestamp": "2026-12-11T00:23:02.000Z",
     "reason": "On-chain exploit alert for Ledger users regarding potential Bitcoin Taproot address drain.",
+    "text": "🚨 ALERT: Satflow co-founder Robert Clarke urges Ledger users to update their devices after several Bitcoin Taproot addresses were drained.\n\nLedger has yet to confirm the flaw.",
+    "url": "https://x.com/Cointelegraph/status/2131182937613689265",
+    "images": [
+      "https://pbs.twimg.com/media/HZN7lmAXMAAjLIo.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796949795283-5vvb7b",
+    "source": "x",
+    "ts": "2026-12-11T00:43:15.283Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-11T00:40:55.000Z",
+    "reason": "Appointment of CTO with focus on Post-Quantum Consensus Research.",
+    "text": "Aptos Labs Appoints Alexander Spiegelman as CTO, Prioritizes Post-Quantum Consensus Research\n\nAptos Labs co-founder and CEO Avery Ching announced the appointment of Alexander Spiegelman (Sasha) as CTO, overseeing technical decisions, security priorities and network architecture.",
+    "url": "https://x.com/WuBlockchain/status/2131187437649191373",
+    "images": [
+      "https://pbs.twimg.com/media/HZN_rFPbEAAU07-.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1796949798505-je9bkq",
+    "source": "x",
+    "ts": "2026-12-11T00:43:18.505Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-11T00:34:00.000Z",
+    "reason": "Reasonable suspicion of potential internal control weakness.",
+    "text": "🚨JUST IN: @Binance bans employees from bringing work laptops on business trips, per Semafor.",
+    "url": "https://x.com/BSCNews/status/2131185696643694828",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1796949801998-uu7dii",
+    "source": "x",
+    "ts": "2026-12-11T00:43:21.998Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-11T00:30:01.000Z",
+    "reason": "No notable crypto-related event or use of crypto technology mentioned.",
+    "text": "🚨 LATEST: Anthropic CEO Dario Amodei says leaders like Jensen Huang and Mark Zuckerberg underestimate how unpredictable AI systems are.\n\n\"The issue is that this is a more complex and unpredictable technology.\"",
+    "url": "https://x.com/Cointelegraph/status/2131184693232230674"
+  },
+  {
+    "id": "x-1796949806197-mg3b66",
+    "source": "x",
+    "ts": "2026-12-11T00:43:26.197Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Cointelegraph",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-11T00:23:02.000Z",
+    "reason": "Ethereum update: ETH is well inside its recent price range.",
     "text": "🚨 ALERT: Satflow co-founder Robert Clarke urges Ledger users to update their devices after several Bitcoin Taproot addresses were drained.\n\nLedger has yet to confirm the flaw.",
     "url": "https://x.com/Cointelegraph/status/2131182937613689265",
     "images": [
