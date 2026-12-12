@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796926326119-pac2lq",
-    "source": "x",
-    "ts": "2026-12-10T18:12:06.119Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-10T18:07:02.000Z",
-    "reason": "CEO's statement about leaving bounty funds public for a year suggests a significant event.",
-    "text": "JUST IN: BitGo CEO Mike Belshe says they are leaving the 100 BTC in the public AI-hack bounty wallet 👀\n\n“We’re gonna leave them there for foreseeable future. We don’t see any reason to move them...I guess at this point we’ll let it go for a year.” 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2131088315902243219",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2131088255768473600/vid/avc1/1276x720/VrwQYWUjbudzqvCs.mp4?tag=29",
-      "duration": 144,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131088255768473600/img/zfiF8lN9bg6AbDoJ.jpg"
-    }
-  },
-  {
-    "id": "x-1796926328334-kp3912",
-    "source": "x",
-    "ts": "2026-12-10T18:12:08.334Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-10T18:07:00.000Z",
-    "reason": "New DeFi product launch with low fees and seamless user experience.",
-    "text": "🤖 JUST IN: @MaestroBots launches Maestro One on @arbitrum ($ARB). Users can trade inside Telegram with no bridging and no gas fees.",
-    "url": "https://x.com/BSCNews/status/2131088304762388596",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796926330242-ugp9o9",
-    "source": "x",
-    "ts": "2026-12-10T18:12:10.242Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-10T18:04:04.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "For the first time, basically in the last 14 years, I was actually net short Bitcoin for a stretch.\"\n\n@PeterJennings88 weighing whether to buy back in, and why he thinks Bitcoin's catalysts now skew to the upside.",
-    "url": "https://x.com/DecryptMedia/status/2131087568666075149"
-  },
-  {
     "id": "x-1796926982192-3o6job",
     "source": "x",
     "ts": "2026-12-10T18:23:02.192Z",
@@ -7716,5 +7666,49 @@
       "https://pbs.twimg.com/media/HZWs3hnaAAAUkba.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797100344105-195c72",
+    "source": "x",
+    "ts": "2026-12-12T18:32:24.105Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-12T18:31:03.000Z",
+    "reason": "Large ETH staking imbalance highlighting potential liquidity issues.",
+    "text": "🚨 BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.\n\nAbout 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.",
+    "url": "https://x.com/Cointelegraph/status/2131819133964530079",
+    "images": [
+      "https://pbs.twimg.com/media/HZW-M2nW8AAEuTV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797100348658-091efv",
+    "source": "x",
+    "ts": "2026-12-12T18:32:28.658Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-12T18:30:00.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🚨 Microsoft President Brad Smith says humanity has \"lost control\" of AI in cybersecurity.\n\nHe says one person with over 1,000 AI agents did in hours or a day what once took \"a powerful nation state, weeks or even a month.\"\n\n\"AI has really collapsed the barrier to entry for these",
+    "url": "https://x.com/coinbureau/status/2131818868922536437"
+  },
+  {
+    "id": "x-1797100352583-i9vyrd",
+    "source": "x",
+    "ts": "2026-12-12T18:32:32.583Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-12T18:22:46.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "@peterrhague Interviewers like this are just actors on a stage. Their questions were written by others and they just read off the teleprompter like Anchorman 😂",
+    "url": "https://x.com/elonmusk/status/2131817064893383107"
   }
 ]
