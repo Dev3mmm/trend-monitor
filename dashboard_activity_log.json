@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1796908983792-g3k0s1",
-    "source": "x",
-    "ts": "2026-12-10T13:23:03.792Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-10T13:15:50.000Z",
-    "reason": "Coinbase's commitment to quantum-resistant Bitcoin storage is notable institutional action.",
-    "text": "🔥 JUST IN: Coinbase expects 100% of Bitcoin stored on its platform to be quantum-resistant by Jan. 19, 2027.",
-    "url": "https://x.com/Cointelegraph/status/2131015032561431014",
-    "images": [
-      "https://pbs.twimg.com/media/HZLi3_bXoAA96S5.jpg",
-      "https://pbs.twimg.com/media/HZLi4NoWcAAffn-.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796908988283-hsrqt2",
     "source": "x",
     "ts": "2026-12-10T13:23:08.283Z",
@@ -7789,6 +7770,24 @@
     "text": "🔺 NOW: About 47% of all $AVAX is staked on Avalanche (@avax), across 601 validators and more than 51,000 delegators.",
     "url": "https://x.com/BSCNews/status/2131574760199143836",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797043340948-soo0i6",
+    "source": "x",
+    "ts": "2026-12-12T02:42:20.948Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-12T02:40:00.000Z",
+    "reason": "Post-quantum cryptography adoption by a financial institution.",
+    "text": "Did Canton Just See its First Post-Quantum Transaction?\n\nWith the @CantonFdn scheduled to turn on ML-DSA-65 post-quantum signatures on @CantonNetwork on December 19...\n\n... @Greywick_hq decided to run a private Canton network where ML-DSA-65 was the only signing scheme allowed,",
+    "url": "https://x.com/BSCNews/status/2131579793439138037",
+    "images": [
+      "https://pbs.twimg.com/media/HZRLbK7XwAAW6CM.jpg"
+    ],
     "video": null
   }
 ]
