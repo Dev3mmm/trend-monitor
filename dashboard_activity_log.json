@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796932460237-6wgyoq",
-    "source": "x",
-    "ts": "2026-12-10T19:54:20.237Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-10T19:47:15.000Z",
-    "reason": "Not enough context to verify the claim without more information.",
-    "text": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
-    "url": "https://x.com/DecryptMedia/status/2131113533911761243",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796932463743-31bjrh",
     "source": "x",
     "ts": "2026-12-10T19:54:23.743Z",
@@ -7709,5 +7693,18 @@
     "url": "https://x.com/BSCNews/status/2131896127721279963",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797119536284-eupoz1",
+    "source": "x",
+    "ts": "2026-12-12T23:52:16.284Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-12T23:45:00.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "JUST IN: Alice Huang, at the center of the Nvidia $NVDA scandal, and her family are linked to at least 45 Chinese firms, per Reuters.\n\nThe firms are investment companies and data center operators tied to her, her husband and her sister.\n\nShe kept running one of them, Shanghai's",
+    "url": "https://x.com/coinbureau/status/2131898141137858681"
   }
 ]
