@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1796927600303-3jifev",
-    "source": "x",
-    "ts": "2026-12-10T18:33:20.303Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T18:32:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "SingularityNET's Omega Hive is headed for ASI Chain\n\nOmega Hive is an open-source platform by @SingularityNET where teams of AI agents work with people. It opened this week as an invite-only alpha.\n\nWhen an agent gets something wrong, users can trace the mistake to the belief",
-    "url": "https://x.com/BSCNews/status/2131094596738527540"
-  },
-  {
-    "id": "x-1796927602580-h83vdi",
-    "source": "x",
-    "ts": "2026-12-10T18:33:22.580Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 71,
-    "originTimestamp": "2026-12-10T17:21:36.000Z",
-    "reason": "Generic opinion without factual claim or new information.",
-    "text": "Log Scale Investments CEO Mike Flaum on why the Bitcoin narrative has to change:\n\n\"Even if the quantum threat is not real, the narrative itself has to change.\"\n\n\"If Bitcoin is good for an individual, which I believe that's the case, it's good for a company also.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2131094547405177035"
-  },
-  {
     "id": "x-1796927605773-0nit2b",
     "source": "x",
     "ts": "2026-12-10T18:33:25.773Z",
@@ -7707,5 +7681,37 @@
     "reason": "No notable crypto-related content.",
     "text": "🇺🇸 JUST IN: President Trump has ordered federal agencies to use \"Super Intelligence\" to find every system hackers can reach within 30 days.\n\nThe memo, NSPM-19, covers every civilian agency system that can be reached from the internet, including the ones that run physical",
     "url": "https://x.com/coinbureau/status/2131830193392377943"
+  },
+  {
+    "id": "x-1797103951927-du7cq5",
+    "source": "x",
+    "ts": "2026-12-12T19:32:31.927Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-12T19:31:00.000Z",
+    "reason": "Notable statement from a high-level Tether executive about Bitcoin's future technology support.",
+    "text": "🔥 NEW: Tether CEO Paolo Ardoino says Bitcoin will support post-quantum cryptography soon, and nobody is disputing that it should.",
+    "url": "https://x.com/Cointelegraph/status/2131834221400375666",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797103954734-hq0y7c",
+    "source": "x",
+    "ts": "2026-12-12T19:32:34.734Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-12T19:24:00.000Z",
+    "reason": "Exploit of sending coins to a wrong address",
+    "text": "🚨 BREAKING: An early Bitcoin holder just lost 23.2 $BTC (~$1.1M) by sending it to a wrongly formatted address.",
+    "url": "https://x.com/BSCNews/status/2131832458148540541",
+    "images": [],
+    "video": null
   }
 ]
