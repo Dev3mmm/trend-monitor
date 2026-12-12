@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1796911983732-5crv2n",
-    "source": "x",
-    "ts": "2026-12-10T14:13:03.732Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-10T14:00:44.000Z",
-    "reason": "Notable institutional move in cryptocurrency security technology.",
-    "text": "Aptos Turns On Post-Quantum Signatures on Testnet Under AIP-137.\n\nAccounts can opt in to the NIST-standardized SLH-DSA scheme without changing addresses or moving funds, and a governance vote on mainnet activation is next.",
-    "url": "https://x.com/DecryptMedia/status/2131026332297654356",
-    "images": [
-      "https://pbs.twimg.com/media/HZLs5I8WQAEVc-r.png",
-      "https://pbs.twimg.com/media/HZLtIbMW8AAiOc4.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796911989413-yw3nrb",
     "source": "x",
     "ts": "2026-12-10T14:13:09.413Z",
@@ -7782,5 +7763,18 @@
     "url": "https://x.com/BSCNews/status/2131635913147220384",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797057729362-7fteu6",
+    "source": "x",
+    "ts": "2026-12-12T06:42:09.362Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-12T06:41:00.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "ICYMI: $FET @Fetch_ai's ASI:One product just got the ultimate hype-man in boxing legend @Tyson_Fury. Here's what we know so far...",
+    "url": "https://x.com/BSCNews/status/2131640443142070776"
   }
 ]
