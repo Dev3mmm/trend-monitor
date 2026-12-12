@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796925743618-j0rqiz",
-    "source": "x",
-    "ts": "2026-12-10T18:02:23.618Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T18:01:09.000Z",
-    "reason": "Noise: Generic news without crypto-specific implications.",
-    "text": "🚨 BIG: A foreign adversary has breached two US Cyber Command networks, according to NBC News.",
-    "url": "https://x.com/Cointelegraph/status/2131086833622634525"
-  },
-  {
-    "id": "x-1796925746504-oo7cpx",
-    "source": "x",
-    "ts": "2026-12-10T18:02:26.504Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-10T17:55:00.000Z",
-    "reason": "Stablecoin supply reaching a significant milestone.",
-    "text": "💵 JUST IN: @Ripple's stablecoin $RLUSD passed $3 billion in supply for the first time, per DefiLlama.",
-    "url": "https://x.com/BSCNews/status/2131085284691341454",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796926317453-3pgfx1",
     "source": "x",
     "ts": "2026-12-10T18:11:57.453Z",
@@ -7713,5 +7684,39 @@
       "https://pbs.twimg.com/media/HZWvzjkb0AETNhD.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797098535872-zmgszi",
+    "source": "x",
+    "ts": "2026-12-12T18:02:15.872Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-12T18:00:33.000Z",
+    "reason": "No notable move or concrete information provided.",
+    "text": "What was your first crypto transaction that wasn't a trade?",
+    "url": "https://x.com/binance/status/2131811458887409831"
+  },
+  {
+    "id": "x-1797098541584-y18lrm",
+    "source": "x",
+    "ts": "2026-12-12T18:02:21.584Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-12T18:00:00.000Z",
+    "reason": "Venezuelan citizens are swapping their local currency for USDT due to high inflation.",
+    "text": "Why Venezuelans Swap Their Paycheck for USDT Right Away\n\nFabián Salazar @FabianOnChain, who leads Conflux Network's Latin America business, said on WuBlockchain Podcast that Venezuelans do not want to hold their own currency. He said inflation in Venezuela is very high, with the",
+    "url": "https://x.com/WuBlockchain/status/2131811318978285908",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2131576906944532480/vid/avc1/1280x720/ADTJ5ZMY7_SG_q13.mp4?tag=29",
+      "duration": 86,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131576906944532480/img/CxVpkNIzzn0-Ev23.jpg"
+    }
   }
 ]
