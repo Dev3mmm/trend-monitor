@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1796931130491-aheyms",
-    "source": "x",
-    "ts": "2026-12-10T19:32:10.491Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T19:30:32.000Z",
-    "reason": "Exploit of a significant amount of Bitcoin addresses without public keys",
-    "text": "🚨 UPDATE: Galaxy Research reports that at least 600,000 $BTC has been moved to addresses with no exposed public keys since the NSA alert on December 2.",
-    "url": "https://x.com/Cointelegraph/status/2131109329717584254",
-    "images": [
-      "https://pbs.twimg.com/media/HZM4ot9XsAAgGIO.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796931136255-9it0qg",
     "source": "x",
     "ts": "2026-12-10T19:32:16.255Z",
@@ -7709,5 +7691,18 @@
       "https://pbs.twimg.com/media/HZX1H6uWcAAkozF.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797115334931-hjjsiq",
+    "source": "x",
+    "ts": "2026-12-12T22:42:14.931Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-12T22:35:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "🚨 NEWS: Japan's SBI VC Trade will let customers borrow yen against their $XRP, $BTC and $ETH, launching in 2027.",
+    "url": "https://x.com/BSCNews/status/2131880525019148360"
   }
 ]
