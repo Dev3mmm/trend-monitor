@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796909554823-4bcp3n",
-    "source": "x",
-    "ts": "2026-12-10T13:32:34.823Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-10T13:31:49.000Z",
-    "reason": "No notable crypto-related event or movement mentioned.",
-    "text": "BREAKING: 🇺🇸 Monthly CPI inflation comes in at -0.1%, in line with expectations",
-    "url": "https://x.com/BitcoinMagazine/status/2131019055876264309"
-  },
-  {
-    "id": "x-1796909558230-wplwob",
-    "source": "x",
-    "ts": "2026-12-10T13:32:38.230Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-10T13:28:49.000Z",
-    "reason": "Notable number of validators for Algorand token.",
-    "text": "DATA: Per Chainspect, @Algorand ($ALGO) had 1,571 validators on Tuesday, its highest in 30 days.",
-    "url": "https://x.com/BSCNews/status/2131018298498113942",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796910140157-mwv2kg",
     "source": "x",
     "ts": "2026-12-10T13:42:20.157Z",
@@ -7789,5 +7760,34 @@
     "url": "https://x.com/elonmusk/status/2131583150673322473",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797046339762-94ge6z",
+    "source": "x",
+    "ts": "2026-12-12T03:32:19.762Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-12T03:30:58.000Z",
+    "reason": "Goldman Sachs cancels a significant BTC-related product launch.",
+    "text": "🚨 JUST IN: Goldman Sachs pulled its Bitcoin Premium Income ETF a day before it could go live.\n\nTurns out buying NEOS for $2.25B already came with a $BTC income ETF on the shelf.",
+    "url": "https://x.com/Cointelegraph/status/2131592619968889134",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797046343822-8i4qwt",
+    "source": "x",
+    "ts": "2026-12-12T03:32:23.822Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-12T03:22:00.000Z",
+    "reason": "No notable move in hash rate.",
+    "text": "⛏️ NOW: Bitcoin's $BTC hashrate has climbed back to about 965 EH/s after falling to 811 EH/s in mid-November.",
+    "url": "https://x.com/BSCNews/status/2131590362955485518"
   }
 ]
