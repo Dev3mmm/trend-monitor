@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796910153940-snnls1",
-    "source": "x",
-    "ts": "2026-12-10T13:42:33.940Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-10T13:31:50.000Z",
-    "reason": "US inflation data is a significant economic indicator.",
-    "text": "🇺🇸 BREAKING: US inflation comes in at 3.7%, in line with expectations.",
-    "url": "https://x.com/Cointelegraph/status/2131019056606220656",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796910158085-qtwytv",
-    "source": "x",
-    "ts": "2026-12-10T13:42:38.085Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-10T13:31:49.000Z",
-    "reason": "No relation to cryptocurrencies or crypto markets.",
-    "text": "BREAKING: 🇺🇸 Monthly CPI inflation comes in at -0.1%, in line with expectations",
-    "url": "https://x.com/BitcoinMagazine/status/2131019055876264309"
-  },
-  {
     "id": "x-1796910163307-4rk2fp",
     "source": "x",
     "ts": "2026-12-10T13:42:43.307Z",
@@ -7787,6 +7758,40 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "A must-read for anyone on the @Cardano community. A massive change could be coming impacting how Treasury $ADA is used...",
     "url": "https://x.com/BSCNews/status/2131601939465208076",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797049917292-smfss4",
+    "source": "x",
+    "ts": "2026-12-12T04:31:57.292Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-12T04:31:02.000Z",
+    "reason": "That's the fastest pace since the FTX bottom in late 2022.",
+    "text": "🔥 NEW: Retail is buying the crash, per Glassnode. Wallets with under 1 $BTC stacked 17K BTC in two weeks, over $800M.\n\nThat's the fastest pace since the FTX bottom in late 2022.",
+    "url": "https://x.com/Cointelegraph/status/2131607738350260362",
+    "images": [
+      "https://pbs.twimg.com/media/HZT97_NWoAAk30a.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797049920236-zv2b0g",
+    "source": "x",
+    "ts": "2026-12-12T04:32:00.236Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-12T04:29:00.000Z",
+    "reason": "On-chain data point with a significant change in stablecoin supply.",
+    "text": "💵 DATA: Total stablecoin supply rose four days in a row through Thursday, adding about $2.6 billion, per DefiLlama.",
+    "url": "https://x.com/BSCNews/status/2131607224086618611",
     "images": [],
     "video": null
   }
