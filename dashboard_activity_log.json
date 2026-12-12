@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796916914423-lqgegu",
-    "source": "x",
-    "ts": "2026-12-10T15:35:14.423Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-10T15:30:01.000Z",
-    "reason": "No notable move in crypto prices related to the consumer price index.",
-    "text": "US Consumer Prices Fall 0.1% in November, First Monthly Drop Since June.\n\nGasoline fell 8.6%, the largest contributor to the decline, while prices rose 3.7% year over year and core prices excluding food and energy rose 2.9%, the Bureau of Labor Statistics said.",
-    "url": "https://x.com/DecryptMedia/status/2131048800877740513"
-  },
-  {
-    "id": "x-1796916918803-c7fwg7",
-    "source": "x",
-    "ts": "2026-12-10T15:35:18.803Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-10T15:28:00.000Z",
-    "reason": "New use of a stablecoin by a major financial institution.",
-    "text": "NEW: @FlareNetworks is powering @UpholdInc's $XRP backed loans.",
-    "url": "https://x.com/BSCNews/status/2131048291182039468",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796916923832-7rtblx",
-    "source": "x",
-    "ts": "2026-12-10T15:35:23.832Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-10T15:20:29.000Z",
-    "reason": "Notable influencer Vitalik Buterin's insights on Bitcoin upgrades.",
-    "text": "⚡️ INSIGHT: Vitalik Buterin weighs in on Bitcoin’s post-quantum upgrade debate, advocating for SHRINCS signature support and user choice over mandatory security mechanisms.",
-    "url": "https://x.com/Cointelegraph/status/2131046402050416700",
-    "images": [
-      "https://pbs.twimg.com/media/HZL_Z2BXEAE-rar.png",
-      "https://pbs.twimg.com/media/HZL_aIMX0AAU1yw.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796917357119-rx4sm5",
     "source": "x",
     "ts": "2026-12-10T15:42:37.119Z",
@@ -7746,5 +7698,54 @@
     "reason": "No concrete price or specific event mentioned.",
     "text": "TODAY: CryptoQuant CEO says \"Quantum-resistant Bitcoin is coming\".",
     "url": "https://x.com/BSCNews/status/2131753437570449409"
+  },
+  {
+    "id": "x-1797086518799-6iglvs",
+    "source": "x",
+    "ts": "2026-12-12T14:41:58.799Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-12T14:39:11.000Z",
+    "reason": "US spot BTC ETFs saw significant inflows for the first time in months.",
+    "text": "🚨 BIG: The US spot BTC ETFs saw their first weekly net inflow since late October with almost $570.9M in net weekly inflows.",
+    "url": "https://x.com/Cointelegraph/status/2131760784107548795",
+    "images": [
+      "https://pbs.twimg.com/media/HZWJIq4WcAArNqB.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797086521499-rn2t2g",
+    "source": "x",
+    "ts": "2026-12-12T14:42:01.499Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-12T14:33:00.000Z",
+    "reason": "New use of a token/stablecoin and significant technological advancement.",
+    "text": "Aptos Promises Post-Quantum Accounts By End of Month!\n\n@Aptos has shared that new @AptosLabs CTO @SashaSpiegelman is working toward PQ accounts on $APT \"by the end of the year\".\n\nIt will then add post-quantum consensus in Q1 2027.",
+    "url": "https://x.com/BSCNews/status/2131759226137747711",
+    "images": [
+      "https://pbs.twimg.com/media/HZU9ZwcX0AAE2qj.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797086523817-ylqey3",
+    "source": "x",
+    "ts": "2026-12-12T14:42:03.817Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "ZachXBT",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-12T14:31:29.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "@shaneqiu Talking about diseases when you are a cancer to the entire space with your $BTW 99% supply control market manipulation scam pump and dump to $45B FDV on CEXs like Binance Alpha, Bitget, Gate, etc while  all of your posts are larping association with projects or founders.",
+    "url": "https://x.com/zachxbt/status/2131758887594549758"
   }
 ]
