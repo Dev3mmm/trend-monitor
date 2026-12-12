@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796908999125-7ktx63",
-    "source": "x",
-    "ts": "2026-12-10T13:23:19.125Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-10T13:02:04.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Let's separate FACT from FEAR.\n\nCracking a single Bitcoin wallet today is IMPOSSIBLE.\n\nNO supercomputers can do it.\nNO quantum computers can do it.\nNO AI can do it.\n\nNOTHING that exists today.\n\nThe reason is simpler than you'd think.\n\nYour entire Bitcoin balance is protected by",
-    "url": "https://x.com/coinbureau/status/2131011567626154355"
-  },
-  {
-    "id": "x-1796909552203-de6ekj",
-    "source": "x",
-    "ts": "2026-12-10T13:32:32.203Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-10T13:31:50.000Z",
-    "reason": "Notable economic data point affecting financial markets.",
-    "text": "🇺🇸 BREAKING: US inflation comes in at 3.7%, in line with expectations.",
-    "url": "https://x.com/Cointelegraph/status/2131019056606220656",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796909554823-4bcp3n",
     "source": "x",
     "ts": "2026-12-10T13:32:34.823Z",
@@ -7789,5 +7760,34 @@
     "reason": "No notable move or specific event verification.",
     "text": "Boring Company adds two more stations in Vegas!",
     "url": "https://x.com/elonmusk/status/2131583150673322473"
+  },
+  {
+    "id": "x-1797044718614-zo0hqv",
+    "source": "x",
+    "ts": "2026-12-12T03:05:18.614Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-12T02:59:00.000Z",
+    "reason": "No notable move, price is well within the recent range.",
+    "text": "TRADING: @Aster_DEX's weekly volume surges +40% to $18.1 BILLION.",
+    "url": "https://x.com/BSCNews/status/2131584574899495382"
+  },
+  {
+    "id": "x-1797044722776-lujsfn",
+    "source": "x",
+    "ts": "2026-12-12T03:05:22.776Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Elon Musk",
+    "ageMin": 29,
+    "originTimestamp": "2026-12-12T02:36:31.000Z",
+    "reason": "Boring Company making significant expansion in Vegas, likely impacting local cryptocurrency infrastructure.",
+    "text": "Boring Company adds two more stations in Vegas!",
+    "url": "https://x.com/elonmusk/status/2131583150673322473",
+    "images": [],
+    "video": null
   }
 ]
