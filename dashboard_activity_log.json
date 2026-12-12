@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1796918624797-f74p9l",
-    "source": "x",
-    "ts": "2026-12-10T16:03:44.797Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T16:02:29.000Z",
-    "reason": "Specific claim about a technological advancement with implications for security.",
-    "text": "JUST IN: Strive CEO Matt Cole says “Every bitcoin Strive holds is already quantum resistant today.” 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2131056971193127101",
-    "images": [
-      "https://pbs.twimg.com/media/HZMIr4mW4AA-Cqr.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796918629858-6a7szy",
-    "source": "x",
-    "ts": "2026-12-10T16:03:49.858Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-10T16:00:30.000Z",
-    "reason": "Exploit involving Dolomite Finance protocol and significant user losses.",
-    "text": "🚨 UPDATE: Dolomite’s $75.3M USD1 pool has less than a cent available for withdrawals despite World Liberty Financial repaying 88% of its USD1 debt, @coindanslecoin reports.",
-    "url": "https://x.com/Cointelegraph/status/2131056473056694587",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796918636073-f2qudp",
-    "source": "x",
-    "ts": "2026-12-10T16:03:56.073Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-10T16:00:01.000Z",
-    "reason": "Coinbase's announcement about resistance to quantum attacks is a notable technical development in crypto security.",
-    "text": "Coinbase Expects All Bitcoin It Holds to Resist Quantum Attacks by Jan. 19, 2027, via Hashed Single-Use Wallets.\n\nCoinbase said this stops short of full post-quantum cryptography, and it expects 85% of assets it holds to be resistant by the end of February 2027.",
-    "url": "https://x.com/DecryptMedia/status/2131056348293198013",
-    "images": [
-      "https://pbs.twimg.com/media/HZLu8-OWwAANXbE.png",
-      "https://pbs.twimg.com/media/HZLvM58WMAAqmV0.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796918641518-brm280",
     "source": "x",
     "ts": "2026-12-10T16:04:01.518Z",
@@ -7752,6 +7699,48 @@
       "https://pbs.twimg.com/media/HZWM9e1XsAAb2DB.jpg",
       "https://pbs.twimg.com/media/HZWM-WgWEAA7IKx.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797088372191-jbneu6",
+    "source": "x",
+    "ts": "2026-12-12T15:12:52.191Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 115,
+    "originTimestamp": "2026-12-12T13:17:39.000Z",
+    "reason": "Noise, lacks concrete information.",
+    "text": "秃头是我知道最早就开始质疑的，前边的推文发了以后，又有小伙伴发了新的信息，当然真假我不知道，但从内容上来看确实是似曾相识。\n\n再一次我希望这并不是真的，只是群友的恶搞，因为我觉得一个交易所也好，项目也罢通过这种方式来拉踩，对于整个行业来说绝对不是好事。",
+    "url": "https://x.com/PhyrexNi/status/2131767676171370529"
+  },
+  {
+    "id": "x-1797088375344-eew0lj",
+    "source": "x",
+    "ts": "2026-12-12T15:12:55.344Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-12T15:06:24.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
+    "url": "https://x.com/DecryptMedia/status/2131767630646096046"
+  },
+  {
+    "id": "x-1797088379257-rky41x",
+    "source": "x",
+    "ts": "2026-12-12T15:12:59.257Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-12T15:02:00.000Z",
+    "reason": "New use of a token for real-world shopping payments",
+    "text": "🚨 InterLink (@inter_link) says $ITLG now powers real-world shopping on LinkersMap (@LinkersMap). Linkers can now pay for goods and services with $ITL and $ITLG.",
+    "url": "https://x.com/BSCNews/status/2131766524327477635",
+    "images": [],
     "video": null
   }
 ]
