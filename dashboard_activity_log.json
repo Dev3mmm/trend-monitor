@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796911354428-81a4vb",
-    "source": "x",
-    "ts": "2026-12-10T14:02:34.428Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T14:00:44.000Z",
-    "reason": "New use of a token/stablecoin with significant cryptographic implications.",
-    "text": "Aptos Turns On Post-Quantum Signatures on Testnet Under AIP-137.\n\nAccounts can opt in to the NIST-standardized SLH-DSA scheme without changing addresses or moving funds, and a governance vote on mainnet activation is next.",
-    "url": "https://x.com/DecryptMedia/status/2131026332297654356",
-    "images": [
-      "https://pbs.twimg.com/media/HZLs5I8WQAEVc-r.png",
-      "https://pbs.twimg.com/media/HZLtIbMW8AAiOc4.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796911359779-ax09e4",
-    "source": "x",
-    "ts": "2026-12-10T14:02:39.779Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-10T13:58:15.000Z",
-    "reason": "New use of a token for earning Pi.",
-    "text": "Pioneers can earn from the Pi Data Lab\n\nThe Pi Data Lab is available in the Pi browser and gives users access to third-party human-in-the-loop jobs to earn $Pi. \n\nAccording to @PiCoreTeam, access isn't for everyone; users need to complete KYC and connect their wallets to earn Pi,",
-    "url": "https://x.com/BSCNews/status/2131025706700210423",
-    "images": [
-      "https://pbs.twimg.com/media/HZLsjVqXQAAU50U.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796911364929-f7vwoh",
     "source": "x",
     "ts": "2026-12-10T14:02:44.929Z",
@@ -7793,5 +7756,31 @@
     "url": "https://x.com/BSCNews/status/2131618548858667248",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797053519643-s00pk9",
+    "source": "x",
+    "ts": "2026-12-12T05:31:59.643Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-12T05:30:58.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "⚡️️️️️️️ QUESTION: What would you do differently in 2026?",
+    "url": "https://x.com/Cointelegraph/status/2131622821579112665"
+  },
+  {
+    "id": "x-1797053522784-fzn7lv",
+    "source": "x",
+    "ts": "2026-12-12T05:32:02.784Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-12T05:30:00.000Z",
+    "reason": "No notable move in ETH price provided.",
+    "text": "Brian Armstrong: Crypto Will Become AI's Preferred Currency, Offering Mathematical Proofs and Guarantees That Fiat Cannot\n\nCoinbase CEO Brian Armstrong said cryptographic upgrades across blockchains are feasible and already well underway. He argued that blockchains and AI-enabled",
+    "url": "https://x.com/WuBlockchain/status/2131622577357435130"
   }
 ]
