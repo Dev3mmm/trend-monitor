@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1796925159821-jbzymb",
-    "source": "x",
-    "ts": "2026-12-10T17:52:39.821Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-10T17:47:45.000Z",
-    "reason": "Bitcoin price below a critical support level suggests a potential downside move.",
-    "text": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
-    "url": "https://x.com/DecryptMedia/status/2131083461385413116",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796925163346-p0x9r9",
-    "source": "x",
-    "ts": "2026-12-10T17:52:43.346Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-10T17:43:00.000Z",
-    "reason": "On-chain data point with specific token movement and quantity.",
-    "text": "📈 NOW: The @Cardano treasury has grown for 110 days in a row and now holds 1.44 billion $ADA.",
-    "url": "https://x.com/BSCNews/status/2131082265048600908",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796925743618-j0rqiz",
     "source": "x",
     "ts": "2026-12-10T18:02:23.618Z",
@@ -7714,5 +7682,36 @@
     "reason": "Advertisement",
     "text": "Before buying things for your business or home, ask Grok @Bot to research the best products and prices. \n\nIt will save you thousands of dollars immediately.",
     "url": "https://x.com/elonmusk/status/2131804590106431526"
+  },
+  {
+    "id": "x-1797097927828-cjh62o",
+    "source": "x",
+    "ts": "2026-12-12T17:52:07.828Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-12T17:47:00.000Z",
+    "reason": "No notable move, price increase is within the recent range.",
+    "text": "Investors Going All-In on $LTC ...\n\nThe number of wallets holding 1K and 1M @litecoin (sharks) has increased by +3.7% in the past five weeks.\n\nSantiment says this increases the chances of Litecoin reaching the $45 per coin mark.",
+    "url": "https://x.com/BSCNews/status/2131808047206965442"
+  },
+  {
+    "id": "x-1797097934746-jrdzwt",
+    "source": "x",
+    "ts": "2026-12-12T17:52:14.746Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-12T17:45:00.000Z",
+    "reason": "The tweet is a headline but no specific details or context are provided to verify the exact amount.",
+    "text": "MASSIVE: Nearly $10 BILLION in Bitcoin longs have been liquidated this quarter, the second-highest quarterly total on record.\n\nQ4 liquidations have reached $9.97B, more than triple Q3’s $3.09 BILLION, based on The Block’s data dashboard.\n\nDecember alone has already seen $3.46",
+    "url": "https://x.com/coinbureau/status/2131807544184058263",
+    "images": [
+      "https://pbs.twimg.com/media/HZWvzjkb0AETNhD.jpg"
+    ],
+    "video": null
   }
 ]
