@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796923327200-vmhcn9",
-    "source": "x",
-    "ts": "2026-12-10T17:22:07.200Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-10T17:20:00.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🇺🇸 BREAKING: A September hack of the FBI exposed more than 100,000 people, including judges and White House staff, according to a top House Democrat.",
-    "url": "https://x.com/BSCNews/status/2131076477320065153"
-  },
-  {
-    "id": "x-1796923329079-y8d05b",
-    "source": "x",
-    "ts": "2026-12-10T17:22:09.079Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-10T17:13:13.000Z",
-    "reason": "Not relevant to crypto or blockchain technology",
-    "text": "Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit",
-    "url": "https://x.com/DecryptMedia/status/2131074772054184029",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796924012906-40anlq",
     "source": "x",
     "ts": "2026-12-10T17:33:32.906Z",
@@ -7716,5 +7687,40 @@
     "reason": "Generic commentary without factual claim or on-chain data.",
     "text": "Bill Gates attacking DOGE over USAID reminds me of Elon’s PayPal lesson:\n\n“Do you know who complained the loudest? Fraudsters.”",
     "url": "https://x.com/elonmusk/status/2131791021918814244"
+  },
+  {
+    "id": "x-1797094905349-7sscu3",
+    "source": "x",
+    "ts": "2026-12-12T17:01:45.349Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-12T17:01:06.000Z",
+    "reason": "Michael Saylor's statement on Bitcoin's security is noteworthy.",
+    "text": "JUST IN: Michael Saylor says \"Bitcoin’s elliptic curve cryptography is secure.\" 👀\n\n\"The legacy of the Quantum Panic will be new cryptographic options, better security practices, and a stronger Bitcoin network.\" 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2131796498308567214",
+    "images": [
+      "https://pbs.twimg.com/media/HZWpnNKWEAAPtyI.jpg",
+      "https://pbs.twimg.com/media/HZWpnNJXUAAKaxG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797094907510-81ukmf",
+    "source": "x",
+    "ts": "2026-12-12T17:01:47.510Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-12T16:57:00.000Z",
+    "reason": "New crypto derivatives product launch on popular platforms.",
+    "text": "🚨 BREAKING: $ADA futures are now live on Robinhood (@RobinhoodApp ) and Revolut X (@RevolutApp ).",
+    "url": "https://x.com/BSCNews/status/2131795464802484275",
+    "images": [],
+    "video": null
   }
 ]
