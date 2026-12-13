@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796966535699-3jqlov",
-    "source": "x",
-    "ts": "2026-12-11T05:22:15.699Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-11T05:18:00.000Z",
-    "reason": "Vitalik Buterin's statement about Ethereum consensus priorities is notable and specific.",
-    "text": "LATEST: Vitalik Buterin says Ethereum $ETH developers are prioritizing post-quantum consensus over non-essential Hegotá upgrades.",
-    "url": "https://x.com/BSCNews/status/2131257167374131304",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796967157630-r3zqau",
-    "source": "x",
-    "ts": "2026-12-11T05:32:37.631Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-11T05:32:00.000Z",
-    "reason": "Urgent warning about potential security risk for Ledger Users affecting Bitcoin users.",
-    "text": "Ledger Users Face Urgent Warning Over Taproot Keys!\n\nBitcoin $BTC developer Robert Clarke (@robertjfclarke) warns that older Ledger (@Ledger) software may expose Taproot private keys under certain conditions.\n\nDevices running versions before OS 2.6.0 are affected. Seed phrases",
-    "url": "https://x.com/BSCNews/status/2131260690920882495",
-    "images": [
-      "https://pbs.twimg.com/media/HZO4oOybQAA_XYZ.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796967161689-4jby51",
     "source": "x",
     "ts": "2026-12-11T05:32:41.689Z",
@@ -7675,6 +7641,40 @@
     "images": [
       "https://pbs.twimg.com/media/HZbA9uDacAA5z4Y.jpg",
       "https://pbs.twimg.com/media/HZbBAKjaIAAj-HU.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797191557518-h71fk6",
+    "source": "x",
+    "ts": "2026-12-13T19:52:37.518Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-13T19:42:00.000Z",
+    "reason": "Notable regulatory and financial movement involving a sanctioned entity.",
+    "text": "🚨 BREAKING: A sanctioned Kremlin-backed firm moved over $10 BILLION in $USDT in just six months, per the Financial Times.\n\nA7 reportedly ran a cash-for-Tether desk in Moscow's City towers. Tether (@Tether_to) froze only 6 of its 169 wallets.",
+    "url": "https://x.com/BSCNews/status/2132199375774568763",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797191560518-kg84da",
+    "source": "x",
+    "ts": "2026-12-13T19:52:40.518Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-13T19:41:30.000Z",
+    "reason": "Azure disruptions affecting data access raises concerns.",
+    "text": "🚨JUST IN: Microsoft Azure Storage is facing disruptions across multiple regions.\n\nAzure is Microsoft's cloud computing platform, powering data storage, business applications and AI services worldwide.\n\nCustomers are reporting difficulties accessing stored data, raising concerns",
+    "url": "https://x.com/coinbureau/status/2132199249190461835",
+    "images": [
+      "https://pbs.twimg.com/media/HZcX2o8aEAA7ZcH.jpg"
     ],
     "video": null
   }
