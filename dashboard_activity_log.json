@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1796968924441-zudgk9",
-    "source": "x",
-    "ts": "2026-12-11T06:02:04.441Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T06:00:00.000Z",
-    "reason": "No concrete event or move described.",
-    "text": "\"I imagine that something really bad will happen.\"\n\n@PeterJennings88 sees asymmetric downside in 2027, potentially a major hack that hits infrastructure, and plans to keep cash ready to buy if it comes.",
-    "url": "https://x.com/DecryptMedia/status/2131267738261713300"
-  },
-  {
-    "id": "x-1796968926983-f72v1y",
-    "source": "x",
-    "ts": "2026-12-11T06:02:06.983Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Wu Blockchain",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-11T05:54:09.000Z",
-    "reason": "Reply needed with a specific tweet to judge",
-    "text": "Galaxy Research: Vulnerability in Ledger’s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger’s Bitcoin app that could expose the private keys of heavily reused",
-    "url": "https://x.com/WuBlockchain/status/2131266265625059545",
-    "images": [
-      "https://pbs.twimg.com/media/HZPFL63a4AA0Lyn.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796969530952-enb84y",
-    "source": "x",
-    "ts": "2026-12-11T06:12:10.952Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-11T06:07:26.000Z",
-    "reason": "The tweet mentions a potential cyber exploit by a central bank, which could affect financial systems and regulations.",
-    "text": "⚠️ ALERT: New Zealand's central bank takes its website offline as a precaution over a possible cyber exploit.\n\nThe country’s Reserve Bank is also urging customers to consider maintaining accounts with a second lender as a precaution against disruptions, including cyberattacks.",
-    "url": "https://x.com/coinbureau/status/2131269607076061677",
-    "images": [
-      "https://pbs.twimg.com/media/HZPKUdobwAAMjr7.jpg",
-      "https://pbs.twimg.com/media/HZPKQaBaUAAHEyJ.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796970185083-u5hhp9",
     "source": "x",
     "ts": "2026-12-11T06:23:05.083Z",
@@ -7670,5 +7620,44 @@
     "reason": "Noise: generic hype without real content.",
     "text": "More fake news",
     "url": "https://x.com/elonmusk/status/2132222880838561898"
+  },
+  {
+    "id": "x-1797197517789-exbmb8",
+    "source": "x",
+    "ts": "2026-12-13T21:31:57.789Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-13T21:31:15.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🔥 INSIGHT: Crypto got everything it asked for, so why isn't Bitcoin above $100,000?\n\n@AliceCrypto3 told @itsciaranlyons that spot ETFs, institutional recognition, support in Congress and wider acceptance all landed at a time packed with distractions.\n\nThe @CoinMarketCap Head of",
+    "url": "https://x.com/Cointelegraph/status/2132226869743223068"
+  },
+  {
+    "id": "x-1797197521664-4xxkpz",
+    "source": "x",
+    "ts": "2026-12-13T21:32:01.664Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-13T21:29:00.000Z",
+    "reason": "No notable move in the price or significant news event is mentioned.",
+    "text": "Can @telcoin actually change the banking sector, or will $TEL struggle to achieve its ambitions...?\n\nWe take a closer look:",
+    "url": "https://x.com/BSCNews/status/2132226303223058491"
+  },
+  {
+    "id": "x-1797197524835-wgdml7",
+    "source": "x",
+    "ts": "2026-12-13T21:32:04.835Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 59,
+    "originTimestamp": "2026-12-13T20:32:15.000Z",
+    "reason": "No notable move, statement lacks concrete price or action.",
+    "text": "Humans love mining",
+    "url": "https://x.com/elonmusk/status/2132225010202738769"
   }
 ]
