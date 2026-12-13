@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796932970769-758ogv",
-    "source": "x",
-    "ts": "2026-12-10T20:02:50.769Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-10T20:00:01.000Z",
-    "reason": "No notable move in Nvidia's chip situation as Huang acknowledged supply chain complexity without specifying ownership.",
-    "text": "⚡JUST IN: Nvidia CEO Jensen Huang 'acknowledged' that Nvidia chips have been diverted to China.\n\nIn prepared remarks for Thursday’s classified House Intelligence Committee hearing, Huang said supply chain complexity was no excuse.\n\nNvidia will retain ownership of systems it",
-    "url": "https://x.com/coinbureau/status/2131116747268964560"
-  },
-  {
-    "id": "x-1796932974686-7vlixj",
-    "source": "x",
-    "ts": "2026-12-10T20:02:54.686Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-10T19:59:27.000Z",
-    "reason": "Notable institutional decision impacting AI and computing sectors.",
-    "text": "🚨 NEW: Nvidia-backed Nscale has paused work on a West Virginia AI data center tied to Anthropic’s $45 billion computing deal as it seeks financing.",
-    "url": "https://x.com/Cointelegraph/status/2131116605555749227",
-    "images": [
-      "https://pbs.twimg.com/media/HZM_QkKXYAEFJL0.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796932978330-i80e7v",
     "source": "x",
     "ts": "2026-12-10T20:02:58.330Z",
@@ -7706,5 +7675,42 @@
     "reason": "No notable move or specific event is indicated.",
     "text": "Is @Ripple making sure that @XRP is ready for the post-quantum era...? Here's what we know:",
     "url": "https://x.com/BSCNews/status/2131903425982115978"
+  },
+  {
+    "id": "x-1797121921088-ihpeb3",
+    "source": "x",
+    "ts": "2026-12-13T00:32:01.088Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-13T00:31:03.000Z",
+    "reason": "Significant exploit involving quantum-exposed Bitcoin addresses.",
+    "text": "🚨 HUGE: Over $30B in $BTC left quantum-exposed addresses in about a week after the NSA warning, per Chainalysis.\n\nThat took 610,000+ transactions, and only 3% of the tracked dormant coins went straight to exchanges.",
+    "url": "https://x.com/Cointelegraph/status/2131909730717053353",
+    "images": [
+      "https://pbs.twimg.com/media/HZYQl_RXkAEOGcY.jpg",
+      "https://pbs.twimg.com/media/HZYQmfSXcAA_JvF.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797121924493-chy17n",
+    "source": "x",
+    "ts": "2026-12-13T00:32:04.493Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-13T00:27:12.000Z",
+    "reason": "Notable use of AI in cryptography for Bitcoinereum migration.",
+    "text": "JUST IN: Over 100 contributors have now unleashed AI agents to stress-test Bitcoin's proposed post-quantum signature scheme SHRINCS 👀\n\n\"Anyone with an AI sub can do this and directly contribute to bitcoin's migration\", Nic Carter says 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2131908763594711260",
+    "images": [
+      "https://pbs.twimg.com/media/HZYPuLiWcAAa9rC.jpg"
+    ],
+    "video": null
   }
 ]
