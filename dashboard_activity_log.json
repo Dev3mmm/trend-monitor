@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796937200760-c6wv8j",
-    "source": "x",
-    "ts": "2026-12-10T21:13:20.760Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-10T21:08:20.000Z",
-    "reason": "Tweet is about the US stock market and not about crypto.",
-    "text": "🇺🇸 BREAKING: Over $2,000,000,000,000 has been wiped off the US stock market at today's close.\n\nThe Dow plunged 1,587 points to close below 50,000, a day after the Fed's rate hike.\n\nMajor stocks in the red today:\n\n$AMAT: -8.92%\n$MSTR: -8.23%\n$CAT: -7.82%\n$INTC: -7.42%\n$AMD: -6.94%",
-    "url": "https://x.com/coinbureau/status/2131133940413178088"
-  },
-  {
-    "id": "x-1796937206618-3mo64t",
-    "source": "x",
-    "ts": "2026-12-10T21:13:26.618Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Michael Saylor",
-    "ageMin": 31,
-    "originTimestamp": "2026-12-10T20:41:49.000Z",
-    "reason": "The tweet is about trading volume but lacks specifics to verify or quantify as noteworthy news.",
-    "text": "STRC averages $245M in daily trading volume, more than the 35 most-traded US preferreds combined. $MSTR $STRC",
-    "url": "https://x.com/saylor/status/2131132614987911253",
-    "images": [
-      "https://pbs.twimg.com/media/HZNI2ItWMAAPlfm.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796938361635-sp6dhn",
     "source": "x",
     "ts": "2026-12-10T21:32:41.635Z",
@@ -7725,5 +7694,36 @@
     "reason": "No notable move or newsworthy information provided.",
     "text": "Vitalik: A Stable Protocol and an Active Community Are Both Essential\n\nOn December 7, 2026, in a newly released video published by TED, Ethereum co-founder Vitalik Buterin @VitalikButerin said that Ethereum is a unique kind of organism, one that cannot be shut down simply because",
     "url": "https://x.com/WuBlockchain/status/2131962313897082955"
+  },
+  {
+    "id": "x-1797136395211-4x9tiu",
+    "source": "x",
+    "ts": "2026-12-13T04:33:15.211Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-13T04:31:02.000Z",
+    "reason": "Specific institutional BTC activity worth noting",
+    "text": "🇺🇸🔥 BIG: Trump Media just sent another 150 $BTC to Binance, bringing it to 450 BTC ($21.4M) in 8 days.",
+    "url": "https://x.com/Cointelegraph/status/2131970124336763088",
+    "images": [
+      "https://pbs.twimg.com/media/HZZHhokWYAANXj0.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797136400000-w3op96",
+    "source": "x",
+    "ts": "2026-12-13T04:33:20.000Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-13T04:22:00.000Z",
+    "reason": "No notable move, price outside recent range is not newsworthy.",
+    "text": "Huge amounts of $BTC mined back in 2009 has just woken up and started moving. \n\nCatch up now:",
+    "url": "https://x.com/BSCNews/status/2131967850168582651"
   }
 ]
