@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796940116482-v8x96d",
-    "source": "x",
-    "ts": "2026-12-10T22:01:56.482Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-10T21:50:00.000Z",
-    "reason": "Price jump is significant but not breaking news, price is still within recent range.",
-    "text": "📈 NOW: Avalanche (@avax) $AVAX is closing in on $1 billion in stablecoins after a 9% jump this week, per DefiLlama.",
-    "url": "https://x.com/BSCNews/status/2131144424654852599",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796940732524-ik29ce",
     "source": "x",
     "ts": "2026-12-10T22:12:12.524Z",
@@ -7720,5 +7704,18 @@
       "https://pbs.twimg.com/media/HZZi_QcWMAAvEiS.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797144144321-lue0zf",
+    "source": "x",
+    "ts": "2026-12-13T06:42:24.321Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-13T06:33:00.000Z",
+    "reason": "No notable move or specific factual claim.",
+    "text": "Filecoin Promises \"More Detailed\" Quantum Roadmap.\n\n@Filecoin has made two big promises to the filecoin:native ecosystem... \n\n(1) A more detailed quantum roadmap to be released in January.\n\n(2) Filecoin to become fully quantum resistant by the end of 2027.",
+    "url": "https://x.com/BSCNews/status/2132000817645527220"
   }
 ]
