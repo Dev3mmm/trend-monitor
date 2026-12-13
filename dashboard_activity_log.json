@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796944373487-u1w0l5",
-    "source": "x",
-    "ts": "2026-12-10T23:12:53.487Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-10T23:03:00.000Z",
-    "reason": "A significant statement from a FET CEO regarding a future quantum-safe testnet.",
-    "text": "🚨QUANTUM: $FET CEO says there will be a second ASI Chain testnet that is quantum-safe.",
-    "url": "https://x.com/BSCNews/status/2131162796280688812",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796944903483-8aj33q",
     "source": "x",
     "ts": "2026-12-10T23:21:43.483Z",
@@ -7710,5 +7694,21 @@
     "reason": "Noise, no concrete crypto-related event or price movement mentioned.",
     "text": "我自己评价，我 ChatGPT 和 Claude 都是非常好，两个 AI 给出了较为细致的时间节点，尤其是 Claude 竟然读取了 Galssnode 的数据是我没想到的。\n\n我确实给 ChatGPT ，Grok 和 Claude 都加上了 Galssnode 的 API ，但真正用的上只有 Claude 而且还仅仅是 Opus ，周一我 Fable 重置了我就会再测试一下。",
     "url": "https://x.com/PhyrexNi/status/2132039666887225493"
+  },
+  {
+    "id": "x-1797153729544-neyxew",
+    "source": "x",
+    "ts": "2026-12-13T09:22:09.544Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-13T09:18:00.000Z",
+    "reason": "Specific mention of a significant liquidation event.",
+    "text": "BEARISH: Roughly $10 BILLION worth of $BTC long positions liquidated in Q4 2026.",
+    "url": "https://x.com/BSCNews/status/2132042341141655687",
+    "images": [],
+    "video": null
   }
 ]
