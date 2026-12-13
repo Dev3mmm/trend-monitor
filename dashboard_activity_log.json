@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796933522937-aw7yeq",
-    "source": "x",
-    "ts": "2026-12-10T20:12:02.937Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-10T20:09:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "📊 NOW: Perp DEX volume hit about $239 billion in 7 days, the busiest week since February, per DefiLlama data.",
-    "url": "https://x.com/BSCNews/status/2131119006975164493",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796934118267-d3lwbo",
-    "source": "x",
-    "ts": "2026-12-10T20:21:58.267Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T20:21:00.000Z",
-    "reason": "No notable move in crypto related to the tweet.",
-    "text": "🇺🇸 BREAKING: Four former UFC fighters are indicted in the US on charges of fixing fights to profit from gambling.",
-    "url": "https://x.com/BSCNews/status/2131122026912055301"
-  },
-  {
     "id": "x-1796934124672-9nbgwc",
     "source": "x",
     "ts": "2026-12-10T20:22:04.672Z",
@@ -7719,5 +7690,31 @@
       "https://pbs.twimg.com/media/HZU-DvQWcAACQRY.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797124916791-8lzebz",
+    "source": "x",
+    "ts": "2026-12-13T01:21:56.791Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 62,
+    "originTimestamp": "2026-12-13T00:19:58.000Z",
+    "reason": "No notable move in ETH price, price is within its recent range.",
+    "text": "“Just in the last five years, by one estimate, Musk has directly injected close to $340 billion into the US economy — jobs employing Americans, like Tesla’s $16.5 billion deal this July with Samsung to build chips in Texas.”",
+    "url": "https://x.com/elonmusk/status/2131921518128967840"
+  },
+  {
+    "id": "x-1797124921020-tdjkik",
+    "source": "x",
+    "ts": "2026-12-13T01:22:01.020Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-13T01:15:00.000Z",
+    "reason": "No notable move or concrete event, just historical context.",
+    "text": "This selloff feels BRUTAL.🔥\n\nBut, here’s what past crashes looked like in the last 100 years:\n\n1929     Great Depression −89% (Dow)\n1937     Recession −54%\n1946     Postwar Slump −28%\n1961     Kennedy Slide −28%\n1966     Credit Crunch −22%\n1968     Recession −36%\n1973",
+    "url": "https://x.com/coinbureau/status/2131920790669144223"
   }
 ]
