@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796949798505-je9bkq",
-    "source": "x",
-    "ts": "2026-12-11T00:43:18.505Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-11T00:34:00.000Z",
-    "reason": "Reasonable suspicion of potential internal control weakness.",
-    "text": "🚨JUST IN: @Binance bans employees from bringing work laptops on business trips, per Semafor.",
-    "url": "https://x.com/BSCNews/status/2131185696643694828",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796949801998-uu7dii",
-    "source": "x",
-    "ts": "2026-12-11T00:43:21.998Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-11T00:30:01.000Z",
-    "reason": "No notable crypto-related event or use of crypto technology mentioned.",
-    "text": "🚨 LATEST: Anthropic CEO Dario Amodei says leaders like Jensen Huang and Mark Zuckerberg underestimate how unpredictable AI systems are.\n\n\"The issue is that this is a more complex and unpredictable technology.\"",
-    "url": "https://x.com/Cointelegraph/status/2131184693232230674"
-  },
-  {
     "id": "x-1796949806197-mg3b66",
     "source": "x",
     "ts": "2026-12-11T00:43:26.197Z",
@@ -7711,6 +7682,35 @@
     "images": [
       "https://pbs.twimg.com/media/HZarQc2aEAAtER9.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797163314182-emqmer",
+    "source": "x",
+    "ts": "2026-12-13T12:01:54.182Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-13T12:01:29.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "It's officially that time of the year. 🎄",
+    "url": "https://x.com/binance/status/2132083484541772157"
+  },
+  {
+    "id": "x-1797163316757-ygj28e",
+    "source": "x",
+    "ts": "2026-12-13T12:01:56.757Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-13T11:54:00.000Z",
+    "reason": "Notable price move for a stablecoin with specific financial impact.",
+    "text": "NOW: $AERO @aeroxyz's weekly fees collapse -40%, down to $2.03M.",
+    "url": "https://x.com/BSCNews/status/2132081599848100077",
+    "images": [],
     "video": null
   }
 ]
