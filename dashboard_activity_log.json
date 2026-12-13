@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1796830993310-tcxw9r",
-    "source": "x",
-    "ts": "2026-12-09T15:43:13.310Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-09T15:35:14.000Z",
-    "reason": "Notable historical Bitcoin miner activity and potential security concerns.",
-    "text": "JUST IN: A Bitcoin miner from 2009 has moved 19,300 BTC since December 3rd, but none went to exchanges, according to Cairos Research.\n\n\"Transfers appear consistent with moving coins into newer wallets amid quantum security concerns rather than an immediate exchange sell-off.\" 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2130687726211252236",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2130687694116102144/vid/avc1/1280x720/tzySJOfiuKPXwPrI.mp4?tag=29",
-      "duration": 17,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2130687694116102144/img/_hX_3oQVv7cMWrf1.jpg"
-    }
-  },
-  {
-    "id": "x-1796961167283-vjoie4",
-    "source": "x",
-    "ts": "2026-12-11T03:52:47.283Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-11T03:41:35.000Z",
-    "reason": "Specific security warning about Ledger devices and Bitcoin private keys.",
-    "text": "JUST IN: Bitcoin $BTC developer warns older Ledger devices may expose private keys, per The Block.",
-    "url": "https://x.com/BSCNews/status/2131232903149564261",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796961172314-ygla3r",
     "source": "x",
     "ts": "2026-12-11T03:52:52.314Z",
@@ -7679,6 +7642,35 @@
       "https://pbs.twimg.com/media/HZbME6ja8AALWca.png",
       "https://pbs.twimg.com/media/HZbM7oUbYAAULNf.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797179520209-b1pnpq",
+    "source": "x",
+    "ts": "2026-12-13T16:32:00.209Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-13T16:31:01.000Z",
+    "reason": "No notable move or concrete action described.",
+    "text": "🔥 BIG: Strive CEO Matt Cole just dropped a Sunday Bitcoin tracker chart of his 44,210 $BTC stack, teasing another buy. \n\nIs he coming for Saylor's playbook?",
+    "url": "https://x.com/Cointelegraph/status/2132151315643924695"
+  },
+  {
+    "id": "x-1797179523398-v6yqz0",
+    "source": "x",
+    "ts": "2026-12-13T16:32:03.398Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-13T16:27:00.000Z",
+    "reason": "Notable institution integrating blockchain for asset management.",
+    "text": "🚨HUGE: $398.30B worth of RWAs now use @CantonNetwork as a record-keeping blockchain layer.",
+    "url": "https://x.com/BSCNews/status/2132150302577234101",
+    "images": [],
     "video": null
   }
 ]
