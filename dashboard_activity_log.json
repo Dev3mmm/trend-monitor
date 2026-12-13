@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1796949145604-zzx6jj",
-    "source": "x",
-    "ts": "2026-12-11T00:32:25.604Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T00:30:01.000Z",
-    "reason": "No notable move in crypto related to AI leaders.",
-    "text": "🚨 LATEST: Anthropic CEO Dario Amodei says leaders like Jensen Huang and Mark Zuckerberg underestimate how unpredictable AI systems are.\n\n\"The issue is that this is a more complex and unpredictable technology.\"",
-    "url": "https://x.com/Cointelegraph/status/2131184693232230674"
-  },
-  {
-    "id": "x-1796949149102-u78ep2",
-    "source": "x",
-    "ts": "2026-12-11T00:32:29.102Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-11T00:23:02.000Z",
-    "reason": "On-chain exploit alert for Ledger users regarding potential Bitcoin Taproot address drain.",
-    "text": "🚨 ALERT: Satflow co-founder Robert Clarke urges Ledger users to update their devices after several Bitcoin Taproot addresses were drained.\n\nLedger has yet to confirm the flaw.",
-    "url": "https://x.com/Cointelegraph/status/2131182937613689265",
-    "images": [
-      "https://pbs.twimg.com/media/HZN7lmAXMAAjLIo.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796949795283-5vvb7b",
     "source": "x",
     "ts": "2026-12-11T00:43:15.283Z",
@@ -7714,5 +7683,34 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "no wayyy",
     "url": "https://x.com/zachxbt/status/2132072124412301776"
+  },
+  {
+    "id": "x-1797161534667-ur0ysl",
+    "source": "x",
+    "ts": "2026-12-13T11:32:14.667Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-13T11:30:01.000Z",
+    "reason": "Significant whale activity potentially impacting multiple exchanges and user wallets.",
+    "text": "🚨TODAY: Dormant @Ethereum whale wakes up after 3+ years, sends 6,000 $ETH to @Coinbase.",
+    "url": "https://x.com/BSCNews/status/2132075566144602254",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797161537568-jzbeb7",
+    "source": "x",
+    "ts": "2026-12-13T11:32:17.568Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-13T11:25:00.000Z",
+    "reason": "No notable move in yen value, within expected trading range.",
+    "text": "🇯🇵 ALERT: The Bank of Japan is set to hike rates to a 31-YEAR HIGH, yet the yen keeps SINKING.\n\nThe BOJ plans to raise rates from 1.25% to 1.5% on Friday, its third hike this year and the highest level since 1995, per Kyodo.\n\nEven so, the yen ended last week at 161.56 per dollar,",
+    "url": "https://x.com/coinbureau/status/2132074302161694868"
   }
 ]
