@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796958130908-e8qruy",
-    "source": "x",
-    "ts": "2026-12-11T03:02:10.908Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-11T03:00:44.000Z",
-    "reason": "No notable news, the tweet is just a list of headlines without specific details.",
-    "text": "🗞️ Need to catch up on the news? Here's our top 10 from today:\n\n🔸 Tron founder Justin Sun says a California federal court ordered WLFI and its lawyers to pay some of his legal costs for failing to disclose the firm's foreign ownership.\n\n🔹 Microsoft rushes out an emergency fix",
-    "url": "https://x.com/Cointelegraph/status/2131222624768327790",
-    "images": [
-      "https://pbs.twimg.com/media/HZOfrFXXwAACBwF.jpg",
-      "https://pbs.twimg.com/media/HZOfreWXwAAIflg.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796958135795-qw7mhx",
-    "source": "x",
-    "ts": "2026-12-11T03:02:15.795Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T03:00:04.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "\"Those will become more liquid in my mind because of perps.\"\n\n@PeterJennings88 sees pre-IPO perps on venues like Hyperliquid and Lighter opening up mature private companies, after SpaceX and Anthropic traded heavily before their IPOs.",
-    "url": "https://x.com/DecryptMedia/status/2131222455461314785"
-  },
-  {
-    "id": "x-1796958729043-svwtqs",
-    "source": "x",
-    "ts": "2026-12-11T03:12:09.043Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-11T03:06:14.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "⚠️ CYBER ALERT: Microsoft issues emergency security fix as hackers exploit two critical flaws in 48 hours\n\nMicrosoft $MSFT has released an emergency security update after discovering hackers are actively exploiting a vulnerability in its Windows web server software.\n\nThe flaw",
-    "url": "https://x.com/coinbureau/status/2131224006489755925"
-  },
-  {
     "id": "x-1796958731522-93el9m",
     "source": "x",
     "ts": "2026-12-11T03:12:11.522Z",
@@ -7694,6 +7649,48 @@
     "reason": "Significant price drop and loss of value for a stablecoin.",
     "text": "NOW: Supply of @worldlibertyfi's $USD1 stablecoin now down -61.8% of all-time highs, losing over $3 BILLION in early Feb.",
     "url": "https://x.com/BSCNews/status/2132115574310178878",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797172337762-l7csay",
+    "source": "x",
+    "ts": "2026-12-13T14:32:17.762Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 15,
+    "originTimestamp": "2026-12-13T14:16:57.000Z",
+    "reason": "No concrete or notable event or price movement described.",
+    "text": "我不能说小伙伴说的是错的，但我的看法是完全相反的。\n\n这么大恐慌的时候 Bitcoin 别说高位，就是从 9月 份的高点下来都有 50% 的跌幅了，但现货 ETF 仅仅抛售了 10% 。\n\n在我看来已经给了 10 天的时间，如果担心害怕，恐惧崩盘的人早就卖了，而 10 天才卖了 10%",
+    "url": "https://x.com/PhyrexNi/status/2132120867215917116"
+  },
+  {
+    "id": "x-1797172341110-5i9oz5",
+    "source": "x",
+    "ts": "2026-12-13T14:32:21.110Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-13T14:30:01.000Z",
+    "reason": "No notable move in Stellar XLM price.",
+    "text": "Blackrock Praises Stellar XLM in New Report.\n\n@BlackRock's new \"Smart Contract Blockchains\" report highlights @StellarOrg as a leader in the RWA sector.\n\nIts data shows that Stellar boasts a staggering 10% of the industry's $31 BILLION RWA market.\n\n\"Stellar’s 10% RWA share",
+    "url": "https://x.com/BSCNews/status/2132120862899724669"
+  },
+  {
+    "id": "x-1797172344657-6dsk0m",
+    "source": "x",
+    "ts": "2026-12-13T14:32:24.658Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-13T14:25:20.000Z",
+    "reason": "Exploit involving a malicious attack on a DAO causing service shutdown.",
+    "text": "🚨 REKT: Unlock Labs is shutting down and its hosted services go dark on Jan 15, just weeks after a malicious DAO vote handed an attacker control of its Base contracts.",
+    "url": "https://x.com/Cointelegraph/status/2132119686833955175",
     "images": [],
     "video": null
   }
