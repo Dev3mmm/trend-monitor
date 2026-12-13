@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796935956964-pv2zva",
-    "source": "x",
-    "ts": "2026-12-10T20:52:36.964Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-10T20:43:00.000Z",
-    "reason": "No factual claim, vague opinion without evidence.",
-    "text": "BREAKING: YoungHoon Kim (@yhbryankimiq) says Satoshi created $XRP after $BTC",
-    "url": "https://x.com/BSCNews/status/2131127563334652033"
-  },
-  {
     "id": "x-1796936521908-1fl4iq",
     "source": "x",
     "ts": "2026-12-10T21:02:01.908Z",
@@ -7715,5 +7702,21 @@
     "reason": "No notable move or specific event is clearly described.",
     "text": "⚡ UPDATE: Just 21% of months for spot $XRP ETFs have closed in net outflows, but November and December are both red so far.",
     "url": "https://x.com/Cointelegraph/status/2131939919681523897"
+  },
+  {
+    "id": "x-1797130330188-h2gpmf",
+    "source": "x",
+    "ts": "2026-12-13T02:52:10.188Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-13T02:45:00.000Z",
+    "reason": "An unusual transaction involving a historic Bitcoin wallet.",
+    "text": "🚨 NEWS: A Bitcoin miner wallet untouched since 2011 has moved 568 $BTC ($28M). Analysts say the coins appear to have landed at Fidelity.",
+    "url": "https://x.com/BSCNews/status/2131943439864594816",
+    "images": [],
+    "video": null
   }
 ]
