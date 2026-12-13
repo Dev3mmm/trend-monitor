@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1796968330800-1wrkp2",
-    "source": "x",
-    "ts": "2026-12-11T05:52:10.800Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Wu Blockchain",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-11T05:44:39.000Z",
-    "reason": "Potential risk to users' cryptocurrency holdings",
-    "text": "Vulnerability in Ledger’s Older Bitcoin App Versions Puts Around 1,200 BTC at Potential Risk\n\nAccording to Galaxy Research, researchers identified a vulnerability in older versions of Ledger’s Bitcoin app that could expose the private keys of heavily reused Taproot (bc1p)",
-    "url": "https://x.com/WuBlockchain/status/2131263876759265442",
-    "images": [
-      "https://pbs.twimg.com/media/HZPFL63a4AA0Lyn.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796968920533-d8eetd",
     "source": "x",
     "ts": "2026-12-11T06:02:00.533Z",
@@ -7680,5 +7662,18 @@
     "url": "https://x.com/BSCNews/status/2132217243584823424",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797196300847-0muo1m",
+    "source": "x",
+    "ts": "2026-12-13T21:11:40.847Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 86,
+    "originTimestamp": "2026-12-13T19:45:12.000Z",
+    "reason": "Noise: generic hype with no real content.",
+    "text": "I’m realizing something more and more while using V15 FSD on my Tesla.\n\nEven though the visualizations are slightly delayed, My Tesla detects before it shows on the screen. \n\nI’ve had a Model Y for 7 years now. \n1st 2020 Model Y LR\n2nd 2026 Model Y Juniper launch edition\n\nSame",
+    "url": "https://x.com/elonmusk/status/2132221013584646267"
   }
 ]
