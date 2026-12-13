@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796940732524-ik29ce",
-    "source": "x",
-    "ts": "2026-12-10T22:12:12.524Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-10T22:07:00.000Z",
-    "reason": "On-chain data point with notable volume on a Stellar DEX.",
-    "text": "📈 NOW: The built-in Stellar DEX handled about $28 million in the past week, more than half of all DEX trading on @StellarOrg ($XLM).",
-    "url": "https://x.com/BSCNews/status/2131148703272759510",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796941319262-0kha9j",
     "source": "x",
     "ts": "2026-12-10T22:21:59.262Z",
@@ -7717,5 +7701,24 @@
     "reason": "No notable move or specific factual claim.",
     "text": "Filecoin Promises \"More Detailed\" Quantum Roadmap.\n\n@Filecoin has made two big promises to the filecoin:native ecosystem... \n\n(1) A more detailed quantum roadmap to be released in January.\n\n(2) Filecoin to become fully quantum resistant by the end of 2027.",
     "url": "https://x.com/BSCNews/status/2132000817645527220"
+  },
+  {
+    "id": "x-1797147125336-b935wx",
+    "source": "x",
+    "ts": "2026-12-13T07:32:05.336Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-13T07:31:07.000Z",
+    "reason": "Notable institutional engagement with cryptography research access in the crypto space.",
+    "text": "🔥 NEW: About 200 cryptographers have signed an open letter asking Anthropic and OpenAI to give qualified researchers their cryptanalysis access back.",
+    "url": "https://x.com/Cointelegraph/status/2132015442512191594",
+    "images": [
+      "https://pbs.twimg.com/media/HZZwuMQW4AEBbF3.jpg",
+      "https://pbs.twimg.com/media/HZZwufnW4AA3JeD.jpg"
+    ],
+    "video": null
   }
 ]
