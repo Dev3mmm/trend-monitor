@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796941319262-0kha9j",
-    "source": "x",
-    "ts": "2026-12-10T22:21:59.262Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T22:21:00.000Z",
-    "reason": "Potential new use of ICP token with equity implications.",
-    "text": "👀 NOW: Internet Computer founder @dominic_w says he is looking at options where $ICP holders \"would gain shares in something additional.\"",
-    "url": "https://x.com/BSCNews/status/2131152226122858538",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796941321004-v78yo3",
-    "source": "x",
-    "ts": "2026-12-10T22:22:01.004Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-10T22:17:15.000Z",
-    "reason": "No direct relation to crypto or blockchain technology.",
-    "text": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-    "url": "https://x.com/DecryptMedia/status/2131151282417066472"
-  },
-  {
     "id": "x-1796941984955-c03qts",
     "source": "x",
     "ts": "2026-12-10T22:33:04.955Z",
@@ -7720,5 +7691,36 @@
       "https://pbs.twimg.com/media/HZZwufnW4AA3JeD.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797147729735-2rnvaz",
+    "source": "x",
+    "ts": "2026-12-13T07:42:09.735Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "CryptoNewsLive",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-13T07:41:27.000Z",
+    "reason": "Significant price drop and mention of previous high.",
+    "text": "$SKYAI fell 26% in 24 hours to about $0.038 on Dec 13, back to where it traded on Dec 7 in the middle of a week-long rally that peaked at $0.0648 on Dec 11.",
+    "url": "https://x.com/CryptoNwsOrg/status/2132018044561920241",
+    "images": [
+      "https://pbs.twimg.com/media/HZZzGquXIAAaeIc.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797147732473-oz5u4m",
+    "source": "x",
+    "ts": "2026-12-13T07:42:12.473Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-13T07:34:00.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Does @arbitrum $ARB actually have the potential to become a dominant force in RWAs and tokenised stocks?\n\nLearn now:",
+    "url": "https://x.com/BSCNews/status/2132016168877932752"
   }
 ]
