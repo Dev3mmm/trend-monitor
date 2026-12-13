@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796830987807-qauze8",
-    "source": "x",
-    "ts": "2026-12-09T15:43:07.807Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-09T15:39:00.000Z",
-    "reason": "Vague opinion without a factual claim.",
-    "text": "🚨Michael Saylor: AI will take your job long before it takes your Bitcoin ($BTC)",
-    "url": "https://x.com/BSCNews/status/2130688671406022930"
-  },
-  {
     "id": "x-1796830993310-tcxw9r",
     "source": "x",
     "ts": "2026-12-09T15:43:13.310Z",
@@ -7673,6 +7660,25 @@
     "text": "🚨HUGE: Bank of Japan expected to increase interest rates to 1.5% on December 18.",
     "url": "https://x.com/BSCNews/status/2132143759651754187",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797178919312-1tpxbh",
+    "source": "x",
+    "ts": "2026-12-13T16:21:59.312Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-13T16:15:00.000Z",
+    "reason": "Security exploit affecting multiple cryptocurrency wallets.",
+    "text": "⚠️JUST IN: Ledger says users have reported LOSING funds after a private key flaw hit 8 apps on its hardware wallets.\n\nIt affects Bitcoin Taproot (bc1p) accounts that sent funds using Bitcoin app versions older than 2.6.0, plus 7 more apps including Kaspa, Qtum and Babylon Vault.",
+    "url": "https://x.com/coinbureau/status/2132147282778689824",
+    "images": [
+      "https://pbs.twimg.com/media/HZbME6ja8AALWca.png",
+      "https://pbs.twimg.com/media/HZbM7oUbYAAULNf.png"
+    ],
     "video": null
   }
 ]
