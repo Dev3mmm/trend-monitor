@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1796943733636-krf8zf",
-    "source": "x",
-    "ts": "2026-12-10T23:02:13.636Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-10T23:00:48.000Z",
-    "reason": "Notable and specific use of a stablecoin in a historic transaction.",
-    "text": "⚡️️️️️️️ JUST IN: An Ethereum wallet holding 36,892 $ETH worth $54.3 million has been reactivated after 10.9 years of dormancy.",
-    "url": "https://x.com/Cointelegraph/status/2131162243349803100",
-    "images": [
-      "https://pbs.twimg.com/media/HZNow1gWEAAFcSl.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796944373487-u1w0l5",
     "source": "x",
     "ts": "2026-12-10T23:12:53.487Z",
@@ -7715,5 +7697,18 @@
     "reason": "No notable move, price is well within the recent range.",
     "text": "🇷🇺 HUGE: Kremlin-backed A7 laundered $10.4 BILLION through Tether in just six months to dodge Western sanctions, per FT.\n\nCustomers brought stacks of cash to two Moscow skyscrapers and swapped it for USDT, leaked files show.\n\nA7 sold USDT to Russian companies cut off from global",
     "url": "https://x.com/coinbureau/status/2132037308107149481"
+  },
+  {
+    "id": "x-1797153098711-d06dfb",
+    "source": "x",
+    "ts": "2026-12-13T09:11:38.711Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-13T08:57:43.000Z",
+    "reason": "Noise, no concrete crypto-related event or price movement mentioned.",
+    "text": "我自己评价，我 ChatGPT 和 Claude 都是非常好，两个 AI 给出了较为细致的时间节点，尤其是 Claude 竟然读取了 Galssnode 的数据是我没想到的。\n\n我确实给 ChatGPT ，Grok 和 Claude 都加上了 Galssnode 的 API ，但真正用的上只有 Claude 而且还仅仅是 Opus ，周一我 Fable 重置了我就会再测试一下。",
+    "url": "https://x.com/PhyrexNi/status/2132039666887225493"
   }
 ]
