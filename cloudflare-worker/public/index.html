@@ -83,6 +83,7 @@
   <button class="tab-btn" data-tab="exchanges">Exchanges</button>
   <button class="tab-btn" data-tab="protocols">Protocols</button>
   <button class="tab-btn" data-tab="hacks">Hacks (DeFiLlama)</button>
+  <button class="tab-btn" data-tab="outages">Outages</button>
 </nav>
 <main>
 
@@ -153,6 +154,10 @@
     </div>
     <div id="proto-list"></div>
     <div class="pagination" id="proto-pagination"></div>
+  </section>
+
+  <section id="tab-outages" class="tab">
+    <div id="outages-list"></div>
   </section>
 
   <section id="tab-hacks" class="tab">
@@ -546,6 +551,19 @@ function renderHacks(items) {
   `).join('');
 }
 
+function renderOutages(d) {
+  const list = document.getElementById('outages-list');
+  const cl = d.news_clusters || [], st = d.status_pages_degraded || [], tr = d.google_trends_flagged || [], hn = d.hackernews || [];
+  if (!cl.length && !st.length && !tr.length && !hn.length) { list.innerHTML = '<div class="empty">No outage data yet.</div>'; return; }
+  const card = (head, body) => `<div class="card"><div class="row1"><span class="author">${head}</span></div><div class="text">${body}</div></div>`;
+  list.innerHTML =
+    `<div class="reason">Updated ${esc(d.generated || '')}. Candidates only: verify on Reddit/LinkedIn/X and 2+ sources before writing.</div>` +
+    cl.map(c => card(`${c.score} outlets &middot; ${esc(c.headline)}`, `<a href="${esc(c.link)}" target="_blank" rel="noopener">open</a> &middot; ${esc((c.outlets || []).join(', '))}`)).join('') +
+    st.map(s => card(`Status: ${esc(s.service)} &middot; ${esc(s.desc)}`, esc((s.incidents || []).map(i => i.name + ' (' + i.impact + ')').join('; ')))).join('') +
+    tr.map(t => card(`Trending ${esc(t.geo)}: ${esc(t.term)} ${esc(t.traffic)}`, esc((t.news || []).slice(0, 2).map(n => n[0]).join(' | ')))).join('') +
+    hn.map(h => card(`HN: ${esc(h.title)}`, `${h.points} points, ${h.comments} comments`)).join('');
+}
+
 async function refresh() {
   try {
     if (!pipelines.length) pipelines = await fetch('/api/pipelines').then(r => r.json());
@@ -557,6 +575,7 @@ async function refresh() {
     await loadProtocols();
     const hacks = await fetch('/api/hacks').then(r => r.json());
     renderHacks(Array.isArray(hacks) ? hacks : []);
+    renderOutages(await fetch('/api/outages').then(r => r.json()).catch(() => ({})));
     document.getElementById('status').textContent = 'updated ' + new Date().toLocaleTimeString();
   } catch (e) {
     document.getElementById('status').textContent = 'error: ' + e.message;

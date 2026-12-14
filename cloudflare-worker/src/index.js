@@ -362,6 +362,11 @@ async function handleApi(request, env, url) {
     }
   }
 
+  // ---- Outage watch (mass-impact events, written hourly by .github/workflows/outage_watch.yml) ----
+  if (pathname === '/api/outages' && method === 'GET') {
+    return json(200, await getJsonOr(env, 'outage_watch_latest.json', {}));
+  }
+
   // ---- Pipelines ----
   if (pathname === '/api/pipelines' && method === 'GET') {
     return json(200, await loadPipelines(env));
