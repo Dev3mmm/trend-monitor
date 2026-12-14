@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1797004981736-iulszq",
-    "source": "x",
-    "ts": "2026-12-11T16:03:01.736Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 26,
-    "originTimestamp": "2026-12-11T15:36:03.000Z",
-    "reason": "No notable move in ETH.",
-    "text": "Bitcoin Magazine's Shinobi on the new post-quantum Bitcoin proposal from ten developers:\n\n\"I am very happy and optimistic that they put something out there so soon.\"\n\n\"[but] I do share some of the hesitance that a large number of people have with the lack of including the",
-    "url": "https://x.com/BitcoinMagazine/status/2131416739221250184"
-  },
-  {
-    "id": "x-1797004984903-894g47",
-    "source": "x",
-    "ts": "2026-12-11T16:03:04.903Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-11T15:44:21.000Z",
-    "reason": "Noise: Generic tweet with no real content.",
-    "text": "Grok Build",
-    "url": "https://x.com/elonmusk/status/2131416110457389448"
-  },
-  {
-    "id": "x-1797004989272-8578vu",
-    "source": "x",
-    "ts": "2026-12-11T16:03:09.272Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-11T15:45:41.000Z",
-    "reason": "No notable move in token/coin price or significant event.",
-    "text": "🚨 UPDATE: US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the handling of sensitive intelligence.",
-    "url": "https://x.com/Cointelegraph/status/2131415129715626337"
-  },
-  {
-    "id": "x-1797005140156-4n586x",
-    "source": "x",
-    "ts": "2026-12-11T16:05:40.156Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-11T16:04:16.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Always online doesn't mean always secure.\n\nBinance keeps the majority of user assets in offline cold wallets, reducing exposure to online threats while maintaining hot wallets to support everyday operations.\n\nSometimes, the best connection is no connection.",
-    "url": "https://x.com/binance/status/2131419808063160534"
-  },
-  {
     "id": "x-1797005143937-c4utyw",
     "source": "x",
     "ts": "2026-12-11T16:05:43.938Z",
@@ -7639,5 +7587,68 @@
     "url": "https://x.com/BSCNews/status/2132489789773336737",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797261213972-ezjo61",
+    "source": "x",
+    "ts": "2026-12-14T15:13:33.972Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-14T15:11:33.000Z",
+    "reason": "No notable crypto-related news in the tweet provided.",
+    "text": "⚠️ALERT: Meta sees a volatile start to U.S. trading, with shares falling 1.29% to $678.50 shortly after the opening bell.\n\nThe initial selloff wiped out $22.6 BILLION in market value.\n\nWithin just 30 minutes, META rebounded 2.1% to $692.72, adding back roughly $36 BILLION, or",
+    "url": "https://x.com/coinbureau/status/2132493702027448755",
+    "images": [
+      "https://pbs.twimg.com/media/HZghcJTb0AA0tDk.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797261216716-hodekh",
+    "source": "x",
+    "ts": "2026-12-14T15:13:36.716Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-14T15:04:39.000Z",
+    "reason": "No concrete price or notable event is specified.",
+    "text": "ANT Soars, BTC Falls, Hacks Spread and Onchain Gets Interesting Again",
+    "url": "https://x.com/DecryptMedia/status/2132491966126395458"
+  },
+  {
+    "id": "x-1797261221299-y0zdrt",
+    "source": "x",
+    "ts": "2026-12-14T15:13:41.299Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-14T15:02:20.000Z",
+    "reason": "Cybersecurity breach involving personal data of Bitcoin hardware wallet customers.",
+    "text": "JUST IN: 🇨🇿 Bitcoin hardware wallet maker Trezor says 114,133 customers were affected by a data breach at its shipping partner Skladon 👀\n\nExposed data includes names, delivery addresses, phone numbers and emails, and some customers have already reported scam calls.",
+    "url": "https://x.com/BitcoinMagazine/status/2132491382845780474",
+    "images": [
+      "https://pbs.twimg.com/media/HZghkGbXQAAJ5H_.jpg",
+      "https://pbs.twimg.com/media/HZghlmyWoAE3Leu.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797261224675-qchegu",
+    "source": "x",
+    "ts": "2026-12-14T15:13:44.675Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-14T15:01:48.000Z",
+    "reason": "Memetic reaction without factual claim or significant action.",
+    "text": "🚨 PETER SCHIFF: “The supply of greater fools is drying up.”\n\nSchiff claims Bitcoin's Ponzi-like nature depends on new buyers to allow existing holders to exit.",
+    "url": "https://x.com/Cointelegraph/status/2132491250456519072"
   }
 ]
