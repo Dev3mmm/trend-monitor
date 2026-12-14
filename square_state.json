@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1796160964651-54lbb6",
-    "x-1796161311476-aban4c",
     "x-1796161316860-oo2nlc",
     "x-1796162050409-yc9zsx",
     "x-1796163245398-kvky4b",
@@ -1999,18 +1997,11 @@
     "x-1797262360767-1ils9r",
     "x-1797262365215-t3qja1",
     "x-1797262368974-yi5bir",
-    "x-1797262966619-gzba4j"
+    "x-1797262966619-gzba4j",
+    "x-1797263541834-qxr8kd",
+    "x-1797263546223-os0sxk"
   ],
   "queue": [
-    {
-      "text": "🚨 UPDATE: Tether says it froze over $3.7B in illicit assets and blocked more than 3,800 wallets in 2026.",
-      "url": "https://x.com/Cointelegraph/status/2132476259657457767",
-      "images": [
-        "https://pbs.twimg.com/media/HZgT2FBXQAARXbr.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1797257594306
-    },
     {
       "text": "🔥 JUST IN: Circle targets March 31, 2027, to secure USDC minting and custody keys against quantum threats.",
       "url": "https://x.com/Cointelegraph/status/2132479472305655880",
@@ -2058,19 +2049,18 @@
         "thumb": "https://pbs.twimg.com/tweet_video_thumb/HZgmia3aEAIeKfo.jpg"
       },
       "enqueuedAt": 1797262371744
+    },
+    {
+      "text": "🚨 ALERT: Trezor confirms 114K customers were affected by a data breach at its logistics partner Skladon.\n\nThe partner failed to anonymize customer data as required by Trezor’s data policy.",
+      "url": "https://x.com/Cointelegraph/status/2132501860019745192",
+      "images": [
+        "https://pbs.twimg.com/media/HZgrI_rWkAA-6qY.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1797263546701
     }
   ],
   "posted": [
-    {
-      "text": "⚡ JUST IN: Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"",
-      "final": "⚡ JUST IN: Elon Musk puts the probability of AI superintelligence arriving by 2028 at \"~100%.\"\n\n#Crypto",
-      "images": [
-        "https://pbs.twimg.com/media/HZWXYS_XIAEHI_p.jpg"
-      ],
-      "at": 1797090742382,
-      "status": "posted",
-      "link": "https://app.binance.com/uni-qr/cpos/398129352961770?r=XAQZ06ZX&l=en"
-    },
     {
       "text": "DeFi Protocol Hylo Hits Emergency Pause After Exploit Drains About 9.86 Million hyUSD From Its Earn Pool.\n\nHylo said the attacker used 11 flash loan transactions in 12 seconds, and it has offered a 10% bounty if 90% of the stolen funds come back within 48 hours.",
       "final": "DeFi Protocol Hylo Hits Emergency Pause After Exploit Drains About 9.86 Million hyUSD From Its Earn Pool.\n\nHylo said the attacker used 11 flash loan transactions in 12 seconds, and it has offered a 10% bounty if 90% of the stolen funds come back within 48 hours.\n\n#Crypto #Hack",
@@ -2578,7 +2568,16 @@
       "at": 1797261751880,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/398829831861871?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 UPDATE: Tether says it froze over $3.7B in illicit assets and blocked more than 3,800 wallets in 2026.",
+      "final": "🚨 UPDATE: Tether says it froze over $3.7B in illicit assets and blocked more than 3,800 wallets in 2026.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HZgT2FBXQAARXbr.jpg"
+      ],
+      "at": 1797263546701,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797261751880
+  "lastPostAt": 1797263546701
 }
