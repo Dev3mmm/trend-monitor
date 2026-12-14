@@ -1,68 +1,5 @@
 [
   {
-    "id": "x-1797024739888-mw2nx8",
-    "source": "x",
-    "ts": "2026-12-11T21:32:19.889Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-11T21:23:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "LayerZero explains where 500TB of Zero's chain history goes\n\nZero, the blockchain from @LayerZero_Core ($ZRO), writes its full history once to a shared public archive, so trading venues and developers don't have to store a copy.\n\nThe archive runs on Exoware, a data service from",
-    "url": "https://x.com/BSCNews/status/2131500017726701711",
-    "images": [
-      "https://pbs.twimg.com/media/HZSOeguWsAA3s9p.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797025361195-7zj12z",
-    "source": "x",
-    "ts": "2026-12-11T21:42:41.195Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T21:40:00.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🛸 TODAY: The Pentagon releases its ninth batch of UFO files, including a letter claiming an alien body was held at a US air base.",
-    "url": "https://x.com/BSCNews/status/2131504295862563208"
-  },
-  {
-    "id": "x-1797025364408-rvbqhn",
-    "source": "x",
-    "ts": "2026-12-11T21:42:44.408Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 72,
-    "originTimestamp": "2026-12-11T20:30:25.000Z",
-    "reason": "No notable move in price or event described.",
-    "text": "A fortress balance sheet, built on Bitcoin. $45B of liquid assets against $6.7B of debt, a higher ratio than any Mag 7 company. $MSTR",
-    "url": "https://x.com/saylor/status/2131502939680518237"
-  },
-  {
-    "id": "x-1797026527359-80e2s5",
-    "source": "x",
-    "ts": "2026-12-11T22:02:07.359Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-11T22:00:50.000Z",
-    "reason": "Concrete statement with potential impact on Bitcoin's bullish narrative.",
-    "text": "🚨️️️️ INSIGHT: Ki Young Ju says quantum-resistant Bitcoin could become the strongest bullish narrative of the next cycle, with tangible progress expected in 2027.",
-    "url": "https://x.com/Cointelegraph/status/2131509539455320113",
-    "images": [
-      "https://pbs.twimg.com/media/HZSkn3YXgAAaYAm.jpg",
-      "https://pbs.twimg.com/media/HZSkoOpXcAEJWEb.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797026530597-t884nr",
     "source": "x",
     "ts": "2026-12-11T22:02:10.597Z",
@@ -7718,5 +7655,65 @@
       "https://pbs.twimg.com/media/HZha058XkAA_Kcf.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797276787824-ecb7ak",
+    "source": "x",
+    "ts": "2026-12-14T19:33:07.824Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-14T19:31:02.000Z",
+    "reason": "Bitcoin's hashrate has remained below year-ago levels for an unprecedented 133 consecutive days.",
+    "text": "🚨 JUST IN: Bitcoin’s hashrate has remained below year-ago levels for a record 133 consecutive days, more than twice as long as after China’s 2021 mining ban.",
+    "url": "https://x.com/Cointelegraph/status/2132559006744879466",
+    "images": [
+      "https://pbs.twimg.com/media/HZhfHBdXgAAk06M.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797276790699-ancal2",
+    "source": "x",
+    "ts": "2026-12-14T19:33:10.699Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 68,
+    "originTimestamp": "2026-12-14T18:24:35.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models.\n\nA 5-player frontier would be quite a change from most of 2026.\n\nAnything that lowers margins at the model layer is good for AI infra, apps and literally *every* other company.",
+    "url": "https://x.com/elonmusk/status/2132557938967601219"
+  },
+  {
+    "id": "x-1797276795655-qyh0oj",
+    "source": "x",
+    "ts": "2026-12-14T19:33:15.655Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-14T19:24:33.000Z",
+    "reason": "Kraken opening a token sale for $TENEO is notable institutional involvement.",
+    "text": "🚨 BREAKING: Kraken (@krakenfx) opens its $TENEO token sale tomorrow.\n\nTeneo Protocol (@teneo_protocol) is selling 6.25% of supply at $0.004, a $40 million valuation. Tokens are fully unlocked at launch.",
+    "url": "https://x.com/BSCNews/status/2132557372342349864",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797276798442-umn4zz",
+    "source": "x",
+    "ts": "2026-12-14T19:33:18.442Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-14T19:21:38.000Z",
+    "reason": "Noise: generic hype with no real content.",
+    "text": "Proof of conviction.",
+    "url": "https://x.com/saylor/status/2132556639240888677"
   }
 ]
