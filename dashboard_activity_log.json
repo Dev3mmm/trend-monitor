@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797033714069-tg4qsw",
-    "source": "x",
-    "ts": "2026-12-12T00:01:54.069Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-11T23:59:00.000Z",
-    "reason": "Notable use of a token with a specific data point.",
-    "text": "🔥 NOW: Internet Computer (@dfinity) burned about 68,000 $ICP in the last 30 days, 25% more than in the 30 days before.",
-    "url": "https://x.com/BSCNews/status/2131539276273779084",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797034926557-qga2ny",
-    "source": "x",
-    "ts": "2026-12-12T00:22:06.557Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-12T00:21:00.000Z",
-    "reason": "BlackRock mentions $XRP and $AVAX in a research paper on blockchain technology.",
-    "text": "Blackrock Directly Mentions $XRP and $AVAX in its New Research Paper!\n\nFinancial behemoth @BlackRock has just published a new research paper on \"Smart Contract Blockchains, Infrastructure enabling tokenization and the future of finance\".\n\nThe paper explicitly mentions several",
-    "url": "https://x.com/BSCNews/status/2131544813120155872",
-    "images": [
-      "https://pbs.twimg.com/media/HZRVO1hWAAAddlE.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797037389405-2nf7rs",
-    "source": "x",
-    "ts": "2026-12-12T01:03:09.405Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-12T01:01:44.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "🚨Michael Saylor's Strategy is sitting on a $24 BILLION Bitcoin paper loss, almost as much as the whole company is worth.\n\nIts 853,000 $BTC are now worth about $40 BILLION.\n\nStrategy paid $64.3 BILLION for them, an average of $75,409 per coin.\n\nIts market value has crashed from",
-    "url": "https://x.com/coinbureau/status/2131555066717028750"
-  },
-  {
     "id": "x-1797037392474-5d4fwi",
     "source": "x",
     "ts": "2026-12-12T01:03:12.474Z",
@@ -7717,5 +7670,53 @@
     "reason": "No notable crypto-related news or move mentioned.",
     "text": "NEWS: Trump Media shareholders have approved its merger with a nuclear fusion company.\n\nThe firm holds about 15,600 $BTC and has said it will look to turn Bitcoin into cash.",
     "url": "https://x.com/BSCNews/status/2132584412982448624"
+  },
+  {
+    "id": "x-1797283349288-psunz7",
+    "source": "x",
+    "ts": "2026-12-14T21:22:29.288Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-14T21:21:06.000Z",
+    "reason": "Specific, verifiable developer comment on a crypto company's actions.",
+    "text": "JUST IN: Bitcoin developer Dario Nakamoto says Revolut is closing his company's account 👀\n\nThe reason given: they \"don't support businesses in your industry at the moment\"",
+    "url": "https://x.com/BitcoinMagazine/status/2132586705500930259",
+    "images": [
+      "https://pbs.twimg.com/media/HZh3xZrXYAE-gEz.png",
+      "https://pbs.twimg.com/media/HZh3yQuXIAAvVFZ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797283352681-7wmvgj",
+    "source": "x",
+    "ts": "2026-12-14T21:22:32.681Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-14T21:17:17.000Z",
+    "reason": "No specific crypto-related news in the tweet.",
+    "text": "🚨 BREAKING: Oracle $ORCL jumps as much as 7% after hours as its cloud infrastructure sales surge 146% to $10 BILLION.\n\nTotal revenue rose 38% to $22.1 BILLION, against $21.3 BILLION expected.\n\nIt also signed $42 BILLION of new cloud contracts with Google, Meta and other",
+    "url": "https://x.com/coinbureau/status/2132585742207684841"
+  },
+  {
+    "id": "x-1797283356391-f2a18q",
+    "source": "x",
+    "ts": "2026-12-14T21:22:36.391Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-14T21:15:56.000Z",
+    "reason": "Possible security breach impacting Etherscan with Microsoft vulnerabilities.",
+    "text": "🚨 ALERT: Etherscan discloses a server breach linked to two Microsoft security vulnerabilities.",
+    "url": "https://x.com/Cointelegraph/status/2132585405945970883",
+    "images": [],
+    "video": null
   }
 ]
