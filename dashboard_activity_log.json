@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1797013686710-cl898l",
-    "source": "x",
-    "ts": "2026-12-11T18:28:06.710Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-11T18:27:11.000Z",
-    "reason": "Noteworthy partnership with potential impact on banking integration.",
-    "text": "Ethena picks MoonPay to connect Ethena Pay with the banking system\n\n@ethena is partnering with @moonpay to run bank deposits and withdrawals on @EthenaPay, its money app built around $USDe.\n\nBank transfers arrive in the app as USDe, and withdrawals go out to a bank account in",
-    "url": "https://x.com/BSCNews/status/2131455772777124007",
-    "images": [
-      "https://pbs.twimg.com/media/HZRzC7sXEAA2-o3.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797013690143-d31efn",
-    "source": "x",
-    "ts": "2026-12-11T18:28:10.143Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-11T18:11:52.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: Bitcoin Core contributor jarolrod says they completed what he believes is the first post-quantum SHRINCS multisig transaction 👀\n\nDevelopers are moving with insane speed 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2131451916903133642",
-    "images": [
-      "https://pbs.twimg.com/media/HZRtTxjWcAAfvFd.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797013693090-svaf47",
-    "source": "x",
-    "ts": "2026-12-11T18:28:13.090Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-11T18:10:00.000Z",
-    "reason": "Significant on-chain data point with a substantial burn.",
-    "text": "🔥 TODAY: Terra Classic's total $LUNC burn crossed 470 billion tokens, which is 6.8% of the starting supply.",
-    "url": "https://x.com/BSCNews/status/2131451447522783420",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797013696518-o3icwr",
     "source": "x",
     "ts": "2026-12-11T18:28:16.518Z",
@@ -7668,5 +7616,57 @@
     "reason": "No notable crypto-related content.",
     "text": "@farzyness Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s",
     "url": "https://x.com/elonmusk/status/2132520697763439030"
+  },
+  {
+    "id": "x-1797268940766-6jr3ol",
+    "source": "x",
+    "ts": "2026-12-14T17:22:20.766Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "CryptoNewsLive",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-14T17:21:30.000Z",
+    "reason": "Liquidations at $77.8M with 76.8% of long positions indicates significant market volatility.",
+    "text": "Bitcoin liquidations reached $77.8M in the 24 hours to 16:45 UTC on Dec 14, and 76.8% were longs, CoinGlass shows. $BTC sits near $47,000, inside a band from $45,649 (Dec 11 low) to $48,745 (Dec 13 high).",
+    "url": "https://x.com/CryptoNwsOrg/status/2132526406223683992",
+    "images": [
+      "https://pbs.twimg.com/media/HZhBdYuXUAAZgyO.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797268946876-qs8aao",
+    "source": "x",
+    "ts": "2026-12-14T17:22:26.876Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-14T17:16:02.000Z",
+    "reason": "The tweet doesn't provide a specific price for a crypto asset, so it's noise.",
+    "text": "🚨 NOW: Microsoft is investigating a network outage affecting multiple Microsoft 365 services, including Teams, OneDrive and SharePoint, across Western Europe.",
+    "url": "https://x.com/Cointelegraph/status/2132525030248452502",
+    "images": [
+      "https://pbs.twimg.com/media/HZhANOMXMAAHRp0.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797268950829-05ak1u",
+    "source": "x",
+    "ts": "2026-12-14T17:22:30.829Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-14T17:14:30.000Z",
+    "reason": "Notable exploit involving government agencies and sensitive data.",
+    "text": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+    "url": "https://x.com/DecryptMedia/status/2132524643852464281",
+    "images": [],
+    "video": null
   }
 ]
