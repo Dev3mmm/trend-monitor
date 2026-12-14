@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797011204155-0zt7w2",
-    "source": "x",
-    "ts": "2026-12-11T17:46:44.155Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-11T17:45:41.000Z",
-    "reason": "Generic hype with no factual claim.",
-    "text": "🚨 ALERT: Bill Gates predicts a sharp rise in cyberattacks in 2027, warning that AI-powered threats could become a weekly occurrence.",
-    "url": "https://x.com/Cointelegraph/status/2131445331124519114"
-  },
-  {
-    "id": "x-1797011209477-l2yac8",
-    "source": "x",
-    "ts": "2026-12-11T17:46:49.477Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-11T17:38:18.000Z",
-    "reason": "Potential regulatory and algorithmic impact on Bitcoin mentioned by influential figures.",
-    "text": "NEW: Bill Gates says AI has “made it possible” to break into Bitcoin’s algorithm…\n\nMeanwhile, the US government says recent AI advances “do not present an immediate and widespread threat” 🤔",
-    "url": "https://x.com/BitcoinMagazine/status/2131443469398991314",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2131443338695802880/vid/avc1/1280x720/wpIC4qsyoJK02k3s.mp4?tag=29",
-      "duration": 302,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/media/HZRooGEXQAEz1NS.jpg"
-    }
-  },
-  {
     "id": "x-1797011216658-6wtz95",
     "source": "x",
     "ts": "2026-12-11T17:46:56.658Z",
@@ -7674,5 +7640,36 @@
     "url": "https://x.com/BSCNews/status/2132518478708126099",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797267806515-jweltj",
+    "source": "x",
+    "ts": "2026-12-14T17:03:26.515Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-14T16:59:59.000Z",
+    "reason": "Notable law enforcement action disrupting cybercrime group.",
+    "text": "🇺🇸 JUST IN: The FBI and 12 international partners have disrupted the Akira ransomware group, linked to $400 million in ransom payments, seizing $3 million in USDT and targeting over 300 servers and domains.",
+    "url": "https://x.com/Cointelegraph/status/2132520990600995175",
+    "images": [
+      "https://pbs.twimg.com/media/HZg8iTSW8AAQbf_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797267811329-ok2zzf",
+    "source": "x",
+    "ts": "2026-12-14T17:03:31.329Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 28,
+    "originTimestamp": "2026-12-14T16:35:23.000Z",
+    "reason": "No notable move in crypto market mentioned.",
+    "text": "@farzyness Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s",
+    "url": "https://x.com/elonmusk/status/2132520697763439030"
   }
 ]
