@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1796998323166-o7deld",
-    "source": "x",
-    "ts": "2026-12-11T14:12:03.166Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-11T14:10:35.000Z",
-    "reason": "Notable development involving physical Bitcoin.",
-    "text": "JUST IN: Blockstream researchers propose a way to rescue Casascius physical Bitcoin coins if quantum computers ever break Bitcoin's signatures 👀\n\nThe paper says public trackers count \"tens of thousands\" of BTC still sitting on unopened Casascius coins",
-    "url": "https://x.com/BitcoinMagazine/status/2131391195930599507",
-    "images": [
-      "https://pbs.twimg.com/media/HZQ29csXkAAowta.jpg",
-      "https://pbs.twimg.com/media/HZQ29liWwAIdufG.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796998326484-t61flb",
-    "source": "x",
-    "ts": "2026-12-11T14:12:06.484Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T14:10:00.000Z",
-    "reason": "An interesting historical milestone in Bitcoin mining history.",
-    "text": "🚨BITCOIN: $BTC mined in May 2009 has just moved - \"among the oldest coins ever moved\" says CryptoQuant CEO.",
-    "url": "https://x.com/BSCNews/status/2131391049742299289",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796998330065-dbgjac",
     "source": "x",
     "ts": "2026-12-11T14:12:10.065Z",
@@ -7605,5 +7570,42 @@
     "reason": "No notable crypto-related event or news in the tweet.",
     "text": "🇺🇸 TODAY: President Trump hosts world leaders at the G20 summit in Florida, with global trade high on the agenda.",
     "url": "https://x.com/Cointelegraph/status/2132438702760550827"
+  },
+  {
+    "id": "x-1797249103313-ga4n1w",
+    "source": "x",
+    "ts": "2026-12-14T11:51:43.313Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-14T11:48:24.000Z",
+    "reason": "Public iPhone exploit exposing crypto wallets' data.",
+    "text": "🚨 ALERT: A public iPhone exploit, “Hotd0g,” lets malicious apps bypass iOS’s sandbox and access other apps’ files.\n\nResearcher lostfnm says it affects iOS 15.0 through 27.3 RC and remains unpatched.\n\nCrypto wallets storing data outside Apple’s Keychain could be exposed, though",
+    "url": "https://x.com/Cointelegraph/status/2132442581329936724",
+    "images": [
+      "https://pbs.twimg.com/media/HZf1OLrXAAEXA_i.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797249106642-5i0xc4",
+    "source": "x",
+    "ts": "2026-12-14T11:51:46.642Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-14T11:46:17.000Z",
+    "reason": "Speculation and rumor around new use of a token/stablecoin.",
+    "text": "JUST IN: The original $MOODENG deployer has reportedly bought $500 worth of $PUNCH, fuelling speculation as rumours continue to circulate.",
+    "url": "https://x.com/BSCNews/status/2132442045964841177",
+    "images": [
+      "https://pbs.twimg.com/media/HZf0u9QXkAAQH-C.jpg",
+      "https://pbs.twimg.com/media/HZf0vR-XMAAIMmb.jpg"
+    ],
+    "video": null
   }
 ]
