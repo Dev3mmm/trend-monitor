@@ -6234,5 +6234,21 @@
     "fetchedAt": "2026-12-14T11:12:33.005Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-b04fb804cab1c115",
+    "title": "How Does Cardano Respond to the Threat of Quantum Computing?",
+    "url": "https://forum.cardano.org/t/topic/158904",
+    "description": "How Does Cardano Respond to the Threat of Quantum Computing? After the calm that settled in the first week following the uproar in December 2026, the most pressing question for Cardano users might well be: Is Cardano okay? Briefly, it seems that there is no immediate danger, preparations are underway, and these preparations are still in the drafting and proposals stage. To elaborate more, one would need to look at Hoskinson's roadmap, the proposals put forward by developers, and the varied assessments. To start, we will address where Cardano is now and where the threats lie. Cardano's signatures are of the elliptic curve type, similar to Bitcoin and Ethereum, and the mainnet currently uses Ed25519 signatures. Post-quantum signatures have not yet been deployed. Given that sufficiently powerful quantum computers would theoretically be subject to the same type of threat",
+    "publishedAt": "2026-12-14T11:19:39.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": true,
+    "originalTitle": "양자 컴퓨팅 위협에 카르다노의 대응은?",
+    "originalDescription": "양자 컴퓨팅 위협에 카르다노의 대응은? 2026년 12월 14일 12월 첫 주의 소란이 가라앉은 뒤, 카르다노 이용자라면 가장 궁금한 질문은 아마 하나일 겁니다. 그래서 카르다노는 괜찮은가. 짧게 답하면 지금 당장 위험하지는 않고, 준비는 진행 중이며, 그 준비는 아직 초안과 제안의 단계에 있습니다. 길게 답하려면 호스킨슨의 로드맵과 개발자들이 올린 제안서, 그리고 엇갈리는 평가를 하나씩 봐야 합니다. 1. 카르다노는 지금 어디에 서 있나 위험이 어디에 있는지부터 짚겠습니다. 카르다노의 서명은 비트코인, 이더리움과 같은 부류인 타원곡선 서명이고, 현재 메인넷은 Ed25519 서명을 쓰며 포스트 양자 서명은 배포되지 않았습니다 . 충분히 큰 양자컴퓨터가 나오면 이론적으로는 같은 종류의 위협을 받는다는 뜻입니다",
+    "fetchedAt": "2026-12-14T11:23:50.439Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
