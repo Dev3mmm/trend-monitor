@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1796994169316-vser7w",
-    "source": "x",
-    "ts": "2026-12-11T13:02:49.316Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-11T12:51:59.000Z",
-    "reason": "BlackRock's BTC purchase is significant institutional activity.",
-    "text": "JUST IN: 🇺🇸 BlackRock bought nearly 5,000 BTC worth $237.6 million for its spot Bitcoin ETF over the last 3 days 👀\n\nThe world’s largest asset manager is grabbing cheap sats 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2131371416419442733",
-    "images": [
-      "https://pbs.twimg.com/media/HZQnAgwWUAAlCx4.jpg",
-      "https://pbs.twimg.com/media/HZQnAgzWQAAKVjW.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796994820618-4yxpuw",
-    "source": "x",
-    "ts": "2026-12-11T13:13:40.618Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-11T13:10:41.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "⚡️LONGITUDE: Crypto never closes. Institutional risk desks do.\n\nFor institutions, that gap is a bigger worry right now than quantum, says @azeemk, Co-Founder of @0xMiden.\n\n\"The idea of having something that trades 24/7 when they have risk management that's built for 9 to 5... if",
-    "url": "https://x.com/Cointelegraph/status/2131376124332478851"
-  },
-  {
-    "id": "x-1796994824484-so70ti",
-    "source": "x",
-    "ts": "2026-12-11T13:13:44.484Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-11T13:10:00.000Z",
-    "reason": "Specific announcement about a significant supply allocation for airdrops and rewards.",
-    "text": "LATEST: @teneo_protocol confirms 20% of $TENEO supply reserved for Airdrops &amp; Rewards.",
-    "url": "https://x.com/BSCNews/status/2131375950545723766",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796994827683-84z57r",
     "source": "x",
     "ts": "2026-12-11T13:13:47.683Z",
@@ -7581,6 +7533,61 @@
     "ageMin": 5,
     "originTimestamp": "2026-12-14T09:37:00.000Z",
     "reason": "Trump Media is selling Bitcoin through Binance.",
+    "text": "Trump Media Dumping $BTC Like It's Going to Zero?!\n\nTrump Media has just sent another 150 $BTC to the @Binance exchange, bringing its total to 450 $BTC across just three days.\n\nThe assets are likely being sent to the exchange in order to be sold, per OnchainLens.",
+    "url": "https://x.com/BSCNews/status/2132409510547574793",
+    "images": [
+      "https://pbs.twimg.com/media/HZfEyUjWsAExdMr.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797241932198-9o9l15",
+    "source": "x",
+    "ts": "2026-12-14T09:52:12.198Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-14T09:49:23.000Z",
+    "reason": "Exploit of Ethereum blockchain explorer server detected",
+    "text": "🚨JUST IN: Top Ethereum blockchain explorer, Etherscan, says hackers EXPLOITED some of its servers.\n\nIt found the intrusions while checking its systems against two newly disclosed Microsoft server flaws, NemesIIS and IIS2Bleed.\n\nThe company is now patching servers and rotating",
+    "url": "https://x.com/coinbureau/status/2132412628890976535",
+    "images": [
+      "https://pbs.twimg.com/media/HZfZzJUacAABS8r.jpg",
+      "https://pbs.twimg.com/media/HZfZ6GLaYAAZick.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797241936734-5yohj7",
+    "source": "x",
+    "ts": "2026-12-14T09:52:16.734Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-14T09:39:03.000Z",
+    "reason": "Bitcoin and Ether have ended their respective losing streaks.",
+    "text": "Bitcoin Slides Back Below $47,000 Just Hours After Snapping a Nine-Week Losing Streak.\n\nBTC closed last week up about 2.5%, its first weekly gain since early October, while ETH also ended a nine-week losing run and is holding near $1,470.",
+    "url": "https://x.com/DecryptMedia/status/2132410029479170299",
+    "images": [
+      "https://pbs.twimg.com/media/HZfXnJ2XYAApwTE.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797241941630-2mjnap",
+    "source": "x",
+    "ts": "2026-12-14T09:52:21.630Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 15,
+    "originTimestamp": "2026-12-14T09:37:00.000Z",
+    "reason": "Trump Media allegedly dumping BTC, raising concerns about market sentiment.",
     "text": "Trump Media Dumping $BTC Like It's Going to Zero?!\n\nTrump Media has just sent another 150 $BTC to the @Binance exchange, bringing its total to 450 $BTC across just three days.\n\nThe assets are likely being sent to the exchange in order to be sold, per OnchainLens.",
     "url": "https://x.com/BSCNews/status/2132409510547574793",
     "images": [
