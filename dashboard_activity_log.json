@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797010331281-a8gdtt",
-    "source": "x",
-    "ts": "2026-12-11T17:32:11.281Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T17:30:00.000Z",
-    "reason": "No notable move or specific, verifiable information provided.",
-    "text": "BlackRock Paper Says Ethereum and Its Layer 2s Account for Just Over Half of Stablecoins and Tokenized RWAs.\n\nIt puts tokenized real-world assets at about $31 billion and stablecoins at about $300 billion as of October 2026, only a small fraction of traditional markets.",
-    "url": "https://x.com/DecryptMedia/status/2131441383416234248"
-  },
-  {
-    "id": "x-1797010335400-78ya8e",
-    "source": "x",
-    "ts": "2026-12-11T17:32:15.400Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-11T17:24:52.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 BREAKING: Crypto casino @MetaWin currently has the best Fury vs Joshua odds\n\nThey also have Super Boost odds on Fury to win\n\nA $20 bet on Fury would usually win you $12.60, with the Super Boost it wins $40!",
-    "url": "https://x.com/BSCNews/status/2131440088751960541",
-    "images": [
-      "https://pbs.twimg.com/media/HZRlaEqXwAANenB.jpg",
-      "https://pbs.twimg.com/media/HZRlddPWUAA3leN.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797011204155-0zt7w2",
     "source": "x",
     "ts": "2026-12-11T17:46:44.155Z",
@@ -7676,6 +7644,35 @@
     "images": [
       "https://pbs.twimg.com/media/HZgobEkWYAA5wV4.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797267117161-1rs9hb",
+    "source": "x",
+    "ts": "2026-12-14T16:51:57.161Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-14T16:51:13.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "⚠️ ALERT: Microsoft 365 is down AGAIN.\n\nMicrosoft confirms a network routing issue in its Azure West Europe region is disrupting multiple Microsoft 365 services.\n\nThis marks the second major cloud disruption in less than 24 hours.",
+    "url": "https://x.com/coinbureau/status/2132518786641326498"
+  },
+  {
+    "id": "x-1797267119605-x1gngh",
+    "source": "x",
+    "ts": "2026-12-14T16:51:59.605Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-14T16:50:00.000Z",
+    "reason": "Specific on-chain data point with node count increase.",
+    "text": "NOW: @dfinity's Internet Computer ($ICP) node count surges to 3040.",
+    "url": "https://x.com/BSCNews/status/2132518478708126099",
+    "images": [],
     "video": null
   }
 ]
