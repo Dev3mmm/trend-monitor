@@ -23,6 +23,7 @@ jobs:
         with:
           sparse-checkout: |
             outage_watch.py
+            outage_watch_latest.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
