@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1796990536458-bfg3n3",
-    "source": "x",
-    "ts": "2026-12-11T12:02:16.458Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-11T11:59:00.000Z",
-    "reason": "No notable move in price or event described.",
-    "text": "🚨LATEST: @PiCoreTeam has still made no comment on the risks posed to $PI by quantum technology.",
-    "url": "https://x.com/BSCNews/status/2131358082428981278"
-  },
-  {
     "id": "x-1796990540566-2b4sv9",
     "source": "x",
     "ts": "2026-12-11T12:02:20.566Z",
@@ -7583,5 +7570,23 @@
     "reason": "No notable economic events or data releases mentioned.",
     "text": "⚡️ Key Economic Events This Week:\n\nMonday - OPEC Monthly Report\n\nTuesday - November PPI Inflation data\n\nWednesday - November Retail Sales data\n\nThursday - December Philly Fed Manufacturing Index, Commerce Secretary Lutnick testifies before the Senate Banking Committee, November",
     "url": "https://x.com/Cointelegraph/status/2132377801579810948"
+  },
+  {
+    "id": "x-1797234720842-5ung8j",
+    "source": "x",
+    "ts": "2026-12-14T07:52:00.842Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-14T07:45:58.000Z",
+    "reason": "An on-chain data point indicating a potential security breach.",
+    "text": "🚨 ALERT: Etherscan discloses a security breach involving two Microsoft vulnerabilities. An investigation is ongoing.",
+    "url": "https://x.com/Cointelegraph/status/2132381568878432675",
+    "images": [
+      "https://pbs.twimg.com/media/HZe9vGdXAAEoS1G.jpg"
+    ],
+    "video": null
   }
 ]
