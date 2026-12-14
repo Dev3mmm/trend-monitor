@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797027779207-5oq857",
-    "source": "x",
-    "ts": "2026-12-11T22:22:59.207Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-11T22:15:00.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "JUST IN: OpenAI says GPT-6.3 Astra beats Anthropic's Claude at coding for 1/11th the cost, but an independent ranking still puts Claude ahead.\n\nAccording to OpenAI's own benchmark results:\n\nTerminal Bench coding: Astra 67.3%, Claude Fable 5.2 65.8%, Gemini 4 Neon 61.2%\n\nCost per",
-    "url": "https://x.com/coinbureau/status/2131513104055890197"
-  },
-  {
-    "id": "x-1797027783198-zz0zmr",
-    "source": "x",
-    "ts": "2026-12-11T22:23:03.198Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-11T22:05:00.000Z",
-    "reason": "Notable institutional staking and purchase of a token.",
-    "text": "✈️ TODAY: The Momentum Fund this week has bought and staked 1.15 million $AERO across two buybacks, per @aeroxyz.",
-    "url": "https://x.com/BSCNews/status/2131510587855077504",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797028342220-42yq1q",
     "source": "x",
     "ts": "2026-12-11T22:32:22.220Z",
@@ -7713,6 +7684,37 @@
     "text": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
     "url": "https://x.com/DecryptMedia/status/2132560569165087202",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797278525573-p2rj4g",
+    "source": "x",
+    "ts": "2026-12-14T20:02:05.573Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-14T19:59:59.000Z",
+    "reason": "The tweet is unrelated to cryptocurrencies and does not provide any concrete crypto news.",
+    "text": "🇺🇸 ALERT: A housing recession is taking hold across the US as high mortgage rates and economic pressures weigh on buyers and sellers, according to Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2132566288790704612"
+  },
+  {
+    "id": "x-1797278531945-8ujfbm",
+    "source": "x",
+    "ts": "2026-12-14T20:02:11.945Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-14T19:59:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Standard Chartered Still Predicting $200 $LINK?\n\nEarlier this year, financial giant Standard Chartered shared a price forecast for @Chainlink at $200 per token by end of 2030.\n\nFrom a current price of ~$7.18 at time of writing, this would amount to a +2,686% increase in the space",
+    "url": "https://x.com/BSCNews/status/2132566041922507106",
+    "images": [
+      "https://pbs.twimg.com/media/HZgk3weXsAAmL_6.jpg"
+    ],
     "video": null
   }
 ]
