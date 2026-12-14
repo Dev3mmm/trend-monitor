@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797006750423-igecyg",
-    "source": "x",
-    "ts": "2026-12-11T16:32:30.423Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T16:30:00.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "OpenAI Is Shutting Off GPT-5 and o3 in Its API Today, Six Months After Announcing Their Retirement.\n\nOpenAI's deprecations page lists GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 pro, o3 and o3-pro for shutdown on Dec. 11, recommending GPT-6.2 Sol as the replacement for GPT-5 and o3.",
-    "url": "https://x.com/DecryptMedia/status/2131426281761763711"
-  },
-  {
     "id": "x-1797006755653-gwie07",
     "source": "x",
     "ts": "2026-12-11T16:32:35.653Z",
@@ -7657,5 +7644,23 @@
     "reason": "No notable move, price is well within its recent range.",
     "text": "🛡️ NOW: Apps on @arc can already use quantum-safe signatures. @circle wants the keys that mint and hold $USDC protected the same way by March 31, 2027.",
     "url": "https://x.com/BSCNews/status/2132503882362483160"
+  },
+  {
+    "id": "x-1797264743125-ib9sho",
+    "source": "x",
+    "ts": "2026-12-14T16:12:23.125Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-14T16:03:03.000Z",
+    "reason": "Specific and notable announcement from a Bitcoin developer.",
+    "text": "JUST IN: Bitcoin developer Maxim Orlovsky unveils “Golditree,” a soft fork proposal to raise Bitcoin’s classical elliptic curve security from about 128 bits to 224 bits 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2132506665278689722",
+    "images": [
+      "https://pbs.twimg.com/media/HZgvghlX0AAbkIs.jpg"
+    ],
+    "video": null
   }
 ]
