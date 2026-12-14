@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797002018818-qss4ty",
-    "source": "x",
-    "ts": "2026-12-11T15:13:38.818Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-11T15:08:26.000Z",
-    "reason": "Bitcoin price under $46K is a notable move given its recent range.",
-    "text": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-    "url": "https://x.com/DecryptMedia/status/2131405757128089878",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797002024113-t4t71c",
-    "source": "x",
-    "ts": "2026-12-11T15:13:44.113Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-11T14:56:37.000Z",
-    "reason": "Memetic tweet unrelated to crypto or blockchain technology.",
-    "text": "My wife Michelle (@_vltn) and I are honored to announce a gift of our personal Anthropic shares to nearly 20 million American children around the country. Every child born in 2022-2026 will be receiving a gift share through their Trump Accounts.\n \nMy grandfather was a car",
-    "url": "https://x.com/elonmusk/status/2131404913196560649"
-  },
-  {
-    "id": "x-1797002027811-v26573",
-    "source": "x",
-    "ts": "2026-12-11T15:13:47.811Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-11T15:05:00.000Z",
-    "reason": "No notable move or specific action mentioned.",
-    "text": "BREAKING: @saylor says \"Bitcoin ($BTC) is secure\"",
-    "url": "https://x.com/BSCNews/status/2131404891998363989"
-  },
-  {
     "id": "x-1797002032480-asvlwp",
     "source": "x",
     "ts": "2026-12-11T15:13:52.480Z",
@@ -7633,5 +7591,53 @@
       "gif": true,
       "thumb": "https://pbs.twimg.com/tweet_video_thumb/HZgFUGVaYAIaEgm.jpg"
     }
+  },
+  {
+    "id": "x-1797253929550-d7g74n",
+    "source": "x",
+    "ts": "2026-12-14T13:12:09.550Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-14T13:08:09.000Z",
+    "reason": "Noise: Generic hype without real content.",
+    "text": "Morning Minute: Washington Turns AI on the Hackers",
+    "url": "https://x.com/DecryptMedia/status/2132462648847479228"
+  },
+  {
+    "id": "x-1797253935113-7cwepn",
+    "source": "x",
+    "ts": "2026-12-14T13:12:15.113Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-14T13:07:28.000Z",
+    "reason": "Notable institutional crypto trading desk reintroduced with specific crypto pairs.",
+    "text": "WhiteBIT has brought back its OTC desk for bigger crypto and fiat trades.\n\nClients negotiate terms directly instead of hitting the open book, keeping execution more controlled.\n\n@WhiteBIT already lists $BTC, $ETH, $SOL, $XRP and $NEAR. New clients get zero fees on their first",
+    "url": "https://x.com/BSCNews/status/2132462477417828533",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797253939868-gqwlia",
+    "source": "x",
+    "ts": "2026-12-14T13:12:19.868Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-14T13:03:52.000Z",
+    "reason": "Noteworthy institutional investment in Bitcoin.",
+    "text": "JUST IN: 🇺🇸 Public companies Strategy and Strive just bought $28 million worth of Bitcoin 🚀\n\nStrategy: 500 BTC\nStrive: 99 BTC",
+    "url": "https://x.com/BitcoinMagazine/status/2132461569619505601",
+    "images": [
+      "https://pbs.twimg.com/media/HZgGZwrW4AE6YzU.jpg",
+      "https://pbs.twimg.com/media/HZgGZxCWQAAIJG4.jpg"
+    ],
+    "video": null
   }
 ]
