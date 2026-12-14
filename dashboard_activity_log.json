@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796986357098-fgo36h",
-    "source": "x",
-    "ts": "2026-12-11T10:52:37.098Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-11T10:52:00.000Z",
-    "reason": "Unstaking of ETH could impact supply and potentially affect price.",
-    "text": "🚨TODAY: There is 1,499,866 $ETH waiting to be unstaked from @Ethereum, versus only 500,272 $ETH waiting to be staked.",
-    "url": "https://x.com/BSCNews/status/2131341221314601243",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796986969318-2om6g1",
     "source": "x",
     "ts": "2026-12-11T11:02:49.318Z",
@@ -7596,5 +7580,18 @@
     "reason": "No notable move in crypto market prices.",
     "text": "🚨 ALERT: Users report outages across Facebook, Instagram, WhatsApp and Messenger, per Downdetector.",
     "url": "https://x.com/Cointelegraph/status/2132336077952208922"
+  },
+  {
+    "id": "x-1797224531356-mxygjs",
+    "source": "x",
+    "ts": "2026-12-14T05:02:11.356Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-14T05:01:03.000Z",
+    "reason": "No notable crypto-related event mentioned.",
+    "text": "🚨 LATEST: Microsoft's Azure cloud storage went down across several regions, which forced India's IndiGo to cancel some flights.\n\nMicrosoft says about 80% of the affected systems are back online.",
+    "url": "https://x.com/Cointelegraph/status/2132340066844368978"
   }
 ]
