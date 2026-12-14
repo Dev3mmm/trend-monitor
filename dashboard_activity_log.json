@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797052917941-0sqh05",
-    "source": "x",
-    "ts": "2026-12-12T05:21:57.941Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-12T05:14:00.000Z",
-    "reason": "On-chain data point with a significant increase in data storage.",
-    "text": "💾 NOW: Data stored on the Internet Computer $ICP (@dfinity) has reached about 13.4 TB, up 22% in two months.",
-    "url": "https://x.com/BSCNews/status/2131618548858667248",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797053519643-s00pk9",
     "source": "x",
     "ts": "2026-12-12T05:31:59.643Z",
@@ -7726,6 +7710,22 @@
       "https://pbs.twimg.com/media/HZiOD9vW4AA7VIP.jpg",
       "https://pbs.twimg.com/media/HZiOEJXXMAAWzm0.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797290024516-mfr8yk",
+    "source": "x",
+    "ts": "2026-12-14T23:13:44.516Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-14T23:10:00.000Z",
+    "reason": "Blockchain CEO defending property rights and transparency.",
+    "text": "LATEST: Strike CEO Jack Mallers (@jackmallers) rejects freezing Satoshi's $BTC to protect against quantum attacks.\n\n\"We do not confiscate people's property.\"",
+    "url": "https://x.com/BSCNews/status/2132614108646347160",
+    "images": [],
     "video": null
   }
 ]
