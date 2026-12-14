@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1796988792116-rr07jf",
-    "source": "x",
-    "ts": "2026-12-11T11:33:12.116Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-11T11:29:00.000Z",
-    "reason": "Alert about potential security risk for Ledger users with outdated software",
-    "text": "⚠️ALERT: @Ledger warns that investors that use Bitcoin Taproot (bc1p) and a Ledger Bitcoin app older than 2.6.0 should treat their accounts as \"at risk\".",
-    "url": "https://x.com/BSCNews/status/2131350532623360265",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796989346953-b42102",
     "source": "x",
     "ts": "2026-12-11T11:42:26.953Z",
@@ -7588,5 +7572,24 @@
     "reason": "Generic statement with no factual claim or specific event.",
     "text": "⚡️ ELON MUSK: “We are in the Singularity.”",
     "url": "https://x.com/Cointelegraph/status/2132361176600199170"
+  },
+  {
+    "id": "x-1797230525536-wdlow9",
+    "source": "x",
+    "ts": "2026-12-14T06:42:05.536Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-14T06:34:35.000Z",
+    "reason": "Kashkari's differentiation highlights a notable shift in views on AI vs. crypto's lack of utility.",
+    "text": "🇺🇸 LATEST:  Minneapolis Fed President Neel Kashkari says AI doesn't look like a full-blown bubble, unlike crypto, which he claims has \"no actual use case.\"\n\nKashkari argues that businesses are already seeing real productivity gains from AI, setting it apart from crypto.\n\n\"If",
+    "url": "https://x.com/coinbureau/status/2132363604620136863",
+    "images": [
+      "https://pbs.twimg.com/media/HZelPUJbsAA3riC.png",
+      "https://pbs.twimg.com/media/HZemS3RbwAAkgL4.png"
+    ],
+    "video": null
   }
 ]
