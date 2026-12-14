@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796981602114-ctssj7",
-    "source": "x",
-    "ts": "2026-12-11T09:33:22.114Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T09:31:05.000Z",
-    "reason": "Notable bank supporting a stablecoin with another token.",
-    "text": "JUST IN: @Zebec_HQ $ZBCN adds support for Global Dollar $USDG across its institutional and consumer products.",
-    "url": "https://x.com/BSCNews/status/2131320859050864794",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796982805915-93mjad",
-    "source": "x",
-    "ts": "2026-12-11T09:53:25.915Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-11T09:44:00.000Z",
-    "reason": "Notable government transaction involving multiple cryptocurrencies.",
-    "text": "HUGE: US Government Moves Over $2M in $ETH and $BTC \n\nThe US Government's labelled wallets have just moved...\n\n- 34.49 $BTC \n- 256.55 $ETH \n- 25,425 $USDC \n\nIs it positioning the assets to dump into the market?",
-    "url": "https://x.com/BSCNews/status/2131324108533297329",
-    "images": [
-      "https://pbs.twimg.com/media/HZP5nH_XkAAjcDk.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1796982968845-lm7ski",
     "source": "x",
     "ts": "2026-12-11T09:56:08.845Z",
@@ -7606,5 +7572,36 @@
     "reason": "No specific, verifiable price or event mentioned.",
     "text": "⚡️ NEW: Arthur Hayes says it's time to \"Send It\" on crypto risk and backs $ZEC, $HYPE, $UNI and $ENA.",
     "url": "https://x.com/Cointelegraph/status/2132309878643282260"
+  },
+  {
+    "id": "x-1797219120627-ab951l",
+    "source": "x",
+    "ts": "2026-12-14T03:32:00.627Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-14T03:31:02.000Z",
+    "reason": "Notable move in Bitcoin transactions history.",
+    "text": "🚨 LATEST: Nearly $1B in dormant 2009–2010 Bitcoin moved to quantum-safer addresses this past week, not to exchanges, per CryptoQuant CEO Ki Young Ju.",
+    "url": "https://x.com/Cointelegraph/status/2132317412020117554",
+    "images": [
+      "https://pbs.twimg.com/media/HZeDYe4WkAA0nWQ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797219122760-kgqcb8",
+    "source": "x",
+    "ts": "2026-12-14T03:32:02.760Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-14T03:24:00.000Z",
+    "reason": "No notable move in ETH price or event.",
+    "text": "Vitalik is Bull-Posting About $ETH Again!\n\n@VitalikButerin has publicly announced that he is \"not selling\" his @Ethereum stacks.\n\nHe pointed out that is Ether is ever compromised, his personal net worth drops by ~90%.\n\n\"we're gonna survive the AI cybersecurity apocalypse\"",
+    "url": "https://x.com/BSCNews/status/2132315642321912235"
   }
 ]
