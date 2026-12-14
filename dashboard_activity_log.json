@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1796995945787-dz7pb5",
-    "source": "x",
-    "ts": "2026-12-11T13:32:25.787Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-11T13:24:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨UPDATE: Spot $LINK ETFs see -$513.38K in net outflows on December 10. No positive daily flows since November 23.",
-    "url": "https://x.com/BSCNews/status/2131379473404887520",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796995951748-1d5pfn",
-    "source": "x",
-    "ts": "2026-12-11T13:32:31.748Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-11T13:23:31.000Z",
-    "reason": "No notable move; RSI and MVRV ratio do not constitute news without context or recent range reference.",
-    "text": "Bitcoin's RSI Recently Reached Its Lowest Level Since 2018, CoinShares Says.\n\nCoinShares Head of Research James Butterfill wrote that Bitcoin's MVRV ratio is around 0.92, meaning the market values it below the aggregate price at which existing supply was last acquired.",
-    "url": "https://x.com/DecryptMedia/status/2131379352830923182"
-  },
-  {
     "id": "x-1796996536255-74qx3g",
     "source": "x",
     "ts": "2026-12-11T13:42:16.255Z",
@@ -7604,6 +7575,42 @@
     "images": [
       "https://pbs.twimg.com/media/HZfiGcAWQAA0HZs.png",
       "https://pbs.twimg.com/media/HZfk4F0W4AAJYFA.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797245530593-9rnfrn",
+    "source": "x",
+    "ts": "2026-12-14T10:52:10.593Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-14T10:50:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "JUST IN: 🇯🇵 Japanese public company Remixpoint announces they bought ¥30 million worth of the Bitcoin dip 👀\n\nTheir limit orders filled as the price dropped 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2132427881791869377",
+    "images": [
+      "https://pbs.twimg.com/media/HZd7desX0AA8O72.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797245536647-4s05m1",
+    "source": "x",
+    "ts": "2026-12-14T10:52:16.647Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-14T10:43:00.000Z",
+    "reason": "Team burn of tokens for stakers' benefit is notable regulatory and community event.",
+    "text": "Aster burns 7 million more team tokens\n\nPerp DEX @Aster_DEX put 99% of its platform fees from the past two weeks into buying back 7.17 million $ASTER for stakers, about $2.8 million at today's price.\n\nThe project burned a matching amount from the team allocation today, up from",
+    "url": "https://x.com/BSCNews/status/2132426120284844188",
+    "images": [
+      "https://pbs.twimg.com/media/HZfhAiFXkAARSi9.jpg"
     ],
     "video": null
   }
