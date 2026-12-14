@@ -1,8 +1,5 @@
 {
   "seen": [
-    "x-1796155943438-06bedl",
-    "x-1796156834673-2guzdt",
-    "x-1796156838085-27pbrm",
     "x-1796156842657-ii6f3f",
     "x-1796156845537-qd6ea7",
     "x-1796157152738-sekmo8",
@@ -1999,18 +1996,12 @@
     "x-1797253939868-gqwlia",
     "x-1797254542364-sgyzo8",
     "x-1797255121504-u19rnj",
-    "x-1797255123748-o82uhe"
+    "x-1797255123748-o82uhe",
+    "x-1797256371023-xdj9cf",
+    "x-1797256374528-92twmd",
+    "x-1797256377996-1ocaj6"
   ],
   "queue": [
-    {
-      "text": "🔥 JUST IN: BNB Chain releases its privacy whitepaper, proposing native private transactions and selective disclosure for its upcoming Layer 1 blockchain.",
-      "url": "https://x.com/Cointelegraph/status/2132464625245409569",
-      "images": [
-        "https://pbs.twimg.com/media/HZgJRPNXMAEUvwW.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1797254542863
-    },
     {
       "text": "🔥 JUST IN: Strive acquires 99 $BTC for $5M, bringing its total holdings to 44,310 $BTC.",
       "url": "https://x.com/Cointelegraph/status/2132468470319022453",
@@ -2020,6 +2011,18 @@
       ],
       "video": null,
       "enqueuedAt": 1797255127980
+    },
+    {
+      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡",
+      "url": "https://x.com/BitcoinMagazine/status/2132471276459417695",
+      "images": [],
+      "video": {
+        "url": "https://video.twimg.com/amplify_video/2132190795591540736/vid/avc1/1280x720/GTEBP4d5FFmP4iBw.mp4?tag=29",
+        "duration": 32,
+        "gif": false,
+        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132190795591540736/img/3FVZUKwxkkJ7oiYu.jpg"
+      },
+      "enqueuedAt": 1797256380401
     }
   ],
   "posted": [
@@ -2500,7 +2503,16 @@
       "at": 1797254542863,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/398800299889014?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🔥 JUST IN: BNB Chain releases its privacy whitepaper, proposing native private transactions and selective disclosure for its upcoming Layer 1 blockchain.",
+      "final": "🔥 JUST IN: BNB Chain releases its privacy whitepaper, proposing native private transactions and selective disclosure for its upcoming Layer 1 blockchain.\n\n#BNB $BNB",
+      "images": [
+        "https://pbs.twimg.com/media/HZgJRPNXMAEUvwW.jpg"
+      ],
+      "at": 1797256380401,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797254542863
+  "lastPostAt": 1797256380401
 }
