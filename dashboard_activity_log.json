@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1796998330065-dbgjac",
-    "source": "x",
-    "ts": "2026-12-11T14:12:10.065Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-11T14:07:18.000Z",
-    "reason": "Mention of a notable figure (Jensen Huang) in a regulatory/legal context.",
-    "text": "'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing",
-    "url": "https://x.com/DecryptMedia/status/2131390370583834909",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796998334968-z3lvxl",
-    "source": "x",
-    "ts": "2026-12-11T14:12:14.968Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Binance",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-11T14:02:59.000Z",
-    "reason": "Binance Treats event with rewards and quotas is a notable user engagement event in the crypto space.",
-    "text": "100,000 USDC in Rewards Await: Binance Treats Is Now Live! 🚀\n\nComplete Futures tasks to earn a fixed USDC reward for each task. Rewards stack! \n\nTasks open to returning, new,  active futures users. Limited quotas! \n\n⏳ Ends Dec 23. \n\nTrade Futures today!",
-    "url": "https://x.com/binance/status/2131389284296937539",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1796998928253-j7gbj8",
-    "source": "x",
-    "ts": "2026-12-11T14:22:08.253Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T14:19:43.000Z",
-    "reason": "No concrete news or specific event mentioned.",
-    "text": "🚨 JUST IN: Bill Gates slams Trump’s corporate interference amid Nvidia concerns. \n\n“I don't think that's the way things should work.”",
-    "url": "https://x.com/Cointelegraph/status/2131393496787595771"
-  },
-  {
     "id": "x-1796998934362-2y2pcv",
     "source": "x",
     "ts": "2026-12-11T14:22:14.362Z",
@@ -7605,6 +7560,56 @@
     "images": [
       "https://pbs.twimg.com/media/HZf0u9QXkAAQH-C.jpg",
       "https://pbs.twimg.com/media/HZf0vR-XMAAIMmb.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797249801965-srxw02",
+    "source": "x",
+    "ts": "2026-12-14T12:03:21.965Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-14T12:02:12.000Z",
+    "reason": "No notable crypto-related event.",
+    "text": "🚨BREAKING: Around 80 U.S. agencies have been hit by AI-powered CYBERATTACKS, including NASA and a site where the US once tested nuclear weapons, per Reuters.\n\nThat site is the Nevada National Security Site, where the US ran 900+ nuclear tests during the Cold War.\n\nAt NASA, the",
+    "url": "https://x.com/coinbureau/status/2132446051235975665"
+  },
+  {
+    "id": "x-1797249805153-8a6ns4",
+    "source": "x",
+    "ts": "2026-12-14T12:03:25.153Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-14T11:52:00.000Z",
+    "reason": "New use of a token from another chain on a LayerZero supported layer 2 blockchain.",
+    "text": "HashKey's HSK Chain opens up to tokens from other chains through LayerZero\n\nEthereum layer 2 @HSKChain, backed by HashKey, now supports cross-chain messaging and asset transfers through @LayerZero_Core.\n\nToken issuers using the OFT Standard, the LayerZero format for running one",
+    "url": "https://x.com/BSCNews/status/2132443484623929715",
+    "images": [
+      "https://pbs.twimg.com/media/HZfwCU2X0AE7GpN.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797249807470-eu1j5d",
+    "source": "x",
+    "ts": "2026-12-14T12:03:27.470Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-14T11:51:26.000Z",
+    "reason": "Notable development in Bitcoin security and interoperability.",
+    "text": "JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum \"shadow key\" with no fork 👀\n \"Bitcoiners, it's yours now.\"",
+    "url": "https://x.com/BitcoinMagazine/status/2132443342571270239",
+    "images": [
+      "https://pbs.twimg.com/media/HZf13-7XcAAYkZ6.jpg",
+      "https://pbs.twimg.com/media/HZf13-9WMAAwOnm.jpg"
     ],
     "video": null
   }
