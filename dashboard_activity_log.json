@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797005149423-468ri3",
-    "source": "x",
-    "ts": "2026-12-11T16:05:49.423Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 21,
-    "originTimestamp": "2026-12-11T15:44:21.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Grok Build",
-    "url": "https://x.com/elonmusk/status/2131416110457389448"
-  },
-  {
-    "id": "x-1797005152381-oratyh",
-    "source": "x",
-    "ts": "2026-12-11T16:05:52.381Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-11T15:45:41.000Z",
-    "reason": "No notable move in crypto prices or significant institutional activity mentioned.",
-    "text": "🚨 UPDATE: US lawmakers from both parties are seeking to question Trump administration officials over Nvidia chip export policies and the handling of sensitive intelligence.",
-    "url": "https://x.com/Cointelegraph/status/2131415129715626337"
-  },
-  {
-    "id": "x-1797005611342-2b54c5",
-    "source": "x",
-    "ts": "2026-12-11T16:13:31.342Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-11T16:00:00.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "One of the best games ever",
-    "url": "https://x.com/elonmusk/status/2131420499502592452"
-  },
-  {
     "id": "x-1797005615338-vfyzv4",
     "source": "x",
     "ts": "2026-12-11T16:13:35.338Z",
@@ -7644,5 +7605,62 @@
     "reason": "No notable move or breaking news, just a breach notification.",
     "text": "Trezor: 114,000 customers exposed in shipping leak\n\nA breach at Skladon, a shipping partner of @Trezor, exposed names, phone numbers, addresses, and emails of 114,133 customers.\n\nMost are older orders, mainly from 2021, that Trezor says should have been deleted.\n\nTrezor says",
     "url": "https://x.com/BSCNews/status/2132495326334324866"
+  },
+  {
+    "id": "x-1797262360767-1ils9r",
+    "source": "x",
+    "ts": "2026-12-14T15:32:40.767Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-14T15:31:25.000Z",
+    "reason": "Bitget's announcement of a post-quantum security roadmap targeting Bitcoin cold wallet address migration is a notable move in the crypto space.",
+    "text": "🔥 JUST IN: Bitget unveils its post-quantum security roadmap, targeting Bitcoin cold wallet address migration by year-end.",
+    "url": "https://x.com/Cointelegraph/status/2132498702858097068",
+    "images": [
+      "https://pbs.twimg.com/media/HZgoQz0WwAAd6IH.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797262365215-t3qja1",
+    "source": "x",
+    "ts": "2026-12-14T15:32:45.215Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "ZachXBT",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-14T15:23:54.000Z",
+    "reason": "Notable security vulnerabilities and data breaches in hardware wallets.",
+    "text": "@Trezor Hardware Wallet Year End Summary 2026:\n\nData breaches via Ledger, Trezor, Keystone, Tangem, SafePal, Bitkey, Foundation, Ellipal  in 2026\n\nReseller Implants via Ledger, Trezor, OneKey in 2026\n\nVulns via ColdCard, Ledger, Bitbox in 2026",
+    "url": "https://x.com/zachxbt/status/2132496991536202145",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/tweet_video/HZgmia3aEAIeKfo.mp4",
+      "duration": 3,
+      "gif": true,
+      "thumb": "https://pbs.twimg.com/tweet_video_thumb/HZgmia3aEAIeKfo.jpg"
+    }
+  },
+  {
+    "id": "x-1797262368974-yi5bir",
+    "source": "x",
+    "ts": "2026-12-14T15:32:48.974Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 88,
+    "originTimestamp": "2026-12-14T14:04:42.000Z",
+    "reason": "Price well outside recent range for an unconfirmed claim.",
+    "text": "🚨ALERT: Anthropic surges 9% to $127.70 at the open following a wave of bullish ratings from its IPO underwriters.\n\n$ANT is now just less than $1 away from breaking its ALL-TIME HIGH of $128.30.",
+    "url": "https://x.com/coinbureau/status/2132496930727227807",
+    "images": [
+      "https://pbs.twimg.com/media/HZglfVGbAAAff_u.png"
+    ],
+    "video": null
   }
 ]
