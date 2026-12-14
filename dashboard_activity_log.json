@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797023535416-wbwxeq",
-    "source": "x",
-    "ts": "2026-12-11T21:12:15.416Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T21:10:00.000Z",
-    "reason": "Significant institutional adoption of a crypto asset.",
-    "text": "📊 NOW: @Ondo accounts for $261 million of the $292 million in tokenized assets on @SeiNetwork ($SEI), about 89%, per rwa.​xyz.",
-    "url": "https://x.com/BSCNews/status/2131496746035425633",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797023540388-b5atyw",
-    "source": "x",
-    "ts": "2026-12-11T21:12:20.388Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 48,
-    "originTimestamp": "2026-12-11T20:23:55.000Z",
-    "reason": "No notable crypto-specific event or news is mentioned.",
-    "text": "虽然从 URPD 的数据来看，Bitcoin 的换手率还是挺高的，但切换到转移进入交易所的 bitcoin:native 数量来看已经是大幅降低了，已经是本周内五个工作日的最低值，这也说明外部的抛售开始降低了，投资者的情绪已经开始缓和了，但周末这个连续一个月都出幺蛾子的时间，还是要稍微小心一点。",
-    "url": "https://x.com/PhyrexNi/status/2131496396834644218"
-  },
-  {
     "id": "x-1797023544804-tk32p4",
     "source": "x",
     "ts": "2026-12-11T21:12:24.804Z",
@@ -7708,6 +7679,37 @@
     "images": [
       "https://pbs.twimg.com/media/HZhW22VXoAE4o7i.jpg",
       "https://pbs.twimg.com/media/HZhW3ECWUAARLlI.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797275552631-yt5fvj",
+    "source": "x",
+    "ts": "2026-12-14T19:12:32.631Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-14T19:11:02.000Z",
+    "reason": "Memes and internet colloquialisms are not news.",
+    "text": "Dario Amodei Consults His Horse on Big Decisions, and the Internet Is Having a Field Day",
+    "url": "https://x.com/DecryptMedia/status/2132553973617877158"
+  },
+  {
+    "id": "x-1797275558442-oi0juu",
+    "source": "x",
+    "ts": "2026-12-14T19:12:38.442Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-14T19:03:00.000Z",
+    "reason": "Notable investment in post-quantum blockchain technology.",
+    "text": "DWF Labs Invests $2.5M into Post-Quantum Blockchain.\n\n@DWFLabs has announced a $2.5 MILLION investment into post-quantum L1 blockchain @QMSNetwork. \n\nThis is not the first time DWF has invested in the platform, the fund participating in the chain's seed round in May 2026.",
+    "url": "https://x.com/BSCNews/status/2132551949501247765",
+    "images": [
+      "https://pbs.twimg.com/media/HZgkz9hXEAAhWQW.jpg"
     ],
     "video": null
   }
