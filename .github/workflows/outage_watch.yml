@@ -1,0 +1,38 @@
+name: Outage Watch
+
+# Lightweight mass-impact event finder for NOWBRIEF (no browser, no login, ~20s).
+# Writes outage_watch_latest.json; Claude reads it when Martin says "run nowbrief".
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch: {}
+
+concurrency:
+  group: outage-watch
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            outage_watch.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python outage_watch.py
+      - name: Commit result
+        run: |
+          git config user.name "outage-watch"
+          git config user.email "outage-watch@users.noreply.github.com"
+          git add outage_watch_latest.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Outage watch $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break || sleep 5; done
