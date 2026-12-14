@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797040363245-3wcyg1",
-    "source": "x",
-    "ts": "2026-12-12T01:52:43.245Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 46,
-    "originTimestamp": "2026-12-12T01:06:31.000Z",
-    "reason": "Generic product promotion without price or move information.",
-    "text": "Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery!",
-    "url": "https://x.com/elonmusk/status/2131564147037114842"
-  },
-  {
-    "id": "x-1797040367211-6kay2c",
-    "source": "x",
-    "ts": "2026-12-12T01:52:47.211Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-12T01:34:00.000Z",
-    "reason": "Notable institution integration of a new crypto token.",
-    "text": "The $SEI Token is Now Live in Revolut!\n\n@SeiNetwork has announced that its $SEI token is now live within the @Revolut application.\n\nThrough the integration, the neobank's 80M+ users can now access $SEI exposure through some 36 different currencies.",
-    "url": "https://x.com/BSCNews/status/2131563184209433043",
-    "images": [
-      "https://pbs.twimg.com/media/HZRLY8sWEAAHg5y.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797040935180-1yfv8v",
-    "source": "x",
-    "ts": "2026-12-12T02:02:15.180Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 55,
-    "originTimestamp": "2026-12-12T01:06:31.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "With tougher materials, a redesigned enclosure, and an IP67 rating, Mini 2 is built to keep you connected, with or without a power outlet. \n\nPreorders are now shipping. \n\nSign up for Residential Max to preorder yours, with a full year of Roam Unlimited included →",
-    "url": "https://x.com/elonmusk/status/2131569994278261058"
-  },
-  {
     "id": "x-1797041532453-of3f1d",
     "source": "x",
     "ts": "2026-12-12T02:12:12.453Z",
@@ -7722,5 +7678,52 @@
       "https://pbs.twimg.com/media/HZgk_HgXwAEGNcE.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797286333511-0d4196",
+    "source": "x",
+    "ts": "2026-12-14T22:12:13.511Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-14T22:11:01.000Z",
+    "reason": "Notable regulatory change affecting stablecoin issuers.",
+    "text": "Stablecoin Issuers Have Five Weeks to Beat the GENIUS Act Deadline as OCC Opens Its Doors",
+    "url": "https://x.com/DecryptMedia/status/2132599265306309093",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797286337112-pi0n1y",
+    "source": "x",
+    "ts": "2026-12-14T22:12:17.112Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-14T22:10:58.000Z",
+    "reason": "No notable move, price is outside the recent range but lack of specific price indicates no concrete news.",
+    "text": "🔥 NEW: Solana says it is on track to introduce post-quantum asset security on its mainnet by March 31, 2027.",
+    "url": "https://x.com/Cointelegraph/status/2132599252765274476",
+    "images": [
+      "https://pbs.twimg.com/media/HZiDt6mXAAAGtH_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797286340278-2xvkho",
+    "source": "x",
+    "ts": "2026-12-14T22:12:20.279Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-14T22:05:00.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🚨 JUST IN: OpenAI's new Skydive lets ChatGPT take over your Mac by voice, averaging 2 minutes on tasks that take humans 1.6 HOURS.\n\nOpenAI says it's about as accurate as ChatGPT's old computer use, just over 5x faster per task.\n\nIts fastest mode is only on OpenAI's top Pro plan,",
+    "url": "https://x.com/coinbureau/status/2132597751732949375"
   }
 ]
