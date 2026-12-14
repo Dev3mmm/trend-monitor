@@ -1,6 +1,5 @@
 {
   "seen": [
-    "x-1796158401884-tsc9e2",
     "x-1796159289557-tu2uol",
     "x-1796159297277-qr5gce",
     "x-1796159301158-jkt9ho",
@@ -1999,21 +1998,10 @@
     "x-1797257583326-9obpjx",
     "x-1797257591210-sonoop",
     "x-1797258163068-yzww46",
-    "x-1797258811160-8gnn7e"
+    "x-1797258811160-8gnn7e",
+    "x-1797260098436-cfwd3q"
   ],
   "queue": [
-    {
-      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡",
-      "url": "https://x.com/BitcoinMagazine/status/2132471276459417695",
-      "images": [],
-      "video": {
-        "url": "https://video.twimg.com/amplify_video/2132190795591540736/vid/avc1/1280x720/GTEBP4d5FFmP4iBw.mp4?tag=29",
-        "duration": 32,
-        "gif": false,
-        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132190795591540736/img/3FVZUKwxkkJ7oiYu.jpg"
-      },
-      "enqueuedAt": 1797256380401
-    },
     {
       "text": "🔥TODAY: Wall Street turns even \"more bullish\" on Anthropic, with Citi setting a $185 price target, the highest among major banks.\n\nFrom Dec. 14, ANT’s IPO underwriters can publish research following the end of the quiet period.\n\nBloomberg now tracks over 40 \"Buy\" ratings, 4",
       "url": "https://x.com/coinbureau/status/2132476880167313451",
@@ -2041,6 +2029,15 @@
       ],
       "video": null,
       "enqueuedAt": 1797258163612
+    },
+    {
+      "text": "🔥 LATEST: Zcash targets December 17 for its NU8 mainnet upgrade, enabling Bonsai post-quantum transparent addresses.",
+      "url": "https://x.com/Cointelegraph/status/2132487119176180172",
+      "images": [
+        "https://pbs.twimg.com/media/HZgdu7MX0AErVnH.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1797260098914
     }
   ],
   "posted": [
@@ -2542,7 +2539,14 @@
       "at": 1797258163612,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/398815167038661?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡",
+      "final": "JUST IN: Bitcoin's proposed post-quantum signature scheme SHRINCS is now being stress-tested by over 500 contributors using AI agents 👀\n\n1,192 findings accepted so far 🫡\n\n#Bitcoin $BTC",
+      "images": [],
+      "at": 1797260098914,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797258163612
+  "lastPostAt": 1797260098914
 }
