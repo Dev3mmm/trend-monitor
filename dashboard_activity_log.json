@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1796976273513-3twcir",
-    "source": "x",
-    "ts": "2026-12-11T08:04:33.513Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-11T08:01:11.000Z",
-    "reason": "Nu8 upgrade activation on testnet represents significant development in Zcash technology.",
-    "text": "🚨 NOW: Zcash activates its NU8 upgrade on testnet, bringing post-quantum transparent addresses, with no mainnet date set yet.",
-    "url": "https://x.com/Cointelegraph/status/2131298236660936855",
-    "images": [
-      "https://pbs.twimg.com/media/HZPkbLSXUAAI0zx.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1796976277675-u50l0k",
-    "source": "x",
-    "ts": "2026-12-11T08:04:37.675Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-11T07:54:47.000Z",
-    "reason": "Ledger vulnerability affecting Bitcoin exposes users to risk.",
-    "text": "UPDATE: Ledger vulnerability puts 1,200 $BTC at risk, Galaxy Research warns.",
-    "url": "https://x.com/BSCNews/status/2131296623083082093",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1796977347307-khk469",
     "source": "x",
     "ts": "2026-12-11T08:22:27.308Z",
@@ -7629,5 +7595,34 @@
     "reason": "No notable move or specific event related to crypto.",
     "text": "🚨 LATEST: Anthropic CEO Dario Amodei says the chance that AI kills all humans within a decade is much lower than 10%, on 60 Minutes.\n\nHe adds, “I don't think probabilities are the right way to think about this.”",
     "url": "https://x.com/Cointelegraph/status/2132286956310499600"
+  },
+  {
+    "id": "x-1797212536160-3shlbx",
+    "source": "x",
+    "ts": "2026-12-14T01:42:16.160Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-14T01:39:21.000Z",
+    "reason": "No notable move, price is well outside the recent trading range but the tweet lacks concrete, specific details.",
+    "text": "JUST IN: Bitcoin Is Suddenly Hurtling Toward A Massive $10.8 Trillion Price ‘Game-Changer’ - Forbes 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2132289309135040568"
+  },
+  {
+    "id": "x-1797212540676-qqfwo1",
+    "source": "x",
+    "ts": "2026-12-14T01:42:20.676Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-14T01:37:00.000Z",
+    "reason": "Notable and potentially risky trading behavior involving a significant amount of BTC.",
+    "text": "🚨 BREAKING: Whale AguilaTrades (@AguilaTrades) dumped his 40x long on ~2,000 $BTC just 2.6% from liquidation, then flipped short.",
+    "url": "https://x.com/BSCNews/status/2132288714499838184",
+    "images": [],
+    "video": null
   }
 ]
