@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797037392474-5d4fwi",
-    "source": "x",
-    "ts": "2026-12-12T01:03:12.474Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-12T00:55:00.000Z",
-    "reason": "Notable institutional stablecoin movement",
-    "text": "🚨HUGE: @StellarOrg has added +$146.6M in stablecoins in the past month.",
-    "url": "https://x.com/BSCNews/status/2131553369168728236",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797038556587-po3aev",
-    "source": "x",
-    "ts": "2026-12-12T01:22:36.587Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 75,
-    "originTimestamp": "2026-12-12T00:07:14.000Z",
-    "reason": "Vague opinion with no factual claim",
-    "text": "2027 is going to be wild. Probably the most unhinged year that any of us have seen.",
-    "url": "https://x.com/elonmusk/status/2131558631950909578"
-  },
-  {
-    "id": "x-1797038559920-45ywq5",
-    "source": "x",
-    "ts": "2026-12-12T01:22:39.920Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-12T01:15:00.000Z",
-    "reason": "Pi Network's fee pool approaching a significant milestone",
-    "text": "⏳ NOW: The Pi Network (@PiCoreTeam) fee pool is set to reach the 14 million $PI mark this weekend.",
-    "url": "https://x.com/BSCNews/status/2131558402413178886",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797039743048-kz8pzz",
     "source": "x",
     "ts": "2026-12-12T01:42:23.048Z",
@@ -7717,6 +7672,55 @@
     "text": "🚨 ALERT: Etherscan discloses a server breach linked to two Microsoft security vulnerabilities.",
     "url": "https://x.com/Cointelegraph/status/2132585405945970883",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797284003564-wegah0",
+    "source": "x",
+    "ts": "2026-12-14T21:33:23.564Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-14T21:31:06.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "⚡️LONGITUDE: Even if the cryptography breaks, blockchains still have a job to do, says @dallairedemers, Founder and CEO of @pauli_group.\n\n\"The world still needs to trade. We still need digital infrastructure. The basic principles of the technology still hold.\"",
+    "url": "https://x.com/Cointelegraph/status/2132589221059653664"
+  },
+  {
+    "id": "x-1797284008484-yt40xw",
+    "source": "x",
+    "ts": "2026-12-14T21:33:28.484Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-14T21:30:01.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "NOW: Tom Lee's BitMine (@BitMNR) holds 4.99% of all $ETH.\n\nLee has said BitMine stops buying at 5%.",
+    "url": "https://x.com/BSCNews/status/2132588947050311840",
+    "images": [
+      "https://pbs.twimg.com/media/HZhVU7AXgAAC8q8.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797284012469-n0v9px",
+    "source": "x",
+    "ts": "2026-12-14T21:33:32.469Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-14T21:26:57.000Z",
+    "reason": "Notable institutional investment and partnership announcement.",
+    "text": "🚨 BIG: Cloudflare announces a seven-year, $8.6 billion-plus deal with an undisclosed US AI company to provide CPU infrastructure and cloud services.",
+    "url": "https://x.com/Cointelegraph/status/2132588177856586181",
+    "images": [
+      "https://pbs.twimg.com/media/HZh5pWiXwAE5iTJ.jpg"
+    ],
     "video": null
   }
 ]
