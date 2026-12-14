@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1797002037613-nijvvf",
-    "source": "x",
-    "ts": "2026-12-11T15:13:57.613Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-11T15:02:22.000Z",
-    "reason": "Ledger alerting users to potential risk in taproot accounts.",
-    "text": "JUST IN: Ledger says taproot accounts that sent Bitcoin using its Bitcoin app before version 2.6.0 may be at risk and urges affected users to move funds today.",
-    "url": "https://x.com/BitcoinMagazine/status/2131404227486564677",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2131403238154862592/vid/avc1/1280x720/_u0h0A4on5M2Zagn.mp4?tag=29",
-      "duration": 19,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/media/HZRFKiFWAAEczpR.jpg"
-    }
-  },
-  {
-    "id": "x-1797002043058-scsryh",
-    "source": "x",
-    "ts": "2026-12-11T15:14:03.058Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-11T15:01:40.000Z",
-    "reason": "No notable move in ETH price, remains within recent range.",
-    "text": "🔥 LATEST: Michael Saylor says there is no public evidence of Bitcoin’s cryptographic signatures being broken.\n\nUrges industry to prepare for future quantum threats without treating them as a current.",
-    "url": "https://x.com/Cointelegraph/status/2131404054395817984",
-    "images": [
-      "https://pbs.twimg.com/media/HZREr5HWkAEpx8d.jpg",
-      "https://pbs.twimg.com/media/HZREsL8X0AAWaOU.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797002617193-j5799t",
-    "source": "x",
-    "ts": "2026-12-11T15:23:37.193Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-11T15:20:39.000Z",
-    "reason": "No notable move in ETH price, price is within its recent range.",
-    "text": "🇦🇪 LONGITUDE: The best custody in the world is pointless without liquidity, says @cryptocom Managing Director Iskandar Vanblarcum, calling for interoperability across market makers, ramps, wallets and chains.",
-    "url": "https://x.com/Cointelegraph/status/2131408830600716495"
-  },
-  {
     "id": "x-1797002622833-rboz7s",
     "source": "x",
     "ts": "2026-12-11T15:23:42.833Z",
@@ -7644,5 +7591,53 @@
       "https://pbs.twimg.com/media/HZgJRPNXMAEUvwW.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797255121504-u19rnj",
+    "source": "x",
+    "ts": "2026-12-14T13:32:01.504Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-14T13:31:17.000Z",
+    "reason": "Strive acquires a significant amount of Bitcoin, indicating a notable investment move.",
+    "text": "🔥 JUST IN: Strive acquires 99 $BTC for $5M, bringing its total holdings to 44,310 $BTC.",
+    "url": "https://x.com/Cointelegraph/status/2132468470319022453",
+    "images": [
+      "https://pbs.twimg.com/media/HZgMv2JWcAAIHW6.jpg",
+      "https://pbs.twimg.com/media/HZgMwymWYAAzb2S.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797255123748-o82uhe",
+    "source": "x",
+    "ts": "2026-12-14T13:32:03.748Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-14T13:29:45.000Z",
+    "reason": "Specific institutional activity with Bitcoin, adds credibility to the move.",
+    "text": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+    "url": "https://x.com/DecryptMedia/status/2132468084505989154",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797255125681-7omxmo",
+    "source": "x",
+    "ts": "2026-12-14T13:32:05.681Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-14T13:22:00.000Z",
+    "reason": "No notable move in fees, within the normal range.",
+    "text": "⛏️ NOW: Bitcoin fees are down to 1 to 2 sat/vB on mempool.​space. A standard $BTC transfer now costs about 10 cents or less.",
+    "url": "https://x.com/BSCNews/status/2132466133643272636"
   }
 ]
