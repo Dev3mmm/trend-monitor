@@ -1,65 +1,5 @@
 [
   {
-    "id": "x-1797107572159-64m3l1",
-    "source": "x",
-    "ts": "2026-12-12T20:32:52.159Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-12T20:27:00.000Z",
-    "reason": "Specific, verifiable ETF performance data.",
-    "text": "🚨 BREAKING: Spot $XRP ETFs are on track for their worst month ever. $31M has left in December, and assets have nearly halved from their $1.68B September peak.",
-    "url": "https://x.com/BSCNews/status/2131848312571695488",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797108728616-1jsuhj",
-    "source": "x",
-    "ts": "2026-12-12T20:52:08.616Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 51,
-    "originTimestamp": "2026-12-12T20:01:11.000Z",
-    "reason": "Irrelevant to crypto or blockchain technology.",
-    "text": "If Bill Gates is so devastated about USAID cuts, why hasn't he named a single person who died, or written a single check of his own to replace the money?",
-    "url": "https://x.com/elonmusk/status/2131853004311511065"
-  },
-  {
-    "id": "x-1797109326393-jjh3ju",
-    "source": "x",
-    "ts": "2026-12-12T21:02:06.393Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-12T20:59:00.000Z",
-    "reason": "Noteworthy institutional activity and potential market impact.",
-    "text": "Someone Just Dumped 900K $SOL.\n\nAn unknown institutional has just moved 899,999 @Solana tokens to the @Coinbase Institutional platform.\n\nThe tokens were worth over $51M at time of transfer and were presumably moved for the purpose of selling...",
-    "url": "https://x.com/BSCNews/status/2131856365715120598",
-    "images": [
-      "https://pbs.twimg.com/media/HZU9vkBW8AA3d5u.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797109910961-xjckjv",
-    "source": "x",
-    "ts": "2026-12-12T21:11:50.961Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 31,
-    "originTimestamp": "2026-12-12T20:40:51.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I have my mobility back. Thank you, Elon and everyone at Tesla for this amazing technology. You are truly making a difference.",
-    "url": "https://x.com/elonmusk/status/2131857958380151148"
-  },
-  {
     "id": "x-1797111115829-gc5g8m",
     "source": "x",
     "ts": "2026-12-12T21:31:55.829Z",
@@ -7835,5 +7775,69 @@
     "url": "https://x.com/DecryptMedia/status/2132795868923236475",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797334336895-9dncgy",
+    "source": "x",
+    "ts": "2026-12-15T11:32:16.895Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T11:30:18.000Z",
+    "reason": "Notable regulatory move involving crypto and electricity usage in Iran.",
+    "text": "🇮🇷 JUST IN: Iran’s parliament approves a provision to confiscate crypto mined illegally using public electricity.",
+    "url": "https://x.com/Cointelegraph/status/2132800411018961340",
+    "images": [
+      "https://pbs.twimg.com/media/HZk6prJWMAAZGp-.png",
+      "https://pbs.twimg.com/media/HZk6qg2W8AAByyc.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797334339254-khcg1s",
+    "source": "x",
+    "ts": "2026-12-15T11:32:19.254Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T11:30:01.000Z",
+    "reason": "Cryptographic security breach exposing potentially valuable funds",
+    "text": "Researchers Recover 410,566 Private Keys From Over 10 Billion Blockchain and Internet Signatures.\n\nThe NDSS 2027 paper says the keys, recovered through weak or reused nonces, held about $6.6 million, mostly in 678 Bitcoin Taproot keys whose wallets hold 98% of the funds.",
+    "url": "https://x.com/DecryptMedia/status/2132800339648627068",
+    "images": [
+      "https://pbs.twimg.com/media/HZklbT1W0AAnZZB.png",
+      "https://pbs.twimg.com/media/HZklv03XUAAP0_l.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797334341102-vec6uv",
+    "source": "x",
+    "ts": "2026-12-15T11:32:21.102Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-15T11:27:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "UPDATE: Over 580,000 Ethereum wallets now hold $PEPE.",
+    "url": "https://x.com/BSCNews/status/2132799580798366133"
+  },
+  {
+    "id": "x-1797334343528-zk25fs",
+    "source": "x",
+    "ts": "2026-12-15T11:32:23.528Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-15T11:23:42.000Z",
+    "reason": "No notable crypto-specific move or news.",
+    "text": "🚨BREAKING: JPMorgan CUTS its 2027 S&amp;P 500 target from 8,200 to 7,700, now the LOWEST on Wall Street.\n\nThis comes after the Fed hiked rates and signaled two more increases in 2027, with the S&amp;P 500 now back below 7,000.\n\nYet, the new target still implies about +10% upside.",
+    "url": "https://x.com/coinbureau/status/2132798749642793289"
   }
 ]
