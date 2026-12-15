@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797157919575-lgrgn8",
-    "source": "x",
-    "ts": "2026-12-13T10:31:59.575Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-13T10:29:57.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 PAIN: Bitcoin has fallen below Fire Sale.\n\nThis has happened before, but Bitcoin has never fallen this deep before.",
-    "url": "https://x.com/Cointelegraph/status/2132060449810043344"
-  },
-  {
-    "id": "x-1797157922426-6ndilb",
-    "source": "x",
-    "ts": "2026-12-13T10:32:02.426Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-13T10:25:00.000Z",
-    "reason": "No notable move in ETH price given the recent range.",
-    "text": "TRADING: @Uniswap has processed more than $25 BILLION worth of tokenised stock volume.",
-    "url": "https://x.com/BSCNews/status/2132059202323653071"
-  },
-  {
-    "id": "x-1797159145999-zh1373",
-    "source": "x",
-    "ts": "2026-12-13T10:52:25.999Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-13T10:49:00.000Z",
-    "reason": "On-chain data shows significant change in ETH staking activity.",
-    "text": "🚨ONCHAIN: $ETH staking demand collapses to lowest levels since January.",
-    "url": "https://x.com/BSCNews/status/2132065242205270347",
-    "images": [
-      "https://pbs.twimg.com/media/HZaJqc4XEAA5Qfp.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797159731141-0ugjom",
     "source": "x",
     "ts": "2026-12-13T11:02:11.141Z",
@@ -7848,5 +7804,50 @@
     "url": "https://x.com/BSCNews/status/2132870045189677358",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797351801590-j05huq",
+    "source": "x",
+    "ts": "2026-12-15T16:23:21.590Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-15T16:20:00.000Z",
+    "reason": "Generic market noise.",
+    "text": "🇺🇸HUGE: More than $600,000,000,000 wiped out from the US stock market in the past hour.",
+    "url": "https://x.com/coinbureau/status/2132873317036285996"
+  },
+  {
+    "id": "x-1797351806078-5jn552",
+    "source": "x",
+    "ts": "2026-12-15T16:23:26.078Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-15T16:17:25.000Z",
+    "reason": "Development of a new quantum-resistant Bitcoin wallet",
+    "text": "JUST IN: Developer Peter Rizun demos a post-quantum Bitcoin wallet that runs on a $5 chip 👀\n\nIt signs in a fraction of a second and recovers from a 12-word seed.",
+    "url": "https://x.com/BitcoinMagazine/status/2132872669242831047",
+    "images": [
+      "https://pbs.twimg.com/media/HZl8Y0rWIAAOeHh.jpg",
+      "https://pbs.twimg.com/media/HZl8Y0mWkAAHRsq.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797351809358-hri1jt",
+    "source": "x",
+    "ts": "2026-12-15T16:23:29.358Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coinbase 🛡️",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-15T16:13:58.000Z",
+    "reason": "Generic hype without a specific price or action.",
+    "text": "“Skydive, scroll 𝕏 for 8 hours”.",
+    "url": "https://x.com/coinbase/status/2132871800509878472"
   }
 ]
