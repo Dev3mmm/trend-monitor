@@ -6334,5 +6334,19 @@
     "fetchedAt": "2026-12-15T08:52:46.205Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-5c85935a41e70b71",
+    "title": "New L1 Performance Update",
+    "url": "https://forum.bnbchain.org/t/new-l1-performance-update/5861",
+    "description": "TL;DR A NewL1 network achieved peak throughput 100,000+ TPS on random native transfer between 50 million accounts workloads the median block interval was 200 ms , and ordering finality lagged the chain tip by 2 blocks at p90 and 4 blocks at p99 . Overview In a native-transfer benchmark, BNB Chain NewL1’s four validators each averaged 101.4k executed user transactions per second . Parlia produced a",
+    "publishedAt": "2026-12-15T08:58:51.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-15T09:03:00.357Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]

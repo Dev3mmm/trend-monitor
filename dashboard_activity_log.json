@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797097341157-pj6hm6",
-    "source": "x",
-    "ts": "2026-12-12T17:42:21.157Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 22,
-    "originTimestamp": "2026-12-12T17:20:12.000Z",
-    "reason": "No notable move, price is well outside its recent range.",
-    "text": "BREAKING: SpaceX’s first annual payment for Starbase Louisiana is nearly 300 TIMES what the undeveloped land would bring in annually through property taxes.\n\n• $820+ million committed through 2050\n• $20 million already paid in November\n• $25 million due December 31\n\nLocal",
-    "url": "https://x.com/elonmusk/status/2131805137882546619"
-  },
-  {
-    "id": "x-1797097343357-hrphok",
-    "source": "x",
-    "ts": "2026-12-12T17:42:23.357Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-12T17:33:15.000Z",
-    "reason": "Advertisement",
-    "text": "Before buying things for your business or home, ask Grok @Bot to research the best products and prices. \n\nIt will save you thousands of dollars immediately.",
-    "url": "https://x.com/elonmusk/status/2131804590106431526"
-  },
-  {
-    "id": "x-1797097927828-cjh62o",
-    "source": "x",
-    "ts": "2026-12-12T17:52:07.828Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-12T17:47:00.000Z",
-    "reason": "No notable move, price increase is within the recent range.",
-    "text": "Investors Going All-In on $LTC ...\n\nThe number of wallets holding 1K and 1M @litecoin (sharks) has increased by +3.7% in the past five weeks.\n\nSantiment says this increases the chances of Litecoin reaching the $45 per coin mark.",
-    "url": "https://x.com/BSCNews/status/2131808047206965442"
-  },
-  {
     "id": "x-1797097934746-jrdzwt",
     "source": "x",
     "ts": "2026-12-12T17:52:14.746Z",
@@ -7795,5 +7756,55 @@
     "reason": "No notable move in ETH price.",
     "text": "PQC devnet-3 is live.",
     "url": "https://x.com/cz_binance/status/2132759684977438829"
+  },
+  {
+    "id": "x-1797325337283-tk8k8v",
+    "source": "x",
+    "ts": "2026-12-15T09:02:17.283Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-15T09:01:00.000Z",
+    "reason": "No factual claim or specific event mentioned.",
+    "text": "BREAKING: Ripple's David Schwartz Promises to Reveal Satoshi's Identity.\n\n@Ripple CTO Emeritus @JoelKatz, architect of the @XRP Ledger, says four people created $BTC.\n\nHe says he will \"spill the beans\" and reveal the identity of one of them in just two days.",
+    "url": "https://x.com/BSCNews/status/2132762839765119307"
+  },
+  {
+    "id": "x-1797325341542-efz1nj",
+    "source": "x",
+    "ts": "2026-12-15T09:02:21.542Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-15T09:00:42.000Z",
+    "reason": "Liquidation of a significant ETH position with detailed information.",
+    "text": "🚨 WHALE ALERT: An $ETH whale has been liquidated for over 62,193 $ETH this year, including liquidation of 5,205 $ETH today.\n\nThe whale still has 23,212 $ETH in collateral with liquidation prices at $1,305.66 and $1,350.92.",
+    "url": "https://x.com/Cointelegraph/status/2132762762623238515",
+    "images": [
+      "https://pbs.twimg.com/media/HZkYbNHX0AA_RNp.jpg",
+      "https://pbs.twimg.com/media/HZkYbf1XgAA8d8I.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797325345565-k7omx8",
+    "source": "x",
+    "ts": "2026-12-15T09:02:25.565Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-15T08:52:14.000Z",
+    "reason": "Bitcoin and Ethereum experiencing significant price drops outside their recent ranges.",
+    "text": "Bitcoin Drops 5% to $44,300 as ETH Tumbles 7% Below $1,400.\n\nSpot Ethereum ETFs shed $46.5 million on Monday, their second straight session of outflows, while BTC dipped to about $43,630, its lowest level since Dec. 6.",
+    "url": "https://x.com/DecryptMedia/status/2132760634102092109",
+    "images": [
+      "https://pbs.twimg.com/media/HZkWTueWoAAyFc0.jpg"
+    ],
+    "video": null
   }
 ]
