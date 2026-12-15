@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797073350290-dfttzz",
-    "source": "x",
-    "ts": "2026-12-12T11:02:30.290Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-12T10:57:00.000Z",
-    "reason": "No relevant crypto information provided.",
-    "text": "🇮🇳🇨🇦TODAY: India and Canada secure new trade agreement.",
-    "url": "https://x.com/BSCNews/status/2131704867563418050"
-  },
-  {
-    "id": "x-1797073355129-trk4bi",
-    "source": "x",
-    "ts": "2026-12-12T11:02:35.129Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-12T10:44:59.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🇺🇸 HUGE:  Texas has purchased nearly $500 MILLION in gold bars using its rainy day fund.\n\nThe state previously has never owned  physical gold. \n\nThe purchase means nearly half a billion dollars in gold will now be held at the Texas Bullion Depository.\n\nTexas' top financial",
-    "url": "https://x.com/coinbureau/status/2131701843499856363"
-  },
-  {
     "id": "x-1797074526355-pamocn",
     "source": "x",
     "ts": "2026-12-12T11:22:06.355Z",
@@ -7732,6 +7706,35 @@
     "images": [
       "https://pbs.twimg.com/media/HZgnp-5WkAAszwN.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797300125525-uzvkzs",
+    "source": "x",
+    "ts": "2026-12-15T02:02:05.525Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-15T02:00:18.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "⚡️ LONGITUDE: In five to 10 years, investors won't know whether their shares are tokenized, says @Krista_Lynch_ of @Grayscale.\n\n\"It won't be clear to you if it's tokenized or not, because that's gonna be happening on the back end.\"",
+    "url": "https://x.com/Cointelegraph/status/2132656966681940386"
+  },
+  {
+    "id": "x-1797300129170-mryso9",
+    "source": "x",
+    "ts": "2026-12-15T02:02:09.170Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-15T01:55:00.000Z",
+    "reason": "New privacy feature upgrade for the XRP Ledger.",
+    "text": "PRIVACY is coming to the $XRP Ledger.\n\nA new upgrade lets tokens hide their balances and transfer amounts from public view. It is 7 validator votes away from passing. What stays visible:",
+    "url": "https://x.com/BSCNews/status/2132655632373391500",
+    "images": [],
     "video": null
   }
 ]
