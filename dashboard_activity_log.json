@@ -1,66 +1,5 @@
 [
   {
-    "id": "x-1797169920280-kyfd7r",
-    "source": "x",
-    "ts": "2026-12-13T13:52:00.280Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-13T13:46:53.000Z",
-    "reason": "No notable move in price or significant event.",
-    "text": "JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀    \n\n\"Dots don't panic.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2132110007378551245"
-  },
-  {
-    "id": "x-1797170513753-evqgyx",
-    "source": "x",
-    "ts": "2026-12-13T14:01:53.753Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T14:00:04.000Z",
-    "reason": "Vitalik Buterin's statement about Ethereum's potential resilience is notable news.",
-    "text": "🔥 JUST IN: Vitalik Buterin says he is NOT selling, with 90% of his net worth riding on Ethereum.\n\nThe Ethereum co-founder says his net worth \"drops by ~90%\" if Ethereum breaks in an \"AI cybersecurity apocalypse.\"\n\n\"Instead we're gonna survive the AI cybersecurity apocalypse.\"",
-    "url": "https://x.com/coinbureau/status/2132113325962191277",
-    "images": [
-      "https://pbs.twimg.com/media/HZbGOpCaUAAn-jH.png",
-      "https://pbs.twimg.com/media/HZbGU-6aIAAnH0v.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797171117004-o2n0hp",
-    "source": "x",
-    "ts": "2026-12-13T14:11:57.004Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-13T14:09:00.000Z",
-    "reason": "Significant price drop and loss of value for a stablecoin.",
-    "text": "NOW: Supply of @worldlibertyfi's $USD1 stablecoin now down -61.8% of all-time highs, losing over $3 BILLION in early Feb.",
-    "url": "https://x.com/BSCNews/status/2132115574310178878",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797172337762-l7csay",
-    "source": "x",
-    "ts": "2026-12-13T14:32:17.762Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-13T14:16:57.000Z",
-    "reason": "No concrete or notable event or price movement described.",
-    "text": "我不能说小伙伴说的是错的，但我的看法是完全相反的。\n\n这么大恐慌的时候 Bitcoin 别说高位，就是从 9月 份的高点下来都有 50% 的跌幅了，但现货 ETF 仅仅抛售了 10% 。\n\n在我看来已经给了 10 天的时间，如果担心害怕，恐惧崩盘的人早就卖了，而 10 天才卖了 10%",
-    "url": "https://x.com/PhyrexNi/status/2132120867215917116"
-  },
-  {
     "id": "x-1797172341110-5i9oz5",
     "source": "x",
     "ts": "2026-12-13T14:32:21.110Z",
@@ -7875,5 +7814,70 @@
       "https://pbs.twimg.com/media/HZmLqihWgAANBaW.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797357286504-3pctw1",
+    "source": "x",
+    "ts": "2026-12-15T17:54:46.504Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-15T17:47:00.000Z",
+    "reason": "Notable regulatory endorsement of a stablecoin.",
+    "text": "JUST IN: The US bank regulator says World Liberty's $USD1 had \"sufficient reserves at all times to redeem dollar for dollar\" during its depeg.\n\nComptroller Jonathan Gould (@USComptroller) told the Senate the OCC looked into issuer BitGo (@BitGo) after being asked if the depeg",
+    "url": "https://x.com/BSCNews/status/2132895210959175691",
+    "images": [
+      "https://pbs.twimg.com/media/HZmP_aVW0AEhdIr.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797357291569-the6xb",
+    "source": "x",
+    "ts": "2026-12-15T17:54:51.569Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Binance",
+    "ageMin": 15,
+    "originTimestamp": "2026-12-15T17:38:57.000Z",
+    "reason": "Notable delisting announcement from a major exchange.",
+    "text": "Binance will delist PNUT on 2026-12-16.\n\nMore info →",
+    "url": "https://x.com/binance/status/2132893184577695968",
+    "images": [
+      "https://pbs.twimg.com/media/HZmO8zyaQAA_kSl.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797357296589-0j9ubu",
+    "source": "x",
+    "ts": "2026-12-15T17:54:56.589Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 18,
+    "originTimestamp": "2026-12-15T17:36:00.000Z",
+    "reason": "High staking ratio indicating significant adoption of the token.",
+    "text": "The staking ratio on @Hedera has reached incredible levels, with roughly 1/3rd of all $HBAR tokens now staked.\n\nCatch up now:",
+    "url": "https://x.com/BSCNews/status/2132892442722709715",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797357300969-0r3a61",
+    "source": "x",
+    "ts": "2026-12-15T17:55:00.970Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 21,
+    "originTimestamp": "2026-12-15T17:33:43.000Z",
+    "reason": "No notable move as the prices are within the recent range.",
+    "text": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+    "url": "https://x.com/DecryptMedia/status/2132891870560702812"
   }
 ]
