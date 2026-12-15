@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797161534667-ur0ysl",
-    "source": "x",
-    "ts": "2026-12-13T11:32:14.667Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-13T11:30:01.000Z",
-    "reason": "Significant whale activity potentially impacting multiple exchanges and user wallets.",
-    "text": "🚨TODAY: Dormant @Ethereum whale wakes up after 3+ years, sends 6,000 $ETH to @Coinbase.",
-    "url": "https://x.com/BSCNews/status/2132075566144602254",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797161537568-jzbeb7",
-    "source": "x",
-    "ts": "2026-12-13T11:32:17.568Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-13T11:25:00.000Z",
-    "reason": "No notable move in yen value, within expected trading range.",
-    "text": "🇯🇵 ALERT: The Bank of Japan is set to hike rates to a 31-YEAR HIGH, yet the yen keeps SINKING.\n\nThe BOJ plans to raise rates from 1.25% to 1.5% on Friday, its third hike this year and the highest level since 1995, per Kyodo.\n\nEven so, the yen ended last week at 161.56 per dollar,",
-    "url": "https://x.com/coinbureau/status/2132074302161694868"
-  },
-  {
     "id": "x-1797162707206-2xfuy1",
     "source": "x",
     "ts": "2026-12-13T11:51:47.206Z",
@@ -7856,6 +7827,43 @@
     "text": "JUST IN: @BNBCHAIN opens a privacy hackathon with $65,000 in prizes for $BNB builders.",
     "url": "https://x.com/BSCNews/status/2132874574966775987",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797352939504-iglf42",
+    "source": "x",
+    "ts": "2026-12-15T16:42:19.504Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-15T16:35:51.000Z",
+    "reason": "Notable regulatory and industry event with an AMA on European crypto exchanges.",
+    "text": "Can regulated European crypto exchanges keep pace with offshore platforms without sacrificing product innovation?\n\nJoin our live AMA on December 16th with @okx Europe executives @EraldOnChain, @Royvankrimpen and @grundydx to break down Europe’s post-MiCA playbook.\n\n🕜 12 pm CET",
+    "url": "https://x.com/Cointelegraph/status/2132877305764839485",
+    "images": [
+      "https://pbs.twimg.com/media/HZmAl6lbYAMhWpq.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797352943120-xit3wf",
+    "source": "x",
+    "ts": "2026-12-15T16:42:23.120Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-15T16:33:03.000Z",
+    "reason": "Notional adoption and data integration with cryptocurrency.",
+    "text": "NYSE Real-Time Quote and Trade Data Goes Live Onchain via Chainlink, Covering $30T+ in US Stocks and ETFs.\n\nChainlink says the three feeds reach 70+ blockchains and can be used to price tokenized stocks and ETFs and value tokenized shares posted as collateral.",
+    "url": "https://x.com/DecryptMedia/status/2132876601490891060",
+    "images": [
+      "https://pbs.twimg.com/media/HZl_8u_WgAAeLIs.png",
+      "https://pbs.twimg.com/media/HZl_9dMXQAApWfV.png"
+    ],
     "video": null
   }
 ]
