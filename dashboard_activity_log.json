@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797191557518-h71fk6",
-    "source": "x",
-    "ts": "2026-12-13T19:52:37.518Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-13T19:42:00.000Z",
-    "reason": "Notable regulatory and financial movement involving a sanctioned entity.",
-    "text": "🚨 BREAKING: A sanctioned Kremlin-backed firm moved over $10 BILLION in $USDT in just six months, per the Financial Times.\n\nA7 reportedly ran a cash-for-Tether desk in Moscow's City towers. Tether (@Tether_to) froze only 6 of its 169 wallets.",
-    "url": "https://x.com/BSCNews/status/2132199375774568763",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797191560518-kg84da",
-    "source": "x",
-    "ts": "2026-12-13T19:52:40.518Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-13T19:41:30.000Z",
-    "reason": "Azure disruptions affecting data access raises concerns.",
-    "text": "🚨JUST IN: Microsoft Azure Storage is facing disruptions across multiple regions.\n\nAzure is Microsoft's cloud computing platform, powering data storage, business applications and AI services worldwide.\n\nCustomers are reporting difficulties accessing stored data, raising concerns",
-    "url": "https://x.com/coinbureau/status/2132199249190461835",
-    "images": [
-      "https://pbs.twimg.com/media/HZcX2o8aEAA7ZcH.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797193322919-s55bs6",
     "source": "x",
     "ts": "2026-12-13T20:22:02.919Z",
@@ -7888,6 +7854,38 @@
     "candidateId": 1,
     "author": "Bitcoin Magazine",
     "ageMin": 1,
+    "originTimestamp": "2026-12-15T19:42:18.000Z",
+    "reason": "Notable institutional investment in Bitcoin by a public company.",
+    "text": "JUST IN: 🇺🇸 Public company Superplanet secures a $210 million committed equity facility with Chardan Capital Markets to fund future Bitcoin buys 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2132924227322044606",
+    "images": [
+      "https://pbs.twimg.com/media/HZmq7JZXMAA3BQH.jpg",
+      "https://pbs.twimg.com/media/HZmq7JaWoAAozra.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797364326120-g4cvo3",
+    "source": "x",
+    "ts": "2026-12-15T19:52:06.120Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-15T19:45:00.000Z",
+    "reason": "No notable move, index reading is within its normal range.",
+    "text": "FEAR: The Crypto Fear and Greed Index has dropped to 5, tying its lowest reading ever.",
+    "url": "https://x.com/BSCNews/status/2132924906589331593"
+  },
+  {
+    "id": "x-1797364330986-v8wd67",
+    "source": "x",
+    "ts": "2026-12-15T19:52:10.986Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 9,
     "originTimestamp": "2026-12-15T19:42:18.000Z",
     "reason": "Notable institutional investment in Bitcoin by a public company.",
     "text": "JUST IN: 🇺🇸 Public company Superplanet secures a $210 million committed equity facility with Chardan Capital Markets to fund future Bitcoin buys 🚀",
