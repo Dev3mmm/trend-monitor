@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1797150751664-xfd84z",
-    "source": "x",
-    "ts": "2026-12-13T08:32:31.664Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T08:31:02.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "⚡ TODAY: Abstract shuts down in less than two days and there's still 4,132 $ETH sitting on the chain. \n\nWho's about to leave their bags behind?",
-    "url": "https://x.com/Cointelegraph/status/2132030523123867933",
-    "images": [
-      "https://pbs.twimg.com/media/HZZ-dNNWAAAtfMA.jpg",
-      "https://pbs.twimg.com/media/HZZ-dd-XsAAfypT.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797151358466-j8cjt0",
-    "source": "x",
-    "ts": "2026-12-13T08:42:38.466Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-13T08:40:29.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🔥JUST IN: @opentensor $TAO is “one step away from being fully post quantum”",
-    "url": "https://x.com/BSCNews/status/2132032901101334917"
-  },
-  {
-    "id": "x-1797152557972-psj549",
-    "source": "x",
-    "ts": "2026-12-13T09:02:37.972Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T09:01:17.000Z",
-    "reason": "Notable regulatory move with institutional adoption",
-    "text": "🇰🇷 REGULATION: South Korea just approved its first crypto OTC brokerage, letting Shinhan-backed custodian KDAC match buyers and sellers among its clients.",
-    "url": "https://x.com/Cointelegraph/status/2132038135714341000",
-    "images": [
-      "https://pbs.twimg.com/media/HZaFYZRXQAEcZpy.jpg",
-      "https://pbs.twimg.com/media/HZaFYnlXsAAEUUJ.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797152563171-pr8aam",
     "source": "x",
     "ts": "2026-12-13T09:02:43.171Z",
@@ -7854,5 +7803,58 @@
     "reason": "No notable move in the price or significant event.",
     "text": "JUST IN: Lyn Alden says she's against freezing Satoshi's coins in Bitcoin's quantum upgrade 👀\n\n\"Bitcoin is a digital commodity, and that starts to look more like a digital equity\"",
     "url": "https://x.com/BitcoinMagazine/status/2132857027630178442"
+  },
+  {
+    "id": "x-1797348736559-8awzue",
+    "source": "x",
+    "ts": "2026-12-15T15:32:16.559Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T15:30:18.000Z",
+    "reason": "Notable user loss and profit shift in a high-risk crypto product.",
+    "text": "🚨 UPDATE: James Wynn, who once had $87M in profits on Hyperliquid, now sits on $22.09M in losses with just $6.64 left in his account.",
+    "url": "https://x.com/Cointelegraph/status/2132860810485440939",
+    "images": [
+      "https://pbs.twimg.com/media/HZlxl5CXoAAJ_la.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797348742133-n4wo50",
+    "source": "x",
+    "ts": "2026-12-15T15:32:22.133Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T15:30:01.000Z",
+    "reason": "Banque de France and Euroclear's launch signifies significant institutional adoption of tokenized assets.",
+    "text": "Banque de France and Euroclear Launch Tokenized Commercial Paper Infrastructure in a Roughly €300B Market.\n\nThe first tokenized issuances are scheduled to begin this week, with eight issuers expected in the first wave, including Crédit Agricole S.A. and BPI France.",
+    "url": "https://x.com/DecryptMedia/status/2132860739777933614",
+    "images": [
+      "https://pbs.twimg.com/media/HZk5KgmXUAAAw0k.png",
+      "https://pbs.twimg.com/media/HZk59fHWQAAcKzT.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797348746575-na59sc",
+    "source": "x",
+    "ts": "2026-12-15T15:32:26.575Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-15T15:24:00.000Z",
+    "reason": "Tangem confirms KAS tokens are secure, no immediate user action needed.",
+    "text": "🚨JUST IN: @Tangem says $KAS held on its cards is safe and no action is needed.",
+    "url": "https://x.com/BSCNews/status/2132859223856078997",
+    "images": [],
+    "video": null
   }
 ]
