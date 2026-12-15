@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797062541086-armmt5",
-    "source": "x",
-    "ts": "2026-12-12T08:02:21.086Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-12T08:00:29.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Pi Network's $PI Pumping Harder Than Any Other Crypto!\n\n@PiCoreTeam's native token is currently leading gains among ALL major crypto assets, up +12.3% on the day.\n\nMarket cap currently stands at $622M.",
-    "url": "https://x.com/BSCNews/status/2131660448722206936"
-  },
-  {
-    "id": "x-1797062542761-capju7",
-    "source": "x",
-    "ts": "2026-12-12T08:02:22.761Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-12T07:56:49.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "⚡ LATEST: 16 years ago today, Satoshi shipped Bitcoin v0.3.19, logged off, and ghosted the internet forever.",
-    "url": "https://x.com/Cointelegraph/status/2131659524822204664"
-  },
-  {
-    "id": "x-1797062544351-3sj2db",
-    "source": "x",
-    "ts": "2026-12-12T08:02:24.351Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 100,
-    "originTimestamp": "2026-12-12T06:21:40.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Yes",
-    "url": "https://x.com/elonmusk/status/2131659360837529719"
-  },
-  {
     "id": "x-1797064310756-mdn2ax",
     "source": "x",
     "ts": "2026-12-12T08:31:50.756Z",
@@ -7719,5 +7680,53 @@
     "reason": "No notable crypto-related news in the tweet.",
     "text": "🚨 TODAY: ChatGPT launches Skydive, which lets Pro users run their Mac by voice or text.",
     "url": "https://x.com/Cointelegraph/status/2132626179337429129"
+  },
+  {
+    "id": "x-1797294197590-bplu1w",
+    "source": "x",
+    "ts": "2026-12-15T00:23:17.590Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-15T00:20:00.000Z",
+    "reason": "No notable crypto-related news or use of crypto in the tweet.",
+    "text": "JUST IN: Anthropic CEO Dario Amodei asks his HORSE for advice on big decisions.\n\nHe says horses \"sync their heart rate with you,\" so you can \"ask them what they think, and read the expression on their face.\"",
+    "url": "https://x.com/coinbureau/status/2132631724756496878"
+  },
+  {
+    "id": "x-1797294202959-n9bwsy",
+    "source": "x",
+    "ts": "2026-12-15T00:23:22.959Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-15T00:18:21.000Z",
+    "reason": "Exploit involving banking data breach.",
+    "text": "⚠️ ALERT: Spain's largest payment processor Redsys, with over 28 MILLION users, confirms a cyberattack that put about 500,000 bank cards at risk.\n\nFull card numbers, expiry dates and security codes were reportedly stolen during Cyber Monday, per El País.\n\nBanking sources put the",
+    "url": "https://x.com/coinbureau/status/2132631308774064435",
+    "images": [
+      "https://pbs.twimg.com/media/HZigqt7aQAA6AH6.png",
+      "https://pbs.twimg.com/media/HZigsQKbYAAdUNM.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797294207759-9li161",
+    "source": "x",
+    "ts": "2026-12-15T00:23:27.759Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-15T00:14:00.000Z",
+    "reason": "Specific, verifiable partnership between banks using a stablecoin.",
+    "text": "NEWS: Korea's Kbank and Japan's SBI plan to move money between the two countries with a yen stablecoin.",
+    "url": "https://x.com/BSCNews/status/2132630214689845326",
+    "images": [],
+    "video": null
   }
 ]
