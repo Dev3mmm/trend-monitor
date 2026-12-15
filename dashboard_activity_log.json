@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797096731236-nqm0z7",
-    "source": "x",
-    "ts": "2026-12-12T17:32:11.236Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-12T17:31:05.000Z",
-    "reason": "This tweet mentions a significant payout from a crypto oracle service, indicating potential flaws or vulnerabilities in the system.",
-    "text": "🔥 LATEST:  is paying out about $175K in USDT after a data outage hit 35 rounds of its crypto up/down markets, its second payout like this in 10 days.\n\nStrike two for the oracle?",
-    "url": "https://x.com/Cointelegraph/status/2131804042066035108",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797096735315-t8qxiq",
-    "source": "x",
-    "ts": "2026-12-12T17:32:15.315Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-12T17:30:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 PRICE UPDATE: $PEPE is up nearly 30% this week, more than double $BTC's gain.",
-    "url": "https://x.com/BSCNews/status/2131803769675624491"
-  },
-  {
     "id": "x-1797097341157-pj6hm6",
     "source": "x",
     "ts": "2026-12-12T17:42:21.157Z",
@@ -7795,5 +7766,34 @@
       "https://pbs.twimg.com/media/HZkSrk_aUAAMD5h.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797324751711-6dkf5l",
+    "source": "x",
+    "ts": "2026-12-15T08:52:31.711Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T08:50:00.000Z",
+    "reason": "Specific crypto partnership with potential new use cases.",
+    "text": "🚨JUST IN: @Zebec_HQ $ZBCN teases new partnership with @MidnightNtwrk $NIGHT.",
+    "url": "https://x.com/BSCNews/status/2132760070710554944",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797324753301-2gfwmi",
+    "source": "x",
+    "ts": "2026-12-15T08:52:33.301Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "CZ 🔶 BNB",
+    "ageMin": 29,
+    "originTimestamp": "2026-12-15T08:23:15.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "PQC devnet-3 is live.",
+    "url": "https://x.com/cz_binance/status/2132759684977438829"
   }
 ]
