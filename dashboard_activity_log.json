@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797067363206-rm44d7",
-    "source": "x",
-    "ts": "2026-12-12T09:22:43.206Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-12T09:19:14.000Z",
-    "reason": "Concrete price move from a large quantity of BTC, significant value.",
-    "text": "🚨BREAKING: Whale moves 19,115 $BTC worth $900+ MILLION across 16 transactions.",
-    "url": "https://x.com/BSCNews/status/2131680262891139232",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797067970743-sjkl1f",
-    "source": "x",
-    "ts": "2026-12-12T09:32:50.743Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-12T09:30:58.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "🚨 FUN FACT: Crypto is still 24/7.",
-    "url": "https://x.com/Cointelegraph/status/2131683219716161710"
-  },
-  {
     "id": "x-1797069148500-62k6eq",
     "source": "x",
     "ts": "2026-12-12T09:52:28.500Z",
@@ -7734,6 +7705,38 @@
     "url": "https://x.com/BSCNews/status/2132638267933958395",
     "images": [
       "https://pbs.twimg.com/media/HZglJUnWsAEwixD.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797296528393-0d9bw7",
+    "source": "x",
+    "ts": "2026-12-15T01:02:08.393Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T01:00:01.000Z",
+    "reason": "No notable move or specific action mentioned.",
+    "text": "Strategy sold $364.9M of MSTR stock in a week.\n$307.2M went to buying back STRC, $23.8M to Bitcoin.",
+    "url": "https://x.com/DecryptMedia/status/2132641796874293249"
+  },
+  {
+    "id": "x-1797296533415-zf3mxh",
+    "source": "x",
+    "ts": "2026-12-15T01:02:13.415Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T00:59:45.000Z",
+    "reason": "Vitalik Buterin's statement on Ethereum's security could impact the future of the network and its development.",
+    "text": "🚨 NOW: Vitalik Buterin says Ethereum should move to 160-bit security long term, citing the risk of AI-driven cryptanalysis.",
+    "url": "https://x.com/Cointelegraph/status/2132641728981041538",
+    "images": [
+      "https://pbs.twimg.com/media/HZiqWQUWEAACbZQ.jpg",
+      "https://pbs.twimg.com/media/HZiqWbpXEAAiVvu.jpg"
     ],
     "video": null
   }
