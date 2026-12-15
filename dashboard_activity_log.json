@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797099767950-vikruu",
-    "source": "x",
-    "ts": "2026-12-12T18:22:47.950Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-12T18:15:00.000Z",
-    "reason": "Cybersecurity breach exposing personal data of millions of passengers.",
-    "text": "🚨ALERT: Hackers steal personal data of 575,000+ passengers across Ryanair, Jet2 and Wizz Air in a wave of cyberattacks on European airlines.\n\nA breach at payment processor APEXX exposed names, contact details and booking references of 500,000 Ryanair and 75,000 Jet2 customers,",
-    "url": "https://x.com/coinbureau/status/2131815094208102512",
-    "images": [
-      "https://pbs.twimg.com/media/HZWs1lWaEAAtyf0.jpg",
-      "https://pbs.twimg.com/media/HZWs3hnaAAAUkba.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797100344105-195c72",
-    "source": "x",
-    "ts": "2026-12-12T18:32:24.105Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-12T18:31:03.000Z",
-    "reason": "Large ETH staking imbalance highlighting potential liquidity issues.",
-    "text": "🚨 BIG: There's 3.4x more $ETH waiting to leave staking than to get in right now.\n\nAbout 1.5M ETH, roughly $2.2B, is stuck in the exit queue facing a 27-day wait, against just 444K ETH trying to enter.",
-    "url": "https://x.com/Cointelegraph/status/2131819133964530079",
-    "images": [
-      "https://pbs.twimg.com/media/HZW-M2nW8AAEuTV.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797100348658-091efv",
     "source": "x",
     "ts": "2026-12-12T18:32:28.658Z",
@@ -7809,5 +7772,37 @@
       "https://pbs.twimg.com/media/HZkQ3R_WYAAkXYy.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797328978019-jb2t3t",
+    "source": "x",
+    "ts": "2026-12-15T10:02:58.019Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T10:00:50.000Z",
+    "reason": "New use of a token/stablecoin by Vitalik Buterin",
+    "text": "🔥 UPDATE: Vitalik Buterin is developing LunarProxy, a privacy tool that lets users access remote AI models without revealing identity.",
+    "url": "https://x.com/Cointelegraph/status/2132777898943631485",
+    "images": [
+      "https://pbs.twimg.com/media/HZkmLL3W8AAlTes.png",
+      "https://pbs.twimg.com/media/HZkmMCPWIAASgUi.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797328982868-gvxx9r",
+    "source": "x",
+    "ts": "2026-12-15T10:03:02.868Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T10:00:01.000Z",
+    "reason": "No notable move or specific event related to crypto.",
+    "text": "OpenAI Says It's \"Not Pursuing Full Recursive Self-Improvement\" and Renames Its RSI Team.\n\nOpenAI said it should be willing to accept slower progress \"if that allows us to preserve our capacity to understand and shape the world,\" and renamed the team Research Intelligence.",
+    "url": "https://x.com/DecryptMedia/status/2132777690486964695"
   }
 ]
