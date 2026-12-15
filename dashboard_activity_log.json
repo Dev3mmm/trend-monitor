@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797179520209-b1pnpq",
-    "source": "x",
-    "ts": "2026-12-13T16:32:00.209Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T16:31:01.000Z",
-    "reason": "No notable move or concrete action described.",
-    "text": "🔥 BIG: Strive CEO Matt Cole just dropped a Sunday Bitcoin tracker chart of his 44,210 $BTC stack, teasing another buy. \n\nIs he coming for Saylor's playbook?",
-    "url": "https://x.com/Cointelegraph/status/2132151315643924695"
-  },
-  {
-    "id": "x-1797179523398-v6yqz0",
-    "source": "x",
-    "ts": "2026-12-13T16:32:03.398Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-13T16:27:00.000Z",
-    "reason": "Notable institution integrating blockchain for asset management.",
-    "text": "🚨HUGE: $398.30B worth of RWAs now use @CantonNetwork as a record-keeping blockchain layer.",
-    "url": "https://x.com/BSCNews/status/2132150302577234101",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797180108779-wht938",
     "source": "x",
     "ts": "2026-12-13T16:41:48.779Z",
@@ -7886,6 +7857,43 @@
     "url": "https://x.com/BSCNews/status/2132902257855275478",
     "images": [
       "https://pbs.twimg.com/media/HZmMwgIW8AAKlID.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797359849986-nwwcdv",
+    "source": "x",
+    "ts": "2026-12-15T18:37:29.986Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-15T18:30:20.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "🇦🇺 JUST IN: Australia’s central bank sold nearly half its gold reserves for $4.65 billion, marking its first gold sale since 1997.",
+    "url": "https://x.com/Cointelegraph/status/2132906117386715275",
+    "images": [
+      "https://pbs.twimg.com/media/HZmazZaWUAAuNy7.jpg",
+      "https://pbs.twimg.com/media/HZmazvsWkAAPbFO.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797359853013-8mvx2n",
+    "source": "x",
+    "ts": "2026-12-15T18:37:33.013Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-15T18:29:00.000Z",
+    "reason": "The tweet references significant losses in XRP ETFs, which could be noteworthy news.",
+    "text": "WORST Month in History for $XRP ETFs.\n\nJust half way into the month and spot @XRP ETFs have lost -$36.12M in investor money.\n\nThe ETFs have not seen a single day of positive activity since December 3 (only +$573.65K).\n\nThe news comes despite @Ripple's $RLUSD stablecoin hitting",
+    "url": "https://x.com/BSCNews/status/2132905780621828268",
+    "images": [
+      "https://pbs.twimg.com/media/HZlt2waWkAAuLZl.jpg"
     ],
     "video": null
   }
