@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797196936420-i3bw1n",
-    "source": "x",
-    "ts": "2026-12-13T21:22:16.420Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 49,
-    "originTimestamp": "2026-12-13T20:32:47.000Z",
-    "reason": "Noise: generic hype without real content.",
-    "text": "More fake news",
-    "url": "https://x.com/elonmusk/status/2132222880838561898"
-  },
-  {
     "id": "x-1797197517789-exbmb8",
     "source": "x",
     "ts": "2026-12-13T21:31:57.789Z",
@@ -7907,6 +7894,24 @@
     "images": [
       "https://pbs.twimg.com/media/HZms9kgbUAAcnxP.jpg",
       "https://pbs.twimg.com/media/HZmtACxbQAAB22z.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797366146822-nw3828",
+    "source": "x",
+    "ts": "2026-12-15T20:22:26.822Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T20:20:00.000Z",
+    "reason": "Notable partnership involving a meme coin and a new project.",
+    "text": "🚨 BREAKING: PROM (@prom_io) is teaming up with DogeOS (@DogeOS) to build AI agent payments on $DOGE.",
+    "url": "https://x.com/BSCNews/status/2132933714657075396",
+    "images": [
+      "https://pbs.twimg.com/media/HZmrQ2jW0AADusa.jpg"
     ],
     "video": null
   }
