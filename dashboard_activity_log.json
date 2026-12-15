@@ -1,59 +1,5 @@
 [
   {
-    "id": "x-1797115924430-f4oeij",
-    "source": "x",
-    "ts": "2026-12-12T22:52:04.431Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-12T22:45:00.000Z",
-    "reason": "Crypto holdings tied to Nvidia's CEO change resulting in significant loss.",
-    "text": "🚨 As much as a QUARTER of President Trump's stock portfolio was tied to Nvidia and the companies around it.\n\nHis holdings in Nvidia and 24 companies tied to it lost up to $104 MILLION on paper in under a month before Jensen Huang returned as CEO, per CNBC.\n\nThe day Huang came",
-    "url": "https://x.com/coinbureau/status/2131883041836478956",
-    "images": [
-      "https://pbs.twimg.com/media/HZWwpkMbgAAJjYU.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797117166001-119in3",
-    "source": "x",
-    "ts": "2026-12-12T23:12:46.001Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-12T23:08:00.000Z",
-    "reason": "New use of a token/stablecoin with potential utility for AI data contribution.",
-    "text": "Pi Network Releases its \"Pi DataLab\".\n\n@PiCoreTeam has released its Pi DataLab in beta version.\n\nThe new product allows Pioneers to earn $PI for contributing AI data and completing tasks requiring human judgment or actions.",
-    "url": "https://x.com/BSCNews/status/2131888829640720468",
-    "images": [
-      "https://pbs.twimg.com/media/HZU96EUW4AAmYEP.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797118319830-7dtnp6",
-    "source": "x",
-    "ts": "2026-12-12T23:31:59.830Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-12T23:30:59.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🔥 BIG: Robinhood just completed its first weekend trade.\n\nVlad Tenev says 24/7 trading is coming soon, but there's no date yet.",
-    "url": "https://x.com/Cointelegraph/status/2131894616139985387",
-    "images": [
-      "https://pbs.twimg.com/media/HZYC2naWsAAxbk-.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797118921164-j365c1",
     "source": "x",
     "ts": "2026-12-12T23:42:01.164Z",
@@ -7841,5 +7787,61 @@
     "reason": "No notable move, price is well within its recent range.",
     "text": "Satoshi Nakamoto holds roughly 1,100,000 $BTC.\n\nTheir stacks were worth nearly $140 BILLION at all-time highs.",
     "url": "https://x.com/BSCNews/status/2132812164003954999"
+  },
+  {
+    "id": "x-1797337951963-wtvjq1",
+    "source": "x",
+    "ts": "2026-12-15T12:32:31.963Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T12:30:18.000Z",
+    "reason": "Security flaw affecting multiple cryptocurrencies.",
+    "text": "🚨 UPDATE: Ledger confirms a now-patched security flaw that could expose private keys, affecting Bitcoin Taproot and other apps.",
+    "url": "https://x.com/Cointelegraph/status/2132815510932713807",
+    "images": [
+      "https://pbs.twimg.com/media/HZlIZAgXcAA7I2g.png",
+      "https://pbs.twimg.com/media/HZlIZdzW0AAE3kR.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797337957714-f5kt3b",
+    "source": "x",
+    "ts": "2026-12-15T12:32:37.714Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T12:30:01.000Z",
+    "reason": "Notable short position on a crypto asset on a major derivatives platform.",
+    "text": "Is shorting Anthropic too consensus?\n\n@farokh takes a 10x ANT short on Decrypt perps at about $126, betting it double-tops near the recent ~$128-129 high. Est. liquidation on screen: $135.33 -",
+    "url": "https://x.com/DecryptMedia/status/2132815441957691798",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2132576087271985152/vid/avc1/1280x720/J3--XDs0DsBiniie.mp4?tag=29",
+      "duration": 97,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132576087271985152/img/Ug8m1AryCjeaKKKj.jpg"
+    }
+  },
+  {
+    "id": "x-1797337962070-yuq5cz",
+    "source": "x",
+    "ts": "2026-12-15T12:32:42.070Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-15T12:28:00.000Z",
+    "reason": "Notable institutional volume in a new crypto protocol.",
+    "text": "JUST IN: @DecibelTrade on @Aptos passed $10 billion in all-time perps volume.",
+    "url": "https://x.com/BSCNews/status/2132814932152594792",
+    "images": [],
+    "video": null
   }
 ]
