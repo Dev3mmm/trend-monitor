@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1797181330008-ezszxi",
-    "source": "x",
-    "ts": "2026-12-13T17:02:10.008Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T17:01:00.000Z",
-    "reason": "Specific on-chain data point with notable growth in staking ratio.",
-    "text": "ONCHAIN: @SeiNetwork's staking ratio climbs to 41% as demand for $SEI staking grows.",
-    "url": "https://x.com/BSCNews/status/2132158859154477302",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797181333724-odj4nf",
-    "source": "x",
-    "ts": "2026-12-13T17:02:13.724Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-13T16:57:18.000Z",
-    "reason": "Exploit involving rare Bitcoin transactions.",
-    "text": "🚨ALERT: Roughly $31 MILLION in Bitcoin or 634 BTC moved from addresses linked to 29 rare Casascius collectibles on Saturday.\n\n26 of the 29 addresses saw funds move within just TWO HOURS.\n\nThree held 100 BTC each, while another 10 held 25 BTC each.\n\nCreated between 2011 and 2013,",
-    "url": "https://x.com/coinbureau/status/2132157927658250611",
-    "images": [
-      "https://pbs.twimg.com/media/HZbxbKcbkAAX73D.png",
-      "https://pbs.twimg.com/media/HZbxcrVaIAAs0Hw.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797183124026-h23bgl",
     "source": "x",
     "ts": "2026-12-13T17:32:04.026Z",
@@ -7910,5 +7875,39 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132908190547243009/img/gO22Fz1b1v4b2Kw8.jpg"
     }
+  },
+  {
+    "id": "x-1797360734434-um9nk6",
+    "source": "x",
+    "ts": "2026-12-15T18:52:14.434Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-15T18:47:15.000Z",
+    "reason": "SEC approval for WisdomTree to put ETF shares onchain clears regulatory hurdle for onchain ETFs.",
+    "text": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+    "url": "https://x.com/DecryptMedia/status/2132910375356002391",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797360739937-hxbns3",
+    "source": "x",
+    "ts": "2026-12-15T18:52:19.937Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-15T18:45:00.000Z",
+    "reason": "Notable new use of a stablecoin for trader incentives.",
+    "text": "Aster Pays Hyperliquid Traders to Be Copied\n\n@Aster_DEX ($ASTER) has launched Smart Money, a tool that shows the top traders on Aster and Hyperliquid and lets users copy their trades.\n\nEach eligible copy trade pays a 10% fee rebate, split evenly between the original trader and",
+    "url": "https://x.com/BSCNews/status/2132909807258763495",
+    "images": [
+      "https://pbs.twimg.com/media/HZmP5IyWQAAbDfU.jpg"
+    ],
+    "video": null
   }
 ]
