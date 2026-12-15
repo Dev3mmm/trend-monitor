@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797093725465-9rrv5r",
-    "source": "x",
-    "ts": "2026-12-12T16:42:05.465Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 41,
-    "originTimestamp": "2026-12-12T16:01:05.000Z",
-    "reason": "Tweet is in Chinese and lacks concrete, specific information.",
-    "text": "在 @RammerZeng 小伙伴的推荐下我用 Muse 做了一版，同样的提示词，应该是我目前看到最像 Jojo 风格的，但不知道为啥完全不像白金之星。",
-    "url": "https://x.com/PhyrexNi/status/2131791029200359657"
-  },
-  {
-    "id": "x-1797093728054-subb18",
-    "source": "x",
-    "ts": "2026-12-12T16:42:08.054Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-12T16:35:47.000Z",
-    "reason": "Generic commentary without factual claim or on-chain data.",
-    "text": "Bill Gates attacking DOGE over USAID reminds me of Elon’s PayPal lesson:\n\n“Do you know who complained the loudest? Fraudsters.”",
-    "url": "https://x.com/elonmusk/status/2131791021918814244"
-  },
-  {
     "id": "x-1797094905349-7sscu3",
     "source": "x",
     "ts": "2026-12-12T17:01:45.349Z",
@@ -7783,5 +7757,37 @@
       "https://pbs.twimg.com/media/HZi93dwW0AAHOU8.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797321739319-0z5v62",
+    "source": "x",
+    "ts": "2026-12-15T08:02:19.319Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-15T08:00:43.000Z",
+    "reason": "Notable regulatory move with a notable institution.",
+    "text": "🇺🇸 UPDATE: LA Times owner’s fintech firm Nant Global Finance wins approval for the first blockchain venue for U.S. stocks.",
+    "url": "https://x.com/Cointelegraph/status/2132747669969715582",
+    "images": [
+      "https://pbs.twimg.com/media/HZkKsREXYAAyEYA.jpg",
+      "https://pbs.twimg.com/media/HZkKsd2WYAABfGl.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797321744404-4qofap",
+    "source": "x",
+    "ts": "2026-12-15T08:02:24.404Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T08:00:02.000Z",
+    "reason": "No notable move or specific event is reported in the tweet.",
+    "text": "\"My first impression of Clavicular was mistaken.\"\n\n@nic_carter after going live with @clavicular on Bitcoin's quantum problem. In @Tyler_Did_It's recap, Nic thinks Bitcoin has roughly two to four years to upgrade and get holders to rotate keys.",
+    "url": "https://x.com/DecryptMedia/status/2132747497944809775"
   }
 ]
