@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1797082916967-vz8419",
-    "source": "x",
-    "ts": "2026-12-12T13:41:56.967Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-12T13:38:05.000Z",
-    "reason": "Notable institutional interest in Bitcoin ETFs",
-    "text": "JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs saw $571.3 million in net inflows this week 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2131745404672979233",
-    "images": [
-      "https://pbs.twimg.com/media/HZV6vOdXsAAswC2.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797082919115-lwgd89",
     "source": "x",
     "ts": "2026-12-12T13:41:59.115Z",
@@ -7741,6 +7723,24 @@
     "url": "https://x.com/BSCNews/status/2132681804679462971",
     "images": [
       "https://pbs.twimg.com/media/HZg9qTtWUAAli7I.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797306727889-j8wmjh",
+    "source": "x",
+    "ts": "2026-12-15T03:52:07.889Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-15T03:46:54.000Z",
+    "reason": "Security flaw exposes significant amount of crypto assets.",
+    "text": "Signature Nonce Flaws Expose $6.6M in Crypto Assets as Researchers Recover Over 410,000 Private Keys\n\nSecurity researcher Juliano Rizzo highlighted a recent study in which researchers analyzed approximately 10.7 billion digital signatures across Bitcoin, Ethereum, Solana, Cardano",
+    "url": "https://x.com/WuBlockchain/status/2132683795769987368",
+    "images": [
+      "https://pbs.twimg.com/media/HZjQl4saoAAH3ME.jpg"
     ],
     "video": null
   }
