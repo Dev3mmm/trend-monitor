@@ -6390,5 +6390,19 @@
     "fetchedAt": "2026-12-15T15:32:50.369Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-aa3e6d9bd213b90b",
+    "title": "Peras Weekly Update : 11 December 2026",
+    "url": "https://forum.cardano.org/t/peras-weekly-update-11-december-2026/158940",
+    "description": "This week, the Peras team focused on consensus and testnet development. The Peras ouroboros-consensus stack was re-instantiated as stack #2570 . Consensus The following Peras PRs were approved by the ouroboros-consensus team: 80 , 81 , 82 , 86 and 87 . Peras 85 is ready for internal review. Implemented versioning for the certificate file format (work in progress on #2564 ). Updated the internal da",
+    "publishedAt": "2026-12-15T17:12:46.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-15T17:12:54.388Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]

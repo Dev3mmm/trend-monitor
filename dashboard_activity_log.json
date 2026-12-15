@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797165720945-lrqu15",
-    "source": "x",
-    "ts": "2026-12-13T12:42:00.945Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-13T12:39:00.000Z",
-    "reason": "Price increase is notable given the recent price range.",
-    "text": "NOW: @PiCoreTeam's $PI Coin is up more than +15% on the week.",
-    "url": "https://x.com/BSCNews/status/2132092924485636297",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797166946033-jp5ito",
-    "source": "x",
-    "ts": "2026-12-13T13:02:26.033Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-13T12:55:37.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "⚡ TODAY: One holder lost $282M this year by handing a seed phrase to fake support, so what's the best crypto lesson 2026 taught you?",
-    "url": "https://x.com/Cointelegraph/status/2132097105678487937"
-  },
-  {
     "id": "x-1797166950308-py5gvw",
     "source": "x",
     "ts": "2026-12-13T13:02:30.308Z",
@@ -7864,6 +7835,35 @@
       "https://pbs.twimg.com/media/HZmGYrZWgAAcfgJ.jpg",
       "https://pbs.twimg.com/media/HZmGY7ZWkAAvvLe.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797354756381-ywdyme",
+    "source": "x",
+    "ts": "2026-12-15T17:12:36.381Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 101,
+    "originTimestamp": "2026-12-15T15:31:09.000Z",
+    "reason": "Noise: generic hype with no real content.",
+    "text": "Bolshevik assault on the family and children. Evil.",
+    "url": "https://x.com/elonmusk/status/2132885995670450206"
+  },
+  {
+    "id": "x-1797354760038-qni72d",
+    "source": "x",
+    "ts": "2026-12-15T17:12:40.038Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-15T17:06:00.000Z",
+    "reason": "Notable regulatory move affecting European crypto users.",
+    "text": "🇪🇺JUST IN: Regulator ESMA tells European crypto users to check that their provider is authorized under MiCA.",
+    "url": "https://x.com/BSCNews/status/2132884893038510547",
+    "images": [],
     "video": null
   }
 ]
