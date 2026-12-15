@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797124916791-8lzebz",
-    "source": "x",
-    "ts": "2026-12-13T01:21:56.791Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 62,
-    "originTimestamp": "2026-12-13T00:19:58.000Z",
-    "reason": "No notable move in ETH price, price is within its recent range.",
-    "text": "“Just in the last five years, by one estimate, Musk has directly injected close to $340 billion into the US economy — jobs employing Americans, like Tesla’s $16.5 billion deal this July with Samsung to build chips in Texas.”",
-    "url": "https://x.com/elonmusk/status/2131921518128967840"
-  },
-  {
-    "id": "x-1797124921020-tdjkik",
-    "source": "x",
-    "ts": "2026-12-13T01:22:01.020Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-13T01:15:00.000Z",
-    "reason": "No notable move or concrete event, just historical context.",
-    "text": "This selloff feels BRUTAL.🔥\n\nBut, here’s what past crashes looked like in the last 100 years:\n\n1929     Great Depression −89% (Dow)\n1937     Recession −54%\n1946     Postwar Slump −28%\n1961     Kennedy Slide −28%\n1966     Credit Crunch −22%\n1968     Recession −36%\n1973",
-    "url": "https://x.com/coinbureau/status/2131920790669144223"
-  },
-  {
-    "id": "x-1797125530651-oripfj",
-    "source": "x",
-    "ts": "2026-12-13T01:32:10.651Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T01:30:58.000Z",
-    "reason": "No notable crypto-related news.",
-    "text": "🇨🇳 HUGE: Huawei says it will top 1 trillion yuan (over $140B) in revenue for the first time this year, with more than a million Ascend AI chips already shipped.\n\nIs Nvidia's China grip officially gone?",
-    "url": "https://x.com/Cointelegraph/status/2131924808086532520"
-  },
-  {
     "id": "x-1797126166162-8tl1hm",
     "source": "x",
     "ts": "2026-12-13T01:42:46.162Z",
@@ -7844,6 +7805,53 @@
     "text": "TODAY: $CAKE supply shrank by 241,000 tokens in the past week after @PancakeFi burns.",
     "url": "https://x.com/BSCNews/status/2132824495325126921",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797340932995-8br487",
+    "source": "x",
+    "ts": "2026-12-15T13:22:12.995Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-15T13:19:00.000Z",
+    "reason": "The tweet discusses potential income for XRP holders from $RLUSD, but does not provide enough concrete information to be verified or judged as newsworthy.",
+    "text": "The $RLUSD stablecoin has become a MASSIVE source of income for @Ripple, but does that value flow to $XRP holders...?",
+    "url": "https://x.com/BSCNews/status/2132827766924141022",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797340936029-t3cid7",
+    "source": "x",
+    "ts": "2026-12-15T13:22:16.029Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-15T13:13:52.000Z",
+    "reason": "No factual claim or price mentioned.",
+    "text": "Bitcoin is on sale.",
+    "url": "https://x.com/saylor/status/2132826476613419419"
+  },
+  {
+    "id": "x-1797340942566-o8ivgo",
+    "source": "x",
+    "ts": "2026-12-15T13:22:22.566Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-15T13:13:18.000Z",
+    "reason": "Celo announcing significant technical upgrade plans.",
+    "text": "Celo to Go Post-Quantum by End of H1 2027!\n\nDuring an AMA on December 14, @Celo shared plans to make its L2 \"PQAI ready\" by the end of H1 2027.\n\nThe AMA saw meaningful contributions from @sreeramkannan, @benafisch, @_julianma, @Marek_ and @RegenRene.\n\nIt was noted that Celo's",
+    "url": "https://x.com/BSCNews/status/2132826331243061435",
+    "images": [
+      "https://pbs.twimg.com/media/HZlSPmEXcAAGiIF.jpg"
+    ],
     "video": null
   }
 ]
