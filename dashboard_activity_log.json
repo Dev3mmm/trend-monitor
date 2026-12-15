@@ -1,86 +1,5 @@
 [
   {
-    "id": "x-1797153729544-neyxew",
-    "source": "x",
-    "ts": "2026-12-13T09:22:09.544Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-13T09:18:00.000Z",
-    "reason": "Specific mention of a significant liquidation event.",
-    "text": "BEARISH: Roughly $10 BILLION worth of $BTC long positions liquidated in Q4 2026.",
-    "url": "https://x.com/BSCNews/status/2132042341141655687",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797154326757-mpkxw4",
-    "source": "x",
-    "ts": "2026-12-13T09:32:06.757Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-13T09:28:58.000Z",
-    "reason": "Notable price movement and institutional activity related to ETH.",
-    "text": "🔥 MARKET: $ETH holders are dumping coins onto Binance faster than they did during the FTX collapse, pushing its reserves up 34% in a month to 3.82M ETH, per Darkfost.",
-    "url": "https://x.com/Cointelegraph/status/2132045101169795175",
-    "images": [
-      "https://pbs.twimg.com/media/HZaLuAOXoAAG5Dz.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797154917842-fae0h2",
-    "source": "x",
-    "ts": "2026-12-13T09:41:57.842Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-13T09:39:00.000Z",
-    "reason": "Trump Media's BTC transfer is significant but not breaking news as it's a known pattern.",
-    "text": "📉TODAY: Trump Media has sent 300 $BTC worth $14.2M to @Binance in just two days.",
-    "url": "https://x.com/BSCNews/status/2132047625897541831",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797155609534-p0w4ug",
-    "source": "x",
-    "ts": "2026-12-13T09:53:29.534Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-13T09:45:00.000Z",
-    "reason": "No notable move or specific, verifiable event.",
-    "text": "🚨 SHOCKING: Marc Benioff's TIME CROWNED Dario Amodei Person of the Year while his Salesforce holds a $5 BILLION Anthropic stake.\n\nSalesforce first put $50 MILLION into Anthropic in 2023 and valued its stake at about $5.1 BILLION as of Oct 31.\n\nThe NY Post also reports the",
-    "url": "https://x.com/coinbureau/status/2132049136794865873"
-  },
-  {
-    "id": "x-1797156749426-1a5lds",
-    "source": "x",
-    "ts": "2026-12-13T10:12:29.426Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-13T10:04:00.000Z",
-    "reason": "Price move well outside recent range for STRK token.",
-    "text": "STRK Falls -40% Ahead of December 15 Token Unlock\n\n@Starknet's native token has fallen nearly -41% in the past seven days, erasing gains from early December.\n\nThe move comes ahead of a December 15 token unlock to the tune of up to 127M $STRK tokens.",
-    "url": "https://x.com/BSCNews/status/2132053918012317859",
-    "images": [
-      "https://pbs.twimg.com/media/HZaDmmqWMAAa3hM.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797157912849-8losr4",
     "source": "x",
     "ts": "2026-12-13T10:31:52.849Z",
@@ -7863,6 +7782,79 @@
     "images": [
       "https://pbs.twimg.com/media/HZllK28W0AALHL-.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797350538745-rc4a8h",
+    "source": "x",
+    "ts": "2026-12-15T16:02:18.745Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-15T16:01:46.000Z",
+    "reason": "No notable move, price is well within the recent range.",
+    "text": "No sitting on the fence for this one 👀\n\nIt’s this or that: Christmas edition 🎄 Pick a side and drop your answers below 👇",
+    "url": "https://x.com/binance/status/2132868728651960414"
+  },
+  {
+    "id": "x-1797350543437-guxih9",
+    "source": "x",
+    "ts": "2026-12-15T16:02:23.437Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-15T16:00:46.000Z",
+    "reason": "New L1 network on BNB Chain with security upgrades.",
+    "text": "🔥 NEW: BNB Chain's new L1 introduces Devnet-3 with optional post-quantum signing while preserving existing addresses.",
+    "url": "https://x.com/Cointelegraph/status/2132868478461723019",
+    "images": [
+      "https://pbs.twimg.com/media/HZl4k8WXIAAora_.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797350547989-873ens",
+    "source": "x",
+    "ts": "2026-12-15T16:02:27.989Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T16:00:00.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "EU Countries Back Tesla's Assisted Driving Bloc-Wide; Rollout Awaits the European Commission.\n\nA Commission spokeswoman told dpa its technical committee backed EU type approval for the system, sold elsewhere as FSD (Supervised); Tesla says \"the software is ready to go.\"",
+    "url": "https://x.com/DecryptMedia/status/2132868283493933329"
+  },
+  {
+    "id": "x-1797350553915-cl1kuc",
+    "source": "x",
+    "ts": "2026-12-15T16:02:33.915Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-15T15:58:42.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "Same AI trade. Opposite moves.🔥\n\nNVIDIA fell below $120 for the first time since May 2025, erasing more than 50% of its value since its October 6 record close of $239.24.\n\nMeanwhile, Oracle surged 9% to $107.68 after beating quarterly revenue and earnings expectations, driven by",
+    "url": "https://x.com/coinbureau/status/2132867958926172447"
+  },
+  {
+    "id": "x-1797350558504-fenfk6",
+    "source": "x",
+    "ts": "2026-12-15T16:02:38.504Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-15T15:55:30.000Z",
+    "reason": "Ledger reveals a critical vulnerability in Bitcoin Taproot, affecting multiple applications.",
+    "text": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
+    "url": "https://x.com/DecryptMedia/status/2132867151996305679",
+    "images": [],
     "video": null
   }
 ]
