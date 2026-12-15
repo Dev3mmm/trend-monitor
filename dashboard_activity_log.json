@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797098541584-y18lrm",
-    "source": "x",
-    "ts": "2026-12-12T18:02:21.584Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-12T18:00:00.000Z",
-    "reason": "Venezuelan citizens are swapping their local currency for USDT due to high inflation.",
-    "text": "Why Venezuelans Swap Their Paycheck for USDT Right Away\n\nFabián Salazar @FabianOnChain, who leads Conflux Network's Latin America business, said on WuBlockchain Podcast that Venezuelans do not want to hold their own currency. He said inflation in Venezuela is very high, with the",
-    "url": "https://x.com/WuBlockchain/status/2131811318978285908",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2131576906944532480/vid/avc1/1280x720/ADTJ5ZMY7_SG_q13.mp4?tag=29",
-      "duration": 86,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2131576906944532480/img/CxVpkNIzzn0-Ev23.jpg"
-    }
-  },
-  {
-    "id": "x-1797099751951-9lihq4",
-    "source": "x",
-    "ts": "2026-12-12T18:22:31.951Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 88,
-    "originTimestamp": "2026-12-12T16:54:26.000Z",
-    "reason": "No factual claim or specific event mentioned.",
-    "text": "Most powerful vehicle of any kind ever made by humans",
-    "url": "https://x.com/elonmusk/status/2131816697417924914"
-  },
-  {
     "id": "x-1797099755805-mmkmn1",
     "source": "x",
     "ts": "2026-12-12T18:22:35.805Z",
@@ -7804,5 +7770,36 @@
     "url": "https://x.com/BSCNews/status/2132766865323958740",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797327117381-vvaekr",
+    "source": "x",
+    "ts": "2026-12-15T09:31:57.381Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T09:30:01.000Z",
+    "reason": "Trump Media's BTC donation is a notable bank or institution interaction with crypto.",
+    "text": "🚨BEARISH: Trump Media has sent 150 $BTC to @Binance every day for 4 straight days. Total 600 $BTC.",
+    "url": "https://x.com/BSCNews/status/2132770143138697443",
+    "images": [
+      "https://pbs.twimg.com/media/HZkV_UDX0AAJUN8.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797327119345-uxe638",
+    "source": "x",
+    "ts": "2026-12-15T09:31:59.345Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T09:30:00.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "Putin Tells G20 Russia's War in Ukraine Is \"Not an Invasion,\" Drawing Rebukes From European Leaders.\n\n\"How many soldiers from Russia do you intend to sacrifice for this senseless war?\" Germany's Friedrich Merz asked Sergei Lavrov, who attended in Putin's place.",
+    "url": "https://x.com/DecryptMedia/status/2132770136700719364"
   }
 ]
