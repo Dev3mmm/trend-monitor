@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797153098711-d06dfb",
-    "source": "x",
-    "ts": "2026-12-13T09:11:38.711Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-13T08:57:43.000Z",
-    "reason": "Noise, no concrete crypto-related event or price movement mentioned.",
-    "text": "我自己评价，我 ChatGPT 和 Claude 都是非常好，两个 AI 给出了较为细致的时间节点，尤其是 Claude 竟然读取了 Galssnode 的数据是我没想到的。\n\n我确实给 ChatGPT ，Grok 和 Claude 都加上了 Galssnode 的 API ，但真正用的上只有 Claude 而且还仅仅是 Opus ，周一我 Fable 重置了我就会再测试一下。",
-    "url": "https://x.com/PhyrexNi/status/2132039666887225493"
-  },
-  {
     "id": "x-1797153729544-neyxew",
     "source": "x",
     "ts": "2026-12-13T09:22:09.544Z",
@@ -7859,5 +7846,23 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "This chart documents one of the most surprising things I know about history: average incomes in the United States — a country at the technological frontier for the last 150 years — have grown at a remarkably steady rate.\n\nI have plotted incomes on a logarithmic axis, on which a",
     "url": "https://x.com/elonmusk/status/2132862348041859243"
+  },
+  {
+    "id": "x-1797349912291-qfcx3h",
+    "source": "x",
+    "ts": "2026-12-15T15:51:52.291Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-15T15:48:00.000Z",
+    "reason": "Notable capacity increase and partnership with Polymarket.",
+    "text": "Polygon Scaled 5x to Keep Up With Polymarket\n\n@0xPolygon ($POL) says it shipped 20 mainnet upgrades since July 2025 and now has five times the capacity.\n\nPolygon ties that work to prediction market @Polymarket, which settles its trades on the chain. \n\nPolymarket switched to a new",
+    "url": "https://x.com/BSCNews/status/2132865264052035995",
+    "images": [
+      "https://pbs.twimg.com/media/HZllK28W0AALHL-.jpg"
+    ],
+    "video": null
   }
 ]
