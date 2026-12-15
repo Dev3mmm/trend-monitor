@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797139948668-rkjrhz",
-    "source": "x",
-    "ts": "2026-12-13T05:32:28.668Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-13T05:27:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "Crypto Doesn't Need to Fear Quantum Says Coinbase CEO.\n\nIn bullish comments, @Coinbase CEO @brian_armstrong said that \"cryptography will get upgraded across the blockchains\".\n\nHe also states that blockchain is \"significantly faster than traditional institutions who are slower\" to",
-    "url": "https://x.com/BSCNews/status/2131984208184713506"
-  },
-  {
-    "id": "x-1797139953149-6sgvvb",
-    "source": "x",
-    "ts": "2026-12-13T05:32:33.149Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-13T05:25:04.000Z",
-    "reason": "On-chain manipulation allegations involving a significant token price movement.",
-    "text": "ZachXBT Accuses Shane Qiu of Manipulating BTW Token and Orchestrating a Pump-and-Dump\n\nOn-chain investigator ZachXBT accused Shane Qiu of controlling 99% of BTW’s token supply and manipulating its price to reach a $45 billion fully diluted valuation (FDV) through a pump-and-dump",
-    "url": "https://x.com/WuBlockchain/status/2131983722857795748",
-    "images": [
-      "https://pbs.twimg.com/media/HZZT4mUboAAJkI_.jpg",
-      "https://pbs.twimg.com/media/HZZT41PbYAASjf7.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797141768433-2coboy",
-    "source": "x",
-    "ts": "2026-12-13T06:02:48.433Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-13T05:50:07.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "Back in April 2017, Elon Musk explained how Tesla's camera-only autonomous driving can become 10x better than human drivers\n\n\"You can absolutely be superhuman with just cameras\n\nLike, you could probably do ten times better than humans, with just cameras\"\n\nFast forward to today,",
-    "url": "https://x.com/elonmusk/status/2131991662746550666"
-  },
-  {
     "id": "x-1797143534757-7ijpap",
     "source": "x",
     "ts": "2026-12-13T06:32:14.757Z",
@@ -7855,6 +7810,54 @@
       "https://pbs.twimg.com/media/HZlgY02W0AAwZ7D.jpg",
       "https://pbs.twimg.com/media/HZlgZA9XgAAF67f.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797345150415-x8573c",
+    "source": "x",
+    "ts": "2026-12-15T14:32:30.415Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T14:30:31.000Z",
+    "reason": "Major institutional announcement with significant cryptographic implications",
+    "text": "Blockchains representing around 91% of non-stablecoin market capitalization have outlined post-quantum plans.\n\nDiscover how major networks are preparing for the next generation of computing 👇",
+    "url": "https://x.com/binance/status/2132845766913753309",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797345153749-i1nz7t",
+    "source": "x",
+    "ts": "2026-12-15T14:32:33.749Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T14:30:10.000Z",
+    "reason": "Specific mention of notable market events affecting crypto.",
+    "text": "⚡ INSIGHT: Crypto took a big hit from the SpaceX and Anthropic IPOs — and Bybit CEO Ben Zhou warns there are more hits to come in the US and in China.",
+    "url": "https://x.com/Cointelegraph/status/2132845675356332542",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797345157206-gg7xon",
+    "source": "x",
+    "ts": "2026-12-15T14:32:37.206Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-15T14:24:00.000Z",
+    "reason": "On-chain data point with specific token and pool information",
+    "text": "DATA: The $RLUSD pool on the @XRP Ledger holds 2.1 million $XRP and ranks second among the network's trading pools.",
+    "url": "https://x.com/BSCNews/status/2132844125103825195",
+    "images": [],
     "video": null
   }
 ]
