@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797111115829-gc5g8m",
-    "source": "x",
-    "ts": "2026-12-12T21:31:55.829Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-12T21:31:01.000Z",
-    "reason": "No notable move in the crypto market as stated.",
-    "text": "📊 MARKET: This week only added $18.72B to the Total Crypto Market.\n\nThere are just over 2 weeks left of 2026.\n\nWhere will we end the year?",
-    "url": "https://x.com/Cointelegraph/status/2131864425451618389"
-  },
-  {
-    "id": "x-1797111119426-iyp5gy",
-    "source": "x",
-    "ts": "2026-12-12T21:31:59.426Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-12T21:30:00.000Z",
-    "reason": "New use of a token by a major protocol in the crypto ecosystem.",
-    "text": "🚨 NEWS: Chainlink (@chainlink ) has launched a prediction markets product for exchanges and brokers, with AI-powered settlement. Chainlink says its tools already power 85% of onchain prediction market volume.",
-    "url": "https://x.com/BSCNews/status/2131864167661674999",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797111121606-l2qmjv",
     "source": "x",
     "ts": "2026-12-12T21:32:01.606Z",
@@ -7839,5 +7810,39 @@
     "reason": "No notable crypto-specific move or news.",
     "text": "🚨BREAKING: JPMorgan CUTS its 2027 S&amp;P 500 target from 8,200 to 7,700, now the LOWEST on Wall Street.\n\nThis comes after the Fed hiked rates and signaled two more increases in 2027, with the S&amp;P 500 now back below 7,000.\n\nYet, the new target still implies about +10% upside.",
     "url": "https://x.com/coinbureau/status/2132798749642793289"
+  },
+  {
+    "id": "x-1797335540330-xh6m12",
+    "source": "x",
+    "ts": "2026-12-15T11:52:20.331Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-15T11:48:00.000Z",
+    "reason": "Specific use case for a stablecoin in disaster recovery.",
+    "text": "Internet Computer Cloud Can Survive an Outage\n\n@dfinity built Cloud Engines on the Internet Computer ($ICP) to stay online when hardware fails.\n\nAn engine is designed to keep running when some of its machines or a whole data center go offline. A lost machine can be swapped for",
+    "url": "https://x.com/BSCNews/status/2132804865885618218",
+    "images": [
+      "https://pbs.twimg.com/media/HZk4l0OXUAA6hW7.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797335544799-2aio89",
+    "source": "x",
+    "ts": "2026-12-15T11:52:24.799Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-15T11:38:00.000Z",
+    "reason": "No notable information provided, likely a generic announcement without a specific claim.",
+    "text": "Plans to make @kaspaunchained $KAS quantum-resistant have officially dropped.\n\nWe've summarised what you can't afford to miss:",
+    "url": "https://x.com/BSCNews/status/2132802349034856540",
+    "images": [],
+    "video": null
   }
 ]
