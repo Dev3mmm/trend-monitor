@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797159731141-0ugjom",
-    "source": "x",
-    "ts": "2026-12-13T11:02:11.141Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "ZachXBT",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-13T10:57:46.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "@CoinWendy @jussy_world Kindly explain why Grok, Claude, etc regularly tell victims to contact me then?",
-    "url": "https://x.com/zachxbt/status/2132067568794095663"
-  },
-  {
-    "id": "x-1797160311692-68p4ch",
-    "source": "x",
-    "ts": "2026-12-13T11:11:51.692Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T11:11:00.000Z",
-    "reason": "$7 billion RWA value on XRP Ledger is a significant milestone.",
-    "text": "RWAs on XRP Ledger Smash $7 BILLION.\n\nFollowing a +12% monthly surge, the value of all RWAs on @Ripple's @XRP Ledger has crossed the $7B mark.\n\nThe news arrived on December 12. Since then, the value has dipped slightly but $XRP remains the 5th largest network by RWA value.",
-    "url": "https://x.com/BSCNews/status/2132070778736931061",
-    "images": [
-      "https://pbs.twimg.com/media/HZaE1kUWYAASSdO.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797160924072-mjrqv7",
-    "source": "x",
-    "ts": "2026-12-13T11:22:04.072Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "ZachXBT",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-13T11:03:55.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "no wayyy",
-    "url": "https://x.com/zachxbt/status/2132072124412301776"
-  },
-  {
     "id": "x-1797161534667-ur0ysl",
     "source": "x",
     "ts": "2026-12-13T11:32:14.667Z",
@@ -7849,5 +7805,57 @@
     "reason": "Generic hype without a specific price or action.",
     "text": "“Skydive, scroll 𝕏 for 8 hours”.",
     "url": "https://x.com/coinbase/status/2132871800509878472"
+  },
+  {
+    "id": "x-1797352317522-5670fe",
+    "source": "x",
+    "ts": "2026-12-15T16:31:57.522Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 18,
+    "originTimestamp": "2026-12-15T16:13:13.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Today we published the first installment of a research series covering ongoing technical developments to Bitcoin’s quantum readiness. Our first piece covers SHRINCS, the background and structure of the proposal. \n\nOur research objective is to make complex technical topics more",
+    "url": "https://x.com/BitcoinMagazine/status/2132875983955087636",
+    "images": [
+      "https://pbs.twimg.com/media/HZl7LXcXgAIbgx8.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797352319428-rqdllv",
+    "source": "x",
+    "ts": "2026-12-15T16:31:59.428Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-15T16:30:21.000Z",
+    "reason": "Specific institutional announcement related to cryptocurrency security.",
+    "text": "🔥 UPDATE: Gemini unveils its post-quantum security strategy, targeting reduced public key exposure across Bitcoin and Zcash.",
+    "url": "https://x.com/Cointelegraph/status/2132875920633385053",
+    "images": [
+      "https://pbs.twimg.com/media/HZl_VwWW8AAsF6D.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797352321402-kghimq",
+    "source": "x",
+    "ts": "2026-12-15T16:32:01.402Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-15T16:25:00.000Z",
+    "reason": "Specific institutional action with a notable prize pool.",
+    "text": "JUST IN: @BNBCHAIN opens a privacy hackathon with $65,000 in prizes for $BNB builders.",
+    "url": "https://x.com/BSCNews/status/2132874574966775987",
+    "images": [],
+    "video": null
   }
 ]
