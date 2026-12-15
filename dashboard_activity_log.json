@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797230525536-wdlow9",
-    "source": "x",
-    "ts": "2026-12-14T06:42:05.536Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-14T06:34:35.000Z",
-    "reason": "Kashkari's differentiation highlights a notable shift in views on AI vs. crypto's lack of utility.",
-    "text": "🇺🇸 LATEST:  Minneapolis Fed President Neel Kashkari says AI doesn't look like a full-blown bubble, unlike crypto, which he claims has \"no actual use case.\"\n\nKashkari argues that businesses are already seeing real productivity gains from AI, setting it apart from crypto.\n\n\"If",
-    "url": "https://x.com/coinbureau/status/2132363604620136863",
-    "images": [
-      "https://pbs.twimg.com/media/HZelPUJbsAA3riC.png",
-      "https://pbs.twimg.com/media/HZemS3RbwAAkgL4.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797231724511-6a3hq0",
-    "source": "x",
-    "ts": "2026-12-14T07:02:04.511Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-14T07:01:15.000Z",
-    "reason": "No notable crypto-specific content or move.",
-    "text": "⚡️ TODAY: Anthropic CEO Dario Amodei says he absolutely believes the US has to stay ahead of China.\n\n\"I don't think we should allow dictatorships to lead in the development of this technology.",
-    "url": "https://x.com/Cointelegraph/status/2132370315904753796"
-  },
-  {
     "id": "x-1797231727060-geln1d",
     "source": "x",
     "ts": "2026-12-14T07:02:07.060Z",
@@ -7932,5 +7900,40 @@
     "reason": "No notable crypto-related event or movement mentioned.",
     "text": "🇺🇸 TRUMP: “From the beginning to the end of this summit, it was clear that America is respected again… We have the hottest country anywhere in the world.\"",
     "url": "https://x.com/Cointelegraph/status/2132980434695012357"
+  },
+  {
+    "id": "x-1797378128463-ybvw1e",
+    "source": "x",
+    "ts": "2026-12-15T23:42:08.463Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-15T23:36:00.000Z",
+    "reason": "Notable use case for ETH in private payments.",
+    "text": "Shibarium, the $SHIB network, now has private payments.\n\nSend and withdraw ethereum:0x9813037ee2218799597d83d4a5b6f3b6778218d9 privately on ShibWatch with MetaMask or any WalletConnect wallet. No app needed, and there's no owner, no admin and no pause switch.",
+    "url": "https://x.com/BSCNews/status/2132983039890432181",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797378131928-ugqoju",
+    "source": "x",
+    "ts": "2026-12-15T23:42:11.928Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-15T23:35:00.000Z",
+    "reason": "Insurance company shutting down systems due to cyberattacks.",
+    "text": "🚨 JUST IN: America's No. 2 home insurer, Allstate $ALL, says AI-driven cyberattacks forced it to shut down its own systems.\n\nIt has nearly 211 MILLION policies in force.\n\nThe weeklong shutdown before Thanksgiving disrupted customer service, agent support and new sales.\n\nAllstate",
+    "url": "https://x.com/coinbureau/status/2132982788400046376",
+    "images": [
+      "https://pbs.twimg.com/media/HZnbto0bIAAv3xw.png",
+      "https://pbs.twimg.com/media/HZnbzYfaMAArvOt.png"
+    ],
+    "video": null
   }
 ]
