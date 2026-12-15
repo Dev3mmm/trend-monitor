@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797084133003-3jp1d1",
-    "source": "x",
-    "ts": "2026-12-12T14:02:13.003Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-12T13:58:13.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "⚠️ ALERT:  Britain's nuclear fusion agency hit by a cyberattack, disrupting critical operations.\n\nThe UK Atomic Energy Authority was forced to shut down access to several Microsoft services, including email and Teams, after the attack began Wednesday.\n\nStaff have reportedly been",
-    "url": "https://x.com/coinbureau/status/2131750473447473307"
-  },
-  {
-    "id": "x-1797084705551-fwta50",
-    "source": "x",
-    "ts": "2026-12-12T14:11:45.551Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-12T14:10:00.000Z",
-    "reason": "No concrete price or specific event mentioned.",
-    "text": "TODAY: CryptoQuant CEO says \"Quantum-resistant Bitcoin is coming\".",
-    "url": "https://x.com/BSCNews/status/2131753437570449409"
-  },
-  {
     "id": "x-1797086518799-6iglvs",
     "source": "x",
     "ts": "2026-12-12T14:41:58.799Z",
@@ -7750,6 +7724,43 @@
     "text": "🇺🇸 NOW: 24 US states sue the CFTC to block its new prediction market rule, arguing that sports bets on these platforms are still gambling.",
     "url": "https://x.com/Cointelegraph/status/2132694678818398691",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797309704051-h61hr6",
+    "source": "x",
+    "ts": "2026-12-15T04:41:44.051Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-15T04:37:00.000Z",
+    "reason": "Kaspa blockchain outpaces Solana in block generation.",
+    "text": "Kaspa L1 Working Harder Than Solana?!\n\nFlagged by MSB Intel, @kaspaunchained's $KAS L1 has now generated around 616 MILLION blocks since launching in 2021.\n\n@Solana, known for its scalability, has generated only around 459M, despite starting more than a year earlier.",
+    "url": "https://x.com/BSCNews/status/2132696400848879728",
+    "images": [
+      "https://pbs.twimg.com/media/HZg9wCkWoAAZ5xU.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797309705958-37ephz",
+    "source": "x",
+    "ts": "2026-12-15T04:41:45.958Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-15T04:32:38.000Z",
+    "reason": "Large liquidation event in crypto markets.",
+    "text": "🚨 JUST IN: Over $86M liquidated in one hour, nearly all longs, as bitcoin:native  fell below $45K.",
+    "url": "https://x.com/Cointelegraph/status/2132695303803515245",
+    "images": [
+      "https://pbs.twimg.com/media/HZja_RQWAAAlJJ1.jpg",
+      "https://pbs.twimg.com/media/HZjbEcfXwAA2xan.jpg"
+    ],
     "video": null
   }
 ]
