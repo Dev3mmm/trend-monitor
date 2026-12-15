@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797119536284-eupoz1",
-    "source": "x",
-    "ts": "2026-12-12T23:52:16.284Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-12T23:45:00.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "JUST IN: Alice Huang, at the center of the Nvidia $NVDA scandal, and her family are linked to at least 45 Chinese firms, per Reuters.\n\nThe firms are investment companies and data center operators tied to her, her husband and her sister.\n\nShe kept running one of them, Shanghai's",
-    "url": "https://x.com/coinbureau/status/2131898141137858681"
-  },
-  {
-    "id": "x-1797120729308-dcnict",
-    "source": "x",
-    "ts": "2026-12-13T00:12:09.308Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-13T00:06:00.000Z",
-    "reason": "No notable move or specific event is indicated.",
-    "text": "Is @Ripple making sure that @XRP is ready for the post-quantum era...? Here's what we know:",
-    "url": "https://x.com/BSCNews/status/2131903425982115978"
-  },
-  {
-    "id": "x-1797121921088-ihpeb3",
-    "source": "x",
-    "ts": "2026-12-13T00:32:01.088Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T00:31:03.000Z",
-    "reason": "Significant exploit involving quantum-exposed Bitcoin addresses.",
-    "text": "🚨 HUGE: Over $30B in $BTC left quantum-exposed addresses in about a week after the NSA warning, per Chainalysis.\n\nThat took 610,000+ transactions, and only 3% of the tracked dormant coins went straight to exchanges.",
-    "url": "https://x.com/Cointelegraph/status/2131909730717053353",
-    "images": [
-      "https://pbs.twimg.com/media/HZYQl_RXkAEOGcY.jpg",
-      "https://pbs.twimg.com/media/HZYQmfSXcAA_JvF.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797121924493-chy17n",
     "source": "x",
     "ts": "2026-12-13T00:32:04.493Z",
@@ -7840,5 +7795,55 @@
     "reason": "No notable news or move is indicated.",
     "text": "Was DE-DOLLARIZATION overstated?\n\nFor three years, the story was simple: the dollar’s reign is ENDING.\n\nBRICS would replace it. BANKS would dump it. GOLD would take its crown. And CRYPTO would be the lifeboat when the ship sank.\n\nSo if the dollar is dying, why does EVERYONE still",
     "url": "https://x.com/coinbureau/status/2132816685593989128"
+  },
+  {
+    "id": "x-1797339143320-ndmqxd",
+    "source": "x",
+    "ts": "2026-12-15T12:52:23.320Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-15T12:51:03.000Z",
+    "reason": "New use of a token with potential real-world applications.",
+    "text": "Zama Deploys Protocol on BNB Smart Chain Testnet, Plans Mainnet Launch in 2027\n\nFully homomorphic encryption (FHE) protocol Zama announced that it has deployed Zama Protocol on the BNB Smart Chain (BSC) testnet, with a mainnet launch planned for 2027, initially focusing on",
+    "url": "https://x.com/WuBlockchain/status/2132820732073898373",
+    "images": [
+      "https://pbs.twimg.com/media/HZlNIerasAAE196.jpg",
+      "https://pbs.twimg.com/media/HZlNIpjbAAAGx-g.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797339148933-97ftp7",
+    "source": "x",
+    "ts": "2026-12-15T12:52:28.933Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-15T12:47:00.000Z",
+    "reason": "Notable new use of a token with specific operational details.",
+    "text": "ASI Alliance Wants Its Community Running the Testnet\n\nA new guide from @ASI_Alliance ($FET) explains how to run a node on the ASI Chain public testnet.\n\nAn observer node only reads the chain. A validator node also produces blocks and needs a bond of 1,000 test ASI from the free",
+    "url": "https://x.com/BSCNews/status/2132819713596203118",
+    "images": [
+      "https://pbs.twimg.com/media/HZlFrOvWgAA21sZ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797339152250-6l7n3i",
+    "source": "x",
+    "ts": "2026-12-15T12:52:32.250Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 80,
+    "originTimestamp": "2026-12-15T11:32:12.000Z",
+    "reason": "Vague opinion with no factual claim",
+    "text": "👀 @JoelKatz confirms that this is in fact, the goat.",
+    "url": "https://x.com/BSCNews/status/2132819086597857434"
   }
 ]
