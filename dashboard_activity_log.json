@@ -1,68 +1,5 @@
 [
   {
-    "id": "x-1797206535547-ki8gtf",
-    "source": "x",
-    "ts": "2026-12-14T00:02:15.548Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-14T00:01:26.000Z",
-    "reason": "No notable crypto-related news or use of crypto technology mentioned.",
-    "text": "🇨🇳 JUST IN: China's Xi reportedly worried AI is growing too fast for Beijing to control, per the New York Post.",
-    "url": "https://x.com/Cointelegraph/status/2132264665312841728"
-  },
-  {
-    "id": "x-1797207163144-xewark",
-    "source": "x",
-    "ts": "2026-12-14T00:12:43.144Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-14T00:04:47.000Z",
-    "reason": "Bitcoin completed its first positive weekly close in 10 weeks.",
-    "text": "JUST IN: Bitcoin just completed its first positive weekly close in 10 weeks 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2132265509366448604",
-    "images": [
-      "https://pbs.twimg.com/media/HZdTsWWWIAAdFL4.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797208324255-d7bqhr",
-    "source": "x",
-    "ts": "2026-12-14T00:32:04.255Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-14T00:30:57.000Z",
-    "reason": "Bitcoin breaks a nine-week losing streak with a positive weekly gain.",
-    "text": "🔥 NOW: Bitcoin breaks its nine-week red streak with a nearly 3% weekly gain.",
-    "url": "https://x.com/Cointelegraph/status/2132272092171178165",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797208328723-l7nr1h",
-    "source": "x",
-    "ts": "2026-12-14T00:32:08.723Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-14T00:26:00.000Z",
-    "reason": "Ethereum layer 2 project shutdown imminent, funds must be moved.",
-    "text": "🚨 2 DAYS LEFT: Abstract (@AbstractChain), the Ethereum layer 2 from Pudgy Penguins (@pudgypenguins) owner Igloo, shuts down Dec 15.\n\nMove your funds off via the Migration Hub or Native Bridge now. $PENGU itself is not affected.",
-    "url": "https://x.com/BSCNews/status/2132270846718722365",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797209521643-l918e2",
     "source": "x",
     "ts": "2026-12-14T00:52:01.643Z",
@@ -7914,5 +7851,73 @@
     "reason": "No specific, verifiable factual claim or move.",
     "text": "JUST IN: StoneX analyst Mark Palmer says the crypto industry has announced over 45 quantum initiatives in just a couple of weeks 👀\n\n\"I think that it's going to be constructive for crypto prices\"",
     "url": "https://x.com/BitcoinMagazine/status/2132940121171173631"
+  },
+  {
+    "id": "x-1797368551624-7tuili",
+    "source": "x",
+    "ts": "2026-12-15T21:02:31.624Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-15T21:01:00.000Z",
+    "reason": "Notable sentiment shift in crypto investment views.",
+    "text": "\"Are our crypto coins cooked, @Tyler_Did_It?\"\n\n@farokh says his friends all agreed they'd rather own Anthropic, OpenAI or SpaceX than Bitcoin, and he thinks that view is about to become very common in crypto.",
+    "url": "https://x.com/DecryptMedia/status/2132944033068601609",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2132913699048304640/vid/avc1/1280x720/KO-pLi8X_6_UAwit.mp4?tag=29",
+      "duration": 53,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132913699048304640/img/f4-VrXWZ6BNnPqHc.jpg"
+    }
+  },
+  {
+    "id": "x-1797368555593-helgme",
+    "source": "x",
+    "ts": "2026-12-15T21:02:35.593Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-15T21:00:21.000Z",
+    "reason": "The tweet is vague and lacks specific information.",
+    "text": "🇺🇸 JUST IN: The White House says the US is proud to be the world leader in superintelligence.",
+    "url": "https://x.com/Cointelegraph/status/2132943870254084166"
+  },
+  {
+    "id": "x-1797368560455-zrjms3",
+    "source": "x",
+    "ts": "2026-12-15T21:02:40.455Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-15T20:55:00.000Z",
+    "reason": "New quantum defense proposal for Bitcoin",
+    "text": "QUANTUM: Bitcoin's quantum defenses are already being built.\n\nDevelopers have just made SHRINCS, a new way to sign $BTC transactions that quantum computers can't crack, an official Bitcoin proposal, BIP 363.",
+    "url": "https://x.com/BSCNews/status/2132942522792247663",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797368567255-w2sqh6",
+    "source": "x",
+    "ts": "2026-12-15T21:02:47.255Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-15T20:52:11.000Z",
+    "reason": "Michael Saylor's admission of an over-issued STRC stock adds significant regulatory and market risk.",
+    "text": "🚨 Michael Saylor's Strategy has ADMITTED it \"over-issued\" STRC, and has spent more buying it back than buying Bitcoin every month since July.\n\nSTRC is the preferred stock Strategy sold to raise cash for Bitcoin, and it pays a 12% dividend.\n\nIts head of investor relations,",
+    "url": "https://x.com/coinbureau/status/2132941814516912493",
+    "images": [
+      "https://pbs.twimg.com/media/HZm62rWa0AAewLN.jpg"
+    ],
+    "video": null
   }
 ]
