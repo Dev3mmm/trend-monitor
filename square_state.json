@@ -1,8 +1,5 @@
 {
   "seen": [
-    "x-1796244759556-1t9389",
-    "x-1796246061397-uqdfxf",
-    "x-1796246553041-npbgfp",
     "x-1796247171778-aqfx8u",
     "x-1796247714199-4aqfrx",
     "x-1796249011734-g8yfgf",
@@ -1999,19 +1996,12 @@
     "x-1797336191378-vburb3",
     "x-1797336195461-tp01ux",
     "x-1797336203500-p9nrp8",
-    "x-1797336748452-420aka"
+    "x-1797336748452-420aka",
+    "x-1797337951963-wtvjq1",
+    "x-1797337957714-f5kt3b",
+    "x-1797337962070-yuq5cz"
   ],
   "queue": [
-    {
-      "text": "🇮🇷 JUST IN: Iran’s parliament approves a provision to confiscate crypto mined illegally using public electricity.",
-      "url": "https://x.com/Cointelegraph/status/2132800411018961340",
-      "images": [
-        "https://pbs.twimg.com/media/HZk6prJWMAAZGp-.png",
-        "https://pbs.twimg.com/media/HZk6qg2W8AAByyc.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1797334346046
-    },
     {
       "text": "🚨 INSIGHT: Trump’s cyber chief nominee Kirsten Davies invested in Anthropic after helping the Pentagon blacklist the company.\n\nHer office holds exclusive authority to grant temporary exemptions to the ban, per CNBC.",
       "url": "https://x.com/Cointelegraph/status/2132808068366729651",
@@ -2021,6 +2011,18 @@
       ],
       "video": null,
       "enqueuedAt": 1797336205998
+    },
+    {
+      "text": "Is shorting Anthropic too consensus?\n\n@farokh takes a 10x ANT short on Decrypt perps at about $126, betting it double-tops near the recent ~$128-129 high. Est. liquidation on screen: $135.33 -",
+      "url": "https://x.com/DecryptMedia/status/2132815441957691798",
+      "images": [],
+      "video": {
+        "url": "https://video.twimg.com/amplify_video/2132576087271985152/vid/avc1/1280x720/J3--XDs0DsBiniie.mp4?tag=29",
+        "duration": 97,
+        "gif": false,
+        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132576087271985152/img/Ug8m1AryCjeaKKKj.jpg"
+      },
+      "enqueuedAt": 1797337964216
     }
   ],
   "posted": [
@@ -2647,7 +2649,17 @@
       "at": 1797336205998,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/399134796526442?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🇮🇷 JUST IN: Iran’s parliament approves a provision to confiscate crypto mined illegally using public electricity.",
+      "final": "🇮🇷 JUST IN: Iran’s parliament approves a provision to confiscate crypto mined illegally using public electricity.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HZk6prJWMAAZGp-.png",
+        "https://pbs.twimg.com/media/HZk6qg2W8AAByyc.jpg"
+      ],
+      "at": 1797337964216,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797336205998
+  "lastPostAt": 1797337964216
 }
