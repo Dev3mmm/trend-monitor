@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797132730292-g547g8",
-    "source": "x",
-    "ts": "2026-12-13T03:32:10.292Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-13T03:31:00.000Z",
-    "reason": "Exploit involving a significant cryptocurrency wallet on the Ethereum blockchain.",
-    "text": "⚡ JUST IN: One of Kaspa's biggest wallets just got emptied, and the on-chain message left behind blames a Ledger signing bug.",
-    "url": "https://x.com/Cointelegraph/status/2131955016768295025",
-    "images": [
-      "https://pbs.twimg.com/media/HZY5yOqXIAAFUi_.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797133930549-fbq9sb",
-    "source": "x",
-    "ts": "2026-12-13T03:52:10.549Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 71,
-    "originTimestamp": "2026-12-13T02:40:39.000Z",
-    "reason": "Memes and catchphrases are not newsworthy.",
-    "text": "Good evening. This is your captain speaking.\nSome of you have asked if we can really do this.\n\nI'M AFRAID WE CAN.",
-    "url": "https://x.com/elonmusk/status/2131958353769214435"
-  },
-  {
     "id": "x-1797134555734-kr1bbx",
     "source": "x",
     "ts": "2026-12-13T04:02:35.734Z",
@@ -7846,5 +7815,36 @@
     "reason": "No notable move in the crypto market related to the given economic data.",
     "text": "🚨BREAKING: US producer inflation falls to 5.7% in November, marking its first decline since August.\n\nNovember PPI report\n\nPPI YoY: 5.7% vs. 5.9% expected\nCore PPI YoY: 4.9% vs. 5.1% expected\n\nOctober’s PPI inflation was also revised down to 6.3%.\n\nThe softer annual readings come",
     "url": "https://x.com/coinbureau/status/2132832724394381583"
+  },
+  {
+    "id": "x-1797342744064-db3ita",
+    "source": "x",
+    "ts": "2026-12-15T13:52:24.064Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-15T13:46:00.000Z",
+    "reason": "Notable statement on the importance of security in blockchain technology.",
+    "text": "Aptos Says Security Now Matters More Than Speed\n\nIn a video with CEO @AveryChing, @AptosLabs CTO @SashaSpiegelman said chains competed for years on transaction counts that no real use needed, and that security matters more now.\n\nHe warned that AI speeds up every threat, from",
+    "url": "https://x.com/BSCNews/status/2132834561528828086",
+    "images": [
+      "https://pbs.twimg.com/media/HZlSI9BWsAARQSP.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797342746774-e9xquv",
+    "source": "x",
+    "ts": "2026-12-15T13:52:26.774Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-15T13:42:24.000Z",
+    "reason": "No notable move, price is well within the recent range.",
+    "text": "🔥 SAYLOR: \"Bitcoin is on sale.\"",
+    "url": "https://x.com/Cointelegraph/status/2132833654850179434"
   }
 ]
