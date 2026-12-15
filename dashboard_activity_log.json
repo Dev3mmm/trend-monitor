@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1797106944391-uwmpcz",
-    "source": "x",
-    "ts": "2026-12-12T20:22:24.391Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-12T20:15:00.000Z",
-    "reason": "Exploit of DeFi protocol leading to significant loss.",
-    "text": "🚨 ALERT: Solana-based DeFi protocol Hylo loses nearly $10M in just 12 seconds.\n\nA hacker exploited a pricing flaw in Hylo’s staked SOL token through 11 flash loan transactions, pocketing an estimated $5.2M.\n\nThe vulnerability was flagged in a July security audit but remained",
-    "url": "https://x.com/coinbureau/status/2131845293188542657",
-    "images": [
-      "https://pbs.twimg.com/media/HZW256MaMAA31b-.png",
-      "https://pbs.twimg.com/media/HZW29UracAAIJER.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797107567493-e5e3ef",
     "source": "x",
     "ts": "2026-12-12T20:32:47.493Z",
@@ -7834,6 +7815,22 @@
       "https://pbs.twimg.com/media/HZkkmXoXYAAPwtn.jpg",
       "https://pbs.twimg.com/media/HZkkqe0X0AACHgj.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797333145085-5jhrzl",
+    "source": "x",
+    "ts": "2026-12-15T11:12:25.085Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-15T11:09:00.000Z",
+    "reason": "An on-chain data point revealing a security flaw in a popular cryptocurrency wallet.",
+    "text": "TODAY: @Ledger traced its $BTC Taproot flaw to random numbers that were not fully random.",
+    "url": "https://x.com/BSCNews/status/2132795051960893845",
+    "images": [],
     "video": null
   }
 ]
