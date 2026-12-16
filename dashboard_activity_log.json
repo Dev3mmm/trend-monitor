@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797251535848-b4vggp",
-    "source": "x",
-    "ts": "2026-12-14T12:32:15.848Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-14T12:31:05.000Z",
-    "reason": "No notable move detected.",
-    "text": "🔥 BULLISH: Bitcoin is repeating a pattern seen before its last four halvings, per @glassnode. \n\nBTC has fallen below its realized price roughly 485 days before the next halving. In all four previous cycles, it eventually climbed back above it.",
-    "url": "https://x.com/Cointelegraph/status/2132453320262303831"
-  },
-  {
-    "id": "x-1797251539449-qbeaud",
-    "source": "x",
-    "ts": "2026-12-14T12:32:19.449Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T12:30:15.000Z",
-    "reason": "No notable move or newsworthy event mentioned.",
-    "text": "Nearly every major blockchain has announced/implemented post-quantum plans this month.\n\nWe took a closer look at what 8 of those chains in particular are doing about the quantum threat, across...\n\n- @SuiNetwork $SUI \n- @Algorand $ALGO \n- @NEARProtocol $NEAR \n- @StellarOrg \n-",
-    "url": "https://x.com/BSCNews/status/2132453111549592049"
-  },
-  {
-    "id": "x-1797251543144-spz8u9",
-    "source": "x",
-    "ts": "2026-12-14T12:32:23.144Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-14T12:24:24.000Z",
-    "reason": "No notable move in cryptocurrency prices or significant news event.",
-    "text": "Anthropic's Dario Amodei Says the Chance AI Kills All Humans Within a Decade Is \"Much Lower\" Than 10%.\n\nHe told 60 Minutes that Anthropic aims to ensure each step it takes has \"very close to a zero percent chance of causing any catastrophe like that.\"",
-    "url": "https://x.com/DecryptMedia/status/2132451639483302173"
-  },
-  {
     "id": "x-1797251546813-k4x0tq",
     "source": "x",
     "ts": "2026-12-14T12:32:26.813Z",
@@ -7930,5 +7891,52 @@
     "reason": "No notable crypto-related news.",
     "text": "🇺🇸🇨🇳 BREAKING: President Trump and Chinese President Xi Jinping agree to cooperate on semiconductors during a private dinner at the G20 summit, with Trump expressing willingness to increase US chip exports to China, Xinhua reports.\n\nAccording to China's official readout:\n\n•",
     "url": "https://x.com/coinbureau/status/2133074038423425489"
+  },
+  {
+    "id": "x-1797400913558-q2dec0",
+    "source": "x",
+    "ts": "2026-12-16T06:01:53.558Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-16T06:00:59.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "⚡️ LATEST: Google researchers say they have solved a 35-year-old computer science problem by proving that fast hash tables can't work without randomness.",
+    "url": "https://x.com/Cointelegraph/status/2133079925003309449",
+    "images": [
+      "https://pbs.twimg.com/media/HZo44ulWsAEscmV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797400918136-ida17v",
+    "source": "x",
+    "ts": "2026-12-16T06:01:58.136Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T06:00:02.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?\n\nBitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
+    "url": "https://x.com/DecryptMedia/status/2133079687861854641"
+  },
+  {
+    "id": "x-1797400922667-tcsxqr",
+    "source": "x",
+    "ts": "2026-12-16T06:02:02.667Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-16T05:58:00.000Z",
+    "reason": "Specific and notable volume number outside the typical trading range.",
+    "text": "🚨HUGE: @Binance processed $226 BILLION in spot crypto trading volume last month.",
+    "url": "https://x.com/BSCNews/status/2133079173111386413",
+    "images": [],
+    "video": null
   }
 ]
