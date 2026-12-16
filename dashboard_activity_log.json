@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1797243724001-elfnbs",
-    "source": "x",
-    "ts": "2026-12-14T10:22:04.001Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "CZ 🔶 BNB",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-14T10:14:22.000Z",
-    "reason": "No notable move or concrete information provided.",
-    "text": "We were suppose to cure cancer and explore the galaxy...",
-    "url": "https://x.com/cz_binance/status/2132418915561283850"
-  },
-  {
-    "id": "x-1797244348779-p5ks96",
-    "source": "x",
-    "ts": "2026-12-14T10:32:28.779Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-14T10:31:07.000Z",
-    "reason": "Notable institutional move with retail investors.",
-    "text": "🇮🇹 JUST IN: Bitwise plans to list 10 crypto ETPs for retail investors on Italy’s stock exchange on Jan. 11, pending approval.",
-    "url": "https://x.com/Cointelegraph/status/2132423130937212984",
-    "images": [
-      "https://pbs.twimg.com/media/HZfjhgnXsAALtIS.jpg",
-      "https://pbs.twimg.com/media/HZfjh3wXwAAt9Ll.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797244927860-5r11t0",
-    "source": "x",
-    "ts": "2026-12-14T10:42:07.860Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-14T10:37:00.000Z",
-    "reason": "Security incident with potential impact on Ethereum block explorer.",
-    "text": "Etherscan Discloses Security Incident After Microsoft IIS Flaws Were Exploited on Some of Its Servers.\n\nThe Ethereum block explorer says it is patching systems and rotating keys and credentials, and its investigation into the scope of the incident \"remains ongoing.\"",
-    "url": "https://x.com/DecryptMedia/status/2132424610478239924",
-    "images": [
-      "https://pbs.twimg.com/media/HZfiGcAWQAA0HZs.png",
-      "https://pbs.twimg.com/media/HZfk4F0W4AAJYFA.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797245530593-9rnfrn",
     "source": "x",
     "ts": "2026-12-14T10:52:10.593Z",
@@ -7933,5 +7882,50 @@
     "url": "https://x.com/BSCNews/status/2133030854989353389",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797390118911-pc6mup",
+    "source": "x",
+    "ts": "2026-12-16T03:01:58.911Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T03:01:00.000Z",
+    "reason": "No basis given for the claim, and large user fees are not typically news in the crypto space.",
+    "text": "MONEY: @Aster_DEX has now collected $492 MILLION in user fees.",
+    "url": "https://x.com/BSCNews/status/2133034630228111604"
+  },
+  {
+    "id": "x-1797390122720-xks9sl",
+    "source": "x",
+    "ts": "2026-12-16T03:02:02.720Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T03:00:54.000Z",
+    "reason": "Coinbase's move to guard against quantum attacks is significant institutional action.",
+    "text": "🗞️ Need to catch up on the news? Here's our top 10 from today:\n\n🔸 Coinbase will move more of its cold-storage Bitcoin to single-use-key addresses over the next few days to guard against quantum attacks.\n\n🔹 Vitalik Buterin says Glamsterdam's ~3x gas limit increase will help",
+    "url": "https://x.com/Cointelegraph/status/2133034606160961921",
+    "images": [
+      "https://pbs.twimg.com/media/HZoPqYVXYAAxvG1.jpg",
+      "https://pbs.twimg.com/media/HZoPq2cXkAEI7nz.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797390125880-vubyrq",
+    "source": "x",
+    "ts": "2026-12-16T03:02:05.880Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T03:00:01.000Z",
+    "reason": "No notable move or specific event related to crypto.",
+    "text": "Is OpenAI's Skydive the next ChatGPT moment?\n\n@farokh thinks it might be. OpenAI's new voice-controlled computer tool is \"the next way of working\" and that it feels like \"we're never going to use a keyboard again.\"",
+    "url": "https://x.com/DecryptMedia/status/2133034385100136511"
   }
 ]
