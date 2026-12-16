@@ -6560,5 +6560,33 @@
     "fetchedAt": "2026-12-16T15:53:41.184Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-813367848af2f160",
+    "title": "Algorand Solidity: Solidity contracts in the Algorand Virtual Machine",
+    "url": "https://algorand.co/blog/algorand-solidity-solidity-contracts-in-the-algorand-virtual-machine",
+    "description": "This month, we released an alpha for Algorand Solidity, providing support for the Solidity language in the Algorand Virtual Machine (AVM) through a new frontend for our compiler: puya-sol . In practice, this means many of the existing Solidity contracts can run as-is on an L1 with instant finality, significantly cheaper storage, and native post-quantum accounts. According to our exhaustive compila",
+    "publishedAt": "2026-12-16T16:14:34.000Z",
+    "source": "Algorand",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-16T16:22:55.249Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-a2229e9aeb320d36",
+    "title": "AIOZ AI Model V2: Build with Your Own Dependencies",
+    "url": "https://aioz.network/blog/aioz-ai-model-v2-build-with-your-own-dependencies",
+    "description": "AIOZ AI Model V2 introduces a new execution architecture for Resource Models, enabling developers to define their own Python dependencies. Each model is packaged into a standalone executable binary and undergoes two-stage validation before deployment on AIOZ DePIN. Developers gain greater control over their model environments, while AIOZ AI handles packaging, verification, and distribution. 0:00 /",
+    "publishedAt": "2026-12-16T16:20:44.000Z",
+    "source": "AIOZ Network",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-16T16:23:02.486Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
