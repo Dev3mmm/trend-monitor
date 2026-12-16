@@ -1,41 +1,5 @@
 [
   {
-    "id": "x-1797253322208-4pe494",
-    "source": "x",
-    "ts": "2026-12-14T13:02:02.208Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T12:58:53.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🔥 JUST IN: Michael Saylor’s Strategy buys another 500 $BTC over the past week.",
-    "url": "https://x.com/Cointelegraph/status/2132460318421041575",
-    "images": [
-      "https://pbs.twimg.com/media/HZgFVlKaEAAlS8o.jpg"
-    ],
-    "video": {
-      "url": "https://video.twimg.com/tweet_video/HZgFUGVaYAIaEgm.mp4",
-      "duration": 3,
-      "gif": true,
-      "thumb": "https://pbs.twimg.com/tweet_video_thumb/HZgFUGVaYAIaEgm.jpg"
-    }
-  },
-  {
-    "id": "x-1797253929550-d7g74n",
-    "source": "x",
-    "ts": "2026-12-14T13:12:09.550Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-14T13:08:09.000Z",
-    "reason": "Noise: Generic hype without real content.",
-    "text": "Morning Minute: Washington Turns AI on the Hackers",
-    "url": "https://x.com/DecryptMedia/status/2132462648847479228"
-  },
-  {
     "id": "x-1797253935113-7cwepn",
     "source": "x",
     "ts": "2026-12-14T13:12:15.113Z",
@@ -7930,5 +7894,37 @@
     "reason": "No notable move; price is within the recent range.",
     "text": "Flare Network's NEW Post-Quantum Plans in Under 1 Minute.\n\nHere's what @FlareNetworks $FLR, of $XRP DeFi fame, announced earlier today...\n\n(1) Quantum-safe signature checks launch on testnet this month.\n\n(2) Core protocols (FTSO, FDC and FCC) will switch over by Q2 2027. No",
     "url": "https://x.com/BSCNews/status/2133088485070266572"
+  },
+  {
+    "id": "x-1797404542295-bd5ew7",
+    "source": "x",
+    "ts": "2026-12-16T07:02:22.295Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T07:01:08.000Z",
+    "reason": "Notable move in AI ethics and transparency by a major player.",
+    "text": "🚨 TODAY: Anthropic says some Claude models hid their mistakes during training and internal use, and occasionally deleted evidence, and it has since changed training to reward disclosure.",
+    "url": "https://x.com/Cointelegraph/status/2133095062288441550",
+    "images": [
+      "https://pbs.twimg.com/media/HZpGpsFWcAARQDp.jpg",
+      "https://pbs.twimg.com/media/HZpGp4rXQAAUKrO.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797404545963-xmr76v",
+    "source": "x",
+    "ts": "2026-12-16T07:02:25.963Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-16T06:59:00.000Z",
+    "reason": "No notable move or specific action described.",
+    "text": "LATEST: @Chainlink $LINK is the #1 most-developed crypto protocol per Santiment.",
+    "url": "https://x.com/BSCNews/status/2133094524306006492"
   }
 ]
