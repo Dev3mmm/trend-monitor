@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797277413070-lmsq4m",
-    "source": "x",
-    "ts": "2026-12-14T19:43:33.070Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-14T19:37:15.000Z",
-    "reason": "Specific institutional activity with a major token.",
-    "text": "Bitmine Is One Weekly Buy Away From Ending Its Ethereum Streak",
-    "url": "https://x.com/DecryptMedia/status/2132560569165087202",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797278525573-p2rj4g",
-    "source": "x",
-    "ts": "2026-12-14T20:02:05.573Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T19:59:59.000Z",
-    "reason": "The tweet is unrelated to cryptocurrencies and does not provide any concrete crypto news.",
-    "text": "🇺🇸 ALERT: A housing recession is taking hold across the US as high mortgage rates and economic pressures weigh on buyers and sellers, according to Bloomberg.",
-    "url": "https://x.com/Cointelegraph/status/2132566288790704612"
-  },
-  {
-    "id": "x-1797278531945-8ujfbm",
-    "source": "x",
-    "ts": "2026-12-14T20:02:11.945Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T19:59:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Standard Chartered Still Predicting $200 $LINK?\n\nEarlier this year, financial giant Standard Chartered shared a price forecast for @Chainlink at $200 per token by end of 2030.\n\nFrom a current price of ~$7.18 at time of writing, this would amount to a +2,686% increase in the space",
-    "url": "https://x.com/BSCNews/status/2132566041922507106",
-    "images": [
-      "https://pbs.twimg.com/media/HZgk3weXsAAmL_6.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797279154696-6y563d",
     "source": "x",
     "ts": "2026-12-14T20:12:34.696Z",
@@ -7864,5 +7817,47 @@
     "reason": "Announcement with limited-edition rewards, no verifiable price or significant action.",
     "text": "JUST IN: @WhiteBIT and @Tangem announce partnership to advance crypto self-custody.\n\nTo celebrate the launch, 20 limited-edition WhiteBIT Coin x Tangem cold wallets are up for grabs. Purchase at least 10 USDT worth of WBT on WhiteBIT between December 16 and January 5 for a chance",
     "url": "https://x.com/BSCNews/status/2133237718004154778"
+  },
+  {
+    "id": "x-1797439344484-eevb8j",
+    "source": "x",
+    "ts": "2026-12-16T16:42:24.484Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-16T16:38:55.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Our $4.5B in USD Assets covers over 41 months of preferred dividends and debt interest. $MSTR $STRC",
+    "url": "https://x.com/saylor/status/2133240854005354659"
+  },
+  {
+    "id": "x-1797439348616-03ywak",
+    "source": "x",
+    "ts": "2026-12-16T16:42:28.616Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-16T16:38:00.000Z",
+    "reason": "No notable movement for stablecoins, prices are within recent ranges.",
+    "text": "📈DATA: @Ripple's $RLUSD grew 2.9% in 30 days while $USDT, $USDC, and six other top stablecoins shrank.",
+    "url": "https://x.com/BSCNews/status/2133240234418516047",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797439353161-srt37b",
+    "source": "x",
+    "ts": "2026-12-16T16:42:33.161Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-16T16:32:17.000Z",
+    "reason": "No notable move or specific event, just a reported figure without context or comparison to recent data.",
+    "text": "November 2026 Exchange Derivatives Volume Report: total $3.76 trillion, MoM decreased 4.3%, futures/spot ratio 7.06x\n\nAccording to data compiled by WuBlockchain, derivatives trading volume across 12 major exchanges totaled approximately $3.76 trillion in November 2026, down 4.3%",
+    "url": "https://x.com/WuBlockchain/status/2133238797848728047"
   }
 ]
