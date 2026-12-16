@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1797243721097-4ng436",
-    "source": "x",
-    "ts": "2026-12-14T10:22:01.097Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T10:19:00.000Z",
-    "reason": "On-chain transaction of significant BTC value suggests potential noteworthy activity.",
-    "text": "🚨ONCHAIN: Unknown whale transfers 2,916.09 $BTC worth over $136.5M.",
-    "url": "https://x.com/BSCNews/status/2132420080277602569",
-    "images": [
-      "https://pbs.twimg.com/media/HZfedjYX0AAwe-0.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797243724001-elfnbs",
     "source": "x",
     "ts": "2026-12-14T10:22:04.001Z",
@@ -7934,6 +7916,22 @@
       "https://pbs.twimg.com/media/HZoLABhbwAAaLqo.png",
       "https://pbs.twimg.com/media/HZoLCY_boAATdYc.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797389520421-np5jk1",
+    "source": "x",
+    "ts": "2026-12-16T02:52:00.421Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-16T02:46:00.000Z",
+    "reason": "New on-chain data point with specific number of holders",
+    "text": "ONCHAIN: Number of $SHIB holders on @Ethereum back above 1.7 million.",
+    "url": "https://x.com/BSCNews/status/2133030854989353389",
+    "images": [],
     "video": null
   }
 ]
