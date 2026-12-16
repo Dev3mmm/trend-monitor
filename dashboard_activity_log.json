@@ -1,89 +1,5 @@
 [
   {
-    "id": "x-1797272180813-8thm77",
-    "source": "x",
-    "ts": "2026-12-14T18:16:20.813Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-14T18:08:00.000Z",
-    "reason": "Notable move in blockchain security with hardfork targeting quantum computing and AI attacks.",
-    "text": "Kaspa Targets Post-Quantum Hardfork in January!\n\n$KAS developer @OriNewman has just shared a roadmap detailing PQAI (Post-Quantum and Post-AI) hard fork.\n\nThe major change would see @kaspaunchained well-guarded against future quantum computing and AI-assisted attacks in the",
-    "url": "https://x.com/BSCNews/status/2132538108101161034",
-    "images": [
-      "https://pbs.twimg.com/media/HZgkwiYXcAA-FhJ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797272186549-fscjbi",
-    "source": "x",
-    "ts": "2026-12-14T18:16:26.549Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 56,
-    "originTimestamp": "2026-12-14T17:20:00.000Z",
-    "reason": "The tweet is about a personal view on AI performance and does not contain any concrete news or event.",
-    "text": "做的不错，挺好的，但感觉是在读稿，应该是 AI 的问题。\n\n我个人的建议，最好还是加入真人出镜的形式，来解释“PPT”中的内容，而且给出宏观影响对于风险市场（加密货币+美股）的影响。\n\n我用1.5倍速听了一遍，效果好了很多。",
-    "url": "https://x.com/PhyrexNi/status/2132536914221859273"
-  },
-  {
-    "id": "x-1797272190973-qkx4y5",
-    "source": "x",
-    "ts": "2026-12-14T18:16:30.973Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-14T18:01:36.000Z",
-    "reason": "A notable statement from a key figure on stablecoin regulation.",
-    "text": "🇪🇺 UPDATE: Aave founder Stani Kulechov says banks are pushing to maintain MiCA’s ban on stablecoin interest.",
-    "url": "https://x.com/Cointelegraph/status/2132536498507469238",
-    "images": [
-      "https://pbs.twimg.com/media/HZhKoXrXMAAMMq-.jpg",
-      "https://pbs.twimg.com/media/HZhKo7PX0AAeEAv.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797272194527-gkc4tr",
-    "source": "x",
-    "ts": "2026-12-14T18:16:34.527Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-14T18:00:05.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "If CT met offline for Christmas, what's in the room? 🎄\n\nLet's make it unforgettable 👇",
-    "url": "https://x.com/binance/status/2132536115517157434"
-  },
-  {
-    "id": "x-1797272200765-se6x62",
-    "source": "x",
-    "ts": "2026-12-14T18:16:40.765Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Wu Blockchain",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-14T18:00:02.000Z",
-    "reason": "Notable exploit involving a prominent figure and a cryptocurrency wallet.",
-    "text": "Justin Sun: After an Early USDT Withdrawal, the Wallet Provider Told Me All My Money Was Gone\n\nOn November 24, 2026, TRON founder Justin Sun @justinsuntron said in an interview with Aave Labs @aave that, in his early days of using USDT, he lost $200,000-$300,000 after withdrawing",
-    "url": "https://x.com/WuBlockchain/status/2132536102301184092",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2132318053153316864/vid/avc1/1280x720/Q6x2OoHosC6WipxU.mp4?tag=29",
-      "duration": 115,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132318053153316864/img/fL7VkGXVfZAVh1DI.jpg"
-    }
-  },
-  {
     "id": "x-1797272208073-19s098",
     "source": "x",
     "ts": "2026-12-14T18:16:48.073Z",
@@ -7871,5 +7787,83 @@
       "https://pbs.twimg.com/media/HZqrijFXEAANQEn.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797433394505-r3qtsj",
+    "source": "x",
+    "ts": "2026-12-16T15:03:14.505Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T15:01:58.000Z",
+    "reason": "On-chain data point of significant Bitcoin address movements.",
+    "text": "JUST IN: More than 1 million Bitcoin have moved to addresses moved to addresses to keep their public keys hidden since December 3rd. \n\nNearly 70% of Bitcoin's supply now has an additional layer of protection, reducing exposure to potential future quantum attacks. 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2133216069783592975",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133216037336227840/vid/avc1/1280x720/Terto1TZIiqcFfhl.mp4?tag=29",
+      "duration": 19,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZq0wkPXQAA0627.jpg"
+    }
+  },
+  {
+    "id": "x-1797433398755-li8x36",
+    "source": "x",
+    "ts": "2026-12-16T15:03:18.755Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T15:01:33.000Z",
+    "reason": "Notable move in a high-profile crypto-related event.",
+    "text": "🚨 REKT:  Trump family's crypto holdings plunge 88%, wiping nearly $4B in paper wealth this year, per CNBC.",
+    "url": "https://x.com/Cointelegraph/status/2133215961373167684",
+    "images": [
+      "https://pbs.twimg.com/media/HZq0nFwWIAAa3G3.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797433403872-b4z9ca",
+    "source": "x",
+    "ts": "2026-12-16T15:03:23.872Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-16T15:00:05.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Christmas sweater season is back, but this time it’s getting the Binance treatment! Dream up a festive Binance-inspired sweater - go cozy, chaotic, gloriously over-the-top, or all of the above 🎄\n\nShare your design and tag @binance 👇\n\nThe 10 most creative entries will share a",
+    "url": "https://x.com/binance/status/2133215592022687873"
+  },
+  {
+    "id": "x-1797433408454-10qa1v",
+    "source": "x",
+    "ts": "2026-12-16T15:03:28.454Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-16T15:00:02.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "🚨BREAKING: South Korea’s trade minister denies reports that the US government sought a 15% stake in Samsung Electronics ($SSNLF).\n\nMinister Jung-Kwan Kim called the Financial Times report “totally absurd” and “fake news.”\n\nThe FT alleged that the US Commerce Secretary requested",
+    "url": "https://x.com/coinbureau/status/2133215582526878012"
+  },
+  {
+    "id": "x-1797433413624-22clc1",
+    "source": "x",
+    "ts": "2026-12-16T15:03:33.624Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-16T14:55:00.000Z",
+    "reason": "No notable move in price or event described.",
+    "text": "Pay a stranger without trusting them, with a wallet, an email or a Google login: USDT or USDC on BNB Chain, funds from 7 EVM networks, or a card.\n\nFor every deal:\n- Funds stay locked on-chain until delivery, then the client releases them\n- Encrypted chat and file sharing between",
+    "url": "https://x.com/BSCNews/status/2133214313884303419"
   }
 ]
