@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797272208073-19s098",
-    "source": "x",
-    "ts": "2026-12-14T18:16:48.073Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 5,
-    "author": "Phyrex",
-    "ageMin": 60,
-    "originTimestamp": "2026-12-14T17:15:25.000Z",
-    "reason": "Ethereum ETF 近期首次出现净流入数据，尽管仍为净流出。",
-    "text": "最近一周美国的 Ethereum 现货 ETF 仍然是处于净流出的，一共流出了 3,656  枚 ethereum:native 。\n\n虽然是净流出的，但这已经是最近 10 周单周流出最少的一次了，在过往的其它 10 周，每周的平均净流出是 154,379 枚。\n\n所以虽然是净流出，也已经是近 10 周难得一见的好数据了。\n\n和 Bitcoin",
-    "url": "https://x.com/PhyrexNi/status/2132535825334407236",
-    "images": [
-      "https://pbs.twimg.com/media/HZhKA9UaAAAqTdd.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797272211996-7a8tbj",
-    "source": "x",
-    "ts": "2026-12-14T18:16:51.996Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 21,
-    "originTimestamp": "2026-12-14T17:55:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "📈 NOW: Pi Network (@PiCoreTeam) collected fees this past week at more than twice its average pace since late November 2025.",
-    "url": "https://x.com/BSCNews/status/2132534836409864320"
-  },
-  {
-    "id": "x-1797272550530-o5t4at",
-    "source": "x",
-    "ts": "2026-12-14T18:22:30.530Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-14T18:21:00.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "The @Chainlink team has been stacking $LINK since August of 2025. Here's how much it holds now in its Reserve...",
-    "url": "https://x.com/BSCNews/status/2132541379536408848"
-  },
-  {
     "id": "x-1797273695163-5wl9fl",
     "source": "x",
     "ts": "2026-12-14T18:41:35.163Z",
@@ -7865,5 +7821,55 @@
     "reason": "No notable move in price or event described.",
     "text": "Pay a stranger without trusting them, with a wallet, an email or a Google login: USDT or USDC on BNB Chain, funds from 7 EVM networks, or a card.\n\nFor every deal:\n- Funds stay locked on-chain until delivery, then the client releases them\n- Encrypted chat and file sharing between",
     "url": "https://x.com/BSCNews/status/2133214313884303419"
+  },
+  {
+    "id": "x-1797433957994-5tbw22",
+    "source": "x",
+    "ts": "2026-12-16T15:12:37.994Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-16T15:06:00.000Z",
+    "reason": "New institutional adoption with specific on-chain data point",
+    "text": "DATA: 609,000 wallets are now on InterLink's Seoul Private Mainnet, per @itl_fdn $ITLG",
+    "url": "https://x.com/BSCNews/status/2133217082342777071",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797433961749-ysrejs",
+    "source": "x",
+    "ts": "2026-12-16T15:12:41.749Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-16T15:03:03.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Crypto Goes Lower, ANT Goes Higher, MSTR’s Mistake and MetaMask’s New Era",
+    "url": "https://x.com/DecryptMedia/status/2133216342199149052"
+  },
+  {
+    "id": "x-1797433967400-7bonth",
+    "source": "x",
+    "ts": "2026-12-16T15:12:47.400Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-16T15:02:43.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "JUST IN: More than 1 million Bitcoin have moved to addresses to keep their public keys hidden since December 3rd. \n\nNearly 70% of Bitcoin's supply now has an additional layer of protection, reducing exposure to potential future quantum attacks. 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2133216258183053808",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133216037336227840/vid/avc1/1280x720/Terto1TZIiqcFfhl.mp4?tag=29",
+      "duration": 19,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZq0wkPXQAA0627.jpg"
+    }
   }
 ]
