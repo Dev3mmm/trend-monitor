@@ -6490,5 +6490,19 @@
     "fetchedAt": "2026-12-16T04:13:36.706Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-55d9b61464d096cd",
+    "title": "Live status page for New L1 Devnet-3 (RPC, uptime, resets)",
+    "url": "https://forum.bnbchain.org/t/live-status-page-for-new-l1-devnet-3-rpc-uptime-resets/5866",
+    "description": "Built a small status page for Devnet-3 since resets keep breaking people’s setups and it’s hard to tell if the RPC is down or just my config. It shows: RPC up/down, current block, block time 24h uptime a log of resets and outages with timestamps chain ID 1105, RPC details, bridge contract addresses add-to-MetaMask button beepit.fun/newl1 It’s checked from outside every few seconds, so the reset lo",
+    "publishedAt": "2026-12-16T04:23:13.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-16T04:33:10.375Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
