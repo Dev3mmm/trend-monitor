@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797267117161-1rs9hb",
-    "source": "x",
-    "ts": "2026-12-14T16:51:57.161Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-14T16:51:13.000Z",
-    "reason": "No notable crypto-related news.",
-    "text": "⚠️ ALERT: Microsoft 365 is down AGAIN.\n\nMicrosoft confirms a network routing issue in its Azure West Europe region is disrupting multiple Microsoft 365 services.\n\nThis marks the second major cloud disruption in less than 24 hours.",
-    "url": "https://x.com/coinbureau/status/2132518786641326498"
-  },
-  {
-    "id": "x-1797267119605-x1gngh",
-    "source": "x",
-    "ts": "2026-12-14T16:51:59.605Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T16:50:00.000Z",
-    "reason": "Specific on-chain data point with node count increase.",
-    "text": "NOW: @dfinity's Internet Computer ($ICP) node count surges to 3040.",
-    "url": "https://x.com/BSCNews/status/2132518478708126099",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797267806515-jweltj",
-    "source": "x",
-    "ts": "2026-12-14T17:03:26.515Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T16:59:59.000Z",
-    "reason": "Notable law enforcement action disrupting cybercrime group.",
-    "text": "🇺🇸 JUST IN: The FBI and 12 international partners have disrupted the Akira ransomware group, linked to $400 million in ransom payments, seizing $3 million in USDT and targeting over 300 servers and domains.",
-    "url": "https://x.com/Cointelegraph/status/2132520990600995175",
-    "images": [
-      "https://pbs.twimg.com/media/HZg8iTSW8AAQbf_.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797267811329-ok2zzf",
     "source": "x",
     "ts": "2026-12-14T17:03:31.329Z",
@@ -7888,6 +7841,53 @@
     "reason": "TVL data suggests significant competition between Tron and Solana chains.",
     "text": "DATA: Tron (@trondao) is under $40 million away from passing @solana as the second-largest chain by TVL, per DefiLlama",
     "url": "https://x.com/BSCNews/status/2133174803787813110",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797424921494-ciij2e",
+    "source": "x",
+    "ts": "2026-12-16T12:42:01.494Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-16T12:38:48.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🚨 JUST IN: New Mexico and three US states sue OpenAI, Anthropic and others, to halt advanced AI development.\n\n “These executives have the ability to act responsibly, yet they consistently choose not to.”, the complaint says.",
+    "url": "https://x.com/Cointelegraph/status/2133180038920941975"
+  },
+  {
+    "id": "x-1797424924460-v7pt46",
+    "source": "x",
+    "ts": "2026-12-16T12:42:04.460Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-16T12:37:22.000Z",
+    "reason": "Tether overtaking Ethereum as the second-largest cryptocurrency.",
+    "text": "🚨The rush to DOLLARS hits crypto.\n\nTether's USDT has overtaken Ethereum to become the world’s second-largest cryptocurrency, behind only Bitcoin.\n\nCrypto market cap rankings, per CoinMarketCap:\n\n#1 Bitcoin - $888B\n#2 Tether - $172B\n#3 Ethereum - $167B\n\nThe flippening comes after",
+    "url": "https://x.com/coinbureau/status/2133179679595241780",
+    "images": [
+      "https://pbs.twimg.com/media/HZqR_mVaYAAkyTF.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797424926652-cg6h38",
+    "source": "x",
+    "ts": "2026-12-16T12:42:06.652Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-16T12:33:00.000Z",
+    "reason": "Regulatory stance on crypto in India is significant and verifiable.",
+    "text": "🇮🇳 JUST IN: India's parliament finance panel chief says legalizing crypto now would be \"a very wrong step\"",
+    "url": "https://x.com/BSCNews/status/2133178578707812801",
     "images": [],
     "video": null
   }
