@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797270793031-067q0p",
-    "source": "x",
-    "ts": "2026-12-14T17:53:13.031Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-14T17:45:00.000Z",
-    "reason": "Data breach affecting over 114,000 customers",
-    "text": "🚨 HUGE: Trezor confirms over  114,000 customers affected by data breach, more than 4x the number initially disclosed.\n\nThe breach occurred at its logistics partner Skladon, exposing customer names, phone numbers, email addresses and physical addresses, including records linked",
-    "url": "https://x.com/coinbureau/status/2132532320066252900",
-    "images": [
-      "https://pbs.twimg.com/media/HZg7pHlbwAAZYjS.png",
-      "https://pbs.twimg.com/media/HZg7tmcb0AARvvT.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797271957748-17opgi",
-    "source": "x",
-    "ts": "2026-12-14T18:12:37.748Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-14T18:12:14.000Z",
-    "reason": "No notable crypto-related content or move mentioned.",
-    "text": "🚨 BREAKING: President Trump says he is working on a deal to send US oil to China.\n\nHe meets China's President Xi for dinner tonight at the G20 in Miami.",
-    "url": "https://x.com/BSCNews/status/2132539175626793471"
-  },
-  {
     "id": "x-1797271959934-ngyl6o",
     "source": "x",
     "ts": "2026-12-14T18:12:39.934Z",
@@ -7862,5 +7830,37 @@
     "reason": "No notable move or specific event related to Gemini or quantum physics.",
     "text": "Google DeepMind Says Gemini Helped Answer a Decades-Old Quantum Physics Question.\n\nStanford physicist Patrick Hayden, visiting DeepMind researcher, used Gemini to show passive 3D quantum memory is mathematically possible, per a Lean 4-verified preprint not yet peer reviewed.",
     "url": "https://x.com/DecryptMedia/status/2133204247986520314"
+  },
+  {
+    "id": "x-1797431563380-iwzac2",
+    "source": "x",
+    "ts": "2026-12-16T14:32:43.380Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T14:30:59.000Z",
+    "reason": "New crypto regulatory requirements announced.",
+    "text": "🇻🇳 UPDATE: Vietnam's new crypto rules require service providers to submit monthly reports to regulators effective Dec. 18, 2026.",
+    "url": "https://x.com/Cointelegraph/status/2133208269569024236",
+    "images": [
+      "https://pbs.twimg.com/media/HZqtmvGWQAAQ3u7.jpg",
+      "https://pbs.twimg.com/media/HZqtnZ1XkAATW7b.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797431567773-i5o6r9",
+    "source": "x",
+    "ts": "2026-12-16T14:32:47.773Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T14:30:00.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "The Current State of $KAS Mining [Q4 2026]\n\nBSCN's research team took a closer look at one of crypto's most interesting PoW blockchains - @kaspaunchained \n\nCatch up now:",
+    "url": "https://x.com/BSCNews/status/2133208022847500375"
   }
 ]
