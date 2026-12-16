@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797237145789-lpj9y6",
-    "source": "x",
-    "ts": "2026-12-14T08:32:25.789Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-14T08:23:00.000Z",
-    "reason": "Potential disruption to major social media platforms.",
-    "text": "🚨ALERT: @Meta reportedly hit by huge outage, impacting Instagram, Facebook, and WhatsApp.",
-    "url": "https://x.com/BSCNews/status/2132390887820841334",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797237752156-e2p38c",
     "source": "x",
     "ts": "2026-12-14T08:42:32.156Z",
@@ -7941,5 +7925,18 @@
       "https://pbs.twimg.com/media/HZluYisXYAASI5u.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797381206392-8q2y7q",
+    "source": "x",
+    "ts": "2026-12-16T00:33:26.392Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-16T00:25:28.000Z",
+    "reason": "The tweet is about personal affairs and not related to cryptocurrency or blockchain technology.",
+    "text": "🚨 JUST IN: Nvidia CEO Jensen Huang told a closed-door congressional hearing he had affairs with more foreign women than he had previously disclosed, per NYT.",
+    "url": "https://x.com/Cointelegraph/status/2132995489683390496"
   }
 ]
