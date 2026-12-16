@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797300129170-mryso9",
-    "source": "x",
-    "ts": "2026-12-15T02:02:09.170Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-15T01:55:00.000Z",
-    "reason": "New privacy feature upgrade for the XRP Ledger.",
-    "text": "PRIVACY is coming to the $XRP Ledger.\n\nA new upgrade lets tokens hide their balances and transfer amounts from public view. It is 7 validator votes away from passing. What stays visible:",
-    "url": "https://x.com/BSCNews/status/2132655632373391500",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797300718266-yrpd0f",
-    "source": "x",
-    "ts": "2026-12-15T02:11:58.266Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-15T02:07:00.000Z",
-    "reason": "Notable drop in market cap for a stablecoin.",
-    "text": "STABLES: @Aptos' stablecoin market cap has dropped -$77.8M in the past week (-9.64%).",
-    "url": "https://x.com/BSCNews/status/2132658652159045954",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797301960733-s3otj0",
     "source": "x",
     "ts": "2026-12-15T02:32:40.733Z",
@@ -7860,5 +7828,36 @@
     "reason": "No notable move in ETH price, price is within its recent range.",
     "text": "EXPLAINED: Bittensor's $TAO Halvings\n\nThe first @opentensor halving event took place a year ago in December 2025.\n\nHere's everything you need to know to be ready for the next one ⬇️",
     "url": "https://x.com/BSCNews/status/2133326805029552456"
+  },
+  {
+    "id": "x-1797460321125-5ve3do",
+    "source": "x",
+    "ts": "2026-12-16T22:32:01.125Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T22:30:13.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "🇺🇸 JUST IN: U.S. Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee on Thursday over his handling of Nvidia AI chip exports to China.",
+    "url": "https://x.com/Cointelegraph/status/2133328874649928158"
+  },
+  {
+    "id": "x-1797460326998-a7kydk",
+    "source": "x",
+    "ts": "2026-12-16T22:32:06.998Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Phyrex",
+    "ageMin": 94,
+    "originTimestamp": "2026-12-16T20:57:53.000Z",
+    "reason": "No notable move as the price is within the recent range.",
+    "text": "昨晚 $BTC 从44,000美元以上一路下跌，最低价格在42,400美元附近。\n\n刚刚把 Glassnode 的现货买卖数据拆开看了一下，发现从昨晚九点到今天凌晨一点十分，主动卖出金额最高的十分钟，恰恰也是 BTC 涨幅最大的十分钟。",
+    "url": "https://x.com/PhyrexNi/status/2133328666985926998",
+    "images": [
+      "https://pbs.twimg.com/media/HZsLDWea8AAHU7K.jpg"
+    ],
+    "video": null
   }
 ]
