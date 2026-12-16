@@ -1,65 +1,5 @@
 [
   {
-    "id": "x-1797271978328-kkkzvl",
-    "source": "x",
-    "ts": "2026-12-14T18:12:58.328Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-14T17:55:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "📈 NOW: Pi Network (@PiCoreTeam) collected fees this past week at more than twice its average pace since late November 2025.",
-    "url": "https://x.com/BSCNews/status/2132534836409864320"
-  },
-  {
-    "id": "x-1797272166179-35zo6k",
-    "source": "x",
-    "ts": "2026-12-14T18:16:06.179Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-14T18:15:26.000Z",
-    "reason": "No notable crypto-related news or movement mentioned.",
-    "text": "🚨JUST IN: Nvidia CEO Jensen Huang is notably absent from President Trump’s preliminary guest list for tonight’s G20 dinner at Mar-a-Lago, per Fox News.\n\nNo $NVDA representatives are listed amid mounting congressional scrutiny over Huang’s China-related controversies.\n\nMeanwhile,",
-    "url": "https://x.com/coinbureau/status/2132539979234734184"
-  },
-  {
-    "id": "x-1797272170057-ctmbyx",
-    "source": "x",
-    "ts": "2026-12-14T18:16:10.057Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T18:12:14.000Z",
-    "reason": "No concrete price or news item identified.",
-    "text": "🚨 BREAKING: President Trump says he is working on a deal to send US oil to China.\n\nHe meets China's President Xi for dinner tonight at the G20 in Miami.",
-    "url": "https://x.com/BSCNews/status/2132539175626793471"
-  },
-  {
-    "id": "x-1797272174973-xrnrpo",
-    "source": "x",
-    "ts": "2026-12-14T18:16:14.973Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-14T18:09:18.000Z",
-    "reason": "Potential regulatory or technical change affecting Bitcoin security.",
-    "text": "NEW: Schnorr signature co-author Tim Ruffing says moving Bitcoin off secp256k1 quickly \"has to be Bitcoin's top priority.\" 👀\n\n\"If we wait for a proof, then they decide when Bitcoin migrates, not us.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2132538438054535665",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2132537795545591808/vid/avc1/1280x720/Ro00OPVlhLO1LZh6.mp4?tag=29",
-      "duration": 56,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/media/HZhMf4JWIAIylzy.jpg"
-    }
-  },
-  {
     "id": "x-1797272180813-8thm77",
     "source": "x",
     "ts": "2026-12-14T18:16:20.813Z",
@@ -7856,5 +7796,80 @@
     "reason": "No notable move in a stable number of days.",
     "text": "👀FACT: It has been 5,848 days (16 years) since Satoshi Nakamoto last posted on the Bitcoin forum. $BTC",
     "url": "https://x.com/BSCNews/status/2133210035693953467"
+  },
+  {
+    "id": "x-1797271973390-eir6cb",
+    "source": "x",
+    "ts": "2026-12-14T18:12:53.390Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Wu Blockchain",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-14T18:00:02.000Z",
+    "reason": "Regulated crypto institution (TRON) CEO reveals a significant loss due to a USDT withdrawal incident.",
+    "text": "Justin Sun: After an Early USDT Withdrawal, the Wallet Provider Told Me All My Money Was Gone\n\nOn November 24, 2026, TRON founder Justin Sun @justinsuntron said in an interview with Aave Labs @aave that, in his early days of using USDT, he lost $200,000-$300,000 after withdrawing",
+    "url": "https://x.com/WuBlockchain/status/2132536102301184092",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2132318053153316864/vid/avc1/1280x720/Q6x2OoHosC6WipxU.mp4?tag=29",
+      "duration": 115,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132318053153316864/img/fL7VkGXVfZAVh1DI.jpg"
+    }
+  },
+  {
+    "id": "x-1797271976474-azf74b",
+    "source": "x",
+    "ts": "2026-12-14T18:12:56.474Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "Phyrex",
+    "ageMin": 57,
+    "originTimestamp": "2026-12-14T17:15:25.000Z",
+    "reason": "Ethereum ETF首次出现单周净流入数据，表明市场情绪有所改善。",
+    "text": "最近一周美国的 Ethereum 现货 ETF 仍然是处于净流出的，一共流出了 3,656  枚 ethereum:native 。\n\n虽然是净流出的，但这已经是最近 10 周单周流出最少的一次了，在过往的其它 10 周，每周的平均净流出是 154,379 枚。\n\n所以虽然是净流出，也已经是近 10 周难得一见的好数据了。\n\n和 Bitcoin",
+    "url": "https://x.com/PhyrexNi/status/2132535825334407236",
+    "images": [
+      "https://pbs.twimg.com/media/HZhKA9UaAAAqTdd.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797432921978-76cgfr",
+    "source": "x",
+    "ts": "2026-12-16T14:55:21.978Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-16T14:52:03.000Z",
+    "reason": "Notable institutional partnership with potential for significant technological and economic impact.",
+    "text": "⚡JUST IN: Micron ($MU) jumps 7% to nearly $800 after announcing an $8.5 BILLION partnership with Apple ($AAPL) to produce American-made memory chips.",
+    "url": "https://x.com/coinbureau/status/2133213573157736556",
+    "images": [
+      "https://pbs.twimg.com/media/HZqvqo2aoAA6NvP.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797432925792-1ypybf",
+    "source": "x",
+    "ts": "2026-12-16T14:55:25.792Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-16T14:48:00.000Z",
+    "reason": "Notable partnership with institutional backing for a stablecoin.",
+    "text": "Ethena Backs USDe With One of the World's Largest Tokenized Funds.\n\n@ethena is partnering with Spiko (@Spiko_finance) and adding its SAFO fund to the assets backing $USDe. Ethena's Risk Committee has approved an allocation.\n\nSAFO is a tokenized cash fund launched in March and",
+    "url": "https://x.com/BSCNews/status/2133212552335089704",
+    "images": [
+      "https://pbs.twimg.com/media/HZqrijFXEAANQEn.jpg"
+    ],
+    "video": null
   }
 ]
