@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797290024516-mfr8yk",
-    "source": "x",
-    "ts": "2026-12-14T23:13:44.516Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T23:10:00.000Z",
-    "reason": "Blockchain CEO defending property rights and transparency.",
-    "text": "LATEST: Strike CEO Jack Mallers (@jackmallers) rejects freezing Satoshi's $BTC to protect against quantum attacks.\n\n\"We do not confiscate people's property.\"",
-    "url": "https://x.com/BSCNews/status/2132614108646347160",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797290508943-bl7jps",
-    "source": "x",
-    "ts": "2026-12-14T23:21:48.943Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-14T23:13:35.000Z",
-    "reason": "No notable move in token price or institutional news.",
-    "text": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions.",
-    "url": "https://x.com/elonmusk/status/2132615496201638383"
-  },
-  {
-    "id": "x-1797291149234-zfrqvv",
-    "source": "x",
-    "ts": "2026-12-14T23:32:29.234Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T23:30:16.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "🔥 LONGITUDE: \"This is machine money. These tokenized assets are built for machines.\"\n\n@MatthewRoszak, Chairman and Co-Founder of @bloqinc, says AI will rebalance tokenized portfolios in seconds.",
-    "url": "https://x.com/Cointelegraph/status/2132619211457417247"
-  },
-  {
     "id": "x-1797291153383-abu0tv",
     "source": "x",
     "ts": "2026-12-14T23:32:33.383Z",
@@ -7849,5 +7807,55 @@
     "reason": "No notable crypto-related news.",
     "text": "🤖 NEW: The OpenAI Foundation has committed $200 million in grants to researchers in the US, UK and South Africa to combat tuberculosis and reduce newborn mortality.",
     "url": "https://x.com/Cointelegraph/status/2133297054260576669"
+  },
+  {
+    "id": "x-1797453739451-k707aj",
+    "source": "x",
+    "ts": "2026-12-16T20:42:19.451Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T20:40:48.000Z",
+    "reason": "Notable regulatory and institutional perspective on AI technology.",
+    "text": "🇺🇸 INSIGHT: US Treasury Secretary Scott Bessent says a slowdown in AI infrastructure expansion could be healthy, pointing to the speculative tech bubble of the 1990s.",
+    "url": "https://x.com/Cointelegraph/status/2133301336644964854",
+    "images": [
+      "https://pbs.twimg.com/media/HZsCQeiXsAINBK2.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797453742863-yjzc6m",
+    "source": "x",
+    "ts": "2026-12-16T20:42:22.863Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T20:40:00.000Z",
+    "reason": "Tether's USDT has gained significant market capitalization by surpassing ETH.",
+    "text": "🚨 JUST IN: Tether's (@Tether_to) $USDT has flipped $ETH to become the No. 2 crypto by market cap, $171.6B vs $165.0B.",
+    "url": "https://x.com/BSCNews/status/2133301135561953478",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797453745418-mcn2qu",
+    "source": "x",
+    "ts": "2026-12-16T20:42:25.418Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-16T20:37:15.000Z",
+    "reason": "Notable exploit involving cryptography and Bitcoin.",
+    "text": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+    "url": "https://x.com/DecryptMedia/status/2133300443732222005",
+    "images": [],
+    "video": null
   }
 ]
