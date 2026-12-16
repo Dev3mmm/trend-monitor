@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797242538907-i2px73",
-    "source": "x",
-    "ts": "2026-12-14T10:02:18.907Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-14T10:01:00.000Z",
-    "reason": "Notable security incident affecting Ethereum explorer.",
-    "text": "🚨 JUST IN: $ETH explorer @etherscan is patching servers and changing security keys after finding attacks tied to two Microsoft flaws.",
-    "url": "https://x.com/BSCNews/status/2132415551167139945",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797243131141-35plqk",
-    "source": "x",
-    "ts": "2026-12-14T10:12:11.141Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-14T10:06:18.000Z",
-    "reason": "Memetic trend without factual claim or on-chain data.",
-    "text": "Forget your soulmate. Find your Binance AI-mate. 🤖💛\n\nTake the quiz to find your perfect Binance AI match, then share your result below so we can meet your AI-mate too. Swipe right 👇",
-    "url": "https://x.com/binance/status/2132416886361002442"
-  },
-  {
     "id": "x-1797243136886-qm2tt7",
     "source": "x",
     "ts": "2026-12-14T10:12:16.886Z",
@@ -7924,5 +7895,42 @@
     "reason": "No notable move or specific event is mentioned.",
     "text": "Morning Minute: Will Clavicular Save Bitcoin?\n\nThe 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
     "url": "https://x.com/DecryptMedia/status/2133019279151059012"
+  },
+  {
+    "id": "x-1797388353826-mudhr5",
+    "source": "x",
+    "ts": "2026-12-16T02:32:33.826Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-16T02:32:00.000Z",
+    "reason": "Tether's reserve reduction could impact market confidence.",
+    "text": "Tether's Excess $USDT Reserves are Getting Thin...?\n\nPer Bloomberg, the recent market collapse could have reduced @Tether's excess stablecoin reserves by as much as -76%.\n\nAt the end of September (before the crash), its excess reserves stood at some $7.95 BILLION.\n\nAccording to",
+    "url": "https://x.com/BSCNews/status/2133027331853746594",
+    "images": [
+      "https://pbs.twimg.com/media/HZlyi_-WIAAhATl.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797388357323-vh2ypk",
+    "source": "x",
+    "ts": "2026-12-16T02:32:37.323Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T02:30:52.000Z",
+    "reason": "SEC approval for digital ETFs tokenized shares onchain",
+    "text": "🇺🇸 LATEST: The SEC issued a no-action letter to WisdomTree, allowing its 500 Digital ETF to issue tokenized shares that trade onchain.",
+    "url": "https://x.com/Cointelegraph/status/2133027047177871639",
+    "images": [
+      "https://pbs.twimg.com/media/HZoIyZGWkAAJzAR.jpg",
+      "https://pbs.twimg.com/media/HZoIy29XoAEDEk3.png"
+    ],
+    "video": null
   }
 ]
