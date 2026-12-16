@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797276798442-umn4zz",
-    "source": "x",
-    "ts": "2026-12-14T19:33:18.442Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-14T19:21:38.000Z",
-    "reason": "Noise: generic hype with no real content.",
-    "text": "Proof of conviction.",
-    "url": "https://x.com/saylor/status/2132556639240888677"
-  },
-  {
-    "id": "x-1797277410509-2lm6p3",
-    "source": "x",
-    "ts": "2026-12-14T19:43:30.509Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T19:40:58.000Z",
-    "reason": "Regulatory body convening experts on crypto derivatives markets",
-    "text": "🇺🇸 NEW: The CFTC will convene industry experts on Dec. 15 to discuss moving derivatives markets to 24/7 trading, including tokenization, margin requirements and operational readiness.",
-    "url": "https://x.com/Cointelegraph/status/2132561505392488769",
-    "images": [
-      "https://pbs.twimg.com/media/HZhhYp4XkAAs299.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797277413070-lmsq4m",
     "source": "x",
     "ts": "2026-12-14T19:43:33.070Z",
@@ -7863,5 +7832,37 @@
     "reason": "No notable move in price or event.",
     "text": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. \n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely",
     "url": "https://x.com/elonmusk/status/2133234026949595541"
+  },
+  {
+    "id": "x-1797438741004-w8k2pr",
+    "source": "x",
+    "ts": "2026-12-16T16:32:21.004Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T16:31:02.000Z",
+    "reason": "An exploit leads to a significant theft of funds.",
+    "text": "🚨 ALERT: Initia halts its Layer 1 blockchain and several rollups after an attacker exploits a MoveVM vulnerability to steal approximately $3.5 million in $USDC.",
+    "url": "https://x.com/Cointelegraph/status/2133238483430809880",
+    "images": [
+      "https://pbs.twimg.com/media/HZrJFpkXwAAFiEx.jpg",
+      "https://pbs.twimg.com/media/HZrJGBCWYAAq04A.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797438743626-akrftz",
+    "source": "x",
+    "ts": "2026-12-16T16:32:23.626Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-16T16:28:00.000Z",
+    "reason": "Announcement with limited-edition rewards, no verifiable price or significant action.",
+    "text": "JUST IN: @WhiteBIT and @Tangem announce partnership to advance crypto self-custody.\n\nTo celebrate the launch, 20 limited-edition WhiteBIT Coin x Tangem cold wallets are up for grabs. Purchase at least 10 USDT worth of WBT on WhiteBIT between December 16 and January 5 for a chance",
+    "url": "https://x.com/BSCNews/status/2133237718004154778"
   }
 ]
