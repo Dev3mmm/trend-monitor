@@ -1,66 +1,5 @@
 [
   {
-    "id": "x-1797282795537-spbxdt",
-    "source": "x",
-    "ts": "2026-12-14T21:13:15.537Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-14T21:12:00.000Z",
-    "reason": "No notable crypto-related news or move mentioned.",
-    "text": "NEWS: Trump Media shareholders have approved its merger with a nuclear fusion company.\n\nThe firm holds about 15,600 $BTC and has said it will look to turn Bitcoin into cash.",
-    "url": "https://x.com/BSCNews/status/2132584412982448624"
-  },
-  {
-    "id": "x-1797283349288-psunz7",
-    "source": "x",
-    "ts": "2026-12-14T21:22:29.288Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-14T21:21:06.000Z",
-    "reason": "Specific, verifiable developer comment on a crypto company's actions.",
-    "text": "JUST IN: Bitcoin developer Dario Nakamoto says Revolut is closing his company's account 👀\n\nThe reason given: they \"don't support businesses in your industry at the moment\"",
-    "url": "https://x.com/BitcoinMagazine/status/2132586705500930259",
-    "images": [
-      "https://pbs.twimg.com/media/HZh3xZrXYAE-gEz.png",
-      "https://pbs.twimg.com/media/HZh3yQuXIAAvVFZ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797283352681-7wmvgj",
-    "source": "x",
-    "ts": "2026-12-14T21:22:32.681Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-14T21:17:17.000Z",
-    "reason": "No specific crypto-related news in the tweet.",
-    "text": "🚨 BREAKING: Oracle $ORCL jumps as much as 7% after hours as its cloud infrastructure sales surge 146% to $10 BILLION.\n\nTotal revenue rose 38% to $22.1 BILLION, against $21.3 BILLION expected.\n\nIt also signed $42 BILLION of new cloud contracts with Google, Meta and other",
-    "url": "https://x.com/coinbureau/status/2132585742207684841"
-  },
-  {
-    "id": "x-1797283356391-f2a18q",
-    "source": "x",
-    "ts": "2026-12-14T21:22:36.391Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-14T21:15:56.000Z",
-    "reason": "Possible security breach impacting Etherscan with Microsoft vulnerabilities.",
-    "text": "🚨 ALERT: Etherscan discloses a server breach linked to two Microsoft security vulnerabilities.",
-    "url": "https://x.com/Cointelegraph/status/2132585405945970883",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797284003564-wegah0",
     "source": "x",
     "ts": "2026-12-14T21:33:23.564Z",
@@ -7856,5 +7795,68 @@
     "reason": "Prediction without basis or concrete price point.",
     "text": "Strive CEO Matt Cole on where Bitcoin could be in June 2027:\n\n\"Think about June 2027. If the Fed is done hiking then, and Bitcoin has upgraded its network, what do you think the price of Bitcoin will be then?\"\n\n\"My view is it's gonna be higher.\"",
     "url": "https://x.com/BitcoinMagazine/status/2133254025373958529"
+  },
+  {
+    "id": "x-1797443514050-62n46l",
+    "source": "x",
+    "ts": "2026-12-16T17:51:54.050Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T17:50:00.000Z",
+    "reason": "Launch of a new testnet with high transaction throughput.",
+    "text": "Sei Opens Giga to the Public for the First Time.\n\n@SeiNetwork launched the Giga testnet today. Giga is its rebuilt chain design for on-chain order books and tokenized markets.\n\nIn pre-launch load tests, Sei says Giga handled over 200,000 transactions per second for simple",
+    "url": "https://x.com/BSCNews/status/2133258353908617375",
+    "images": [
+      "https://pbs.twimg.com/media/HZq2xdnWQAAxvkq.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797443516686-jhn2bv",
+    "source": "x",
+    "ts": "2026-12-16T17:51:56.686Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 26,
+    "originTimestamp": "2026-12-16T17:25:47.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Grok @Bot upgrades",
+    "url": "https://x.com/elonmusk/status/2133257002264740287"
+  },
+  {
+    "id": "x-1797443519917-ybce7d",
+    "source": "x",
+    "ts": "2026-12-16T17:51:59.917Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-16T17:43:48.000Z",
+    "reason": "Significant institutional trading volume milestone.",
+    "text": "⚡️ LATEST: Raydium officially surpasses $10 billion in cumulative tokenized equity trading volume, with ~60% of trades occurring outside regular US market hours.",
+    "url": "https://x.com/Cointelegraph/status/2133256794193498393",
+    "images": [
+      "https://pbs.twimg.com/media/HZrZvlyW8AAmiqW.jpg",
+      "https://pbs.twimg.com/media/HZrZv1BX0AAK3mW.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797443523390-nzog12",
+    "source": "x",
+    "ts": "2026-12-16T17:52:03.390Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-16T17:41:42.000Z",
+    "reason": "No notable move or concrete news event identified.",
+    "text": "最近行情不好，小伙伴们的戾气都很重，这种时候需要发泄一下也能理解，但我想能上 X ，能自己炒币的应该都是成年人了，而成年人应该知道，在网上做键盘侠能有什么结果，看上去好像是出了口气，获得了一些认同，但实际生活还是自己的。",
+    "url": "https://x.com/PhyrexNi/status/2133256267850486103"
   }
 ]
