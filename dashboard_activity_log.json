@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1797249807470-eu1j5d",
-    "source": "x",
-    "ts": "2026-12-14T12:03:27.470Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-14T11:51:26.000Z",
-    "reason": "Notable development in Bitcoin security and interoperability.",
-    "text": "JUST IN: Ecash inventor David Chaum releases Q-Proof, an open-source tool that lets holders tie their Bitcoin to a post-quantum \"shadow key\" with no fork 👀\n \"Bitcoiners, it's yours now.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2132443342571270239",
-    "images": [
-      "https://pbs.twimg.com/media/HZf13-7XcAAYkZ6.jpg",
-      "https://pbs.twimg.com/media/HZf13-9WMAAwOnm.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797250481445-9lgmpj",
-    "source": "x",
-    "ts": "2026-12-14T12:14:41.445Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-14T12:14:00.000Z",
-    "reason": "Notable milestone in XRP Ledger upgrade process.",
-    "text": "🔒 NOW: XLS-96, the upgrade that hides token amounts on the @XRP Ledger, has 21 of 35 validator votes. It needs over 80% of the votes to activate.",
-    "url": "https://x.com/BSCNews/status/2132449021096763578",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797250484275-u8nr4u",
     "source": "x",
     "ts": "2026-12-14T12:14:44.275Z",
@@ -7937,6 +7902,35 @@
     "reason": "Notable institutional growth of a significant token.",
     "text": "🚨INSANE: RWAs on @Ripple's $XRP Ledger have DOUBLED in the past month, adding +$1.5 BILLION.",
     "url": "https://x.com/BSCNews/status/2133062311908626938",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797397364182-mvi42n",
+    "source": "x",
+    "ts": "2026-12-16T05:02:44.182Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T05:00:55.000Z",
+    "reason": "No notable move in crypto related to the tweet.",
+    "text": "🇺🇸 LATEST: OpenAI CEO Sam Altman meets US lawmakers to push for \"common limits and safety standards\" on AI, including a possible new federal agency, per Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2133064806957539329"
+  },
+  {
+    "id": "x-1797397368867-lxpxti",
+    "source": "x",
+    "ts": "2026-12-16T05:02:48.867Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T05:00:01.000Z",
+    "reason": "Regulative/strategic error admission from a significant entity in the crypto space.",
+    "text": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying\n\nHead of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant.",
+    "url": "https://x.com/DecryptMedia/status/2133064581685694730",
     "images": [],
     "video": null
   }
