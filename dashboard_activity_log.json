@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797241358422-53eobh",
-    "source": "x",
-    "ts": "2026-12-14T09:42:38.422Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-14T09:37:00.000Z",
-    "reason": "Trump Media is selling Bitcoin through Binance.",
-    "text": "Trump Media Dumping $BTC Like It's Going to Zero?!\n\nTrump Media has just sent another 150 $BTC to the @Binance exchange, bringing its total to 450 $BTC across just three days.\n\nThe assets are likely being sent to the exchange in order to be sold, per OnchainLens.",
-    "url": "https://x.com/BSCNews/status/2132409510547574793",
-    "images": [
-      "https://pbs.twimg.com/media/HZfEyUjWsAExdMr.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797241932198-9o9l15",
-    "source": "x",
-    "ts": "2026-12-14T09:52:12.198Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T09:49:23.000Z",
-    "reason": "Exploit of Ethereum blockchain explorer server detected",
-    "text": "🚨JUST IN: Top Ethereum blockchain explorer, Etherscan, says hackers EXPLOITED some of its servers.\n\nIt found the intrusions while checking its systems against two newly disclosed Microsoft server flaws, NemesIIS and IIS2Bleed.\n\nThe company is now patching servers and rotating",
-    "url": "https://x.com/coinbureau/status/2132412628890976535",
-    "images": [
-      "https://pbs.twimg.com/media/HZfZzJUacAABS8r.jpg",
-      "https://pbs.twimg.com/media/HZfZ6GLaYAAZick.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797241936734-5yohj7",
     "source": "x",
     "ts": "2026-12-14T09:52:16.734Z",
@@ -7932,6 +7895,38 @@
     "images": [
       "https://pbs.twimg.com/media/HZlUeEEXYAASt_x.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797385927558-s4yn0b",
+    "source": "x",
+    "ts": "2026-12-16T01:52:07.558Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T01:50:00.000Z",
+    "reason": "Notable increase in stablecoin usage with specific dollar amount and growth rate.",
+    "text": "RECORD: People spent $1.48B with stablecoin cards in November, the most ever and up 157% since January.",
+    "url": "https://x.com/BSCNews/status/2133016761922703446",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797385932737-2ccrio",
+    "source": "x",
+    "ts": "2026-12-16T01:52:12.737Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-16T01:31:41.000Z",
+    "reason": "On-chain mechanism changes affecting LUNC supply and staking.",
+    "text": "Burns plus staking now account for a big share of the original $LUNC supply.\n\nThe Terra Classic tally adds every burned coin to everything now staked, measured against the supply the chain started with in 2022.\n\nRead more ⬇️\nRead it here:",
+    "url": "https://x.com/BSCNews/status/2133014947798114488",
+    "images": [],
     "video": null
   }
 ]
