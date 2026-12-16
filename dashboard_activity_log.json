@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1797306727889-j8wmjh",
-    "source": "x",
-    "ts": "2026-12-15T03:52:07.889Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-15T03:46:54.000Z",
-    "reason": "Security flaw exposes significant amount of crypto assets.",
-    "text": "Signature Nonce Flaws Expose $6.6M in Crypto Assets as Researchers Recover Over 410,000 Private Keys\n\nSecurity researcher Juliano Rizzo highlighted a recent study in which researchers analyzed approximately 10.7 billion digital signatures across Bitcoin, Ethereum, Solana, Cardano",
-    "url": "https://x.com/WuBlockchain/status/2132683795769987368",
-    "images": [
-      "https://pbs.twimg.com/media/HZjQl4saoAAH3ME.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797307354008-y6b5vn",
     "source": "x",
     "ts": "2026-12-15T04:02:34.008Z",
@@ -7859,5 +7841,26 @@
     "url": "https://x.com/zachxbt/status/2133345594597077116",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797465136140-cfv8x9",
+    "source": "x",
+    "ts": "2026-12-16T23:52:16.140Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-16T23:45:00.000Z",
+    "reason": "Western Union adopting Solana stablecoin for transfers",
+    "text": "THIS WEEK: Western Union (@WesternUnion) is pushing customers to receive money transfers in its own $USDPT stablecoin, built on @solana.\n\nTransfers land in minutes, and you can tap to pay or cash out in 30+ countries.",
+    "url": "https://x.com/BSCNews/status/2133347693208715718",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133062739040096256/vid/avc1/1288x720/Kr4vBFKTCxoJzCd5.mp4?tag=29",
+      "duration": 63,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133062739040096256/img/O7sE4kyTFi4DDzWN.jpg"
+    }
   }
 ]
