@@ -2760,7 +2760,8 @@
         "https://pbs.twimg.com/media/HZqR_mVaYAAkyTF.jpg"
       ],
       "at": 1797425909873,
-      "status": "posting"
+      "status": "failed",
+      "error": "Uploading: sq_1797425909873_0.jpg\n  Uploaded to S3, polling status...\n  Processing... (1/10)\n  Ready: https://public.bnbstatic.com/image/pgc/20261216/7999001ae6524042baa1739255afcbe3.jpg\nPublishing...\n\n\nFailed: API error [220094]: Hashtag count exceeds the allowed limit"
     }
   ],
   "lastPostAt": 1797425909873
