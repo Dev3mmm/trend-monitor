@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797279154696-6y563d",
-    "source": "x",
-    "ts": "2026-12-14T20:12:34.696Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 33,
-    "originTimestamp": "2026-12-14T19:39:33.000Z",
-    "reason": "Concrete financial data on crypto losses and regulatory actions.",
-    "text": "Today's BSCN Debrief: Bitcoin holders are sitting on a record $355 billion in paper losses.\n\nAlso inside: $CFX frozen on three Korean exchanges, a 2013 wallet moving all 700 $BTC.\n\nStory:",
-    "url": "https://x.com/BSCNews/status/2132569000970256616",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797279760054-v4y7a1",
-    "source": "x",
-    "ts": "2026-12-14T20:22:40.054Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-14T20:16:01.000Z",
-    "reason": "No notable move or significant news identified.",
-    "text": "🇦🇪 LONGITUDE: Abu Dhabi could become the world's quantum center, says @johnlilic, Co-Founder and CSO of @useTria.\n\nFinance enforced by the laws of physics will be political, he argues, so it will need \"a neutral place where the whole world sort of gets along and agrees on",
-    "url": "https://x.com/Cointelegraph/status/2132570327158865923"
-  },
-  {
-    "id": "x-1797279762669-h4sjp7",
-    "source": "x",
-    "ts": "2026-12-14T20:22:42.669Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-14T20:13:00.000Z",
-    "reason": "US regulators meeting with major crypto firms on significant trading topics.",
-    "text": "HUGE: US regulators meet TOMORROW with crypto firms to discuss 24/7 trading and tokenization.\n\nCoinbase (@coinbase), Circle (@circle) and Robinhood (@RobinhoodApp) are at the table. On the agenda: round-the-clock futures markets, from stocks to oil.",
-    "url": "https://x.com/BSCNews/status/2132569565162790938",
-    "images": [
-      "https://pbs.twimg.com/media/HZhoD6tWwAAZeEG.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797280349501-aw1trw",
     "source": "x",
     "ts": "2026-12-14T20:32:29.501Z",
@@ -7859,5 +7812,55 @@
     "reason": "No notable move or specific event, just a reported figure without context or comparison to recent data.",
     "text": "November 2026 Exchange Derivatives Volume Report: total $3.76 trillion, MoM decreased 4.3%, futures/spot ratio 7.06x\n\nAccording to data compiled by WuBlockchain, derivatives trading volume across 12 major exchanges totaled approximately $3.76 trillion in November 2026, down 4.3%",
     "url": "https://x.com/WuBlockchain/status/2133238797848728047"
+  },
+  {
+    "id": "x-1797439943748-100pcl",
+    "source": "x",
+    "ts": "2026-12-16T16:52:23.748Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-16T16:47:00.000Z",
+    "reason": "Notable institutional adoption with real funds going live on Injective platform.",
+    "text": "Injective's Mystery Partner Is Securitize, and It Brought 3 Funds.\n\n@Securitize is the NYSE-listed firm @injective teased this morning. Its tokenized funds went live on Injective today.\n\nSTAC holds AAA-rated bundles of company loans, with BNY as custodian. HLSCOPE gives access to",
+    "url": "https://x.com/BSCNews/status/2133242499531526409",
+    "images": [
+      "https://pbs.twimg.com/media/HZq0q5oW4AAmYiL.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797439949014-ddh02p",
+    "source": "x",
+    "ts": "2026-12-16T16:52:29.014Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-16T16:45:20.000Z",
+    "reason": "No notable move or concrete event is reported.",
+    "text": "🚨 Crypto is crashing.\n\nBitcoin falls below $43,000, now down over -50% in 2026.\n\nETH hovers around $1,300 as the crypto selloff intensifies.\n\nMarket odds point to Bitcoin falling below $40,000 within the next 16 days.",
+    "url": "https://x.com/coinbureau/status/2133242079304421402"
+  },
+  {
+    "id": "x-1797439954845-qx191o",
+    "source": "x",
+    "ts": "2026-12-16T16:52:34.845Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-16T16:45:00.000Z",
+    "reason": "Exploit involving a USDC route and governance address impersonation.",
+    "text": "Initia Says Attacker Stole About 3.5M USDC; Early Probe Points to MoveVM Flaw.\n\nInitia's L1 and several rollups have halted, and Initia says the attacker impersonated the governance address to lift outbound rate limits on a USDC route and sent funds to Ethereum.",
+    "url": "https://x.com/DecryptMedia/status/2133241995988467981",
+    "images": [
+      "https://pbs.twimg.com/media/HZq9w1vWYAAaF7Y.png",
+      "https://pbs.twimg.com/media/HZq-A56WQAAr2i7.jpg"
+    ],
+    "video": null
   }
 ]
