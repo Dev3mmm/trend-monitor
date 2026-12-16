@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797296533415-zf3mxh",
-    "source": "x",
-    "ts": "2026-12-15T01:02:13.415Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T00:59:45.000Z",
-    "reason": "Vitalik Buterin's statement on Ethereum's security could impact the future of the network and its development.",
-    "text": "🚨 NOW: Vitalik Buterin says Ethereum should move to 160-bit security long term, citing the risk of AI-driven cryptanalysis.",
-    "url": "https://x.com/Cointelegraph/status/2132641728981041538",
-    "images": [
-      "https://pbs.twimg.com/media/HZiqWQUWEAACbZQ.jpg",
-      "https://pbs.twimg.com/media/HZiqWbpXEAAiVvu.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797297162692-5upqs3",
-    "source": "x",
-    "ts": "2026-12-15T01:12:42.692Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-15T01:08:00.000Z",
-    "reason": "No notable move in_litecoin's price indicated.",
-    "text": "Here's a reminder of @Litecoin's insane survivability, in case you needed it...",
-    "url": "https://x.com/BSCNews/status/2132643804364624102"
-  },
-  {
     "id": "x-1797298328992-bcioah",
     "source": "x",
     "ts": "2026-12-15T01:32:08.992Z",
@@ -7859,6 +7827,41 @@
     "text": "TODAY: Robinhood (@RobinhoodApp) is applying for a national trust bank charter from the @USOCC, built specifically to hold its customers' crypto.",
     "url": "https://x.com/BSCNews/status/2133320009979969863",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797459143246-w49ync",
+    "source": "x",
+    "ts": "2026-12-16T22:12:23.246Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-16T22:05:00.000Z",
+    "reason": "Notable government use of seized crypto proceeds",
+    "text": "🇺🇦 Ukraine sells seized crypto for the first time: 8.3M $USDT from a hacker gang, sold for €7.2M. In total, ₴620M+ in property, cars, cash and crypto was seized in the case.",
+    "url": "https://x.com/BSCNews/status/2133322527724519800",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797459146870-g0b50l",
+    "source": "x",
+    "ts": "2026-12-16T22:12:26.870Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-16T22:02:20.000Z",
+    "reason": "Notable SEC statement on crypto lending activities",
+    "text": "SEC Staff: Certain Onchain Lending Pool Activities Do Not Constitute Securities Offerings\n\nThe SEC’s Division of Corporation Finance stated that permissionless lending of non-security crypto assets through smart contracts does not involve the offer or sale of securities, provided",
+    "url": "https://x.com/WuBlockchain/status/2133321855872458956",
+    "images": [
+      "https://pbs.twimg.com/media/HZsU5tXaIAA796Q.jpg",
+      "https://pbs.twimg.com/media/HZsU6dxasAA7X8o.jpg"
+    ],
     "video": null
   }
 ]
