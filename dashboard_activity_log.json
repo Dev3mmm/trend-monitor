@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797262365215-t3qja1",
-    "source": "x",
-    "ts": "2026-12-14T15:32:45.215Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "ZachXBT",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-14T15:23:54.000Z",
-    "reason": "Notable security vulnerabilities and data breaches in hardware wallets.",
-    "text": "@Trezor Hardware Wallet Year End Summary 2026:\n\nData breaches via Ledger, Trezor, Keystone, Tangem, SafePal, Bitkey, Foundation, Ellipal  in 2026\n\nReseller Implants via Ledger, Trezor, OneKey in 2026\n\nVulns via ColdCard, Ledger, Bitbox in 2026",
-    "url": "https://x.com/zachxbt/status/2132496991536202145",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/tweet_video/HZgmia3aEAIeKfo.mp4",
-      "duration": 3,
-      "gif": true,
-      "thumb": "https://pbs.twimg.com/tweet_video_thumb/HZgmia3aEAIeKfo.jpg"
-    }
-  },
-  {
-    "id": "x-1797262368974-yi5bir",
-    "source": "x",
-    "ts": "2026-12-14T15:32:48.974Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Coin Bureau",
-    "ageMin": 88,
-    "originTimestamp": "2026-12-14T14:04:42.000Z",
-    "reason": "Price well outside recent range for an unconfirmed claim.",
-    "text": "🚨ALERT: Anthropic surges 9% to $127.70 at the open following a wave of bullish ratings from its IPO underwriters.\n\n$ANT is now just less than $1 away from breaking its ALL-TIME HIGH of $128.30.",
-    "url": "https://x.com/coinbureau/status/2132496930727227807",
-    "images": [
-      "https://pbs.twimg.com/media/HZglfVGbAAAff_u.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797262963175-h8id99",
     "source": "x",
     "ts": "2026-12-14T15:42:43.175Z",
@@ -7906,5 +7867,37 @@
     "url": "https://x.com/BSCNews/status/2133145107561943134",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797417114928-gl75w6",
+    "source": "x",
+    "ts": "2026-12-16T10:31:54.928Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T10:30:55.000Z",
+    "reason": "No significant price movement mentioned, price is still within the recent range.",
+    "text": "🚨 INSIGHT: Strategy's paper loss on Bitcoin is now up to  $26.5B larger than its its roughly $25B market cap.",
+    "url": "https://x.com/Cointelegraph/status/2133147855296647663",
+    "images": [
+      "https://pbs.twimg.com/media/HZp2qKZXsAAOFi0.jpg",
+      "https://pbs.twimg.com/media/HZp2quFXIAAI7Ce.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797417116905-ka3a1l",
+    "source": "x",
+    "ts": "2026-12-16T10:31:56.905Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T10:30:00.000Z",
+    "reason": "No notable crypto-related event or price movement mentioned.",
+    "text": "Why hire a new analyst when you can manage a team of AI agents?\n\n@Tyler_Did_It says tools like OpenAI's Skydive superpower executives, but he feels for the next generation trying to get in the door.",
+    "url": "https://x.com/DecryptMedia/status/2133147626728034723"
   }
 ]
