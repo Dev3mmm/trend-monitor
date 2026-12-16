@@ -1,60 +1,5 @@
 [
   {
-    "id": "x-1797246737100-wgpkk8",
-    "source": "x",
-    "ts": "2026-12-14T11:12:17.100Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T11:10:03.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
-    "url": "https://x.com/DecryptMedia/status/2132432930362315101"
-  },
-  {
-    "id": "x-1797246740230-g7ldkh",
-    "source": "x",
-    "ts": "2026-12-14T11:12:20.230Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T11:09:00.000Z",
-    "reason": "No notable move in the given cryptocurrencies.",
-    "text": "📊 NOW: Markets split at the start of the week.\n$BTC -2%\nGold -1.2%\nSilver -2.7%\nBrent oil +1.4%",
-    "url": "https://x.com/BSCNews/status/2132432663265054847"
-  },
-  {
-    "id": "x-1797247391707-dmhre9",
-    "source": "x",
-    "ts": "2026-12-14T11:23:11.707Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T11:21:07.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Major US stocks DOWN from their all-time highs:",
-    "url": "https://x.com/coinbureau/status/2132435713794949535"
-  },
-  {
-    "id": "x-1797247966075-ykb66n",
-    "source": "x",
-    "ts": "2026-12-14T11:32:46.075Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T11:29:45.000Z",
-    "reason": "Bitcoin price breaking below $47K after a six-week losing streak",
-    "text": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
-    "url": "https://x.com/DecryptMedia/status/2132437885198496121",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797247969447-zuqbc6",
     "source": "x",
     "ts": "2026-12-14T11:32:49.447Z",
@@ -7924,6 +7869,69 @@
     "text": "DATA: @Avax has lost -$62.2 MILLION in RWAs in the past month, total supply falling -6.8%.",
     "url": "https://x.com/BSCNews/status/2133044192829919388",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797393745824-er9neg",
+    "source": "x",
+    "ts": "2026-12-16T04:02:25.824Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T04:00:52.000Z",
+    "reason": "New post-quantum payment feature release in Zcash mainnet launch.",
+    "text": "🚨 TODAY: Zcash Foundation releases Zebra 8.0.0, which brings post-quantum transparent payments to Zcash when NU8 goes live on mainnet on Dec. 17.",
+    "url": "https://x.com/Cointelegraph/status/2133049694813077828",
+    "images": [
+      "https://pbs.twimg.com/media/HZodZJRXYAAGItX.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797393748904-pernoh",
+    "source": "x",
+    "ts": "2026-12-16T04:02:28.904Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T04:00:01.000Z",
+    "reason": "No notable move or specific action/event reported.",
+    "text": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms\n\nEthereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
+    "url": "https://x.com/DecryptMedia/status/2133049482380206415"
+  },
+  {
+    "id": "x-1797393752249-84mpbq",
+    "source": "x",
+    "ts": "2026-12-16T04:02:32.249Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T04:00:01.000Z",
+    "reason": "No notable move or specific news event described.",
+    "text": "The Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk\n\nInvestor Steve Eisman @realsteveeisman , one of the real-life figures portrayed in The Big Short, said in a November 23 interview with The Diary Of A CEO that he had",
+    "url": "https://x.com/WuBlockchain/status/2133049481079710152"
+  },
+  {
+    "id": "x-1797393756684-iewhlf",
+    "source": "x",
+    "ts": "2026-12-16T04:02:36.684Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-16T03:52:40.000Z",
+    "reason": "The tweet is about a data breach but lacks specific details to verify or quantify the news.",
+    "text": "🇺🇸 BREAKING: MetLife, $MET, confirms a major data breach exposing customer information across its US Group Benefits portals.\n\nThe insurance giant detected the cybersecurity incident on November 18 and temporarily took affected systems offline for less than 24 hours.\n\nMetLife has",
+    "url": "https://x.com/coinbureau/status/2133047632226574563",
+    "images": [
+      "https://pbs.twimg.com/media/HZobVwAbMAAqbxa.jpg",
+      "https://pbs.twimg.com/media/HZobX5sa8AAfIoM.jpg"
+    ],
     "video": null
   }
 ]
