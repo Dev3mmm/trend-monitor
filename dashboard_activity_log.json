@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1797274962758-ff79lh",
-    "source": "x",
-    "ts": "2026-12-14T19:02:42.758Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T19:00:33.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Bitcoin vs. Gold Debate w/ Peter Schiff\n\nPeter Schiff &amp; Sean Hagan discuss AI, gold, Bitcoin’s price and utility, and the Fed’s outlook for 2027 💥\n\n00:00 Schiff on AI and the Productivity Explosion\n02:02 A Debt Crisis Before the AI Promised Land\n04:35 Can AI Make More Gold?",
-    "url": "https://x.com/BitcoinMagazine/status/2132551456444064241"
-  },
-  {
-    "id": "x-1797274968514-8jtdwy",
-    "source": "x",
-    "ts": "2026-12-14T19:02:48.514Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T19:00:02.000Z",
-    "reason": "This confirms a significant and notable move in institutional crypto adoption.",
-    "text": "🇺🇸BIG: Roughly 2 MILLION American children just became SpaceX shareholders ahead of Christmas, the US Treasury confirms.\n\nSpaceX President Gwynne Shotwell and her husband donated the shares, marking the program’s FIRST-EVER gift of publicly traded stock.\n\nThe gift went to",
-    "url": "https://x.com/coinbureau/status/2132551203993096491",
-    "images": [
-      "https://pbs.twimg.com/media/HZhWueUaYAAcGxX.jpg",
-      "https://pbs.twimg.com/media/HZhXB9rbMAAfl_j.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797274975377-j81kr0",
-    "source": "x",
-    "ts": "2026-12-14T19:02:55.377Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-14T18:55:00.000Z",
-    "reason": "Quantum-safe upgrade on Solana mainnet by March 2027.",
-    "text": "JUST IN: Solana (@solana) says it is on track to make $SOL quantum-safe on mainnet by March 31, 2027.\n\n• 18,000 transactions per second on a fully post-quantum test network\n• Post-quantum signing tested on mainnet\n• Post-quantum DeFi running on devnet\n• New tool live on",
-    "url": "https://x.com/BSCNews/status/2132549935929208943",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797274979404-ronsxp",
     "source": "x",
     "ts": "2026-12-14T19:02:59.404Z",
@@ -7874,5 +7826,59 @@
     "reason": "No notable move in ETH price.",
     "text": "Today I learned that one of the biggest bottlenecks in studying ancient history is the shortage of people who can actually read the manuscripts we already have.\n\nWhat an exciting application of AI.",
     "url": "https://x.com/elonmusk/status/2133226586359083448"
+  },
+  {
+    "id": "x-1797436939780-t227mk",
+    "source": "x",
+    "ts": "2026-12-16T16:02:19.780Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T16:01:34.000Z",
+    "reason": "Coinbase advances plans for enhanced cryptocurrency security.",
+    "text": "🔥 UPDATE: Coinbase starts Bitcoin wallet migration as it advances plans for post-quantum security.",
+    "url": "https://x.com/Cointelegraph/status/2133231068098478369",
+    "images": [
+      "https://pbs.twimg.com/media/HZrCWClWsAAqyfy.jpg",
+      "https://pbs.twimg.com/media/HZrCWWPWMAAmWUT.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797436942906-8kj2kk",
+    "source": "x",
+    "ts": "2026-12-16T16:02:22.906Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T16:00:03.000Z",
+    "reason": "On-chain data point with transaction throughput for a new use of Solana token.",
+    "text": "Anza Runs Two More Post-Quantum Signature Schemes on a Solana Prototype Cluster.\n\nAnza said simple-transfer tests hit 21,000 TPS with ML-DSA-44 and 11,000 TPS with SLH-DSA-128s, but SLH-DSA-128s is too big for an average mainnet transaction under a proposed size limit.",
+    "url": "https://x.com/DecryptMedia/status/2133230685221515309",
+    "images": [
+      "https://pbs.twimg.com/media/HZq9cdtX0AALLKs.png",
+      "https://pbs.twimg.com/media/HZq9dUYXAAABuGX.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797436945381-mof18u",
+    "source": "x",
+    "ts": "2026-12-16T16:02:25.381Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-16T15:56:07.000Z",
+    "reason": "Notable Zcash upgrade affecting a significant portion of the token supply.",
+    "text": "🚨 NOW: @mert says @Zcash's transparent pool \"goes post-quantum today.\" About 70% of all $ZEC can move to the new addresses once the upgrade activates.",
+    "url": "https://x.com/BSCNews/status/2133229694363607361",
+    "images": [],
+    "video": null
   }
 ]
