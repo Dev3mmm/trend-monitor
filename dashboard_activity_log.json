@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797303760338-c91ll9",
-    "source": "x",
-    "ts": "2026-12-15T03:02:40.338Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T03:00:13.000Z",
-    "reason": "No notable move or specific crypto-related content.",
-    "text": "🗞️ Need to catch up on the news? Here's our top 10 from today:\n\n🔸 Warren Buffett's will leaves $100M to his wife, $20M to each of his children, and at least $100K to each Berkshire HQ employee, per AP.\n\n🔹 Vitalik Buterin says Ethereum should move to 160-bit security long term,",
-    "url": "https://x.com/Cointelegraph/status/2132672046651818401"
-  },
-  {
-    "id": "x-1797303764536-pmyqgh",
-    "source": "x",
-    "ts": "2026-12-15T03:02:44.536Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-15T02:59:00.000Z",
-    "reason": "Notable institutional investment in Bitcoin.",
-    "text": "🚨TODAY: @Strategy raises $365M but uses only $23.8M to buy more $BTC.",
-    "url": "https://x.com/BSCNews/status/2132671738362405337",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797303768487-fyghew",
-    "source": "x",
-    "ts": "2026-12-15T03:02:48.487Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-15T02:54:10.000Z",
-    "reason": "No crypto-related content or action mentioned.",
-    "text": "🇺🇸 TRUMP: “I have no interest in business when I'm President. I do have interest in making a lot of money for the country. I did that with Intel.”",
-    "url": "https://x.com/Cointelegraph/status/2132670522991464707"
-  },
-  {
     "id": "x-1797304934387-2p6feb",
     "source": "x",
     "ts": "2026-12-15T03:22:14.387Z",
@@ -7852,5 +7810,55 @@
     "reason": "No notable move or specific event is suggested, just a comparison without context.",
     "text": "JUST IN: Elon Musk (@elonmusk) is now worth more than all of Bitcoin. Musk: $929.5B. $BTC market cap: $880B.",
     "url": "https://x.com/BSCNews/status/2133334354482937902"
+  },
+  {
+    "id": "x-1797463404034-34fdzz",
+    "source": "x",
+    "ts": "2026-12-16T23:23:24.035Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-16T23:18:06.000Z",
+    "reason": "SEC clarifies DeFi lending pools do not require registration",
+    "text": "🇺🇸 JUST IN: The SEC's Division of Corporation Finance says certain DeFi lending pools don't involve securities and need no registration.\n\nThe view covers permissionless pools for non-security crypto assets where no person or entity can materially affect lenders' returns.",
+    "url": "https://x.com/Cointelegraph/status/2133340922100191304",
+    "images": [
+      "https://pbs.twimg.com/media/HZsmQjmXYAAgT4e.jpg",
+      "https://pbs.twimg.com/media/HZsmQvoWsAAWNmt.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797463407191-tr4k2c",
+    "source": "x",
+    "ts": "2026-12-16T23:23:27.191Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-16T23:16:28.000Z",
+    "reason": "Vague opinion without factual claim or basis.",
+    "text": "NEW: 🇺🇸 Strive CEO Matt Cole says \"odds are high we are currently in a generational BTC buying opportunity window.\" 👀\n\nJune 2027 base case: The Fed is done hiking, Bitcoin’s network upgraded, and the price goes higher.",
+    "url": "https://x.com/BitcoinMagazine/status/2133340514359582998"
+  },
+  {
+    "id": "x-1797463410762-evc5ni",
+    "source": "x",
+    "ts": "2026-12-16T23:23:30.762Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-16T23:13:00.000Z",
+    "reason": "Notable regulatory change affecting crypto rules.",
+    "text": "🚨 NEW: Crypto's two biggest Senate critics will now run both committees that write its rules.\n\nElizabeth Warren (@SenWarren) takes Banking. Sherrod Brown (@SherrodBrown) takes Agriculture, which oversees the CFTC.",
+    "url": "https://x.com/BSCNews/status/2133339639297815020",
+    "images": [
+      "https://pbs.twimg.com/media/HZsEJnKWIAASJi5.jpg"
+    ],
+    "video": null
   }
 ]
