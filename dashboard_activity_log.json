@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797271959934-ngyl6o",
-    "source": "x",
-    "ts": "2026-12-14T18:12:39.934Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-14T18:09:18.000Z",
-    "reason": "No notable move in the price or significant development.",
-    "text": "NEW: Schnorr signature co-author Tim Ruffing says moving Bitcoin off secp256k1 quickly \"has to be Bitcoin's top priority.\" 👀\n\n\"If we wait for a proof, then they decide when Bitcoin migrates, not us.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2132538438054535665"
-  },
-  {
-    "id": "x-1797271962665-w7kwun",
-    "source": "x",
-    "ts": "2026-12-14T18:12:42.665Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-14T18:08:00.000Z",
-    "reason": "Not a notable move or breaking news.",
-    "text": "Kaspa Targets Post-Quantum Hardfork in January!\n\n$KAS developer @OriNewman has just shared a roadmap detailing PQAI (Post-Quantum and Post-AI) hard fork.\n\nThe major change would see @kaspaunchained well-guarded against future quantum computing and AI-assisted attacks in the",
-    "url": "https://x.com/BSCNews/status/2132538108101161034",
-    "images": [
-      "https://pbs.twimg.com/media/HZgkwiYXcAA-FhJ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797271965590-slr1iu",
-    "source": "x",
-    "ts": "2026-12-14T18:12:45.590Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 52,
-    "originTimestamp": "2026-12-14T17:20:00.000Z",
-    "reason": "The tweet is about a personal view on AI and does not contain any concrete, specific, or verifiable news.",
-    "text": "做的不错，挺好的，但感觉是在读稿，应该是 AI 的问题。\n\n我个人的建议，最好还是加入真人出镜的形式，来解释“PPT”中的内容，而且给出宏观影响对于风险市场（加密货币+美股）的影响。\n\n我用1.5倍速听了一遍，效果好了很多。",
-    "url": "https://x.com/PhyrexNi/status/2132536914221859273"
-  },
-  {
     "id": "x-1797271968126-rebxxm",
     "source": "x",
     "ts": "2026-12-14T18:12:48.126Z",
@@ -7862,5 +7818,52 @@
     "reason": "No notable move or specific event described.",
     "text": "The Current State of $KAS Mining [Q4 2026]\n\nBSCN's research team took a closer look at one of crypto's most interesting PoW blockchains - @kaspaunchained \n\nCatch up now:",
     "url": "https://x.com/BSCNews/status/2133208022847500375"
+  },
+  {
+    "id": "x-1797432140562-taa54q",
+    "source": "x",
+    "ts": "2026-12-16T14:42:20.562Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T14:41:02.000Z",
+    "reason": "Notable partnership with potential for significant market impact",
+    "text": "⚡JUST IN: Micron ($MU) jumps 2.4% to nearly $800 after announcing an $8.5 BILLION partnership with Apple ($AAPL) to produce American-made memory chips.",
+    "url": "https://x.com/coinbureau/status/2133210800064241855",
+    "images": [
+      "https://pbs.twimg.com/media/HZqvqo2aoAA6NvP.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797432144467-v2w2tb",
+    "source": "x",
+    "ts": "2026-12-16T14:42:24.467Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-16T14:38:15.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "LIVE: Bitcoin Under Pressure | BMTV Dec. 16, 2026",
+    "url": "https://x.com/BitcoinMagazine/status/2133210100449820987"
+  },
+  {
+    "id": "x-1797432148835-lw5c6c",
+    "source": "x",
+    "ts": "2026-12-16T14:42:28.835Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-16T14:38:00.000Z",
+    "reason": "Price far outside recent range suggests a significant event.",
+    "text": "👀FACT: It has been 5,848 days (16 years) since Satoshi Nakamoto last posted on the Bitcoin forum. $BTC",
+    "url": "https://x.com/BSCNews/status/2133210035693953467",
+    "images": [],
+    "video": null
   }
 ]
