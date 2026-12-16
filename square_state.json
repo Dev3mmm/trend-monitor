@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1796299930392-i72qmt",
-    "x-1796300542424-y9nw5j",
     "x-1796300550729-c0jpcd",
     "x-1796301121184-ao9d2k",
     "x-1796301779397-jwpt3h",
@@ -1999,19 +1997,11 @@
     "x-1797384745563-b84pe1",
     "x-1797385927558-s4yn0b",
     "x-1797385932737-2ccrio",
-    "x-1797386530919-m1jjwt"
+    "x-1797386530919-m1jjwt",
+    "x-1797388353826-mudhr5",
+    "x-1797388357323-vh2ypk"
   ],
   "queue": [
-    {
-      "text": "🔥 LATEST: Vitalik Buterin says Glamsterdam's ~3x gas limit increase will help Ethereum absorb bigger, more expensive post-quantum signatures.",
-      "url": "https://x.com/Cointelegraph/status/2133004419155345886",
-      "images": [
-        "https://pbs.twimg.com/media/HZn0NcjXgAAFHJi.png",
-        "https://pbs.twimg.com/media/HZn0NqUWQAAY1cj.png"
-      ],
-      "video": null,
-      "enqueuedAt": 1797382978974
-    },
     {
       "text": "🚨 LATEST: Coinbase will move more of its cold-storage Bitcoin to single-use-key addresses over the next few days to guard against quantum attacks.\n\nThe exchange says no funds will be sold and it expects no downtime.",
       "url": "https://x.com/Cointelegraph/status/2133019506255495458",
@@ -2021,6 +2011,16 @@
       ],
       "video": null,
       "enqueuedAt": 1797386535723
+    },
+    {
+      "text": "🇺🇸 LATEST: The SEC issued a no-action letter to WisdomTree, allowing its 500 Digital ETF to issue tokenized shares that trade onchain.",
+      "url": "https://x.com/Cointelegraph/status/2133027047177871639",
+      "images": [
+        "https://pbs.twimg.com/media/HZoIyZGWkAAJzAR.jpg",
+        "https://pbs.twimg.com/media/HZoIy29XoAEDEk3.png"
+      ],
+      "video": null,
+      "enqueuedAt": 1797388359504
     }
   ],
   "posted": [
@@ -2696,7 +2696,17 @@
       "at": 1797386535723,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/399340975164714?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🔥 LATEST: Vitalik Buterin says Glamsterdam's ~3x gas limit increase will help Ethereum absorb bigger, more expensive post-quantum signatures.",
+      "final": "🔥 LATEST: Vitalik Buterin says Glamsterdam's ~3x gas limit increase will help Ethereum absorb bigger, more expensive post-quantum signatures.\n\n#Ethereum $ETH",
+      "images": [
+        "https://pbs.twimg.com/media/HZn0NcjXgAAFHJi.png",
+        "https://pbs.twimg.com/media/HZn0NqUWQAAY1cj.png"
+      ],
+      "at": 1797388359504,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797386535723
+  "lastPostAt": 1797388359504
 }
