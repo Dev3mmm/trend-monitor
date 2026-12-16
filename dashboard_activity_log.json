@@ -1,41 +1,5 @@
 [
   {
-    "id": "x-1797264743125-ib9sho",
-    "source": "x",
-    "ts": "2026-12-14T16:12:23.125Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-14T16:03:03.000Z",
-    "reason": "Specific and notable announcement from a Bitcoin developer.",
-    "text": "JUST IN: Bitcoin developer Maxim Orlovsky unveils “Golditree,” a soft fork proposal to raise Bitcoin’s classical elliptic curve security from about 128 bits to 224 bits 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2132506665278689722",
-    "images": [
-      "https://pbs.twimg.com/media/HZgvghlX0AAbkIs.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797266120644-gjg6ax",
-    "source": "x",
-    "ts": "2026-12-14T16:35:20.644Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-14T16:31:09.000Z",
-    "reason": "No notable move; price is within the recent range.",
-    "text": "🚨 INSIGHT: Bitcoin lost nearly 50% of its value over nine consecutive red weeks, tying its longest losing streak on record, per Glassnode.",
-    "url": "https://x.com/Cointelegraph/status/2132513734882902163",
-    "images": [
-      "https://pbs.twimg.com/media/HZg17t_XEAAvR_O.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797266124498-pd56ym",
     "source": "x",
     "ts": "2026-12-14T16:35:24.498Z",
@@ -7902,5 +7866,34 @@
     "url": "https://x.com/BSCNews/status/2133156181744959832",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797420167072-m2tlte",
+    "source": "x",
+    "ts": "2026-12-16T11:22:47.073Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-16T11:19:00.000Z",
+    "reason": "Private transfers of BONE on Shibarium tokenized game platform",
+    "text": "🚨JUST IN: ShibWallet now lets users send $BONE privately on @Shibtoken's Shibarium.",
+    "url": "https://x.com/BSCNews/status/2133159955687682294",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797420170820-jdusxg",
+    "source": "x",
+    "ts": "2026-12-16T11:22:50.820Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-16T11:14:41.000Z",
+    "reason": "The tweet is about Nvidia's stock value and not cryptocurrency.",
+    "text": "Nvidia Has Lost Half Its Value Since Its October Record Close.\n\nNvidia shares fell 3.6% to close below $120 on Tuesday, under its $125.53 finish on Nov. 20, the last session before the company announced Jensen Huang's reinstatement as CEO.",
+    "url": "https://x.com/DecryptMedia/status/2133158868683288963"
   }
 ]
