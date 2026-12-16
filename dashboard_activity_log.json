@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797268946876-qs8aao",
-    "source": "x",
-    "ts": "2026-12-14T17:22:26.876Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-14T17:16:02.000Z",
-    "reason": "The tweet doesn't provide a specific price for a crypto asset, so it's noise.",
-    "text": "🚨 NOW: Microsoft is investigating a network outage affecting multiple Microsoft 365 services, including Teams, OneDrive and SharePoint, across Western Europe.",
-    "url": "https://x.com/Cointelegraph/status/2132525030248452502",
-    "images": [
-      "https://pbs.twimg.com/media/HZhANOMXMAAHRp0.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797268950829-05ak1u",
-    "source": "x",
-    "ts": "2026-12-14T17:22:30.829Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-14T17:14:30.000Z",
-    "reason": "Notable exploit involving government agencies and sensitive data.",
-    "text": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
-    "url": "https://x.com/DecryptMedia/status/2132524643852464281",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797269575548-yoitbn",
     "source": "x",
     "ts": "2026-12-14T17:32:55.548Z",
@@ -7879,5 +7845,31 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "The sky is not falling, Laura.",
     "url": "https://x.com/saylor/status/2133190497514754405"
+  },
+  {
+    "id": "x-1797427948783-sivig2",
+    "source": "x",
+    "ts": "2026-12-16T13:32:28.783Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-16T13:30:01.000Z",
+    "reason": "No notable crypto-related event or news.",
+    "text": "Canada Tells Citizens to Keep Emergency Cash on Hand as AI Fuels Cyber Threats.\n\nCanada's cyber agency says digital disruptions will 'probably become more frequent, more widespread, and more difficult to manage,' and advises keeping printed financial and insurance records.",
+    "url": "https://x.com/DecryptMedia/status/2133192929233543443"
+  },
+  {
+    "id": "x-1797427952336-6abxfk",
+    "source": "x",
+    "ts": "2026-12-16T13:32:32.336Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-16T13:22:30.000Z",
+    "reason": "No notable financial or crypto event described.",
+    "text": "🩸 BLOODBATH in US stocks.\n\nNot everyone understands how deep this selloff has gone.\n\nThe US stock market has now erased -$10 TRILLION since its peak.\n\nThe Dow and the Nasdaq have now officially erased ALL of their 2026 gains.\n\nThe S&amp;P 500 is up just +0.7% YTD.\n\nOver 60% of all",
+    "url": "https://x.com/coinbureau/status/2133191035585261831"
   }
 ]
