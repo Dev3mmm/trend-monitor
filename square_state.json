@@ -1,8 +1,5 @@
 {
   "seen": [
-    "x-1796321621757-fkv91s",
-    "x-1796321632564-qonscm",
-    "x-1796321636418-rfgjt3",
     "x-1796322766148-5g3a5m",
     "x-1796322769437-hmqxn6",
     "x-1796322772531-c67v60",
@@ -1999,18 +1996,12 @@
     "x-1797435743338-shc48r",
     "x-1797436370611-flgvs1",
     "x-1797436376256-lyieug",
-    "x-1797436381990-uymzxo"
+    "x-1797436381990-uymzxo",
+    "x-1797436939780-t227mk",
+    "x-1797436942906-8kj2kk",
+    "x-1797436945381-mof18u"
   ],
   "queue": [
-    {
-      "text": "🚨 REKT:  Trump family's crypto holdings plunge 88%, wiping nearly $4B in paper wealth this year, per CNBC.",
-      "url": "https://x.com/Cointelegraph/status/2133215961373167684",
-      "images": [
-        "https://pbs.twimg.com/media/HZq0nFwWIAAa3G3.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1797433414274
-    },
     {
       "text": "🚨 ALERT: The US mortgage market remains “frozen” despite 30-year mortgage rates easing to 7.32%, according to the MBA. \n\nRefinancing applications fell 56% year-over-year, while home purchase applications dropped 16%.",
       "url": "https://x.com/Cointelegraph/status/2133219561256165688",
@@ -2030,6 +2021,16 @@
       ],
       "video": null,
       "enqueuedAt": 1797436386449
+    },
+    {
+      "text": "Anza Runs Two More Post-Quantum Signature Schemes on a Solana Prototype Cluster.\n\nAnza said simple-transfer tests hit 21,000 TPS with ML-DSA-44 and 11,000 TPS with SLH-DSA-128s, but SLH-DSA-128s is too big for an average mainnet transaction under a proposed size limit.",
+      "url": "https://x.com/DecryptMedia/status/2133230685221515309",
+      "images": [
+        "https://pbs.twimg.com/media/HZq9cdtX0AALLKs.png",
+        "https://pbs.twimg.com/media/HZq9dUYXAAABuGX.png"
+      ],
+      "video": null,
+      "enqueuedAt": 1797436947957
     }
   ],
   "posted": [
@@ -2761,7 +2762,16 @@
       "at": 1797435160272,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/399540096999384?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 REKT:  Trump family's crypto holdings plunge 88%, wiping nearly $4B in paper wealth this year, per CNBC.",
+      "final": "🚨 REKT: Trump family's crypto holdings plunge 88%, wiping nearly $4B in paper wealth this year, per CNBC.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HZq0nFwWIAAa3G3.jpg"
+      ],
+      "at": 1797436947957,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797435160272
+  "lastPostAt": 1797436947957
 }
