@@ -1,67 +1,5 @@
 [
   {
-    "id": "x-1797288550463-06sz7v",
-    "source": "x",
-    "ts": "2026-12-14T22:49:10.463Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 50,
-    "originTimestamp": "2026-12-14T21:58:41.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "@PhiPho @tphuang New electricity is primarily solar.\n\nCoal is flat (down slightly).",
-    "url": "https://x.com/elonmusk/status/2132605482304987227"
-  },
-  {
-    "id": "x-1797288553932-kda4pc",
-    "source": "x",
-    "ts": "2026-12-14T22:49:13.932Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-14T22:33:35.000Z",
-    "reason": "On-chain data point with significant implications for security and privacy.",
-    "text": "JUST IN: 824,000 Bitcoin moved off quantum-exposed addresses in the last 30 days, according to on-chain data. \n\nThe migration is already underway 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2132604944771359121",
-    "images": [
-      "https://pbs.twimg.com/media/HZiIV6nXYAAi49q.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797288753942-9srfe3",
-    "source": "x",
-    "ts": "2026-12-14T22:52:33.942Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-14T22:50:00.000Z",
-    "reason": "No notable move or concrete news.",
-    "text": "BULLISH: Bitcoin is getting safer from quantum attacks, FAST. Exposed $BTC is down 593,000 coins in ten days.",
-    "url": "https://x.com/BSCNews/status/2132609076047598021"
-  },
-  {
-    "id": "x-1797288760217-wfxwpr",
-    "source": "x",
-    "ts": "2026-12-14T22:52:40.217Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-14T22:46:53.000Z",
-    "reason": "Significant market volatility and liquidations are noted.",
-    "text": "🚨JUST NOW: Bitcoin falls below $46,000 as over $85,000,000,000 is wiped out of the crypto market in 24 hours.\n\nTotal crypto market cap is down to $1.69 TRILLION, and over $145 MILLION in leveraged positions were liquidated in the last hour.\n\n$BTC $45,626 (−4.5%)\n$ETH $1,386",
-    "url": "https://x.com/coinbureau/status/2132608292258238629",
-    "images": [
-      "https://pbs.twimg.com/media/HZiK3PGawAAissz.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797288764229-796jw1",
     "source": "x",
     "ts": "2026-12-14T22:52:44.229Z",
@@ -7844,6 +7782,74 @@
     "url": "https://x.com/coinbureau/status/2133284066636222691",
     "images": [
       "https://pbs.twimg.com/media/HZryTjTbsAAPdDz.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797451084733-5m5ktl",
+    "source": "x",
+    "ts": "2026-12-16T19:58:04.733Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-16T19:50:33.000Z",
+    "reason": "No notable hacks are reported, price information is missing.",
+    "text": "Major reported hacks this month:\n\nUS government: 68\nCompanies: 10\nForeign governments: 6\nBTC: 0\n\nBitcoin is the high ground ✊",
+    "url": "https://x.com/BitcoinMagazine/status/2133288694442275064",
+    "images": [
+      "https://pbs.twimg.com/media/HZr2mldX0AAnpHH.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797451087091-6jfno3",
+    "source": "x",
+    "ts": "2026-12-16T19:58:07.091Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-16T19:50:00.000Z",
+    "reason": "Chain halt due to significant hack and attack in a short period.",
+    "text": "🚨 BREAKING: Initia (@initia) halts its chain after a $3.5M hack, the third attack on initia:native in under two months.",
+    "url": "https://x.com/BSCNews/status/2133288552683442514",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797451089170-vs93kj",
+    "source": "x",
+    "ts": "2026-12-16T19:58:09.170Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-16T19:47:15.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+    "url": "https://x.com/DecryptMedia/status/2133287860849545529",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797451091550-ynca4b",
+    "source": "x",
+    "ts": "2026-12-16T19:58:11.550Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "Wu Blockchain",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-16T19:45:21.000Z",
+    "reason": "Noteworthy data breach exposing personal information",
+    "text": "Bybit Card Third-Party Payment Processor Suffers Data Breach, Exposing Some Cardholders’ Personal Information\n\nAccording to emails shared by community members, Bybit notified some affected users that Thredd, one of the third-party payment processors supporting the Bybit Card",
+    "url": "https://x.com/WuBlockchain/status/2133287385475772702",
+    "images": [
+      "https://pbs.twimg.com/media/HZr1i73bYAAZ41i.jpg"
     ],
     "video": null
   }
