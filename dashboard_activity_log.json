@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797250487431-dh9qw6",
-    "source": "x",
-    "ts": "2026-12-14T12:14:47.431Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-14T12:02:12.000Z",
-    "reason": "No relation to cryptocurrencies or blockchain technology.",
-    "text": "🚨BREAKING: Around 80 U.S. agencies have been hit by AI-powered CYBERATTACKS, including NASA and a site where the US once tested nuclear weapons, per Reuters.\n\nThat site is the Nevada National Security Site, where the US ran 900+ nuclear tests during the Cold War.\n\nAt NASA, the",
-    "url": "https://x.com/coinbureau/status/2132446051235975665"
-  },
-  {
-    "id": "x-1797250491854-0i35ci",
-    "source": "x",
-    "ts": "2026-12-14T12:14:51.854Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 22,
-    "originTimestamp": "2026-12-14T11:52:00.000Z",
-    "reason": "New use of a token/protocol supported by a significant player (HashKey) through LayerZero for cross-chain interoperability.",
-    "text": "HashKey's HSK Chain opens up to tokens from other chains through LayerZero\n\nEthereum layer 2 @HSKChain, backed by HashKey, now supports cross-chain messaging and asset transfers through @LayerZero_Core.\n\nToken issuers using the OFT Standard, the LayerZero format for running one",
-    "url": "https://x.com/BSCNews/status/2132443484623929715",
-    "images": [
-      "https://pbs.twimg.com/media/HZfwCU2X0AE7GpN.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797250494976-w4lqzg",
     "source": "x",
     "ts": "2026-12-14T12:14:54.976Z",
@@ -7929,6 +7898,43 @@
     "text": "🚨QUANTUM: 7 different post-quantum signature approaches now live on @XDCNetwork devnets.",
     "url": "https://x.com/BSCNews/status/2133066590115582015",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797399129636-ke0h3x",
+    "source": "x",
+    "ts": "2026-12-16T05:32:09.636Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T05:30:53.000Z",
+    "reason": "New use of Ethereum's OpenAC+ by the Foundation.",
+    "text": "⚡️ NEW: Ethereum Foundation researchers unveil OpenAC+, a zero-knowledge design that lets users prove facts about their digital ID without exposing personal data.",
+    "url": "https://x.com/Cointelegraph/status/2133072349909921936",
+    "images": [
+      "https://pbs.twimg.com/media/HZox_j8WkAAuMFW.jpg",
+      "https://pbs.twimg.com/media/HZox_vsWQAAvc8w.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797399133362-pqgfvb",
+    "source": "x",
+    "ts": "2026-12-16T05:32:13.362Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-16T05:24:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Cardano's Ecosystem Fund has Been Quietly Making Big Moves.\n\n$ADA ecosystem fund @OrionFund launched only 8 months ago, but it has already deployed into a staggering 31 different companies.\n\nThe fund was founded by @Cardano's @Cardano_CF and @DraperDragon, investing into both",
+    "url": "https://x.com/BSCNews/status/2133070616848896140",
+    "images": [
+      "https://pbs.twimg.com/media/HZlppFrWcAAXzEh.jpg"
+    ],
     "video": null
   }
 ]
