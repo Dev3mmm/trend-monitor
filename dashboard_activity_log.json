@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797266358393-q507if",
-    "source": "x",
-    "ts": "2026-12-14T16:39:18.393Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-14T16:24:30.000Z",
-    "reason": "Specific mention of a large Bitcoin transaction by a dormant wallet.",
-    "text": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-    "url": "https://x.com/DecryptMedia/status/2132512062181875773",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797266362239-shbff9",
-    "source": "x",
-    "ts": "2026-12-14T16:39:22.239Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Cointelegraph",
-    "ageMin": 23,
-    "originTimestamp": "2026-12-14T16:16:01.000Z",
-    "reason": "Kraken warns users about unsolicited support emails, indicating potential security concerns.",
-    "text": "🚨 ALER: Kraken warns users about unsolicited support emails, stating there is no indication of a security breach on its side.",
-    "url": "https://x.com/Cointelegraph/status/2132509928719806959",
-    "images": [
-      "https://pbs.twimg.com/media/HZgyej6W0AE3JVO.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797266366059-07cvue",
     "source": "x",
     "ts": "2026-12-14T16:39:26.059Z",
@@ -7891,6 +7857,40 @@
     "images": [
       "https://pbs.twimg.com/media/HZqI_EyWwAA1T_U.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797423120870-1ikf92",
+    "source": "x",
+    "ts": "2026-12-16T12:12:00.870Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Binance",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-16T12:03:17.000Z",
+    "reason": "Noteworthy transparency initiative by Binance.",
+    "text": "Transparency should be verifiable.\n\nBinance's Proof of Reserves uses Merkle trees and zero-knowledge proofs to help you independently verify that your balances are included in reported reserves.\n\nHave you verified yours?",
+    "url": "https://x.com/binance/status/2133171100938825824",
+    "images": [
+      "https://pbs.twimg.com/media/HZqLzsDXoAAriHz.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797423123446-ti4dnf",
+    "source": "x",
+    "ts": "2026-12-16T12:12:03.446Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-16T12:03:00.000Z",
+    "reason": "Notable increase in daily fees for the Pi Network token.",
+    "text": "DATA: Pi Network (@PiCoreTeam) now takes in over 120,000 $PI in fees a day, up from an early-December average of 44,000.",
+    "url": "https://x.com/BSCNews/status/2133171029241659594",
+    "images": [],
     "video": null
   }
 ]
