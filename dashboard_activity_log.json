@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797268421597-23c1wf",
-    "source": "x",
-    "ts": "2026-12-14T17:13:41.597Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 37,
-    "originTimestamp": "2026-12-14T16:35:23.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "@farzyness Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s",
-    "url": "https://x.com/elonmusk/status/2132520697763439030"
-  },
-  {
-    "id": "x-1797268940766-6jr3ol",
-    "source": "x",
-    "ts": "2026-12-14T17:22:20.766Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "CryptoNewsLive",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-14T17:21:30.000Z",
-    "reason": "Liquidations at $77.8M with 76.8% of long positions indicates significant market volatility.",
-    "text": "Bitcoin liquidations reached $77.8M in the 24 hours to 16:45 UTC on Dec 14, and 76.8% were longs, CoinGlass shows. $BTC sits near $47,000, inside a band from $45,649 (Dec 11 low) to $48,745 (Dec 13 high).",
-    "url": "https://x.com/CryptoNwsOrg/status/2132526406223683992",
-    "images": [
-      "https://pbs.twimg.com/media/HZhBdYuXUAAZgyO.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797268946876-qs8aao",
     "source": "x",
     "ts": "2026-12-14T17:22:26.876Z",
@@ -7881,5 +7850,34 @@
     "url": "https://x.com/BSCNews/status/2133185876985581581",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797427299787-wj18i5",
+    "source": "x",
+    "ts": "2026-12-16T13:21:39.787Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-16T13:21:00.000Z",
+    "reason": "Notable transaction involving a significant amount of BTC.",
+    "text": "🚨 JUST IN: Wallets tied to @saylor's Strategy moved 26,967 $BTC worth $1.18 billion to new addresses today, per Arkham",
+    "url": "https://x.com/BSCNews/status/2133190657996898352",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797427301240-tjey7m",
+    "source": "x",
+    "ts": "2026-12-16T13:21:41.240Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T13:20:22.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "The sky is not falling, Laura.",
+    "url": "https://x.com/saylor/status/2133190497514754405"
   }
 ]
