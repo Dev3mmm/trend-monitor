@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1797294197590-bplu1w",
-    "source": "x",
-    "ts": "2026-12-15T00:23:17.590Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-15T00:20:00.000Z",
-    "reason": "No notable crypto-related news or use of crypto in the tweet.",
-    "text": "JUST IN: Anthropic CEO Dario Amodei asks his HORSE for advice on big decisions.\n\nHe says horses \"sync their heart rate with you,\" so you can \"ask them what they think, and read the expression on their face.\"",
-    "url": "https://x.com/coinbureau/status/2132631724756496878"
-  },
-  {
-    "id": "x-1797294202959-n9bwsy",
-    "source": "x",
-    "ts": "2026-12-15T00:23:22.959Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-15T00:18:21.000Z",
-    "reason": "Exploit involving banking data breach.",
-    "text": "⚠️ ALERT: Spain's largest payment processor Redsys, with over 28 MILLION users, confirms a cyberattack that put about 500,000 bank cards at risk.\n\nFull card numbers, expiry dates and security codes were reportedly stolen during Cyber Monday, per El País.\n\nBanking sources put the",
-    "url": "https://x.com/coinbureau/status/2132631308774064435",
-    "images": [
-      "https://pbs.twimg.com/media/HZigqt7aQAA6AH6.png",
-      "https://pbs.twimg.com/media/HZigsQKbYAAdUNM.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797294207759-9li161",
-    "source": "x",
-    "ts": "2026-12-15T00:23:27.759Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-15T00:14:00.000Z",
-    "reason": "Specific, verifiable partnership between banks using a stablecoin.",
-    "text": "NEWS: Korea's Kbank and Japan's SBI plan to move money between the two countries with a yen stablecoin.",
-    "url": "https://x.com/BSCNews/status/2132630214689845326",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797294726280-dnk4zz",
     "source": "x",
     "ts": "2026-12-15T00:32:06.280Z",
@@ -7871,5 +7823,50 @@
       "https://pbs.twimg.com/media/HZsKbQabMAAWZDV.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797456761836-crit9t",
+    "source": "x",
+    "ts": "2026-12-16T21:32:41.836Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-16T21:30:53.000Z",
+    "reason": "Notable institutional adoption with specific user availability.",
+    "text": "🚨 JUST IN: X Money is now available to all U.S. users, allowing them to pay, earn and spend directly on the platform.",
+    "url": "https://x.com/Cointelegraph/status/2133313944127168826",
+    "images": [
+      "https://pbs.twimg.com/media/HZsNuOsWUAAXZqm.jpg",
+      "https://pbs.twimg.com/media/HZsNuc5W0AAzpq0.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797456764887-lnqleu",
+    "source": "x",
+    "ts": "2026-12-16T21:32:44.887Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-16T21:29:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "NEW: Forbes Research Article Highlights Stellar, XRP and Sui's PQ Plans.\n\nA new articles from @forbes titled...\n\n\"How Top Tier Firms From Coinbase To BlackRock Are Racing To Save Crypto From An Existential Security Threat\"\n\n... flagged some 18 chains that are actively",
+    "url": "https://x.com/BSCNews/status/2133313467012845857"
+  },
+  {
+    "id": "x-1797456768314-7azsm6",
+    "source": "x",
+    "ts": "2026-12-16T21:32:48.314Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-16T21:24:23.000Z",
+    "reason": "No notable move in price, price is well within recent range.",
+    "text": "🚨 JUST IN: Elon Musk's SpaceX $SPCX is developing its own AI chip with Broadcom $AVGO, per Reuters.\n\nThe chip could reduce SpaceX's reliance on Nvidia.\n\nRight now, SpaceX has committed up to $51.3 BILLION to leasing Nvidia hardware.\n\nMusk even said in August that SpaceX would",
+    "url": "https://x.com/coinbureau/status/2133312307333902456"
   }
 ]
