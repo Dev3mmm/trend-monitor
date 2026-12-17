@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797393748904-pernoh",
-    "source": "x",
-    "ts": "2026-12-16T04:02:28.904Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T04:00:01.000Z",
-    "reason": "No notable move or specific action/event reported.",
-    "text": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms\n\nEthereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
-    "url": "https://x.com/DecryptMedia/status/2133049482380206415"
-  },
-  {
-    "id": "x-1797393752249-84mpbq",
-    "source": "x",
-    "ts": "2026-12-16T04:02:32.249Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T04:00:01.000Z",
-    "reason": "No notable move or specific news event described.",
-    "text": "The Big Short's Real-Life Inspiration: I Hedged Most of My Tech Stocks by Shorting Four Months Ago to Cut Risk\n\nInvestor Steve Eisman @realsteveeisman , one of the real-life figures portrayed in The Big Short, said in a November 23 interview with The Diary Of A CEO that he had",
-    "url": "https://x.com/WuBlockchain/status/2133049481079710152"
-  },
-  {
     "id": "x-1797393756684-iewhlf",
     "source": "x",
     "ts": "2026-12-16T04:02:36.684Z",
@@ -7821,5 +7795,34 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133662478651604992/img/EIFT0wqdbqZmu3D4.jpg"
     }
+  },
+  {
+    "id": "x-1797540777619-c352lf",
+    "source": "x",
+    "ts": "2026-12-17T20:52:57.619Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-17T20:35:16.000Z",
+    "reason": "No notable move in ETH, price is within its recent range.",
+    "text": "最近两天虽然价格的变化不是很大，但换手率变得非常高，很大得可能是 Coinbase 等交易所进行地址更换，因为我查了转移到交易所的 Bitcoin 数量，虽然并不能说少，但起码压力不算很大，在近期的数据来说算是比较温和的了。",
+    "url": "https://x.com/PhyrexNi/status/2133666110792978889"
+  },
+  {
+    "id": "x-1797540780952-j6y25t",
+    "source": "x",
+    "ts": "2026-12-17T20:53:00.952Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-17T20:48:00.000Z",
+    "reason": "New quantum cryptography implementation for privacy-enhanced blockchain.",
+    "text": "TODAY: Bittensor $TAO (@opentensor) is moving its chain to post-quantum keys.",
+    "url": "https://x.com/BSCNews/status/2133665536969982369",
+    "images": [],
+    "video": null
   }
 ]
