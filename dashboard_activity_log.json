@@ -1,59 +1,5 @@
 [
   {
-    "id": "x-1797341531025-xzps8g",
-    "source": "x",
-    "ts": "2026-12-15T13:32:11.025Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T13:30:22.000Z",
-    "reason": "Notable progress in validator migration affecting ETH staking.",
-    "text": "🔥 UPDATE: Lido’s validator migration surpasses 50%, with 4.2M $ETH migrated ahead of Ethereum’s post-quantum transition.",
-    "url": "https://x.com/Cointelegraph/status/2132830626554265998",
-    "images": [
-      "https://pbs.twimg.com/media/HZlWIjmXgAE_3oG.jpg",
-      "https://pbs.twimg.com/media/HZlWJhLW0AA2htd.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797341536413-55tilx",
-    "source": "x",
-    "ts": "2026-12-15T13:32:16.413Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T13:30:02.000Z",
-    "reason": "BNB Chain's development network launch indicates potential future changes to their mainnet.",
-    "text": "BNB Chain's 'New L1' Devnet-3 Is Live, Letting Existing Accounts Opt Into Post-Quantum Signing and Keep Their Address.\n\nBNB Chain calls the devnet \"highly unstable and subject to breaking changes,\" and says the New L1's public testnet and mainnet have not launched.",
-    "url": "https://x.com/DecryptMedia/status/2132830542286790738",
-    "images": [
-      "https://pbs.twimg.com/media/HZkuDvIXgAEeB3a.png",
-      "https://pbs.twimg.com/media/HZku2fpXoAAQZcT.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797341541034-zpo2xi",
-    "source": "x",
-    "ts": "2026-12-15T13:32:21.034Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-15T13:26:00.000Z",
-    "reason": "Specific data on a significant aspect of a major crypto project.",
-    "text": "DATA: 21.4 billion (58%) of the 36.9 billion $ADA in circulation is staked on @Cardano.",
-    "url": "https://x.com/BSCNews/status/2132829528221253641",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797341544286-cud7k1",
     "source": "x",
     "ts": "2026-12-15T13:32:24.286Z",
@@ -7800,5 +7746,53 @@
     "reason": "No notable move in crypto or relevant institutional actions.",
     "text": "🇺🇸🇨🇳 JUST IN: China and the US move to extend their trade truce again, seeking stable business conditions, Beijing says.",
     "url": "https://x.com/Cointelegraph/status/2133506761969529060"
+  },
+  {
+    "id": "x-1797503518978-degmm4",
+    "source": "x",
+    "ts": "2026-12-17T10:31:58.978Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T10:30:00.000Z",
+    "reason": "SEC clarification on DeFi lending pools not involving securities",
+    "text": "SEC Staff Says DeFi Lending Pools Meeting Its Conditions Don't Involve Securities Offerings.\n\nThe staff view, covers permissionless pools lending non-security crypto assets like bitcoin, so participants don't need to register those transactions.",
+    "url": "https://x.com/DecryptMedia/status/2133510012433502232",
+    "images": [
+      "https://pbs.twimg.com/media/HZu4eW8WEAAj-2E.png",
+      "https://pbs.twimg.com/media/HZu4gQBXcAE-hm8.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797503522317-i01wop",
+    "source": "x",
+    "ts": "2026-12-17T10:32:02.317Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 87,
+    "originTimestamp": "2026-12-17T09:04:51.000Z",
+    "reason": "No notable move or concrete information provided.",
+    "text": "Batteries make electricity cheaper.",
+    "url": "https://x.com/elonmusk/status/2133509053880086831"
+  },
+  {
+    "id": "x-1797503527356-excizy",
+    "source": "x",
+    "ts": "2026-12-17T10:32:07.356Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-17T10:25:00.000Z",
+    "reason": "One week BTC outflow is significant given its size and timing.",
+    "text": "🚨 DATA: 46,601 $BTC left exchanges in one week for the biggest 7-day outflow in a year, per CryptoQuant.",
+    "url": "https://x.com/BSCNews/status/2133508753806815452",
+    "images": [],
+    "video": null
   }
 ]
