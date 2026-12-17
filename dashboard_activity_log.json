@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797350553915-cl1kuc",
-    "source": "x",
-    "ts": "2026-12-15T16:02:33.915Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-15T15:58:42.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "Same AI trade. Opposite moves.🔥\n\nNVIDIA fell below $120 for the first time since May 2025, erasing more than 50% of its value since its October 6 record close of $239.24.\n\nMeanwhile, Oracle surged 9% to $107.68 after beating quarterly revenue and earnings expectations, driven by",
-    "url": "https://x.com/coinbureau/status/2132867958926172447"
-  },
-  {
-    "id": "x-1797350558504-fenfk6",
-    "source": "x",
-    "ts": "2026-12-15T16:02:38.504Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-15T15:55:30.000Z",
-    "reason": "Ledger reveals a critical vulnerability in Bitcoin Taproot, affecting multiple applications.",
-    "text": "Ledger Traces Bitcoin Taproot Key Flaw to Randomness Bug, Affecting Eight Apps",
-    "url": "https://x.com/DecryptMedia/status/2132867151996305679",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797351151062-xv9v9y",
     "source": "x",
     "ts": "2026-12-15T16:12:31.062Z",
@@ -7818,6 +7789,40 @@
     "url": "https://x.com/Cointelegraph/status/2133547931361824948",
     "images": [
       "https://pbs.twimg.com/media/HZviiPFXMAAU_yC.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797513154709-4kvhjn",
+    "source": "x",
+    "ts": "2026-12-17T13:12:34.709Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-17T13:06:00.000Z",
+    "reason": "Quantum-safe signature types on XRPL Ledger is a notable technological advancement in blockchain technology.",
+    "text": "🚨JUST IN: @XRPLF has successfully run four quantum-safe signature types on its XRP Ledger test network. $XRP",
+    "url": "https://x.com/BSCNews/status/2133549271718805946",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797513159750-kyaior",
+    "source": "x",
+    "ts": "2026-12-17T13:12:39.750Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Phyrex",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-17T13:03:32.000Z",
+    "reason": "The tweet discusses a specific trading strategy with notable financial figures, which is noteworthy.",
+    "text": "赚钱，什么是好的盈亏比？什么是坏的盈亏比？\n\n我最近考虑最多的就是赚钱的性价比。\n\n周一的时候我就公开表示自己在 40,000 美元的期权 Sell Put ，一直到周五到期，这个操作本身没有什么问题，但保证金是 14,000 多美元，而到期顺利的话，我的盈利是 300 多美元。",
+    "url": "https://x.com/PhyrexNi/status/2133548652706648518",
+    "images": [
+      "https://pbs.twimg.com/media/HZuiblUbsAEs931.jpg"
     ],
     "video": null
   }
