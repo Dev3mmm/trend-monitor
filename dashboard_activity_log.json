@@ -1,26 +1,5 @@
 [
   {
-    "id": "x-1797337957714-f5kt3b",
-    "source": "x",
-    "ts": "2026-12-15T12:32:37.714Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T12:30:01.000Z",
-    "reason": "Notable short position on a crypto asset on a major derivatives platform.",
-    "text": "Is shorting Anthropic too consensus?\n\n@farokh takes a 10x ANT short on Decrypt perps at about $126, betting it double-tops near the recent ~$128-129 high. Est. liquidation on screen: $135.33 -",
-    "url": "https://x.com/DecryptMedia/status/2132815441957691798",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2132576087271985152/vid/avc1/1280x720/J3--XDs0DsBiniie.mp4?tag=29",
-      "duration": 97,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132576087271985152/img/Ug8m1AryCjeaKKKj.jpg"
-    }
-  },
-  {
     "id": "x-1797337962070-yuq5cz",
     "source": "x",
     "ts": "2026-12-15T12:32:42.070Z",
@@ -7812,5 +7791,24 @@
     "reason": "Tweet is in Chinese and appears to be a meme or joke without providing any specific crypto-related news.",
     "text": "😂我最近 AI 用到 AI 都给我限流的程度了。昨天才续费了 500 美元 。",
     "url": "https://x.com/PhyrexNi/status/2133484728347222051"
+  },
+  {
+    "id": "x-1797498132289-2452i5",
+    "source": "x",
+    "ts": "2026-12-17T09:02:12.289Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T09:00:48.000Z",
+    "reason": "Notable comment on quantum cryptography algorithms.",
+    "text": "🚨 UPDATE:  Adam Back says proposed quantum ECDL algorithms offer no improvement over Pollard's rho at current key sizes.",
+    "url": "https://x.com/Cointelegraph/status/2133487566024286277",
+    "images": [
+      "https://pbs.twimg.com/media/HZurnjtXMAAzROn.png",
+      "https://pbs.twimg.com/media/HZuroZxXkAA0mr4.jpg"
+    ],
+    "video": null
   }
 ]
