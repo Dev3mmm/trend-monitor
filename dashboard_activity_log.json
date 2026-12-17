@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797392514030-galhcn",
-    "source": "x",
-    "ts": "2026-12-16T03:41:54.030Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T03:40:46.000Z",
-    "reason": "No notable move in token or stablecoin price, within the recent trading range.",
-    "text": "🇨🇦  NOW: Canada urges citizens to prepare for major digital disruptions to essential services, warning that AI will make cyber threats more frequent and widespread.",
-    "url": "https://x.com/Cointelegraph/status/2133044639481401788"
-  },
-  {
-    "id": "x-1797392516356-dyl3fe",
-    "source": "x",
-    "ts": "2026-12-16T03:41:56.356Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-16T03:39:00.000Z",
-    "reason": "On-chain data point indicating significant financial loss.",
-    "text": "DATA: @Avax has lost -$62.2 MILLION in RWAs in the past month, total supply falling -6.8%.",
-    "url": "https://x.com/BSCNews/status/2133044192829919388",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797393745824-er9neg",
-    "source": "x",
-    "ts": "2026-12-16T04:02:25.824Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T04:00:52.000Z",
-    "reason": "New post-quantum payment feature release in Zcash mainnet launch.",
-    "text": "🚨 TODAY: Zcash Foundation releases Zebra 8.0.0, which brings post-quantum transparent payments to Zcash when NU8 goes live on mainnet on Dec. 17.",
-    "url": "https://x.com/Cointelegraph/status/2133049694813077828",
-    "images": [
-      "https://pbs.twimg.com/media/HZodZJRXYAAGItX.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797393748904-pernoh",
     "source": "x",
     "ts": "2026-12-16T04:02:28.904Z",
@@ -7810,5 +7763,63 @@
       "https://pbs.twimg.com/media/HZxJbhIW8AAnJxn.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797540145053-8terw3",
+    "source": "x",
+    "ts": "2026-12-17T20:42:25.053Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T20:41:11.000Z",
+    "reason": "Bitcoin price has just surpassed the current 30-day high of $46,099.",
+    "text": "🚨 BREAKING: Bitcoin $BTC is back over $46,000.",
+    "url": "https://x.com/BSCNews/status/2133663822564991463",
+    "images": [
+      "https://pbs.twimg.com/media/HZxL7NCXQAASRl9.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797540148178-epq8fk",
+    "source": "x",
+    "ts": "2026-12-17T20:42:28.178Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T20:39:08.000Z",
+    "reason": "JPMorgan's outlook on bitcoin positions signals a significant shift in sentiment.",
+    "text": "🔥 INSIGHT: JPMorgan says bitcoin positioning is turning extremely bearish amid quantum fears.",
+    "url": "https://x.com/Cointelegraph/status/2133663308137836914",
+    "images": [
+      "https://pbs.twimg.com/media/HZxLd-FWIAA-xDU.jpg",
+      "https://pbs.twimg.com/media/HZxLeKzXUAAy-sz.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797540152931-gklgae",
+    "source": "x",
+    "ts": "2026-12-17T20:42:32.931Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-17T20:36:21.000Z",
+    "reason": "The tweet contains a significant policy shift from the UK Prime Minister regarding cryptocurrency regulations.",
+    "text": "🇬🇧 UK Prime Minister Andy Burnham now says Brits should keep \"hundreds of pounds\" in CASH at home in case AI cyberattacks hit the banks.\n\nDays earlier, asked if people should withdraw cash, he said: \"No, I'm not saying that.\"\n\nNow, asked by a scared caller on LBC, he says to keep",
+    "url": "https://x.com/coinbureau/status/2133662604396781663",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133662478651604992/vid/avc1/720x720/fi5xVJ8nDW6TlYTx.mp4?tag=29",
+      "duration": 103,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133662478651604992/img/EIFT0wqdbqZmu3D4.jpg"
+    }
   }
 ]
