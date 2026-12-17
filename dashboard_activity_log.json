@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797325337283-tk8k8v",
-    "source": "x",
-    "ts": "2026-12-15T09:02:17.283Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T09:01:00.000Z",
-    "reason": "No factual claim or specific event mentioned.",
-    "text": "BREAKING: Ripple's David Schwartz Promises to Reveal Satoshi's Identity.\n\n@Ripple CTO Emeritus @JoelKatz, architect of the @XRP Ledger, says four people created $BTC.\n\nHe says he will \"spill the beans\" and reveal the identity of one of them in just two days.",
-    "url": "https://x.com/BSCNews/status/2132762839765119307"
-  },
-  {
     "id": "x-1797325341542-efz1nj",
     "source": "x",
     "ts": "2026-12-15T09:02:21.542Z",
@@ -7847,6 +7834,25 @@
     "url": "https://x.com/Cointelegraph/status/2133415678161957065",
     "images": [
       "https://pbs.twimg.com/media/HZtqQFpWYAALBsM.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797481910135-b6yfb0",
+    "source": "x",
+    "ts": "2026-12-17T04:31:50.135Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T04:30:19.000Z",
+    "reason": "Potential security vulnerability in Bitcoin's encryption.",
+    "text": "🇨🇳 LATEST: A Chinese researcher says he used OpenAI's GPT-6.3 Astra to find a theoretical attack on the elliptic curve encryption behind Bitcoin, FT reports.",
+    "url": "https://x.com/Cointelegraph/status/2133419496656277636",
+    "images": [
+      "https://pbs.twimg.com/media/HZttt3kWYAAqRY6.jpg",
+      "https://pbs.twimg.com/media/HZttuUSWQAA4ZsC.jpg"
     ],
     "video": null
   }
