@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797395532589-yizbzr",
-    "source": "x",
-    "ts": "2026-12-16T04:32:12.589Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T04:30:55.000Z",
-    "reason": "Potential legal development impacting Tornado Cash and associated projects.",
-    "text": "🚨 UPDATE: A judge will rule on Jan. 8 on Tornado Cash developer Roman Storm's motion for acquittal, 17 months after his conviction, per Eleanor Terrett.",
-    "url": "https://x.com/Cointelegraph/status/2133057258682470567",
-    "images": [
-      "https://pbs.twimg.com/media/HZokRAJW8AAtXwJ.jpg",
-      "https://pbs.twimg.com/media/HZokRZiWIAAv8hY.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797395538634-hi9g2a",
-    "source": "x",
-    "ts": "2026-12-16T04:32:18.634Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-16T04:29:00.000Z",
-    "reason": "BitGo's support for SeiNetwork token staking signals institutional adoption potential.",
-    "text": "This is a Bigger Deal for $SEI Than it Looks...\n\nLeading crypto custodian @Bitgo now supports holding and staking of @SeiNetwork's token.\n\nBoring right...? Wrong.\n\nBitGo is THE gateway to institutional adoption. \n\nIts nearly 7,000 institutional clients can now gain direct",
-    "url": "https://x.com/BSCNews/status/2133056775515488583",
-    "images": [
-      "https://pbs.twimg.com/media/HZlzONhWoAAiS-P.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797395543937-f5hb4d",
     "source": "x",
     "ts": "2026-12-16T04:32:23.937Z",
@@ -7818,5 +7781,39 @@
     "url": "https://x.com/Cointelegraph/status/2133667528329285708",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797542020772-i5w1fa",
+    "source": "x",
+    "ts": "2026-12-17T21:13:40.772Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T21:11:45.000Z",
+    "reason": "Generic financial news not related to crypto market.",
+    "text": "🇺🇸 BREAKING: Over $2 TRILLION added to the US stock market today.\n\nThe S&amp;P 500 jumped 3.2%, its biggest gain since November 23, while the Nasdaq rose 4.1% and the Dow surged over 1,000 points.\n\nA week ago, over $2 TRILLION was wiped off US stocks a day after the Fed's rate hike.",
+    "url": "https://x.com/coinbureau/status/2133671515724075240"
+  },
+  {
+    "id": "x-1797542025827-pkc9t1",
+    "source": "x",
+    "ts": "2026-12-17T21:13:45.827Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-17T21:05:00.000Z",
+    "reason": "Notable exploit warning with potential impact on cryptocurrency security.",
+    "text": "WATCH: Quantum computers could one day break the signatures that protect your crypto. Sui $SUI (@SuiNetwork) shows how post-quantum signatures fix that. Learn how it works 👇",
+    "url": "https://x.com/BSCNews/status/2133669815412052440",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133608681652748288/vid/avc1/720x720/6PDrGvPesWBd7nI1.mp4?tag=16",
+      "duration": 67,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133608681652748288/img/RXsVgOPzY3rv_SJy.jpg"
+    }
   }
 ]
