@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797372154283-wmv4zu",
-    "source": "x",
-    "ts": "2026-12-15T22:02:34.283Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T22:00:23.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🚨️️️️️️ ALERT: Memory chip prices could plunge 12% in 2028 and another 30% in 2029 as supply outpaces demand, according to Omdia.",
-    "url": "https://x.com/Cointelegraph/status/2132958976186720285"
-  },
-  {
-    "id": "x-1797372786287-6fof4e",
-    "source": "x",
-    "ts": "2026-12-15T22:13:06.287Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-15T22:05:00.000Z",
-    "reason": "Mashreq becomes the first UAE bank to allow trading of major cryptocurrencies inside its banking app.",
-    "text": "NOW: Mashreq, one of the UAE's biggest banks, now lets customers trade $BTC inside its banking app.\n\nTrades start at $1, and $ETH, $SOL and $XRP are also available.",
-    "url": "https://x.com/BSCNews/status/2132960139825328514",
-    "images": [
-      "https://pbs.twimg.com/media/HZme0g5XQAASg5S.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797373949461-h7w0ih",
     "source": "x",
     "ts": "2026-12-15T22:32:29.461Z",
@@ -7804,6 +7773,41 @@
     "images": [
       "https://pbs.twimg.com/media/HZwchPSaUAAc8-L.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797528809773-8w3z9r",
+    "source": "x",
+    "ts": "2026-12-17T17:33:29.773Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T17:30:01.000Z",
+    "reason": "Crypto data leak could impact users' identities and financial transactions.",
+    "text": "🚨 BREAKING: Booking .com users' passports, national ID cards and verification selfies reportedly exposed in a major data breach.\n\nHackers allegedly accessed sensitive identity documents through an external verification provider, with Booking .com now notifying affected users.",
+    "url": "https://x.com/coinbureau/status/2133615712858231118",
+    "images": [
+      "https://pbs.twimg.com/media/HZwPMLdbAAATkmP.png",
+      "https://pbs.twimg.com/media/HZwPJzyasAA2lpb.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797528813804-a2tv8m",
+    "source": "x",
+    "ts": "2026-12-17T17:33:33.804Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-17T17:25:00.000Z",
+    "reason": "New use of a token with a notable cross-chain route.",
+    "text": "JUST IN: @0xPolygon's Agglayer $POL now has a route to Solana $SOL through @RomeProtocol.",
+    "url": "https://x.com/BSCNews/status/2133614450112623079",
+    "images": [],
     "video": null
   }
 ]
