@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797309705958-37ephz",
-    "source": "x",
-    "ts": "2026-12-15T04:41:45.958Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-15T04:32:38.000Z",
-    "reason": "Large liquidation event in crypto markets.",
-    "text": "🚨 JUST IN: Over $86M liquidated in one hour, nearly all longs, as bitcoin:native  fell below $45K.",
-    "url": "https://x.com/Cointelegraph/status/2132695303803515245",
-    "images": [
-      "https://pbs.twimg.com/media/HZja_RQWAAAlJJ1.jpg",
-      "https://pbs.twimg.com/media/HZjbEcfXwAA2xan.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797310960055-63cr2m",
-    "source": "x",
-    "ts": "2026-12-15T05:02:40.055Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-15T05:02:00.000Z",
-    "reason": "No notable financial news from a central bank affecting cryptocurrency markets.",
-    "text": "🇦🇺 HUGE: Australia's central bank sells nearly HALF its gold reserves for $4.7 BILLION, for the first time in almost 30 years.\n\nThe Reserve Bank of Australia sold 36 tonnes of gold, reducing its holdings from 80 to 44 tonnes.\n\nThe RBA says gold had become too volatile and less",
-    "url": "https://x.com/coinbureau/status/2132702692753412496"
-  },
-  {
-    "id": "x-1797310965081-pbcwsj",
-    "source": "x",
-    "ts": "2026-12-15T05:02:45.081Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T05:00:30.000Z",
-    "reason": "Trump Media Group sending large amounts of BTC to Binance is notable institutional activity.",
-    "text": "🚨 UPDATE: Trump Media has sent 600 BTC ($28.4M) to Binance over the past four days, 150 BTC each day, per Lookonchain.",
-    "url": "https://x.com/Cointelegraph/status/2132702315207414226",
-    "images": [
-      "https://pbs.twimg.com/media/HZjhc4CXwAA4L_K.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797310968349-yx8stw",
     "source": "x",
     "ts": "2026-12-15T05:02:48.349Z",
@@ -7860,5 +7810,49 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "⚡️ TODAY: Jim Cramer says the market is \"really oversold\" on the oscillator and could see some follow-through.",
     "url": "https://x.com/Cointelegraph/status/2133359061038973365"
+  },
+  {
+    "id": "x-1797468182634-ptjhi0",
+    "source": "x",
+    "ts": "2026-12-17T00:43:02.634Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 93,
+    "originTimestamp": "2026-12-16T23:09:37.000Z",
+    "reason": "No notable crypto-related event.",
+    "text": "From $920 to $93 on his monthly electricity bill – thanks to solar &amp; Powerwall",
+    "url": "https://x.com/elonmusk/status/2133361840352825719"
+  },
+  {
+    "id": "x-1797468185394-yy5bjg",
+    "source": "x",
+    "ts": "2026-12-17T00:43:05.394Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-17T00:35:14.000Z",
+    "reason": "No notable move or specific event related to cryptocurrency.",
+    "text": "🇺🇸 JUST IN: President Trump says he has approved Amazon and Microsoft as new signatories of the White House Accord on Super Intelligence.",
+    "url": "https://x.com/Cointelegraph/status/2133360333645287551"
+  },
+  {
+    "id": "x-1797468189996-h4fght",
+    "source": "x",
+    "ts": "2026-12-17T00:43:09.996Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-17T00:34:00.000Z",
+    "reason": "Notable increase in USDC supply on Injective, significant for stablecoin ecosystem.",
+    "text": "Supply of USDC on Injective Rips +500%\n\nThe total supply of @Circle's $USDC on @Injective has soared 5x in the past week.\n\nCurrently @USDC accounts for over 94% of stablecoins on $INJ, so take the data with a pinch of salt.\n\nAt time of writing, Injective is only the 27th biggest",
+    "url": "https://x.com/BSCNews/status/2133360023807910308",
+    "images": [
+      "https://pbs.twimg.com/media/HZqmOfVW8AAzN2o.jpg"
+    ],
+    "video": null
   }
 ]
