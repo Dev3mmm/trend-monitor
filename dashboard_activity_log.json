@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797340334898-7iohyb",
-    "source": "x",
-    "ts": "2026-12-15T13:12:14.898Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-15T13:06:00.000Z",
-    "reason": "On-chain data point with a specific and notable supply change.",
-    "text": "TODAY: $CAKE supply shrank by 241,000 tokens in the past week after @PancakeFi burns.",
-    "url": "https://x.com/BSCNews/status/2132824495325126921",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797340932995-8br487",
-    "source": "x",
-    "ts": "2026-12-15T13:22:12.995Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-15T13:19:00.000Z",
-    "reason": "The tweet discusses potential income for XRP holders from $RLUSD, but does not provide enough concrete information to be verified or judged as newsworthy.",
-    "text": "The $RLUSD stablecoin has become a MASSIVE source of income for @Ripple, but does that value flow to $XRP holders...?",
-    "url": "https://x.com/BSCNews/status/2132827766924141022",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797340936029-t3cid7",
-    "source": "x",
-    "ts": "2026-12-15T13:22:16.029Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-15T13:13:52.000Z",
-    "reason": "No factual claim or price mentioned.",
-    "text": "Bitcoin is on sale.",
-    "url": "https://x.com/saylor/status/2132826476613419419"
-  },
-  {
     "id": "x-1797340942566-o8ivgo",
     "source": "x",
     "ts": "2026-12-15T13:22:22.566Z",
@@ -7808,5 +7763,47 @@
       "https://pbs.twimg.com/media/HZuqjyQXYAAtXZk.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797502395668-5uokjz",
+    "source": "x",
+    "ts": "2026-12-17T10:13:15.668Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T10:12:02.000Z",
+    "reason": "Notable security incident involving hot wallets.",
+    "text": "🚨 JUST IN: @binance is moving funds out of $BNB Chain and Cardano $ADA hot wallets, hit in the October hack, today.",
+    "url": "https://x.com/BSCNews/status/2133505491682943425",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797502400533-mnzkqr",
+    "source": "x",
+    "ts": "2026-12-17T10:13:20.533Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T10:12:00.000Z",
+    "reason": "No notable move or breaking news related to crypto.",
+    "text": "🚨BREAKING: Microsoft 365 is down AGAIN, its 4th outage in 6 days.\n\nMicrosoft said it's \"investigating an issue\" blocking users from accessing multiple apps.\n\nLast month, a global Microsoft 365 outage took more than 24 hours to fix.",
+    "url": "https://x.com/coinbureau/status/2133505482883256787"
+  },
+  {
+    "id": "x-1797502405371-hmx6h3",
+    "source": "x",
+    "ts": "2026-12-17T10:13:25.371Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-17T10:03:12.000Z",
+    "reason": "No notable move or specific event, price is within recent range.",
+    "text": "Spot Trading Tournament Season 18 is here! \n\nTrade on Binance Spot for a chance to share up to 2,000,000 KITE in token vouchers, plus extra Sprint Rewards.\n\nJoin now 👉",
+    "url": "https://x.com/binance/status/2133503268772782352"
   }
 ]
