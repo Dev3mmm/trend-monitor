@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1797346908918-6edl2k",
-    "source": "x",
-    "ts": "2026-12-15T15:01:48.918Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T15:00:52.000Z",
-    "reason": "Ethereum plans a significant security upgrade through validator migration.",
-    "text": "🔥 UPDATE: Ethereum plans a three-phase validator migration to post-quantum security, per Ethlabs's Barnabé Monnot.",
-    "url": "https://x.com/Cointelegraph/status/2132853401943748659",
-    "images": [
-      "https://pbs.twimg.com/media/HZlq3GUWQAE0BVF.png",
-      "https://pbs.twimg.com/media/HZlq3WEWYAAaslX.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797347538937-9ch4lg",
-    "source": "x",
-    "ts": "2026-12-15T15:12:18.937Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-15T15:04:00.000Z",
-    "reason": "Bitcoin's price below its 200-week average is a significant on-chain data point.",
-    "text": "🚨JUST IN: @saylor says \"Bitcoin is on sale\" as $BTC trades 33% below its 200-week average.",
-    "url": "https://x.com/BSCNews/status/2132854192775544852",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797347541528-2kthe7",
-    "source": "x",
-    "ts": "2026-12-15T15:12:21.528Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-15T15:02:51.000Z",
-    "reason": "No notable move or specific event is clearly described.",
-    "text": "Crypto Selloff, OpenAI Skydive, ANT Unlocks and Vitalik’s Latest PQAI Update",
-    "url": "https://x.com/DecryptMedia/status/2132853901770494459"
-  },
-  {
     "id": "x-1797348153598-pyiwwo",
     "source": "x",
     "ts": "2026-12-15T15:22:33.598Z",
@@ -7812,6 +7764,57 @@
     "text": "DATA: Real-world asset transfers on @StellarOrg $XLM are up 98% in 30 days to $1.24 billion, per rwa.​xyz.",
     "url": "https://x.com/BSCNews/status/2133534422964023623",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797510122182-qzadz4",
+    "source": "x",
+    "ts": "2026-12-17T12:22:02.182Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T12:21:00.000Z",
+    "reason": "Notable institution giving regulatory score to a cryptocurrency.",
+    "text": "JUST IN: @SPGlobal gives Ethereum $ETH the top score in its blockchain risk assessment.",
+    "url": "https://x.com/BSCNews/status/2133537946137743728",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797510125524-585pz3",
+    "source": "x",
+    "ts": "2026-12-17T12:22:05.524Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T12:20:08.000Z",
+    "reason": "EU sanctions against crypto firms and payment networks linked to Russia.",
+    "text": "🇪🇺 NEW: EU adopts its 22nd sanctions package against Russia, targeting KuCoin and A7-linked crypto payment networks.\n\nThe measures also target seven crypto mining firms and MBANK, one of Kyrgyzstan’s largest banks.",
+    "url": "https://x.com/Cointelegraph/status/2133537728352370694",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797510128759-yr8e1r",
+    "source": "x",
+    "ts": "2026-12-17T12:22:08.759Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-17T12:15:00.000Z",
+    "reason": "Crypto exchange incident affecting user services.",
+    "text": "Telos Temporarily Takes Some EVM Services and Liquidity Offline After a Security Incident.\n\nIt says block production continued without interruption and Telos Zero services remain fully operational, with all affected EVM services and liquidity expected back within 24 hours.",
+    "url": "https://x.com/DecryptMedia/status/2133536438855540804",
+    "images": [
+      "https://pbs.twimg.com/media/HZvMPLJWsAAuRHM.png",
+      "https://pbs.twimg.com/media/HZvN-KxXwAEsl6t.jpg"
+    ],
     "video": null
   }
 ]
