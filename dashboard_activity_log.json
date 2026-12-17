@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1797366146822-nw3828",
-    "source": "x",
-    "ts": "2026-12-15T20:22:26.822Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T20:20:00.000Z",
-    "reason": "Notable partnership involving a meme coin and a new project.",
-    "text": "🚨 BREAKING: PROM (@prom_io) is teaming up with DogeOS (@DogeOS) to build AI agent payments on $DOGE.",
-    "url": "https://x.com/BSCNews/status/2132933714657075396",
-    "images": [
-      "https://pbs.twimg.com/media/HZmrQ2jW0AADusa.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797366763678-a6weoa",
-    "source": "x",
-    "ts": "2026-12-15T20:32:43.678Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Phyrex",
-    "ageMin": 34,
-    "originTimestamp": "2026-12-15T19:58:20.000Z",
-    "reason": "Unusually high trading volume without clear information, significant order book activity.",
-    "text": "今天的换手率又在大幅提升了，而且确实是没有什么明显信息的情况下，而且从昨天的 bitcoin:native 现货 ETF 来看，也是处于净流出的状态，但我今天看了 Binance 和 Coinbase 的订单簿，可以发现在 38,000 美元到 41,000 美元之间，这两个交易所一共有 2.66亿美元的买单。",
-    "url": "https://x.com/PhyrexNi/status/2132936457937621458",
-    "images": [
-      "https://pbs.twimg.com/media/HZm2ZAKbAAA4tbs.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797366767033-zjki9c",
-    "source": "x",
-    "ts": "2026-12-15T20:32:47.033Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T20:30:20.000Z",
-    "reason": "No notable move in crypto prices or adoption event mentioned.",
-    "text": "⚡️ LATEST: Leading firms are 7x more likely than typical companies to regularly use AI agents for browser or computer tasks, according to OpenAI.",
-    "url": "https://x.com/Cointelegraph/status/2132936315431735595"
-  },
-  {
     "id": "x-1797366770531-ji44jr",
     "source": "x",
     "ts": "2026-12-15T20:32:50.531Z",
@@ -7779,5 +7730,53 @@
     "reason": "The tweet is about EU fines TikTok, not directly related to cryptocurrency or blockchain technology.",
     "text": "EU Fines TikTok €1.91 Billion Over Its Addictive Design, Says It Must Disable Infinite Scroll.\n\nThe Commission says TikTok breached the Digital Services Act by failing to assess and mitigate the well-being risks of its design, with an action plan due by the end of May 2027.",
     "url": "https://x.com/DecryptMedia/status/2133596834371170633"
+  },
+  {
+    "id": "x-1797525177836-as08jl",
+    "source": "x",
+    "ts": "2026-12-17T16:32:57.836Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T16:31:00.000Z",
+    "reason": "JPMorgan's statement about recession risk significantly deviates from typical market expectations.",
+    "text": "🚨 JUST IN: @jpmorgan says stocks are pricing in almost DOUBLE the recession risk that economists expect.",
+    "url": "https://x.com/BSCNews/status/2133600861016166875",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797525181144-qdv4ps",
+    "source": "x",
+    "ts": "2026-12-17T16:33:01.144Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-17T16:28:15.000Z",
+    "reason": "Ethereum Foundation mentions a new potential threat to Bitcoin's cryptography.",
+    "text": "Ethereum Foundation Found a 'Much More Devastating Attack' on Bitcoin's Cryptography",
+    "url": "https://x.com/DecryptMedia/status/2133600168981168333",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797525184401-wzz34a",
+    "source": "x",
+    "ts": "2026-12-17T16:33:04.401Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-17T16:26:58.000Z",
+    "reason": "Important legislative move impacting crypto's legal landscape.",
+    "text": "🚨 BREAKING: The House overrides Trump's veto of the Epstein files bill, 415-5. It now goes to the Senate.",
+    "url": "https://x.com/BSCNews/status/2133599847542669751",
+    "images": [],
+    "video": null
   }
 ]
