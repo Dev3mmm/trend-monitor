@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1797343943339-q1o2po",
-    "source": "x",
-    "ts": "2026-12-15T14:12:23.339Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-15T14:04:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "DATA: Locked $ICP on @dfinity's Internet Computer makes up 43.5% of the circulating supply, with 750,000 ICP added over the past month.",
-    "url": "https://x.com/BSCNews/status/2132839091658269033"
-  },
-  {
-    "id": "x-1797344526896-bipige",
-    "source": "x",
-    "ts": "2026-12-15T14:22:06.896Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-15T14:15:06.000Z",
-    "reason": "Notable institutional partnership with significant potential impact on blockchain adoption.",
-    "text": "🇺🇸 JUST IN: Chainlink partners with NYSE to bring real-time market data for $30T in US stocks and ETFs to 70+ blockchains.",
-    "url": "https://x.com/Cointelegraph/status/2132841884527579452",
-    "images": [
-      "https://pbs.twimg.com/media/HZlgY02W0AAwZ7D.jpg",
-      "https://pbs.twimg.com/media/HZlgZA9XgAAF67f.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797345150415-x8573c",
-    "source": "x",
-    "ts": "2026-12-15T14:32:30.415Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T14:30:31.000Z",
-    "reason": "Major institutional announcement with significant cryptographic implications",
-    "text": "Blockchains representing around 91% of non-stablecoin market capitalization have outlined post-quantum plans.\n\nDiscover how major networks are preparing for the next generation of computing 👇",
-    "url": "https://x.com/binance/status/2132845766913753309",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797345153749-i1nz7t",
     "source": "x",
     "ts": "2026-12-15T14:32:33.749Z",
@@ -7804,5 +7756,59 @@
     "reason": "No notable move or specific event described.",
     "text": "So how is @Ripple preparing the $XRP Ledger for the age of quantum technology? Is it enough?\n\nFind out now:",
     "url": "https://x.com/BSCNews/status/2133518820828684501"
+  },
+  {
+    "id": "x-1797507148198-q9s9j3",
+    "source": "x",
+    "ts": "2026-12-17T11:32:28.198Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T11:30:18.000Z",
+    "reason": "Significant increase in user base for a prominent token.",
+    "text": "🔥 UPDATE: TRON surpasses 421 million total accounts, adding 1 million in just five days, says Justin Sun.",
+    "url": "https://x.com/Cointelegraph/status/2133525189514121559",
+    "images": [
+      "https://pbs.twimg.com/media/HZvN19KXwAAmp-v.jpg",
+      "https://pbs.twimg.com/media/HZvN2WoWsAA7iA1.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797507152786-mb470b",
+    "source": "x",
+    "ts": "2026-12-17T11:32:32.786Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T11:30:02.000Z",
+    "reason": "Notable upgrade and shift to post-quantum cryptography in the Zcash network.",
+    "text": "Zcash Switches On Quantum-Resistant Transparent Addresses With Network Upgrade 8.\n\nZcash calls NU8, now live on mainnet, \"the start of a fully post-quantum Zcash,\" and the upgrade also disables new Sapling deposits and lets holders voluntarily remove ZEC from circulation.",
+    "url": "https://x.com/DecryptMedia/status/2133525119637012828",
+    "images": [
+      "https://pbs.twimg.com/media/HZu40l5XgAAejfG.png",
+      "https://pbs.twimg.com/media/HZvCw9IXMAAc2R9.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797507155937-v2eizv",
+    "source": "x",
+    "ts": "2026-12-17T11:32:35.937Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-17T11:23:49.000Z",
+    "reason": "On-chain data point showing significant increase in Bitcoin transaction volume.",
+    "text": "DATA: Bitcoin ($BTC) is processing around 640,000 transactions a day this week, up 16%.",
+    "url": "https://x.com/BSCNews/status/2133523558014025867",
+    "images": [],
+    "video": null
   }
 ]
