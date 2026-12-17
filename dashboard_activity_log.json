@@ -1,66 +1,5 @@
 [
   {
-    "id": "x-1797351151062-xv9v9y",
-    "source": "x",
-    "ts": "2026-12-15T16:12:31.062Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-15T16:07:36.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "November 2026 Exchange Spot Volume Report: total $532.9 billion, MoM decreased 14.5%\n\nAccording to WuBlockchain data, spot trading volume across 14 major exchanges totaled $532.9 billion in November 2026, down 14.5% MoM from $623.6 billion in October. Binance ranked first with",
-    "url": "https://x.com/WuBlockchain/status/2132870197875032495"
-  },
-  {
-    "id": "x-1797351155601-a9jm8w",
-    "source": "x",
-    "ts": "2026-12-15T16:12:35.601Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-15T16:07:00.000Z",
-    "reason": "Iran's parliament takes action on cryptocurrency miners.",
-    "text": "🇮🇷TODAY: Iran's parliament passed a vote to take $BTC and other crypto from illegal miners",
-    "url": "https://x.com/BSCNews/status/2132870045189677358",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797351801590-j05huq",
-    "source": "x",
-    "ts": "2026-12-15T16:23:21.590Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-15T16:20:00.000Z",
-    "reason": "Generic market noise.",
-    "text": "🇺🇸HUGE: More than $600,000,000,000 wiped out from the US stock market in the past hour.",
-    "url": "https://x.com/coinbureau/status/2132873317036285996"
-  },
-  {
-    "id": "x-1797351806078-5jn552",
-    "source": "x",
-    "ts": "2026-12-15T16:23:26.078Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-15T16:17:25.000Z",
-    "reason": "Development of a new quantum-resistant Bitcoin wallet",
-    "text": "JUST IN: Developer Peter Rizun demos a post-quantum Bitcoin wallet that runs on a $5 chip 👀\n\nIt signs in a fraction of a second and recovers from a 12-word seed.",
-    "url": "https://x.com/BitcoinMagazine/status/2132872669242831047",
-    "images": [
-      "https://pbs.twimg.com/media/HZl8Y0rWIAAOeHh.jpg",
-      "https://pbs.twimg.com/media/HZl8Y0mWkAAHRsq.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797351809358-hri1jt",
     "source": "x",
     "ts": "2026-12-15T16:23:29.358Z",
@@ -7825,5 +7764,72 @@
       "https://pbs.twimg.com/media/HZuiblUbsAEs931.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797513725530-mti35t",
+    "source": "x",
+    "ts": "2026-12-17T13:22:05.530Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T13:21:00.000Z",
+    "reason": "Notable change in governance structure for the Peaq token.",
+    "text": "🚨JUST IN: @peaq begins its switch to a smaller group of Trust Validators that will also check the work of robots and machines. $PEAQ",
+    "url": "https://x.com/BSCNews/status/2133553045891874958",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797513728646-f6mb8t",
+    "source": "x",
+    "ts": "2026-12-17T13:22:08.646Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T13:20:12.000Z",
+    "reason": "Notable historical reflection on crypto investment psychology.",
+    "text": "🔥 NEW: CZ reflects on Bitcoin buyers' mindset who accumulated at $3,700 in 2018, when $BTC had fallen from $20,000.",
+    "url": "https://x.com/Cointelegraph/status/2133552843491582387",
+    "images": [
+      "https://pbs.twimg.com/media/HZvm__gWYAE89X9.png",
+      "https://pbs.twimg.com/media/HZvnAN3XkAAdrIc.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797513732138-ttqbq5",
+    "source": "x",
+    "ts": "2026-12-17T13:22:12.138Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T13:20:10.000Z",
+    "reason": "Cyberattack impacting retirement plans involving Bitcoin fixes.",
+    "text": "JUST IN: 🇺🇸 401(k) giant Principal Financial confirms \"a cyberattack\" locked 11.3 million workers out of their retirement plans for 12 days\n\nThe CEO says \"there are signs that AI was involved.\"\n\nBitcoin fixes this.",
+    "url": "https://x.com/BitcoinMagazine/status/2133552838395777119",
+    "images": [
+      "https://pbs.twimg.com/media/HZvmKwTXQAE5dnw.jpg",
+      "https://pbs.twimg.com/media/HZvmzieX0AASuba.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797513735371-r2y9tb",
+    "source": "x",
+    "ts": "2026-12-17T13:22:15.371Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-17T13:15:00.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "Microsoft Says It's Investigating an Issue That May Be Blocking Access to Multiple 365 Apps.\n\nMicrosoft's 365 status account said affected users may encounter repeated login prompts or HTTP 503 errors, and referred to incident MO1596765 in the admin center for details.",
+    "url": "https://x.com/DecryptMedia/status/2133551537020715411"
   }
 ]
