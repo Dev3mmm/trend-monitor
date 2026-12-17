@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1797325341542-efz1nj",
-    "source": "x",
-    "ts": "2026-12-15T09:02:21.542Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T09:00:42.000Z",
-    "reason": "Liquidation of a significant ETH position with detailed information.",
-    "text": "🚨 WHALE ALERT: An $ETH whale has been liquidated for over 62,193 $ETH this year, including liquidation of 5,205 $ETH today.\n\nThe whale still has 23,212 $ETH in collateral with liquidation prices at $1,305.66 and $1,350.92.",
-    "url": "https://x.com/Cointelegraph/status/2132762762623238515",
-    "images": [
-      "https://pbs.twimg.com/media/HZkYbNHX0AA_RNp.jpg",
-      "https://pbs.twimg.com/media/HZkYbf1XgAA8d8I.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797325345565-k7omx8",
     "source": "x",
     "ts": "2026-12-15T09:02:25.565Z",
@@ -7853,6 +7834,24 @@
     "images": [
       "https://pbs.twimg.com/media/HZttt3kWYAAqRY6.jpg",
       "https://pbs.twimg.com/media/HZttuUSWQAA4ZsC.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797482517097-lw19ut",
+    "source": "x",
+    "ts": "2026-12-17T04:41:57.097Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-17T04:33:00.000Z",
+    "reason": "New cross-chain support for Monad on Axelar integrating with multiple chains.",
+    "text": "Axelar Brings Monad to 40+ Other Chains.\n\n@axelar has just announced support for the @Monad L1 blockchain.\n\nFollowing the integration, users can now swap between $MON and some 40+ other networks, including @Avax, $XRP Ledger, @StellarOrg and @SuiNetwork.",
+    "url": "https://x.com/BSCNews/status/2133420170081177937",
+    "images": [
+      "https://pbs.twimg.com/media/HZqfqHbXwAE8igg.jpg"
     ],
     "video": null
   }
