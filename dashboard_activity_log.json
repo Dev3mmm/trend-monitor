@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797374669923-2n53np",
-    "source": "x",
-    "ts": "2026-12-15T22:44:29.923Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T22:42:46.000Z",
-    "reason": "No factual claim or specific action/event mentioned.",
-    "text": "🔥 BIG: Strategy has lowered its BTC floor by 36% through active capital management since May 2026.",
-    "url": "https://x.com/Cointelegraph/status/2132969645762101579"
-  },
-  {
-    "id": "x-1797374673090-3tm3z5",
-    "source": "x",
-    "ts": "2026-12-15T22:44:33.090Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T22:42:29.000Z",
-    "reason": "No concrete or specific event or price mentioned.",
-    "text": "NEW: Governments in 24 states have been hacked, as well as 532 servers in 56 countries, while Bitcoin remains safe.\n\nBMTV Analyst Sean Hagan says \"This might just be the most asymmetric moment in this asset's history, and the narrative has it just totally backwards.\" 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2132969572064235768"
-  },
-  {
-    "id": "x-1797374675319-ut5yv3",
-    "source": "x",
-    "ts": "2026-12-15T22:44:35.319Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-15T22:33:15.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-    "url": "https://x.com/DecryptMedia/status/2132967248478302588"
-  },
-  {
     "id": "x-1797375119370-th0w7b",
     "source": "x",
     "ts": "2026-12-15T22:51:59.370Z",
@@ -7806,5 +7767,52 @@
     "url": "https://x.com/BSCNews/status/2133617469961179239",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797529956957-0romza",
+    "source": "x",
+    "ts": "2026-12-17T17:52:36.957Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T17:50:00.000Z",
+    "reason": "Notable regulatory development allowing major banks to handle stablecoins.",
+    "text": "Japan's 3 Biggest Banks May Soon Be Cleared to Handle Stablecoins\n\nJapan's Financial Services Agency (@JFSA_en) is leaning toward letting MUFG, SMBC, and Mizuho trade and hold stablecoins for customers, according to a NADA News report citing several sources.\n\nNo bank holds that",
+    "url": "https://x.com/BSCNews/status/2133620741761364364",
+    "images": [
+      "https://pbs.twimg.com/media/HZv_1FbW4AAz4q2.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797529960803-mg6id9",
+    "source": "x",
+    "ts": "2026-12-17T17:52:40.803Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Phyrex",
+    "ageMin": 103,
+    "originTimestamp": "2026-12-17T16:09:28.000Z",
+    "reason": "Notable institutional preference shift with specific reference to ETH and Bitcoin.",
+    "text": "最近两天现货 ETF 的数据再次证明了投资者对 ethereum:native 的偏爱，当然这可能只是暂时的，可能是因为 ETH 跌的更多导致更多投资者愿意抄底 ETH 也说不好，但确实从数据来看，贝莱德的投资者在抛售 bitcoin:native 的同时，要么就是保留手中的 ETH ，要么就是继续买入 ETH 。",
+    "url": "https://x.com/PhyrexNi/status/2133620223681191949",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797529963309-5fij4x",
+    "source": "x",
+    "ts": "2026-12-17T17:52:43.309Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coinbase 🛡️",
+    "ageMin": 42,
+    "originTimestamp": "2026-12-17T17:10:04.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "No wallet ever looked this good.\n\nMeet Neon, the new design behind Coinbase Wallet.\n\nOpen the app and see it for yourself.",
+    "url": "https://x.com/coinbase/status/2133619915990925668"
   }
 ]
