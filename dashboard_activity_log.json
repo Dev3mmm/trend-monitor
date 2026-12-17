@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797337301540-xyioro",
-    "source": "x",
-    "ts": "2026-12-15T12:21:41.540Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-15T12:17:00.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "Satoshi Nakamoto holds roughly 1,100,000 $BTC.\n\nTheir stacks were worth nearly $140 BILLION at all-time highs.",
-    "url": "https://x.com/BSCNews/status/2132812164003954999"
-  },
-  {
-    "id": "x-1797337951963-wtvjq1",
-    "source": "x",
-    "ts": "2026-12-15T12:32:31.963Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T12:30:18.000Z",
-    "reason": "Security flaw affecting multiple cryptocurrencies.",
-    "text": "🚨 UPDATE: Ledger confirms a now-patched security flaw that could expose private keys, affecting Bitcoin Taproot and other apps.",
-    "url": "https://x.com/Cointelegraph/status/2132815510932713807",
-    "images": [
-      "https://pbs.twimg.com/media/HZlIZAgXcAA7I2g.png",
-      "https://pbs.twimg.com/media/HZlIZdzW0AAE3kR.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797337957714-f5kt3b",
     "source": "x",
     "ts": "2026-12-15T12:32:37.714Z",
@@ -7813,6 +7781,35 @@
     "ageMin": 2,
     "originTimestamp": "2026-12-17T08:49:32.000Z",
     "reason": "Tweet is in Chinese and lacks concrete, specific information.",
+    "text": "😂我最近 AI 用到 AI 都给我限流的程度了。昨天才续费了 500 美元 。",
+    "url": "https://x.com/PhyrexNi/status/2133484728347222051"
+  },
+  {
+    "id": "x-1797497698286-gveuqx",
+    "source": "x",
+    "ts": "2026-12-17T08:54:58.286Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-17T08:50:00.000Z",
+    "reason": "Notable institutional holding of a significant amount of XRP tokens.",
+    "text": "🚨UPDATE: @evernorthxrp now holds more than 500,000,000 $XRP tokens.",
+    "url": "https://x.com/BSCNews/status/2133484846345330822",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797497701605-rhbpve",
+    "source": "x",
+    "ts": "2026-12-17T08:55:01.605Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-17T08:49:32.000Z",
+    "reason": "Tweet is in Chinese and appears to be a meme or joke without providing any specific crypto-related news.",
     "text": "😂我最近 AI 用到 AI 都给我限流的程度了。昨天才续费了 500 美元 。",
     "url": "https://x.com/PhyrexNi/status/2133484728347222051"
   }
