@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1797393756684-iewhlf",
-    "source": "x",
-    "ts": "2026-12-16T04:02:36.684Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-16T03:52:40.000Z",
-    "reason": "The tweet is about a data breach but lacks specific details to verify or quantify the news.",
-    "text": "🇺🇸 BREAKING: MetLife, $MET, confirms a major data breach exposing customer information across its US Group Benefits portals.\n\nThe insurance giant detected the cybersecurity incident on November 18 and temporarily took affected systems offline for less than 24 hours.\n\nMetLife has",
-    "url": "https://x.com/coinbureau/status/2133047632226574563",
-    "images": [
-      "https://pbs.twimg.com/media/HZobVwAbMAAqbxa.jpg",
-      "https://pbs.twimg.com/media/HZobX5sa8AAfIoM.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797394371377-e61d8q",
-    "source": "x",
-    "ts": "2026-12-16T04:12:51.377Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-16T04:05:00.000Z",
-    "reason": "Specific institutional partnership and support for a new token.",
-    "text": "LISTINGS: @GenLayer's new $GEN token receives launch support from @kucoincom, @krakenfx and @aeroxyz.",
-    "url": "https://x.com/BSCNews/status/2133050736145498523",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797395532589-yizbzr",
     "source": "x",
     "ts": "2026-12-16T04:32:12.589Z",
@@ -7822,6 +7787,35 @@
     "reason": "New quantum cryptography implementation for privacy-enhanced blockchain.",
     "text": "TODAY: Bittensor $TAO (@opentensor) is moving its chain to post-quantum keys.",
     "url": "https://x.com/BSCNews/status/2133665536969982369",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797541436494-va0dm7",
+    "source": "x",
+    "ts": "2026-12-17T21:03:56.494Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T21:02:55.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🎙️ Could Bitcoin crash even further as quantum fears and security concerns shake the crypto market?\n\nCoinbase (@coinbase) Head of Exchanges Luuk Strijers (@LStrijers) explains what is driving the latest market meltdown, why more crypto hacks could be inevitable, how AI is",
+    "url": "https://x.com/Cointelegraph/status/2133669293426618488"
+  },
+  {
+    "id": "x-1797541439206-n1kusv",
+    "source": "x",
+    "ts": "2026-12-17T21:03:59.206Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-17T20:55:55.000Z",
+    "reason": "Price outside recent range suggests potential significant movement.",
+    "text": "🚨 UPDATE: Bitcoin faces mounting pressure as US 10-year Treasury yields approach 5% and a stronger dollar makes safer, income-generating assets more attractive, per Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2133667528329285708",
     "images": [],
     "video": null
   }
