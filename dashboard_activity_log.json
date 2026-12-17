@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1797333145085-5jhrzl",
-    "source": "x",
-    "ts": "2026-12-15T11:12:25.085Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-15T11:09:00.000Z",
-    "reason": "An on-chain data point revealing a security flaw in a popular cryptocurrency wallet.",
-    "text": "TODAY: @Ledger traced its $BTC Taproot flaw to random numbers that were not fully random.",
-    "url": "https://x.com/BSCNews/status/2132795051960893845",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797333725453-87jedz",
-    "source": "x",
-    "ts": "2026-12-15T11:22:05.453Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-15T11:12:15.000Z",
-    "reason": "Notable criminal activity involving cryptocurrency victims.",
-    "text": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-    "url": "https://x.com/DecryptMedia/status/2132795868923236475",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797334336895-9dncgy",
-    "source": "x",
-    "ts": "2026-12-15T11:32:16.895Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T11:30:18.000Z",
-    "reason": "Notable regulatory move involving crypto and electricity usage in Iran.",
-    "text": "🇮🇷 JUST IN: Iran’s parliament approves a provision to confiscate crypto mined illegally using public electricity.",
-    "url": "https://x.com/Cointelegraph/status/2132800411018961340",
-    "images": [
-      "https://pbs.twimg.com/media/HZk6prJWMAAZGp-.png",
-      "https://pbs.twimg.com/media/HZk6qg2W8AAByyc.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797334339254-khcg1s",
     "source": "x",
     "ts": "2026-12-15T11:32:19.254Z",
@@ -7820,6 +7769,55 @@
     "url": "https://x.com/BSCNews/status/2133452634002792744",
     "images": [
       "https://pbs.twimg.com/media/HZqZ55fWgAAi-RY.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797490927859-6mc4la",
+    "source": "x",
+    "ts": "2026-12-17T07:02:07.859Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-17T07:01:35.000Z",
+    "reason": "Notable outflows from US Bitcoin ETFs led by Fidelity's FBTC",
+    "text": "U.S. Bitcoin and Ether ETFs See $294 Million in Outflows, Led by Fidelity’s FBTC\n\nAccording to SoSoValue, U.S. spot Bitcoin ETFs recorded $282 million in net outflows on December 16, led by Fidelity’s FBTC with $138 million. FBTC is the second-largest U.S. spot Bitcoin ETF by",
+    "url": "https://x.com/WuBlockchain/status/2133457562251268588",
+    "images": [
+      "https://pbs.twimg.com/media/HZuQVghbkAA7Y50.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797490930916-km9s6i",
+    "source": "x",
+    "ts": "2026-12-17T07:02:10.916Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T07:01:00.000Z",
+    "reason": "No notable move, price is well within its recent range.",
+    "text": "🚨HORRIFIC: 111 crypto protocols have shut down in 2026 so far.",
+    "url": "https://x.com/BSCNews/status/2133457415781978323"
+  },
+  {
+    "id": "x-1797490934415-vgzsem",
+    "source": "x",
+    "ts": "2026-12-17T07:02:14.415Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T07:00:29.000Z",
+    "reason": "Bitcoin's price is below its recent range, indicating a potential new buy signal.",
+    "text": "🚨 UPDATE: Bitcoin's $40K buy wall is now its largest in four months, with more large buyers stacking bids as the price drops, per @glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2133457287196885061",
+    "images": [
+      "https://pbs.twimg.com/media/HZuQGD_XUAAhIoH.jpg"
     ],
     "video": null
   }
