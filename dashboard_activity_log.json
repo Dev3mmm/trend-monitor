@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797327117381-vvaekr",
-    "source": "x",
-    "ts": "2026-12-15T09:31:57.381Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T09:30:01.000Z",
-    "reason": "Trump Media's BTC donation is a notable bank or institution interaction with crypto.",
-    "text": "🚨BEARISH: Trump Media has sent 150 $BTC to @Binance every day for 4 straight days. Total 600 $BTC.",
-    "url": "https://x.com/BSCNews/status/2132770143138697443",
-    "images": [
-      "https://pbs.twimg.com/media/HZkV_UDX0AAJUN8.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797327119345-uxe638",
-    "source": "x",
-    "ts": "2026-12-15T09:31:59.345Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T09:30:00.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "Putin Tells G20 Russia's War in Ukraine Is \"Not an Invasion,\" Drawing Rebukes From European Leaders.\n\n\"How many soldiers from Russia do you intend to sacrifice for this senseless war?\" Germany's Friedrich Merz asked Sergei Lavrov, who attended in Putin's place.",
-    "url": "https://x.com/DecryptMedia/status/2132770136700719364"
-  },
-  {
     "id": "x-1797327766625-pz1byn",
     "source": "x",
     "ts": "2026-12-15T09:42:46.625Z",
@@ -7860,5 +7829,37 @@
     "url": "https://x.com/BSCNews/status/2133429984694018559",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797484981327-mzkm9s",
+    "source": "x",
+    "ts": "2026-12-17T05:23:01.327Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T05:21:55.000Z",
+    "reason": "Specific and notable institutional move in a new market.",
+    "text": "🇺🇦 NOW: Binance plans to launch a local exchange in Ukraine and apply for a license once the country's crypto law takes effect in July 2027, Forbes Ukraine reports.",
+    "url": "https://x.com/Cointelegraph/status/2133432480451453125",
+    "images": [
+      "https://pbs.twimg.com/media/HZt5iDHWIAABjTM.jpg",
+      "https://pbs.twimg.com/media/HZt5iPEXoAAzMo0.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797484984156-n3ltjs",
+    "source": "x",
+    "ts": "2026-12-17T05:23:04.156Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T05:19:58.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "🇳🇿 BREAKING: New Zealand joins more than two dozen countries urging citizens to prepare for emergencies and major disruptions, amid cyberattack fears.\n\nNew Zealand's National Emergency Management Agency is urging households to keep emergency cash, three days' worth of essential",
+    "url": "https://x.com/coinbureau/status/2133431989109989509"
   }
 ]
