@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1797334339254-khcg1s",
-    "source": "x",
-    "ts": "2026-12-15T11:32:19.254Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T11:30:01.000Z",
-    "reason": "Cryptographic security breach exposing potentially valuable funds",
-    "text": "Researchers Recover 410,566 Private Keys From Over 10 Billion Blockchain and Internet Signatures.\n\nThe NDSS 2027 paper says the keys, recovered through weak or reused nonces, held about $6.6 million, mostly in 678 Bitcoin Taproot keys whose wallets hold 98% of the funds.",
-    "url": "https://x.com/DecryptMedia/status/2132800339648627068",
-    "images": [
-      "https://pbs.twimg.com/media/HZklbT1W0AAnZZB.png",
-      "https://pbs.twimg.com/media/HZklv03XUAAP0_l.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797334341102-vec6uv",
     "source": "x",
     "ts": "2026-12-15T11:32:21.102Z",
@@ -7819,6 +7800,22 @@
     "images": [
       "https://pbs.twimg.com/media/HZuQGD_XUAAhIoH.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797492766793-s0cuy3",
+    "source": "x",
+    "ts": "2026-12-17T07:32:46.793Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T07:30:07.000Z",
+    "reason": "Ethereum researcher warns users to withdraw funds due to potential AI attacks.",
+    "text": "🚨 NEW: Ethereum researcher Justin Drake urges Tornado Cash users to withdraw their funds \"over the coming days\" as AI-driven attacks on the BN254 curve advance.",
+    "url": "https://x.com/Cointelegraph/status/2133464744027738157",
+    "images": [],
     "video": null
   }
 ]
