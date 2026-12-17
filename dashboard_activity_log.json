@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1797389520421-np5jk1",
-    "source": "x",
-    "ts": "2026-12-16T02:52:00.421Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-16T02:46:00.000Z",
-    "reason": "New on-chain data point with specific number of holders",
-    "text": "ONCHAIN: Number of $SHIB holders on @Ethereum back above 1.7 million.",
-    "url": "https://x.com/BSCNews/status/2133030854989353389",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797390118911-pc6mup",
-    "source": "x",
-    "ts": "2026-12-16T03:01:58.911Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T03:01:00.000Z",
-    "reason": "No basis given for the claim, and large user fees are not typically news in the crypto space.",
-    "text": "MONEY: @Aster_DEX has now collected $492 MILLION in user fees.",
-    "url": "https://x.com/BSCNews/status/2133034630228111604"
-  },
-  {
-    "id": "x-1797390122720-xks9sl",
-    "source": "x",
-    "ts": "2026-12-16T03:02:02.720Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T03:00:54.000Z",
-    "reason": "Coinbase's move to guard against quantum attacks is significant institutional action.",
-    "text": "🗞️ Need to catch up on the news? Here's our top 10 from today:\n\n🔸 Coinbase will move more of its cold-storage Bitcoin to single-use-key addresses over the next few days to guard against quantum attacks.\n\n🔹 Vitalik Buterin says Glamsterdam's ~3x gas limit increase will help",
-    "url": "https://x.com/Cointelegraph/status/2133034606160961921",
-    "images": [
-      "https://pbs.twimg.com/media/HZoPqYVXYAAxvG1.jpg",
-      "https://pbs.twimg.com/media/HZoPq2cXkAEI7nz.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797390125880-vubyrq",
     "source": "x",
     "ts": "2026-12-16T03:02:05.880Z",
@@ -7807,5 +7759,47 @@
     "url": "https://x.com/BSCNews/status/2133654715787317693",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797538952014-mq31yw",
+    "source": "x",
+    "ts": "2026-12-17T20:22:32.014Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-17T20:18:00.000Z",
+    "reason": "New use of a token with physical backing.",
+    "text": "JUST IN: Litecoin Foundation (@LTCFoundation) partners with Toto Finance (@totofinance) to bring tokenized copper to Litecoin $LTC.\n\nEach token is backed by one pound of physical copper held in US warehouses. First pilot is targeted for Q1 2027.",
+    "url": "https://x.com/BSCNews/status/2133657987029905430",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797538954534-5ipxn5",
+    "source": "x",
+    "ts": "2026-12-17T20:22:34.534Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-17T20:15:34.000Z",
+    "reason": "Generic hype with no factual claim.",
+    "text": "JUST IN: Elon Musk’s net worth is now higher than the entire market cap of Bitcoin 👀\n\nEarly.",
+    "url": "https://x.com/BitcoinMagazine/status/2133657374854713630"
+  },
+  {
+    "id": "x-1797538957413-o1te82",
+    "source": "x",
+    "ts": "2026-12-17T20:22:37.413Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-17T20:15:00.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Meta Opens Muse Realtime Voice, the Speech-to-Speech System Behind Muse, to Developers.\n\nMeta says the system is now available through the Meta Model API and pairs a conversational voice model with a reasoning and agentic text backend.",
+    "url": "https://x.com/DecryptMedia/status/2133657231992209672"
   }
 ]
