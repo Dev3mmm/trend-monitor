@@ -1,43 +1,5 @@
 [
   {
-    "id": "x-1797339752224-3t3os0",
-    "source": "x",
-    "ts": "2026-12-15T13:02:32.224Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T13:00:52.000Z",
-    "reason": "Potential regulatory change affecting stablecoin issuers.",
-    "text": "🇺🇸 UPDATE: US OCC opens stablecoin issuer applications under the GENIUS Act, including for non-bank companies.",
-    "url": "https://x.com/Cointelegraph/status/2132823203827286132",
-    "images": [
-      "https://pbs.twimg.com/media/HZlPY6fXIAM2p66.png",
-      "https://pbs.twimg.com/media/HZlPZlcWUAEEOAN.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797339755521-d37m89",
-    "source": "x",
-    "ts": "2026-12-15T13:02:35.521Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-15T12:57:10.000Z",
-    "reason": "AI attack news interconnecting crypto and cybersecurity",
-    "text": "Last week, Microsoft co-founder Bill Gates claimed AI could break Bitcoin's cryptography.\n\nThis week, a wave of AI-assisted attacks exploiting a flaw in Microsoft's server software hit ~80 US agencies.\n\nMaybe fix your own house before spreading FUD. 📣",
-    "url": "https://x.com/BitcoinMagazine/status/2132822273723634134",
-    "images": [
-      "https://pbs.twimg.com/media/HZlNcgAWMAAiiuR.jpg",
-      "https://pbs.twimg.com/media/HZlNcgBWEAAXcBR.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797340334898-7iohyb",
     "source": "x",
     "ts": "2026-12-15T13:12:14.898Z",
@@ -7813,6 +7775,37 @@
     "url": "https://x.com/DecryptMedia/status/2133500350602813917",
     "images": [
       "https://pbs.twimg.com/media/HZu3MlUWkAEW3rv.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797501748945-zcv2r9",
+    "source": "x",
+    "ts": "2026-12-17T10:02:28.945Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T10:00:42.000Z",
+    "reason": "No notable crypto-related event or move is mentioned.",
+    "text": "🚨 JUST IN: Microsoft investigates an issue disrupting access to multiple 365 apps, citing repeated login prompts and HTTP 503 errors.",
+    "url": "https://x.com/Cointelegraph/status/2133502638155071705"
+  },
+  {
+    "id": "x-1797501755190-3oqtt0",
+    "source": "x",
+    "ts": "2026-12-17T10:02:35.190Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-17T09:52:00.000Z",
+    "reason": "Notable meme-token delisting leading to new platform launch.",
+    "text": "🚨PNUT Launches on Robinhood Chain After Binance Delisting\n\nJust one day after @Binance announced it would delist the $PNUT memecoin on @Solana...\n\n... and @holdpnut has gone live on @RobinhoodCrypto Chain.\n\nYear-to-date, $PNUT is down -88%.",
+    "url": "https://x.com/BSCNews/status/2133500449076490586",
+    "images": [
+      "https://pbs.twimg.com/media/HZuqjyQXYAAtXZk.jpg"
     ],
     "video": null
   }
