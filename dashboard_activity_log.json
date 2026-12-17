@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797399701471-j9fmm8",
-    "source": "x",
-    "ts": "2026-12-16T05:41:41.471Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-16T05:37:36.000Z",
-    "reason": "No notable crypto-related news.",
-    "text": "🇺🇸🇨🇳 BREAKING: President Trump and Chinese President Xi Jinping agree to cooperate on semiconductors during a private dinner at the G20 summit, with Trump expressing willingness to increase US chip exports to China, Xinhua reports.\n\nAccording to China's official readout:\n\n•",
-    "url": "https://x.com/coinbureau/status/2133074038423425489"
-  },
-  {
-    "id": "x-1797400913558-q2dec0",
-    "source": "x",
-    "ts": "2026-12-16T06:01:53.558Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-16T06:00:59.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "⚡️ LATEST: Google researchers say they have solved a 35-year-old computer science problem by proving that fast hash tables can't work without randomness.",
-    "url": "https://x.com/Cointelegraph/status/2133079925003309449",
-    "images": [
-      "https://pbs.twimg.com/media/HZo44ulWsAEscmV.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797400918136-ida17v",
-    "source": "x",
-    "ts": "2026-12-16T06:01:58.136Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T06:00:02.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?\n\nBitcoin is approaching a historically important support zone, but stubborn inflation and a strong bearish trend could complicate any recovery.",
-    "url": "https://x.com/DecryptMedia/status/2133079687861854641"
-  },
-  {
     "id": "x-1797400922667-tcsxqr",
     "source": "x",
     "ts": "2026-12-16T06:02:02.667Z",
@@ -7802,5 +7758,56 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "POV: Santa is a Web3 native.\n\nWhat's on his gift wishlist?",
     "url": "https://x.com/binance/status/2133681142330986821"
+  },
+  {
+    "id": "x-1797545000340-xdw9z0",
+    "source": "x",
+    "ts": "2026-12-17T22:03:20.340Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T22:02:00.000Z",
+    "reason": "Noisy tweet without clear actionable information or details.",
+    "text": "We used Etherscan to take a closer look at $PEPE's tokenomics. What we found may surprise you...",
+    "url": "https://x.com/BSCNews/status/2133684160015323588",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797545004857-yl2svq",
+    "source": "x",
+    "ts": "2026-12-17T22:03:24.858Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T22:00:19.000Z",
+    "reason": "Specific use case for a tokenized asset in crypto.",
+    "text": "⚡️ NEW: Toto Finance and the Litecoin Foundation have partnered to bring tokenized copper to Litecoin, with a pilot targeted for Q1 2027.",
+    "url": "https://x.com/Cointelegraph/status/2133683738668114310",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797545010471-bml1bb",
+    "source": "x",
+    "ts": "2026-12-17T22:03:30.471Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T22:00:00.000Z",
+    "reason": "Notable institutional participation in post-quantum cryptography group.",
+    "text": "Base Launches Post-Quantum Working Group With 33 Founding Members, Including Aave, Uniswap, and Ledger.\n\nThe voluntary, non-binding group starts in January to prepare for post-quantum accounts, targeted for Base as early as Q1 2027; users don't need to move funds.",
+    "url": "https://x.com/DecryptMedia/status/2133683657189548251",
+    "images": [
+      "https://pbs.twimg.com/media/HZw39E0XwAAbHUm.png",
+      "https://pbs.twimg.com/media/HZw3_ekXwAANiYe.jpg"
+    ],
+    "video": null
   }
 ]
