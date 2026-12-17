@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1797318742907-pkmbfc",
-    "source": "x",
-    "ts": "2026-12-15T07:12:22.907Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "PeckShieldAlert",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T07:10:31.000Z",
-    "reason": "Exploit involving significant cryptocurrency transfer.",
-    "text": "#PeckShieldAlert #Binance exploiter labeled wallet sent out 14,077 $ETH (~$19.1M) in 54 transfers.\n\nWe traced the same pattern across 12 wallets: ETH was split across addresses, swapped for USDT0 on #CoWSwap, bridged to #TRON, then converted to #BTC through THORChain.\n\nSo far,",
-    "url": "https://x.com/PeckShieldAlert/status/2132735035698708696",
-    "images": [
-      "https://pbs.twimg.com/media/HZj_CE1bEAADlBz.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797319329855-m6tj2x",
     "source": "x",
     "ts": "2026-12-15T07:22:09.855Z",
@@ -7871,5 +7853,21 @@
     "reason": "No notable move in a stablecoin performance.",
     "text": "@PATCHnHrd Solar is 13% for last 12 months btw.",
     "url": "https://x.com/elonmusk/status/2133390191729807673"
+  },
+  {
+    "id": "x-1797475912310-q5qibx",
+    "source": "x",
+    "ts": "2026-12-17T02:51:52.310Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T02:49:00.000Z",
+    "reason": "Stablecoin losses can indicate liquidity or value degradation risks.",
+    "text": "🚨STABLES: @arbitrum $ARB has lost -$153.7M worth of stablecoins in the past week.",
+    "url": "https://x.com/BSCNews/status/2133393997649379418",
+    "images": [],
+    "video": null
   }
 ]
