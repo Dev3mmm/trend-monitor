@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797312722764-sixhzw",
-    "source": "x",
-    "ts": "2026-12-15T05:32:02.764Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T05:30:22.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "⚡️ TODAY: OKX CEO Star Xu says AGI is already here and calls cryptography \"a civilization problem,\" not a crypto one.",
-    "url": "https://x.com/Cointelegraph/status/2132709830305411288"
-  },
-  {
-    "id": "x-1797313312465-qpkjyj",
-    "source": "x",
-    "ts": "2026-12-15T05:41:52.465Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-15T05:33:00.000Z",
-    "reason": "Notable regulatory/institutional move regarding post-quantum cryptography in blockchain networks.",
-    "text": "Grayscale Says These 5 Chains are Leading the Post-Quantum Race.\n\nIn its new report, @Grayscale highlighted just 5 different chains as \"live\" when it comes to post-quantum implementations:\n\n- @NEARProtocol \n- @Algorand \n- @SuiNetwork \n- @StellarOrg \n- @opentensor",
-    "url": "https://x.com/BSCNews/status/2132710493890736206",
-    "images": [
-      "https://pbs.twimg.com/media/HZg95KRW8AA4KOb.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797313961857-5702yf",
-    "source": "x",
-    "ts": "2026-12-15T05:52:41.857Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T05:51:00.000Z",
-    "reason": "Price prediction without basis given.",
-    "text": "$8,888 $ETH price prediction is in, and from one of crypto's most seasoned founders...",
-    "url": "https://x.com/BSCNews/status/2132715023592272335"
-  },
-  {
     "id": "x-1797314542050-g5eac0",
     "source": "x",
     "ts": "2026-12-15T06:02:22.050Z",
@@ -7857,5 +7813,55 @@
     "reason": "No notable move or specific action verified.",
     "text": "WHALE: Bitcoin whales scooped up 45,931 $BTC in just 5 days, over $2B, buying while the price sits near $44K.",
     "url": "https://x.com/BSCNews/status/2133367825641181452"
+  },
+  {
+    "id": "x-1797471200225-1tqtsn",
+    "source": "x",
+    "ts": "2026-12-17T01:33:20.225Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T01:30:13.000Z",
+    "reason": "Notable statement from a key figure in the Solana ecosystem.",
+    "text": "🚨 TODAY: Solana co-founder Anatoly Yakovenko says Solana should have post-quantum finality and safety by Q1.",
+    "url": "https://x.com/Cointelegraph/status/2133374170364821613",
+    "images": [
+      "https://pbs.twimg.com/media/HZtEfzaXkAAyrK_.jpg",
+      "https://pbs.twimg.com/media/HZtEgGcWgAEDB-V.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797471206006-0lwcvz",
+    "source": "x",
+    "ts": "2026-12-17T01:33:26.006Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T01:30:00.000Z",
+    "reason": "Bitcoin closed below its 200-week average by a record 37%, deeper than during the FTX crash.",
+    "text": "🚨 Bitcoin $BTC closed a record 37% below its 200-week average this month, deeper than at the bottom of the FTX crash.\n\nThe previous record was 34%, set in November 2022 after FTX collapsed, per Glassnode.\n\nIn September, Bitcoin flashed a golden cross near $78,000, and 87 days",
+    "url": "https://x.com/coinbureau/status/2133374117466583233",
+    "images": [
+      "https://pbs.twimg.com/media/HZssjnIboAA0TCL.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797471209556-y2hxsx",
+    "source": "x",
+    "ts": "2026-12-17T01:33:29.556Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-17T01:22:00.000Z",
+    "reason": "Noise: generic hype with no real content.",
+    "text": "Trump Family Lost $4 BILLION in 2026 Betting on Crypto.\n\nThe Trump Family's various crypto holdings have collapsed by -88% this year.\n\nHoldings encompass the likes of @worldlibertyfi $WLFI, Trump Media, and American Bitcoin.\n\nThose assets have fallen from some $4.5B, to just",
+    "url": "https://x.com/BSCNews/status/2133372103386694040"
   }
 ]
