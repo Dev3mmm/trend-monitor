@@ -1,61 +1,5 @@
 [
   {
-    "id": "x-1797388353826-mudhr5",
-    "source": "x",
-    "ts": "2026-12-16T02:32:33.826Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-16T02:32:00.000Z",
-    "reason": "Tether's reserve reduction could impact market confidence.",
-    "text": "Tether's Excess $USDT Reserves are Getting Thin...?\n\nPer Bloomberg, the recent market collapse could have reduced @Tether's excess stablecoin reserves by as much as -76%.\n\nAt the end of September (before the crash), its excess reserves stood at some $7.95 BILLION.\n\nAccording to",
-    "url": "https://x.com/BSCNews/status/2133027331853746594",
-    "images": [
-      "https://pbs.twimg.com/media/HZlyi_-WIAAhATl.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797388357323-vh2ypk",
-    "source": "x",
-    "ts": "2026-12-16T02:32:37.323Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T02:30:52.000Z",
-    "reason": "SEC approval for digital ETFs tokenized shares onchain",
-    "text": "🇺🇸 LATEST: The SEC issued a no-action letter to WisdomTree, allowing its 500 Digital ETF to issue tokenized shares that trade onchain.",
-    "url": "https://x.com/Cointelegraph/status/2133027047177871639",
-    "images": [
-      "https://pbs.twimg.com/media/HZoIyZGWkAAJzAR.jpg",
-      "https://pbs.twimg.com/media/HZoIy29XoAEDEk3.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797388929272-xodo8m",
-    "source": "x",
-    "ts": "2026-12-16T02:42:09.272Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T02:40:49.000Z",
-    "reason": "Turkish authorities investigate blockchain prediction markets, potentially impacting the crypto ecosystem.",
-    "text": "Turkish Authorities Crack Down on Prediction Market Promoters; Avalanche Founder’s X Account Named in Investigation\n\nAccording to Turkish news agency IHA, Turkish authorities detained 20 suspects in a crackdown across 12 provinces targeting blockchain-based prediction markets",
-    "url": "https://x.com/WuBlockchain/status/2133029550934409315",
-    "images": [
-      "https://pbs.twimg.com/media/HZoLABhbwAAaLqo.png",
-      "https://pbs.twimg.com/media/HZoLCY_boAATdYc.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797389520421-np5jk1",
     "source": "x",
     "ts": "2026-12-16T02:52:00.421Z",
@@ -7817,6 +7761,51 @@
     "images": [
       "https://pbs.twimg.com/media/HZxCn0mWoAACmdo.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797538337250-32qd28",
+    "source": "x",
+    "ts": "2026-12-17T20:12:17.250Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T20:11:11.000Z",
+    "reason": "No notable move in crypto prices mentioned.",
+    "text": "🇺🇸 LATEST: President Trump says he is disappointed so far with Kevin Warsh’s performance as Fed chair.",
+    "url": "https://x.com/Cointelegraph/status/2133656270766797204"
+  },
+  {
+    "id": "x-1797538340042-xqdcqr",
+    "source": "x",
+    "ts": "2026-12-17T20:12:20.042Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-17T20:07:45.000Z",
+    "reason": "Notable regulatory move affecting crypto accessibility.",
+    "text": "Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack",
+    "url": "https://x.com/DecryptMedia/status/2133655407025389953",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797538343419-wdd8o8",
+    "source": "x",
+    "ts": "2026-12-17T20:12:23.419Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-17T20:05:00.000Z",
+    "reason": "New institutional involvement in post-quantum cryptography.",
+    "text": "JUST IN: Base (@base) is targeting Q1 2027 for post-quantum accounts, says Jesse Pollak (@jessepollak).\n\nMorpho (@Morpho) has joined Base's new Post-Quantum Working Group as a founding member.",
+    "url": "https://x.com/BSCNews/status/2133654715787317693",
+    "images": [],
     "video": null
   }
 ]
