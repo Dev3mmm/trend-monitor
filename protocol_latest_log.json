@@ -6588,5 +6588,19 @@
     "fetchedAt": "2026-12-16T16:23:02.486Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-cb073c35c6c4fbf0",
+    "title": "Devnet-3 builder report: bridge works, but bridged-in funds don't show in the explorer history",
+    "url": "https://forum.bnbchain.org/t/devnet-3-builder-report-bridge-works-but-bridged-in-funds-dont-show-in-the-explorer-history/5869",
+    "description": "V ( V (@v_bnbchain) / X ) asked builders on X to test a workflow they care about on Devnet-3 and share what they find, around three questions, here is our report, as of Dec 16 2026 We run beepit.fun, a token launchpad and free bridge on New L1. We tested on Devnet-3 (chain 1105). Can our app do what it needs to? Yes so far. Our launchpad contract is live on Devnet-3, and a bridge from BSC testnet ",
+    "publishedAt": "2026-12-17T00:18:05.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-17T00:22:32.764Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
