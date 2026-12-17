@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797357481570-a7c1yc",
-    "source": "x",
-    "ts": "2026-12-15T17:58:01.570Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 77,
-    "originTimestamp": "2026-12-15T16:40:44.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "i am at 99% FSD and that is only 86th percentile",
-    "url": "https://x.com/elonmusk/status/2132897558586355895"
-  },
-  {
-    "id": "x-1797357485722-ybxpj8",
-    "source": "x",
-    "ts": "2026-12-15T17:58:05.722Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-15T17:47:00.000Z",
-    "reason": "Notable regulatory endorsement of a stablecoin during a depegging event.",
-    "text": "JUST IN: The US bank regulator says World Liberty's $USD1 had \"sufficient reserves at all times to redeem dollar for dollar\" during its depeg.\n\nComptroller Jonathan Gould (@USComptroller) told the Senate the OCC looked into issuer BitGo (@BitGo) after being asked if the depeg",
-    "url": "https://x.com/BSCNews/status/2132895210959175691",
-    "images": [
-      "https://pbs.twimg.com/media/HZmP_aVW0AEhdIr.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797357488157-aueqnt",
-    "source": "x",
-    "ts": "2026-12-15T17:58:08.157Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-15T17:38:57.000Z",
-    "reason": "No notable action or move described.",
-    "text": "Binance will delist PNUT on 2026-12-16.\n\nMore info →",
-    "url": "https://x.com/binance/status/2132893184577695968"
-  },
-  {
     "id": "x-1797357491726-gycm48",
     "source": "x",
     "ts": "2026-12-15T17:58:11.726Z",
@@ -7806,5 +7762,52 @@
     "reason": "No notable move in the crypto market is indicated.",
     "text": "Internet Computer Founder: Crypto Was Always a Bit of a Casino\n\nDominic Williams (@dominic_w), founder of the Internet Computer (@dfinity), says the casino side of Web3 is nothing new. What he regrets is how \"the substance got hollowed out.\"\n\nSpeaking to @CryptoMichNL on the",
     "url": "https://x.com/BSCNews/status/2133575191951249516"
+  },
+  {
+    "id": "x-1797519738319-br377w",
+    "source": "x",
+    "ts": "2026-12-17T15:02:18.319Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Binance",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T15:01:09.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "What does quantum computing mean for blockchain security?\n\nIn Binance’s first Quantum Readiness AMA, experts explored the risks and proposed solutions for Bitcoin.\n\nRead the key takeaways 👇",
+    "url": "https://x.com/binance/status/2133578248743215141",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797519742902-fmujry",
+    "source": "x",
+    "ts": "2026-12-17T15:02:22.903Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T15:00:14.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "🚨BREAKING: US Commerce Secretary Howard Lutnick says he believes BILLIONS of dollars worth of advanced NVIDIA $NVDA chips were smuggled into China.\n\nIn a separate response, Lutnick said Megaspeed diverted some, but not all, of its chips to China. \n\nHe added that US export",
+    "url": "https://x.com/coinbureau/status/2133578020166443135"
+  },
+  {
+    "id": "x-1797519747127-of7yam",
+    "source": "x",
+    "ts": "2026-12-17T15:02:27.127Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T14:58:59.000Z",
+    "reason": "Notable SEC regulatory move regarding digital assets.",
+    "text": "🇺🇸 JUST IN: SEC invites public feedback on proposed US GAAP taxonomy changes covering digital asset transfers and lending.",
+    "url": "https://x.com/Cointelegraph/status/2133577703336874069",
+    "images": [
+      "https://pbs.twimg.com/media/HZv9nP0WUAA1qqh.png"
+    ],
+    "video": null
   }
 ]
