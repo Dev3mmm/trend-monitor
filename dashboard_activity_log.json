@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797375119370-th0w7b",
-    "source": "x",
-    "ts": "2026-12-15T22:51:59.370Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T22:50:00.000Z",
-    "reason": "Notable exploit and subsequent action by the exchange.",
-    "text": "BACK: The biggest $TON exchange,  (@ston_fi), has reopened trading after an attacker drained seven of its pools.",
-    "url": "https://x.com/BSCNews/status/2132971463527608774",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797375710961-mk86hc",
-    "source": "x",
-    "ts": "2026-12-15T23:01:50.961Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T23:01:00.000Z",
-    "reason": "Potential disruption to US currency dominance suggested.",
-    "text": "🚨 ALERT: Asia’s AI boom is creating a modern-day equivalent of the petrodollar, potentially posing new risks to the US currency, per Bloomberg.",
-    "url": "https://x.com/Cointelegraph/status/2132974232426414587",
-    "images": [
-      "https://pbs.twimg.com/media/HZnYwodWsAADRd2.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797375712371-4loxtr",
-    "source": "x",
-    "ts": "2026-12-15T23:01:52.371Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 115,
-    "originTimestamp": "2026-12-15T21:06:37.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Grok @Bot upgrades",
-    "url": "https://x.com/elonmusk/status/2132974018571681861"
-  },
-  {
     "id": "x-1797375713830-q1rm7f",
     "source": "x",
     "ts": "2026-12-15T23:01:53.830Z",
@@ -7814,5 +7767,47 @@
     "reason": "No notable move in ETH price.",
     "text": "No wallet ever looked this good.\n\nMeet Neon, the new design behind Coinbase Wallet.\n\nOpen the app and see it for yourself.",
     "url": "https://x.com/coinbase/status/2133619915990925668"
+  },
+  {
+    "id": "x-1797530518361-nicmz3",
+    "source": "x",
+    "ts": "2026-12-17T18:01:58.361Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T18:00:50.000Z",
+    "reason": "No notable move or concrete action/event.",
+    "text": "🔥 NEW: NEAR, Stellar, Sui, Bittensor, Algorand, Hyperliquid and Zcash are already rolling out post-quantum signatures, according to Grayscale.",
+    "url": "https://x.com/Cointelegraph/status/2133623469518590453"
+  },
+  {
+    "id": "x-1797530520660-vtcns7",
+    "source": "x",
+    "ts": "2026-12-17T18:02:00.660Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T18:00:01.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Nic Carter: We Are Leaving the Golden Age of Cryptography Behind\n\nCastle Island Ventures founding partner Nic Carter  @nic_carter  told threadguy on December 7 that elliptic curve cryptography, used for 25 years, is among cryptography's greatest inventions, offering compact",
+    "url": "https://x.com/WuBlockchain/status/2133623264102785474"
+  },
+  {
+    "id": "x-1797530523017-4fxvns",
+    "source": "x",
+    "ts": "2026-12-17T18:02:03.017Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-17T17:55:54.000Z",
+    "reason": "Potential security incident affecting US State Department systems.",
+    "text": "🇺🇸 ALERT: The US State Department takes some systems offline following a potential security incident, per Reuters.",
+    "url": "https://x.com/Cointelegraph/status/2133622227857965264",
+    "images": [],
+    "video": null
   }
 ]
