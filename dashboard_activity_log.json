@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797355359723-sm8e1j",
-    "source": "x",
-    "ts": "2026-12-15T17:22:39.723Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-15T17:16:45.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Bitcoin Is Now Down 64% From Its Peak: What Happens Next?",
-    "url": "https://x.com/DecryptMedia/status/2132887598779510784"
-  },
-  {
-    "id": "x-1797355361609-oxlxt2",
-    "source": "x",
-    "ts": "2026-12-15T17:22:41.609Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 21,
-    "originTimestamp": "2026-12-15T17:00:51.000Z",
-    "reason": "Specific event involving a major crypto wallet integration.",
-    "text": "MoonPay Crypto Deposits are now live on Decrypt!",
-    "url": "https://x.com/DecryptMedia/status/2132887482853470658",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2132883442777968640/vid/avc1/1280x720/UdH0O6Pf4a0u1ccu.mp4?tag=29",
-      "duration": 20,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132883442777968640/img/TeiibWvmrKRe9Yoe.jpg"
-    }
-  },
-  {
-    "id": "x-1797355363614-hvdlg4",
-    "source": "x",
-    "ts": "2026-12-15T17:22:43.614Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-15T17:13:28.000Z",
-    "reason": "No factual claim or crypto-related content.",
-    "text": "This is how important Elon Musk is to America.\n\nThese photos show the respect he’s earned, seated alongside presidents and world leaders at every major event.\n\nHis work is helping shape the future of entire nations.\n\nOne of the greatest national assets of our time. 🇺🇸",
-    "url": "https://x.com/elonmusk/status/2132887165486895280"
-  },
-  {
     "id": "x-1797355959664-fmg73x",
     "source": "x",
     "ts": "2026-12-15T17:32:39.664Z",
@@ -7809,5 +7762,56 @@
     "reason": "No notable move in XRP price or significant event mentioned.",
     "text": "UPDATE: Bug-fix upgrade \"fixCleanup3_5_0\" for the @XRP Ledger is 2 votes short of the 28 needed to start the two-week countdown. $XRP",
     "url": "https://x.com/BSCNews/status/2133563616137724034"
+  },
+  {
+    "id": "x-1797517350468-uawnq3",
+    "source": "x",
+    "ts": "2026-12-17T14:22:30.468Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T14:20:10.000Z",
+    "reason": "Specific institution leading blockchain launches with significant TVL.",
+    "text": "🔥 UPDATE: Robinhood Chain leads 2026 blockchain launches with $946 million in TVL.",
+    "url": "https://x.com/Cointelegraph/status/2133567938275823733",
+    "images": [
+      "https://pbs.twimg.com/media/HZv0uoYXgAAcqI4.png",
+      "https://pbs.twimg.com/media/HZv0u4zWcAAtVgn.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797517354353-23qee4",
+    "source": "x",
+    "ts": "2026-12-17T14:22:34.353Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T14:20:00.000Z",
+    "reason": "Starknet users gain quantum protection feature in Bramble_fi wallet.",
+    "text": "🚨JUST IN: @Starknet users can now add quantum protection to their accounts in the @Bramble_fi wallet and keep the same address. $STRK",
+    "url": "https://x.com/BSCNews/status/2133567893971620208",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797517358202-ni7wub",
+    "source": "x",
+    "ts": "2026-12-17T14:22:38.202Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-17T14:14:04.000Z",
+    "reason": "Notable institutional action with a cryptocurrency, confirmed by a spokesperson.",
+    "text": "🚨JUST IN: @cz_binance sold the $2 billion in $USD1 he received from MGX and put it into $BTC and other assets, his spokesperson confirmed, per Bloomberg.",
+    "url": "https://x.com/BSCNews/status/2133566400769950011",
+    "images": [],
+    "video": null
   }
 ]
