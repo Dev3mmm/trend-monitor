@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797345157206-gg7xon",
-    "source": "x",
-    "ts": "2026-12-15T14:32:37.206Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-15T14:24:00.000Z",
-    "reason": "On-chain data point with specific token and pool information",
-    "text": "DATA: The $RLUSD pool on the @XRP Ledger holds 2.1 million $XRP and ranks second among the network's trading pools.",
-    "url": "https://x.com/BSCNews/status/2132844125103825195",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797345720812-8p7lcm",
-    "source": "x",
-    "ts": "2026-12-15T14:42:00.812Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-15T14:37:46.000Z",
-    "reason": "No notable move, price is well outside the recent trading range.",
-    "text": "LIVE: Can Bitcoin Upgrade in Time? | BMTV Dec. 14, 2026",
-    "url": "https://x.com/BitcoinMagazine/status/2132847591247303084"
-  },
-  {
     "id": "x-1797345724175-nbs81g",
     "source": "x",
     "ts": "2026-12-15T14:42:04.175Z",
@@ -7810,5 +7781,36 @@
     "url": "https://x.com/BSCNews/status/2133527124770259344",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797508336973-sq91a5",
+    "source": "x",
+    "ts": "2026-12-17T11:52:16.973Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T11:51:00.000Z",
+    "reason": "New institutional use case with specific tokenized assets on Arbitrum.",
+    "text": "Record Quarter: 4,100 New Tokenized Assets on Arbitrum\n\n@arbitrum says Q3 was its best quarter yet for tokenization on Arbitrum One $ARB.\n\nReality (@RealityFi_xyz) issued 2,664 of the new assets, about 65% of the total. @xStocksFi added 878, and @DinariGlobal added 450.\n\nArbitrum",
+    "url": "https://x.com/BSCNews/status/2133530396562423980",
+    "images": [
+      "https://pbs.twimg.com/media/HZvDiGRX0AA79Ci.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797508340458-704r72",
+    "source": "x",
+    "ts": "2026-12-17T11:52:20.458Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T11:48:55.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "⚡️ NEW: Vitalik Buterin eyes quantum and AI-safe “Ethereum 3.0,” with privacy improvements within six months.",
+    "url": "https://x.com/Cointelegraph/status/2133529875273089111"
   }
 ]
