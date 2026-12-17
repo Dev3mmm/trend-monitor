@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1797390125880-vubyrq",
-    "source": "x",
-    "ts": "2026-12-16T03:02:05.880Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T03:00:01.000Z",
-    "reason": "No notable move or specific event related to crypto.",
-    "text": "Is OpenAI's Skydive the next ChatGPT moment?\n\n@farokh thinks it might be. OpenAI's new voice-controlled computer tool is \"the next way of working\" and that it feels like \"we're never going to use a keyboard again.\"",
-    "url": "https://x.com/DecryptMedia/status/2133034385100136511"
-  },
-  {
-    "id": "x-1797391340153-9ezyup",
-    "source": "x",
-    "ts": "2026-12-16T03:22:20.153Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T03:20:00.000Z",
-    "reason": "Unconfirmed and speculative, requires verification of the actual number of tokens burned.",
-    "text": "Roughly 14.5 MILLION $XRP Tokens Have Been Burned Forever.\n\nWe explain exactly how @Ripple implements its @XRP burning system, in simple terms.",
-    "url": "https://x.com/BSCNews/status/2133039411688624476",
-    "images": [
-      "https://pbs.twimg.com/media/HZlSMEEWMAA0sf_.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797391946056-2sak3p",
-    "source": "x",
-    "ts": "2026-12-16T03:32:26.056Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T03:30:50.000Z",
-    "reason": "Specific, verifiable technical development in Bitcoin.",
-    "text": "🚨 UPDATE: Post-quantum Bitcoin signature framework SHRINCS has officially been assigned BIP 363.",
-    "url": "https://x.com/Cointelegraph/status/2133042139755868227",
-    "images": [
-      "https://pbs.twimg.com/media/HZoWhO-XAAAYJDg.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797392514030-galhcn",
     "source": "x",
     "ts": "2026-12-16T03:41:54.030Z",
@@ -7801,5 +7752,63 @@
     "reason": "No notable move in ETH price.",
     "text": "Meta Opens Muse Realtime Voice, the Speech-to-Speech System Behind Muse, to Developers.\n\nMeta says the system is now available through the Meta Model API and pairs a conversational voice model with a reasoning and agentic text backend.",
     "url": "https://x.com/DecryptMedia/status/2133657231992209672"
+  },
+  {
+    "id": "x-1797539548673-za4i7l",
+    "source": "x",
+    "ts": "2026-12-17T20:32:28.673Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-17T20:31:01.000Z",
+    "reason": "Perps Dex shutdown is a significant development for the $MON token ecosystem.",
+    "text": "🚨TODAY: Monad's #1 Perps Dex Shuts Down.\n\nTrading and deposits on @perpltrade officially close today, December 17.\n\nThe platform announced shutdown on December 10, citing an inability \"get Perpl to where it needed to be\".\n\nThe shutdown is a huge blow to the @Monad $MON",
+    "url": "https://x.com/BSCNews/status/2133661262634430870",
+    "images": [
+      "https://pbs.twimg.com/media/HZvg2s3XEAAdVBa.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797539554052-xsfdoj",
+    "source": "x",
+    "ts": "2026-12-17T20:32:34.052Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 95,
+    "originTimestamp": "2026-12-17T18:56:35.000Z",
+    "reason": "New Fed Reserve action could impact the cryptocurrency market.",
+    "text": "The New York Fed is buying about $10 billion in Treasury bills to add reserves to the banking system.\n\nTheya's Joe Consorti: \"As of right now, this is more so just the first shot across the bow.\"\n\n\"What I believe will evolve into a much bigger print if the Fed doesn't get their",
+    "url": "https://x.com/BitcoinMagazine/status/2133661247627206819",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133637447867068416/vid/avc1/1280x720/WlwMKTxcdaCPXYn0.mp4?tag=29",
+      "duration": 91,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133637447867068416/img/Eif-PaeHlz2J13kd.jpg"
+    }
+  },
+  {
+    "id": "x-1797539559294-bm644b",
+    "source": "x",
+    "ts": "2026-12-17T20:32:39.294Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T20:30:14.000Z",
+    "reason": "Notable change in supply for a high-profile stablecoin.",
+    "text": "🚨 LATEST: The Trump family’s USD1 stablecoin supply has fallen by roughly 33% over the past month to $2 billion, down from its February peak of $5.4 billion, according to Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2133661068253630599",
+    "images": [
+      "https://pbs.twimg.com/media/HZxJaxaXAAADIGM.jpg",
+      "https://pbs.twimg.com/media/HZxJbhIW8AAnJxn.jpg"
+    ],
+    "video": null
   }
 ]
