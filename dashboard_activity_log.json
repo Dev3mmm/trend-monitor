@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797307354008-y6b5vn",
-    "source": "x",
-    "ts": "2026-12-15T04:02:34.008Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-15T04:00:15.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 NEW: OpenAI says it won't pursue full recursive self-improvement and would accept slower AI progress to keep humans in control of superintelligence.",
-    "url": "https://x.com/Cointelegraph/status/2132687152957858013"
-  },
-  {
-    "id": "x-1797307357958-6utvue",
-    "source": "x",
-    "ts": "2026-12-15T04:02:37.958Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-15T03:55:00.000Z",
-    "reason": "Vague opinion without factual claim or price information.",
-    "text": "BULLISH: Wintermute says $BTC is in an 'accumulation zone' at current prices.",
-    "url": "https://x.com/BSCNews/status/2132685831227797831"
-  },
-  {
-    "id": "x-1797307937517-ys0ua8",
-    "source": "x",
-    "ts": "2026-12-15T04:12:17.517Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-15T04:07:26.000Z",
-    "reason": "Price well outside recent trading range suggests a significant move.",
-    "text": "JUST IN: Bitcoin crashes back below $45,000\n\nOver $500,000,000 in crypto longs wiped in the past 24hours.",
-    "url": "https://x.com/coinbureau/status/2132688960958947760",
-    "images": [
-      "https://pbs.twimg.com/media/HZjVQwZaUAAGLLa.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797308516527-kovcy3",
     "source": "x",
     "ts": "2026-12-15T04:21:56.527Z",
@@ -7862,5 +7818,55 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133062739040096256/img/O7sE4kyTFi4DDzWN.jpg"
     }
+  },
+  {
+    "id": "x-1797465753534-u4l0gw",
+    "source": "x",
+    "ts": "2026-12-17T00:02:33.534Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T00:00:23.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "🚨 LATEST: SpaceX has reportedly teamed up with Broadcom on an in-house AI chip to reduce its reliance on Nvidia, Reuters reports.",
+    "url": "https://x.com/Cointelegraph/status/2133351563682845099"
+  },
+  {
+    "id": "x-1797465759261-dwvjvv",
+    "source": "x",
+    "ts": "2026-12-17T00:02:39.261Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T00:00:02.000Z",
+    "reason": "Exclusive hacker theft story from Binance wallet",
+    "text": "Exclusive: How Hackers Stole 7,000 BTC From Binance in 2019\n\nOn May 7, 2019, hackers stole 7,000 BTC, then worth about $40 million, from Binance’s hot wallet. Seven years later, a former member of Binance’s security team gave WuBlockchain an exclusive account of the internal",
+    "url": "https://x.com/WuBlockchain/status/2133351477930492408",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133214197748285440/vid/avc1/1280x720/9Act0YeDCM14jLwK.mp4?tag=29",
+      "duration": 196,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133214197748285440/img/yKKmQXH9FGtmIYHm.jpg"
+    }
+  },
+  {
+    "id": "x-1797465763291-7d856t",
+    "source": "x",
+    "ts": "2026-12-17T00:02:43.291Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-17T00:00:01.000Z",
+    "reason": "Potential legal development impacting cryptocurrency privacy tool",
+    "text": "UPDATE: A judge will rule on throwing out Tornado Cash (@TornadoCash) dev Roman Storm's (@rstormsf) conviction on January 8th.",
+    "url": "https://x.com/BSCNews/status/2133351470858666002",
+    "images": [],
+    "video": null
   }
 ]
