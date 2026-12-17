@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1797360124286-azkcve",
-    "source": "x",
-    "ts": "2026-12-15T18:42:04.286Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T18:40:15.000Z",
-    "reason": "Notable statement from a high-level regulator affecting financial markets.",
-    "text": "🇺🇸 INSIGHT: New York Fed President Williams points to more rate hikes and cites AI’s impact.",
-    "url": "https://x.com/Cointelegraph/status/2132908612351676923",
-    "images": [
-      "https://pbs.twimg.com/media/HZmdEIPWYAAj3l4.jpg",
-      "https://pbs.twimg.com/media/HZmdE_bWMAALn2D.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797360127256-byppmo",
-    "source": "x",
-    "ts": "2026-12-15T18:42:07.256Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-15T18:40:14.000Z",
-    "reason": "No notable move or specific action/event described.",
-    "text": "Pizza for every skeptic.",
-    "url": "https://x.com/saylor/status/2132908607687872788"
-  },
-  {
-    "id": "x-1797360132395-e1fiao",
-    "source": "x",
-    "ts": "2026-12-15T18:42:12.395Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-15T18:38:47.000Z",
-    "reason": "Quantum-safe second lock for Bitcoin announced by a notable figure.",
-    "text": "JUST IN: Yale professor and Espresso Systems CEO Ben Fisch says anyone can add a quantum-safe \"second lock\" to their Bitcoin today, with no change to Bitcoin's rules 👀\n\n\"It can run in a few seconds on a laptop and anyone can use it today\"",
-    "url": "https://x.com/BitcoinMagazine/status/2132908244947312708",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2132908190547243009/vid/avc1/1280x720/4JhNdBX1fS7QDpRM.mp4?tag=29",
-      "duration": 100,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2132908190547243009/img/gO22Fz1b1v4b2Kw8.jpg"
-    }
-  },
-  {
     "id": "x-1797360734434-um9nk6",
     "source": "x",
     "ts": "2026-12-15T18:52:14.434Z",
@@ -7790,5 +7737,50 @@
     "reason": "No notable move or specific event.",
     "text": "🚨BULLISH: US Commerce Secretary Howard Lutnick says it is “unlikely” NVIDIA ($NVDA) sold chips directly to Megaspeed.\n\n“It's likely they went to someone who packaged them, like Dell or Supermicro.”\n\nLutnick explained that intermediaries and shell companies could have diverted",
     "url": "https://x.com/coinbureau/status/2133581201730347317"
+  },
+  {
+    "id": "x-1797521518641-upfd7x",
+    "source": "x",
+    "ts": "2026-12-17T15:31:58.641Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-17T15:31:05.000Z",
+    "reason": "Notable institutional adoption in cross-chain technology.",
+    "text": "🔥 NEW: MoneyGram and Crossmint successfully completed post-quantum signing capabilities on Stellar, making MoneyGram one of the first to test post-quantum-ready technology.",
+    "url": "https://x.com/Cointelegraph/status/2133585781440798727",
+    "images": [
+      "https://pbs.twimg.com/media/HZwE9LgakAAXVcG.jpg",
+      "https://pbs.twimg.com/media/HZwE9LeaoAAjGGC.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797521521915-kq897c",
+    "source": "x",
+    "ts": "2026-12-17T15:32:01.915Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-17T15:28:45.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Morning Minute: AI Takes Aim at Bitcoin’s Cryptography",
+    "url": "https://x.com/DecryptMedia/status/2133585195307614230"
+  },
+  {
+    "id": "x-1797521526875-qtw4v6",
+    "source": "x",
+    "ts": "2026-12-17T15:32:06.875Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-17T15:25:48.000Z",
+    "reason": "No specific verifiable event or move, just speculation without data.",
+    "text": "JUST IN: Bitcoin whales bought the dip this week, scooping up about 46,000 BTC worth $2.1 billion 👀\n\nBMTV Analyst Sean Hagan says “perhaps, if I dare say it, a bottoming process starting to occur.”",
+    "url": "https://x.com/BitcoinMagazine/status/2133584453381333230"
   }
 ]
