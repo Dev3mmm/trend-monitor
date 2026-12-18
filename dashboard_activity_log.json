@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797426769845-nqigy1",
-    "source": "x",
-    "ts": "2026-12-16T13:12:49.845Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-16T13:02:00.000Z",
-    "reason": "Unusual solo mining event with significant reward.",
-    "text": "🚨 TODAY: A solo miner just won a full Bitcoin block: 3.14 $BTC, worth about $139,000",
-    "url": "https://x.com/BSCNews/status/2133185876985581581",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797427299787-wj18i5",
     "source": "x",
     "ts": "2026-12-16T13:21:39.787Z",
@@ -7818,6 +7802,22 @@
     "images": [
       "https://pbs.twimg.com/media/HZvmNqlWAAAGiCR.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797565978645-kvr1dq",
+    "source": "x",
+    "ts": "2026-12-18T03:52:58.645Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T03:48:00.000Z",
+    "reason": "Notable upgrade and launch of a new token on a testnet.",
+    "text": "LATEST: @SeiNetwork biggest upgrade ever, $Sei Giga, now live on testnet.",
+    "url": "https://x.com/BSCNews/status/2133771233229787182",
+    "images": [],
     "video": null
   }
 ]
