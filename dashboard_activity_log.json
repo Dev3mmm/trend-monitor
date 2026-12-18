@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1797436942906-8kj2kk",
-    "source": "x",
-    "ts": "2026-12-16T16:02:22.906Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T16:00:03.000Z",
-    "reason": "On-chain data point with transaction throughput for a new use of Solana token.",
-    "text": "Anza Runs Two More Post-Quantum Signature Schemes on a Solana Prototype Cluster.\n\nAnza said simple-transfer tests hit 21,000 TPS with ML-DSA-44 and 11,000 TPS with SLH-DSA-128s, but SLH-DSA-128s is too big for an average mainnet transaction under a proposed size limit.",
-    "url": "https://x.com/DecryptMedia/status/2133230685221515309",
-    "images": [
-      "https://pbs.twimg.com/media/HZq9cdtX0AALLKs.png",
-      "https://pbs.twimg.com/media/HZq9dUYXAAABuGX.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797436945381-mof18u",
-    "source": "x",
-    "ts": "2026-12-16T16:02:25.381Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-16T15:56:07.000Z",
-    "reason": "Notable Zcash upgrade affecting a significant portion of the token supply.",
-    "text": "🚨 NOW: @mert says @Zcash's transparent pool \"goes post-quantum today.\" About 70% of all $ZEC can move to the new addresses once the upgrade activates.",
-    "url": "https://x.com/BSCNews/status/2133229694363607361",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797437521729-4w43cx",
-    "source": "x",
-    "ts": "2026-12-16T16:12:01.729Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-16T16:07:00.000Z",
-    "reason": "On-chain data point with significant figures.",
-    "text": "DATA: Ethereum has burned 4.65 million $ETH since 2021, equal to 3.8% of today's supply.",
-    "url": "https://x.com/BSCNews/status/2133232433055281360",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797437526905-gpcek9",
     "source": "x",
     "ts": "2026-12-16T16:12:06.905Z",
@@ -7792,6 +7741,56 @@
     "images": [
       "https://pbs.twimg.com/media/HZzwxpeW4AASOc1.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797586331926-9alb8s",
+    "source": "x",
+    "ts": "2026-12-18T09:32:11.926Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T09:30:00.000Z",
+    "reason": "Ethereum showing a significant price decline outside its recent range.",
+    "text": "⚡️ UPDATE: Ethereum is on track for its worst Q4 on record, down 46.7% so far this quarter.",
+    "url": "https://x.com/Cointelegraph/status/2133857301618712611",
+    "images": [
+      "https://pbs.twimg.com/media/HZzpbtKXcAAeJC5.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797586334030-ax9nsh",
+    "source": "x",
+    "ts": "2026-12-18T09:32:14.030Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-18T09:24:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "🚨MARKETS: Spot $XRP ETFs have seen 9 days with zero investor activity in December so far.",
+    "url": "https://x.com/BSCNews/status/2133855790448713884",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797586336597-vm9k7z",
+    "source": "x",
+    "ts": "2026-12-18T09:32:16.597Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Phyrex",
+    "ageMin": 79,
+    "originTimestamp": "2026-12-18T08:12:55.000Z",
+    "reason": "Analyst suggests CPN's network effects and potential revenue distribution.",
+    "text": "在 11月4日 Circle 的分析师会议上 CEO Jeremy Allaire 就表示，CPN 的网络效应已经开始显现，目前的商业化仍然非常有限。\n\n而且他还特意强调了，不同环节产生的收益，Circle 和建立在这张网络上的合作伙伴都会参与分配。\n\n就算按照你说的 CPN 已经把全球的金融机构都连接起来了，假设每年结算 1",
+    "url": "https://x.com/PhyrexNi/status/2133855483949875389",
+    "images": [],
     "video": null
   }
 ]
