@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797462157946-1gdjmw",
-    "source": "x",
-    "ts": "2026-12-16T23:02:37.946Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-16T22:52:00.000Z",
-    "reason": "No notable move or specific event is suggested, just a comparison without context.",
-    "text": "JUST IN: Elon Musk (@elonmusk) is now worth more than all of Bitcoin. Musk: $929.5B. $BTC market cap: $880B.",
-    "url": "https://x.com/BSCNews/status/2133334354482937902"
-  },
-  {
-    "id": "x-1797463404034-34fdzz",
-    "source": "x",
-    "ts": "2026-12-16T23:23:24.035Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-16T23:18:06.000Z",
-    "reason": "SEC clarifies DeFi lending pools do not require registration",
-    "text": "🇺🇸 JUST IN: The SEC's Division of Corporation Finance says certain DeFi lending pools don't involve securities and need no registration.\n\nThe view covers permissionless pools for non-security crypto assets where no person or entity can materially affect lenders' returns.",
-    "url": "https://x.com/Cointelegraph/status/2133340922100191304",
-    "images": [
-      "https://pbs.twimg.com/media/HZsmQjmXYAAgT4e.jpg",
-      "https://pbs.twimg.com/media/HZsmQvoWsAAWNmt.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797463407191-tr4k2c",
     "source": "x",
     "ts": "2026-12-16T23:23:27.191Z",
@@ -7832,5 +7800,40 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133955488790315008/pu/img/omRaFYpopAta39il.jpg"
     }
+  },
+  {
+    "id": "x-1797610318706-alpjnt",
+    "source": "x",
+    "ts": "2026-12-18T16:11:58.706Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T16:05:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🇫🇷LATEST: Carrefour (@CarrefourFrance) sends its first cross-border $USDC payment through a MiCA-licensed firm",
+    "url": "https://x.com/BSCNews/status/2133956705994318087",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797610321187-zk2w4d",
+    "source": "x",
+    "ts": "2026-12-18T16:12:01.187Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-18T16:02:47.000Z",
+    "reason": "Regulatory change affecting cryptocurrency security and privacy.",
+    "text": "NEW: 🇰🇷 South Korea plans to DOUBLE prison terms for hackers after reported data breaches more than tripled this year, per Reuters.\n\nThe country recorded 1,508 personal data breaches in the first 11 months of 2026, up from 447 in all of 2025.\n\nSouth Korea also plans to deploy its",
+    "url": "https://x.com/coinbureau/status/2133956150651731984",
+    "images": [
+      "https://pbs.twimg.com/media/HZ1UsSTasAARn7i.jpg",
+      "https://pbs.twimg.com/media/HZ1VBxKbAAA6CAw.png"
+    ],
+    "video": null
   }
 ]
