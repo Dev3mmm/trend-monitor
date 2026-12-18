@@ -1,76 +1,5 @@
 [
   {
-    "id": "x-1797417713426-lhtath",
-    "source": "x",
-    "ts": "2026-12-16T10:41:53.427Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-16T10:34:00.000Z",
-    "reason": "Notable institutional Bitcoin transaction by a high-profile figure.",
-    "text": "🚨 JUST IN: Trump Media sends another 150 $BTC to @binance, bringing the five-day total to 750 BTC.",
-    "url": "https://x.com/BSCNews/status/2133148631150501923",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797418325624-b3wtqh",
-    "source": "x",
-    "ts": "2026-12-16T10:52:05.624Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-16T10:49:00.000Z",
-    "reason": "Notable user engagement and significant use of a stablecoin in a gaming platform.",
-    "text": "40 MILLION ITLG Played on InterLink's BitFlip in a Day.\n\n@inter_link says the volume came about a day after @BitFlipITL integrated $ITLG next to $ITL. Four jackpots were triggered in the same period.\n\nBitFlip is a game where users predict Bitcoin's price move in 15-minute rounds.",
-    "url": "https://x.com/BSCNews/status/2133152406003445972",
-    "images": [
-      "https://pbs.twimg.com/media/HZp1sZiXgAAb8SC.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797419005154-d44fqu",
-    "source": "x",
-    "ts": "2026-12-16T11:03:25.154Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T11:01:25.000Z",
-    "reason": "Notable legal development involving a high-profile crypto figure.",
-    "text": "🚨 UPDATE: Justin Sun cites judge's criticism of WLFI's disclosure handling as legal fight moves to California state court.",
-    "url": "https://x.com/Cointelegraph/status/2133155532055736718",
-    "images": [
-      "https://pbs.twimg.com/media/HZp9oicXIAAM1iE.png",
-      "https://pbs.twimg.com/media/HZp9pcrXkAA4gYy.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797419009169-try7um",
-    "source": "x",
-    "ts": "2026-12-16T11:03:29.169Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T11:01:18.000Z",
-    "reason": "Notable institutional investment and diversification across blockchains.",
-    "text": "Blackrock's BUIDL is Not Built Equal on All Chains...\n\n@BlackRock's tokenised $BUIDL fund is now a multi-billion dollar asset spread across a host of blockchain networks.\n\n@ElanInsights showed us which chains are offering the best return on that very asset...\n\nTry now:",
-    "url": "https://x.com/BSCNews/status/2133155501382795512",
-    "images": [
-      "https://pbs.twimg.com/media/HZp9jQrW0AABrN4.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797419529627-jddptr",
     "source": "x",
     "ts": "2026-12-16T11:12:09.627Z",
@@ -7823,5 +7752,68 @@
     "reason": "No notable move or specific event.",
     "text": "Don't fall for narratives. They want your crypto.",
     "url": "https://x.com/cz_binance/status/2133727648056840367"
+  },
+  {
+    "id": "x-1797557131812-kvt7og",
+    "source": "x",
+    "ts": "2026-12-18T01:25:31.812Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-18T01:12:52.000Z",
+    "reason": "On-chain data showing significant validator slot swap.",
+    "text": "Bittensor post-quantum keys now run all 20 TAO validator slots for block production and finality, on-chain data shows, after a swap on December 17.",
+    "url": "https://x.com/BSCNews/status/2133734767476785428",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797557134350-4pf6qf",
+    "source": "x",
+    "ts": "2026-12-18T01:25:34.351Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-18T01:17:40.000Z",
+    "reason": "Vague opinion with no factual claim",
+    "text": "⚡️ CZ: “Don't fall for narratives. They want your crypto.”",
+    "url": "https://x.com/Cointelegraph/status/2133733400368259271"
+  },
+  {
+    "id": "x-1797557138013-svpd9d",
+    "source": "x",
+    "ts": "2026-12-18T01:25:38.013Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-18T01:17:00.000Z",
+    "reason": "New institutional adoption of crypto in traditional markets.",
+    "text": "NEW: Hong Kong's biggest stocks are now trading onchain.\n\nxStocks (@xStocksFi) has tokenized 88+ Hong Kong equities, including Tencent, Xiaomi and Pop Mart, on Solana $SOL, Ethereum-compatible chains and TON.",
+    "url": "https://x.com/BSCNews/status/2133733232868765934",
+    "images": [
+      "https://pbs.twimg.com/media/HZxOf0aXEAAk_R6.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797557142927-l4neyk",
+    "source": "x",
+    "ts": "2026-12-18T01:25:42.927Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-18T01:05:00.000Z",
+    "reason": "The tweet is about a potential security issue but lacks concrete details to verify as newsworthy.",
+    "text": "🚨 JUST IN: Canada is urging citizens to keep emergency cash at home in case of cyberattacks.\n\nPrime Minister Mark Carney says cities could be \"shut off for a period of time.\"",
+    "url": "https://x.com/BSCNews/status/2133730213410550111",
+    "images": [],
+    "video": null
   }
 ]
