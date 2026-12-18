@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797454924544-5ngmg0",
-    "source": "x",
-    "ts": "2026-12-16T21:02:04.544Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T21:01:08.000Z",
-    "reason": "No notable move in crypto related to housing market.",
-    "text": "🇺🇸 ALERT: US homebuilder confidence fell to a 15-year low of 24 in December as high mortgage rates and rising construction costs continue to weigh on the housing market.",
-    "url": "https://x.com/Cointelegraph/status/2133306456329879747"
-  },
-  {
-    "id": "x-1797455522931-my3z64",
-    "source": "x",
-    "ts": "2026-12-16T21:12:02.931Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T21:10:00.000Z",
-    "reason": "New institutional engagement with a crypto company.",
-    "text": "NOW: $XRP issuer Ripple (@Ripple) has until Jan 4 to tell a Senate probe who asked for its donations to Trump's White House ballroom.",
-    "url": "https://x.com/BSCNews/status/2133308685464322379",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797455526159-ci75d7",
     "source": "x",
     "ts": "2026-12-16T21:12:06.159Z",
@@ -7806,5 +7777,31 @@
       "https://pbs.twimg.com/media/HZ0oOqfXYAAyK-d.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797603116992-0x074w",
+    "source": "x",
+    "ts": "2026-12-18T14:11:56.992Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T14:06:15.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "Banks give you 4 digits. Bitcoin gives you 256 bits.",
+    "url": "https://x.com/BitcoinMagazine/status/2133926821234188752"
+  },
+  {
+    "id": "x-1797603119111-zkalmg",
+    "source": "x",
+    "ts": "2026-12-18T14:11:59.111Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T14:06:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "DID YOU KNOW: 1 satoshi of $BTC was never created because a miner skipped it in 2011 to honor Satoshi.\n\nThe same block accidentally destroyed 0.01 BTC in fees, worth about $440 today.",
+    "url": "https://x.com/BSCNews/status/2133926758215020896"
   }
 ]
