@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797443516686-jhn2bv",
-    "source": "x",
-    "ts": "2026-12-16T17:51:56.686Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 26,
-    "originTimestamp": "2026-12-16T17:25:47.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Grok @Bot upgrades",
-    "url": "https://x.com/elonmusk/status/2133257002264740287"
-  },
-  {
-    "id": "x-1797443519917-ybce7d",
-    "source": "x",
-    "ts": "2026-12-16T17:51:59.917Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-16T17:43:48.000Z",
-    "reason": "Significant institutional trading volume milestone.",
-    "text": "⚡️ LATEST: Raydium officially surpasses $10 billion in cumulative tokenized equity trading volume, with ~60% of trades occurring outside regular US market hours.",
-    "url": "https://x.com/Cointelegraph/status/2133256794193498393",
-    "images": [
-      "https://pbs.twimg.com/media/HZrZvlyW8AAmiqW.jpg",
-      "https://pbs.twimg.com/media/HZrZv1BX0AAK3mW.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797443523390-nzog12",
     "source": "x",
     "ts": "2026-12-16T17:52:03.390Z",
@@ -7795,5 +7763,39 @@
     "url": "https://x.com/BSCNews/status/2133884731196641549",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797593518618-2a17j2",
+    "source": "x",
+    "ts": "2026-12-18T11:31:58.618Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-18T11:31:28.000Z",
+    "reason": "Swiss Bitcoin ETF investors buying despite recent price decline",
+    "text": "Swiss Bitcoin ETF investors are buying the dip despite BTC’s recent price decline, according to @BITofficial_EN co-founder Cynthia Wu.\n\nRecorded live at @ADFinanceWeek.",
+    "url": "https://x.com/Cointelegraph/status/2133887871685697827",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133887743046438913/vid/avc1/1280x720/ByOGwRQ6yKb1CILH.mp4?tag=16",
+      "duration": 48,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133887743046438913/img/kYOEAg-jHFUK9SpT.jpg"
+    }
+  },
+  {
+    "id": "x-1797593520333-rt6qa3",
+    "source": "x",
+    "ts": "2026-12-18T11:32:00.333Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T11:26:00.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🇷🇺🇫🇷JUST IN: Moscow accuses France of preparing for a direct military clash with Russia",
+    "url": "https://x.com/BSCNews/status/2133886492707631314"
   }
 ]
