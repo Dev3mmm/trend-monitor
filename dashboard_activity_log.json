@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797422590484-kkupa2",
-    "source": "x",
-    "ts": "2026-12-16T12:03:10.484Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-16T12:00:04.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "OpenAI Says GPT-6 Cyber Achieved Code Execution on a Test Server by Adapting Its Exploit Mid-Run.\n\nThe original script failed under the same heavy load on the NGINX server, and OpenAI warned attackers may no longer need a single exploit that works across every configuration.",
-    "url": "https://x.com/DecryptMedia/status/2133170291421712872"
-  },
-  {
     "id": "x-1797422595030-b0cs0p",
     "source": "x",
     "ts": "2026-12-16T12:03:15.030Z",
@@ -7815,5 +7802,21 @@
     "reason": "No notable move in ETH price.",
     "text": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.\n\nGrok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs",
     "url": "https://x.com/elonmusk/status/2133743338071212488"
+  },
+  {
+    "id": "x-1797559963246-ypz9il",
+    "source": "x",
+    "ts": "2026-12-18T02:12:43.246Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-18T02:04:00.000Z",
+    "reason": "Notable institutional adoption of multiple altcoins with advanced cryptographic features",
+    "text": "🚨LATEST: @Grayscale says that $NEAR, stellar:native, $SUI, $TAO and algorand:native are already implementing post-quantum signatures.",
+    "url": "https://x.com/BSCNews/status/2133745061175464144",
+    "images": [],
+    "video": null
   }
 ]
