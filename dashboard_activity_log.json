@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797490934415-vgzsem",
-    "source": "x",
-    "ts": "2026-12-17T07:02:14.415Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T07:00:29.000Z",
-    "reason": "Bitcoin's price is below its recent range, indicating a potential new buy signal.",
-    "text": "🚨 UPDATE: Bitcoin's $40K buy wall is now its largest in four months, with more large buyers stacking bids as the price drops, per @glassnode.",
-    "url": "https://x.com/Cointelegraph/status/2133457287196885061",
-    "images": [
-      "https://pbs.twimg.com/media/HZuQGD_XUAAhIoH.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797492766793-s0cuy3",
-    "source": "x",
-    "ts": "2026-12-17T07:32:46.793Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T07:30:07.000Z",
-    "reason": "Ethereum researcher warns users to withdraw funds due to potential AI attacks.",
-    "text": "🚨 NEW: Ethereum researcher Justin Drake urges Tornado Cash users to withdraw their funds \"over the coming days\" as AI-driven attacks on the BN254 curve advance.",
-    "url": "https://x.com/Cointelegraph/status/2133464744027738157",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797494519478-6t4huf",
     "source": "x",
     "ts": "2026-12-17T08:01:59.479Z",
@@ -7829,5 +7795,39 @@
     "reason": "No notable move or specific event described.",
     "text": "⚡️ INSIGHT: The entire stock market could be tokenized within five years, with 24/7 trading, instant settlement and global access through a crypto wallet, according to @backpack CEO @armaniferrante in an interview with @itsciaranlyons on #ChainReaction.",
     "url": "https://x.com/Cointelegraph/status/2134031410767724844"
+  },
+  {
+    "id": "x-1797628949650-7nlyd5",
+    "source": "x",
+    "ts": "2026-12-18T21:22:29.650Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-18T21:17:43.000Z",
+    "reason": "The Fear & Greed Index reaching single digits for 14 straight days is a notable sentiment indicator in crypto.",
+    "text": "NEW: The Bitcoin Fear &amp; Greed Index just hit 10, ending a record 14 straight days in single digits 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2134035403116036373",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2134035388209541120/vid/avc1/1186x662/pljxhCDQAYgDofmS.mp4?tag=29",
+      "duration": 27,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134035388209541120/img/S2c3W0IhVeWiuk1e.jpg"
+    }
+  },
+  {
+    "id": "x-1797628955385-69vrcw",
+    "source": "x",
+    "ts": "2026-12-18T21:22:35.385Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-18T21:14:10.000Z",
+    "reason": "No notable move, price is not outside the recent range.",
+    "text": "🚨 BREAKING: Amazon's $18 BILLION bet on Anthropic is now worth $300 BILLION, as $ANT closes above $2 TRILLION for the first time.\n\nAnthropic soared 12.7% to a record $155 on its last day before joining the Nasdaq-100.\n\nIts early backers now hold over $660 BILLION of its stock:",
+    "url": "https://x.com/coinbureau/status/2134034511948333564"
   }
 ]
