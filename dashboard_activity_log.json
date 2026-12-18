@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1797458543574-nqjioe",
-    "source": "x",
-    "ts": "2026-12-16T22:02:23.574Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-16T21:55:00.000Z",
-    "reason": "Robinhood seeking regulatory approval for crypto custody.",
-    "text": "TODAY: Robinhood (@RobinhoodApp) is applying for a national trust bank charter from the @USOCC, built specifically to hold its customers' crypto.",
-    "url": "https://x.com/BSCNews/status/2133320009979969863",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797459143246-w49ync",
-    "source": "x",
-    "ts": "2026-12-16T22:12:23.246Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-16T22:05:00.000Z",
-    "reason": "Notable government use of seized crypto proceeds",
-    "text": "🇺🇦 Ukraine sells seized crypto for the first time: 8.3M $USDT from a hacker gang, sold for €7.2M. In total, ₴620M+ in property, cars, cash and crypto was seized in the case.",
-    "url": "https://x.com/BSCNews/status/2133322527724519800",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797459146870-g0b50l",
-    "source": "x",
-    "ts": "2026-12-16T22:12:26.870Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Wu Blockchain",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-16T22:02:20.000Z",
-    "reason": "Notable SEC statement on crypto lending activities",
-    "text": "SEC Staff: Certain Onchain Lending Pool Activities Do Not Constitute Securities Offerings\n\nThe SEC’s Division of Corporation Finance stated that permissionless lending of non-security crypto assets through smart contracts does not involve the offer or sale of securities, provided",
-    "url": "https://x.com/WuBlockchain/status/2133321855872458956",
-    "images": [
-      "https://pbs.twimg.com/media/HZsU5tXaIAA796Q.jpg",
-      "https://pbs.twimg.com/media/HZsU6dxasAA7X8o.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797459733904-dxwh7q",
     "source": "x",
     "ts": "2026-12-16T22:22:13.904Z",
@@ -7822,5 +7771,50 @@
     "reason": "No notable move or specific event is described.",
     "text": "Santa Rally, Claude Conjectures Pumps $ANT, Google’s AI Boom and ETH’s Strength",
     "url": "https://x.com/DecryptMedia/status/2133941199375397247"
+  },
+  {
+    "id": "x-1797607289370-5hvmuk",
+    "source": "x",
+    "ts": "2026-12-18T15:21:29.370Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T15:19:00.000Z",
+    "reason": "Specific institutional adoption of a new project.",
+    "text": "JUST IN: @ZetaChain adopts @chainlink to move $ZETA between Ethereum and Solana",
+    "url": "https://x.com/BSCNews/status/2133945129170079810",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797607293438-dzjhng",
+    "source": "x",
+    "ts": "2026-12-18T15:21:33.438Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T15:16:14.000Z",
+    "reason": "Notable institutional trading and OTC desk return for crypto institutions.",
+    "text": "Bigger crypto and fiat trades on WhiteBIT can now clear off-book again.\n\nThe OTC desk is back for institutions, with deals handled directly so larger volume doesn’t hit the public market the same way.\n\n@WhiteBIT already lists $BTC, $ETH, $SOL and $XRP with new clients receiving",
+    "url": "https://x.com/BSCNews/status/2133944435134157118",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797607297832-mgkqw2",
+    "source": "x",
+    "ts": "2026-12-18T15:21:37.832Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 22,
+    "originTimestamp": "2026-12-18T14:59:45.000Z",
+    "reason": "No notable on-chain data point or specific price movement is presented.",
+    "text": "目前这套可视化系统我觉得最有价值的就是直接读取了 Binance 和 Coinbase 的挂单数据，能看到两大交易所分开或加在一起的挂单金额，我就能清晰的看到在 44,000 美元到 40,000 美元总的挂单被动买入的是 2.32亿 美元，而 45,000 美元到 50,000 美元的挂单卖出大概是 6,800 万美元，就比较容易对比。",
+    "url": "https://x.com/PhyrexNi/status/2133943656923193532"
   }
 ]
