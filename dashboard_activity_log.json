@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797456761836-crit9t",
-    "source": "x",
-    "ts": "2026-12-16T21:32:41.836Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T21:30:53.000Z",
-    "reason": "Notable institutional adoption with specific user availability.",
-    "text": "🚨 JUST IN: X Money is now available to all U.S. users, allowing them to pay, earn and spend directly on the platform.",
-    "url": "https://x.com/Cointelegraph/status/2133313944127168826",
-    "images": [
-      "https://pbs.twimg.com/media/HZsNuOsWUAAXZqm.jpg",
-      "https://pbs.twimg.com/media/HZsNuc5W0AAzpq0.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797456764887-lnqleu",
-    "source": "x",
-    "ts": "2026-12-16T21:32:44.887Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-16T21:29:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "NEW: Forbes Research Article Highlights Stellar, XRP and Sui's PQ Plans.\n\nA new articles from @forbes titled...\n\n\"How Top Tier Firms From Coinbase To BlackRock Are Racing To Save Crypto From An Existential Security Threat\"\n\n... flagged some 18 chains that are actively",
-    "url": "https://x.com/BSCNews/status/2133313467012845857"
-  },
-  {
     "id": "x-1797456768314-7azsm6",
     "source": "x",
     "ts": "2026-12-16T21:32:48.314Z",
@@ -7801,5 +7769,34 @@
     "reason": "No notable move in ETH price.",
     "text": "🔥 LATEST: Claude uncover hundreds of AI-generated biology conjectures, Anthropic offers up to $100 million for research.",
     "url": "https://x.com/Cointelegraph/status/2133932930766356657"
+  },
+  {
+    "id": "x-1797604957322-5x87w0",
+    "source": "x",
+    "ts": "2026-12-18T14:42:37.322Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T14:37:37.000Z",
+    "reason": "No notable move, price is well within its recent range.",
+    "text": "Bitcoin Developers Release “Waystone” Post-Quantum Proposal | BMTV Dec. 18, 2026",
+    "url": "https://x.com/BitcoinMagazine/status/2133934714998104572"
+  },
+  {
+    "id": "x-1797604961101-wrfyss",
+    "source": "x",
+    "ts": "2026-12-18T14:42:41.101Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T14:37:00.000Z",
+    "reason": "Notable regulatory move allowing crypto advice and portfolio management.",
+    "text": "🇲🇨JUST IN: Monaco passes a crypto bill allowing advice and portfolio management for licensed firms",
+    "url": "https://x.com/BSCNews/status/2133934559792132264",
+    "images": [],
+    "video": null
   }
 ]
