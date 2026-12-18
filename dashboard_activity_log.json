@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797430972522-7hzaa7",
-    "source": "x",
-    "ts": "2026-12-16T14:22:52.522Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T14:21:00.000Z",
-    "reason": "No notable crypto-related event or move mentioned.",
-    "text": "🇺🇸 JUST IN: Instagram and Facebook will remind US teens to take a break after every 15 minutes of nonstop scrolling",
-    "url": "https://x.com/BSCNews/status/2133205757315399971"
-  },
-  {
-    "id": "x-1797430977582-p03rlm",
-    "source": "x",
-    "ts": "2026-12-16T14:22:57.582Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-16T14:15:00.000Z",
-    "reason": "No notable move or specific event related to Gemini or quantum physics.",
-    "text": "Google DeepMind Says Gemini Helped Answer a Decades-Old Quantum Physics Question.\n\nStanford physicist Patrick Hayden, visiting DeepMind researcher, used Gemini to show passive 3D quantum memory is mathematically possible, per a Lean 4-verified preprint not yet peer reviewed.",
-    "url": "https://x.com/DecryptMedia/status/2133204247986520314"
-  },
-  {
-    "id": "x-1797431563380-iwzac2",
-    "source": "x",
-    "ts": "2026-12-16T14:32:43.380Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T14:30:59.000Z",
-    "reason": "New crypto regulatory requirements announced.",
-    "text": "🇻🇳 UPDATE: Vietnam's new crypto rules require service providers to submit monthly reports to regulators effective Dec. 18, 2026.",
-    "url": "https://x.com/Cointelegraph/status/2133208269569024236",
-    "images": [
-      "https://pbs.twimg.com/media/HZqtmvGWQAAQ3u7.jpg",
-      "https://pbs.twimg.com/media/HZqtnZ1XkAATW7b.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797431567773-i5o6r9",
     "source": "x",
     "ts": "2026-12-16T14:32:47.773Z",
@@ -7825,5 +7780,47 @@
     "url": "https://x.com/BSCNews/status/2133791869129642435",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797571327110-tdxlli",
+    "source": "x",
+    "ts": "2026-12-18T05:22:07.110Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T05:15:15.000Z",
+    "reason": "Crypto firms pushing for quantum-resistant signatures in Ethereum upgrades.",
+    "text": "⚡️ LATEST: Crypto firms, led by Circle, are pressing Ethereum developers to support NIST-standardized quantum-resistant signatures in the upcoming upgrade, citing compliance and cost.",
+    "url": "https://x.com/Cointelegraph/status/2133793190025007604",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797571328951-cti1sn",
+    "source": "x",
+    "ts": "2026-12-18T05:22:08.951Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 50,
+    "originTimestamp": "2026-12-18T04:32:15.000Z",
+    "reason": "No notable move, tweet is vague and lacks factual claim.",
+    "text": "Flake it till you make it ❄️",
+    "url": "https://x.com/elonmusk/status/2133793074295738419"
+  },
+  {
+    "id": "x-1797571330582-v7u4et",
+    "source": "x",
+    "ts": "2026-12-18T05:22:10.582Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 50,
+    "originTimestamp": "2026-12-18T04:32:15.000Z",
+    "reason": "Generic hype with no real content.",
+    "text": "Tesla Reality View turns any scene into a winter wonderland",
+    "url": "https://x.com/elonmusk/status/2133792828463489118"
   }
 ]
