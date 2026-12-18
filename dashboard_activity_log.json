@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797461519755-37e7vr",
-    "source": "x",
-    "ts": "2026-12-16T22:51:59.755Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-16T22:45:09.000Z",
-    "reason": "No crypto-related content.",
-    "text": "🚨 UPDATE: Nvidia CEO Jensen Huang has lost more than $100 billion as the company’s stock plunged over 50% from its October highs following reports of his extramarital affairs, according to Forbes.",
-    "url": "https://x.com/Cointelegraph/status/2133332632351985730"
-  },
-  {
     "id": "x-1797462151334-bx68y4",
     "source": "x",
     "ts": "2026-12-16T23:02:31.334Z",
@@ -7826,5 +7813,23 @@
     "reason": "No notable use of a token/stablecoin described.",
     "text": "DATA: 77 MILLION wallets on @trondao now hold a combined 91 BILLION $USDT.",
     "url": "https://x.com/BSCNews/status/2133949407423008882"
+  },
+  {
+    "id": "x-1797609179935-dxekcs",
+    "source": "x",
+    "ts": "2026-12-18T15:52:59.935Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-18T15:49:00.000Z",
+    "reason": "New use of a token with specific institutional documentation update.",
+    "text": "XRP Ledger Gets New Guides for Six Types of Nodes\n\nThe XRP Ledger Foundation (@XRPLF), together with @xrpl365, has rewritten its documentation for people who run $XRP Ledger nodes.\n\nThe docs are now split by the role a node plays: stock node, validator, hub, full history,",
+    "url": "https://x.com/BSCNews/status/2133952679382585544",
+    "images": [
+      "https://pbs.twimg.com/media/HZ05cE3WoAA9Q5v.jpg"
+    ],
+    "video": null
   }
 ]
