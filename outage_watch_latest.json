@@ -1,138 +1,278 @@
 {
- "generated": "2026-12-18T14:02:59+00:00",
+ "generated": "2026-12-18T19:02:28+00:00",
  "note": "Candidates only. Cross-check in Reddit/LinkedIn/X (logged-in Chrome) and 2+ news/tracker sources before writing.",
  "news_clusters": [
   {
-   "score": 14,
+   "score": 6,
    "outlets": [
-    "Bitdefender",
-    "BleepingComputer",
-    "Bloomberg",
-    "Cybernews",
-    "Escudo Digital",
-    "ForkLog",
-    "GBHackers News",
-    "Help Net Security"
+    "10tv.com",
+    "Hartford Business Journal",
+    "NBC4 WCMH-TV",
+    "SecurityWeek",
+    "The HIPAA Journal",
+    "Top Class Actions"
    ],
-   "headline": "AMP says third-party breach exposed data of nearly 4,950 individuals - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
-   "pub": "Fri, 18 Dec 2026 04:13:33 GMT",
+   "headline": "Fake Job Interview Led to 1Password Data Breach - SecurityWeek",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUQwbVVIV2cyaHZRcC1tcnJfU3F4ajMzSmlfS1ByMUlUMEc4SEtVUi1meng1bzVjZGdkV1VLUUJ5U1hYb2I5Q3EzcmpFb1h5U0lwOWE2VV9jeGR3NXpVc0UwMFk0TmdHMktjLW5YbWd6WEkya3pkRnNDX2FKRFpya1BVNNIBiAFBVV95cUxOLUkxenB3QW9xd0RoNUpDTmVmeGxhVGVlODBlWWx3RGVaNzBiSzYyRTdIVFRWd1hIMXdXZWI5Z0FibHpQeFQ1LWVXZDgwYV9mSnVheXV1NlpyWTlfQ1YxOE8xZlJzYjBhOUpsMXpUZ1ZEM2FGUF9mWGpOUFNkbmdqWUlaSzEtTjlN?oc=5",
+   "pub": "Fri, 18 Dec 2026 14:31:09 GMT",
    "keywords": [
-    "abbott",
-    "accessed",
-    "arkansas",
-    "bank",
+    "1password",
+    "2026",
+    "action",
+    "affecting",
+    "breach",
+    "class",
+    "data",
+    "fake"
+   ]
+  },
+  {
+   "score": 5,
+   "outlets": [
+    "Brief IA",
+    "Help Net Security",
+    "LinkedIn",
+    "Malwarebytes",
+    "SC Media"
+   ],
+   "headline": "Booking.com data breach puts customers’ passports and IDs at risk - Malwarebytes",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTWNtNGoyN1YwWjRSNENuZWVZV2Y2YkxKcTFQcUNuVE81WVZ5VUI1VzdsSm16eDgxb0F1ZXhOV3FQbjRNR21nakhZUm50aVE4VXd2U3FoNGR0a0lIR2gtMko1M2ptSWtBSFdacG1iYTFvOUQtNjAzTzZSMnotYWlnNUlYWk1xalFDSDVCRENjVndUWmk2eHQzWnU1dXFUYkRGQUF1OXdvVXl0NEtGbzVlZk1LRThVbkg3cGMzRQ?oc=5",
+   "pub": "Fri, 18 Dec 2026 15:07:02 GMT",
+   "keywords": [
+    "2027",
     "booking",
     "breach",
-    "caught",
-    "client"
+    "customers",
+    "data",
+    "discloses",
+    "documents",
+    "exposed"
    ]
   },
   {
-   "score": 7,
+   "score": 4,
    "outlets": [
-    "AP News",
-    "Eagle-Tribune",
-    "The Batesville Daily Guard",
-    "The Columbus Dispatch",
-    "The Herald Journal",
-    "dailyrecordnews.com",
-    "grafa.com"
+    "CBS News",
+    "Howl.link",
+    "WPLG Local 10",
+    "WPTV"
    ],
-   "headline": "National power grid failure plunges much of Nigeria into darkness - AP News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJqaHRUQzZaZHFnSktpbG85ZjRwSlk4SWFWY2tBS3VSU0U3UXlWUGpCM3hVaXdyQV91Q3pPZy12WXVkcm1EbGhfRUYzQ2hwamphQ2syeGZJeGNqT0pRXzZnQWdwcU1GMUpCVTAxdWdfQl9fVUV2TjFfY3VvcHBDWTlwcEx6NWxMM0g1NUZ0WkllUnRFalFwM1ctVklSeVlMUmt3U0lyR2JIbjBp?oc=5",
-   "pub": "Fri, 18 Dec 2026 09:16:00 GMT",
+   "headline": "Crews work to repair network outage at Miami International Airport, officials say - CBS News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQlNCMFp5NkRfNnNtMUExLXRYWEhaLUoyWFR3Mnc1RlFTQUl4UFA0a1RlYzI1YXZHWWNpYnk0ZnNMNW5lQ2ItTWpzam0zWXhQYmxiRGswV1VqTlJsYlZLeGd6Y3dhUXhZd3RyLWN5NHpfVFBYMXJNU1ZhSml5d2g0b2ZULVI2WFc1cXhWWVFrNHFYQ19VZjQydldSVQ?oc=5",
+   "pub": "Fri, 18 Dec 2026 18:55:06 GMT",
    "keywords": [
-    "australia",
-    "bank",
-    "chase",
-    "darkness",
-    "days",
-    "eagle",
-    "electricity",
-    "faces"
+    "airport",
+    "baggage",
+    "crews",
+    "huge",
+    "impacts",
+    "international",
+    "knocked",
+    "lines"
    ]
   },
   {
-   "score": 3,
-   "outlets": [
-    "International Business Times Australia",
-    "Quartz",
-    "Stocktwits"
-   ],
-   "headline": "Charles Schwab Acknowledges Thinkorswim Desktop Outage: Retail Flags Concerns Over Possible Cyberattack - Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN1pCUHFWbzNfYU5hajh4OE9BVXhpWGlJNVdGdlE5aGNBNUkteW56RE9xc3ZQTHVHVE1HSGRGdXdzc0l5TkZacTZMSi1UNERlZFNtdk1qbnBvVlNKdGFqemZsQlNOV3pVS2NseGNkaGo1SGJmRm1WbU5PUUxrQVZiclJpdTZYX2NTRF9ZclhzSXZYVzJlZ2Z3YnAtLWEybzZTWFR1MDAzdE9TZUZfY1ZpVE5tc1RmRXQxTGZsVEJ5OA?oc=5",
-   "pub": "Fri, 18 Dec 2026 09:47:34 GMT",
-   "keywords": [
-    "access",
-    "acknowledges",
-    "activity",
-    "charles",
-    "concerns",
-    "continues",
-    "cyberattack",
-    "desktop"
-   ]
-  },
-  {
-   "score": 3,
+   "score": 4,
    "outlets": [
     "CNA",
-    "The Straits Times",
-    "finance.biggo.com"
+    "Sethisfy",
+    "The MileLion",
+    "https://www.misslobang.com/"
    ],
-   "headline": "Nium to Wind Down Instarem Consumer Unit and Amaze Card by January 2027 - finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKUHptUVVmNG50M01SOVRILV9idTBIRlktQVEyMUVHVWFqdF9nMXc5VFhMekQzS21mc0d1aWpLVDlCS1N4QmZXcHNNWDFJMUtTYWU5eTc0dl9ydzRLVE45d1dWRlZ1NmxBOTBPdU5hTjFkdEI3SUE?oc=5",
-   "pub": "Fri, 18 Dec 2026 10:35:00 GMT",
+   "headline": "RIP Amaze: Nium Is Shutting Down Instarem’s Consumer Business - Sethisfy",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqaG9jSVIxVGhnSnVWdER2aDFYZXdTcVZwV29yMk9ud1B1YXJNbTV6ZzhKNGoxSE5keENaeXB0RUwtRGRiby00OWFsR3RrZi1qbDFlWmIzQ0pPYkt4OFZmc29jYnNMR0wzTmQ4?oc=5",
+   "pub": "Fri, 18 Dec 2026 16:13:57 GMT",
    "keywords": [
     "2027",
     "amaze",
     "business",
     "card",
     "consumer",
+    "good",
     "including",
-    "instarem",
-    "january"
+    "instarem"
    ]
   },
   {
-   "score": 2,
+   "score": 3,
    "outlets": [
-    "DysruptionHub",
-    "WSTM"
+    "WFMJ",
+    "WKBN.com",
+    "Yahoo"
    ],
-   "headline": "Internet outage closes North Syracuse schools as $140M capital project vote continues - WSTM",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0VDU0w2aTZVMDlIU3I0V0l6SVZNZm1td1BvZUNzMHl4bWsyRzhHektTckVnWG9sXzZXRlcxQXdyM2VHMVJDUkUtQVRBMnFpSTZVQWNBaE9jQnhZUEM0R2ZXQ2J1SS1lenFHT3BHSHhPUWpweFR3dGdGME5ZRTFCVlIxblRleTVFM2ViYVpEU1U4WUVEMXFkZzdpcjgxUW9uQzhDaExaa1dHcTg5Rk5XbkFIcU1DU096M0E?oc=5",
-   "pub": "Fri, 18 Dec 2026 04:56:09 GMT",
+   "headline": "City-wide power outage in Niles caused by fire at substation - WFMJ",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQjdPZXpiTTA5enFSN0VEOVdDUVNOV3paSGJGYldlcy1jeFNUSnpzUkxwMGhsN2l5ZXRfRDdKd1k0UkJIWGFXaWd6ZnBHazA2Zi1OVnhFcnRSREVxUS1zaTZQdVBOTFF6RC1IUF8yNVpjcWVlbzFIM1JCbFQwRGlubThIYUQwUExRRUctSHpJdmlFYTZfdlZTc3VqNlpmejJ4MDU5MnY0a1lMN2dZVlo2ek53Tks1anVtX2x4QXRSU09weHZaRnFyeUswQUdoMlhzWjhUczcwTGdfT0pTeWkxYVNSZEtfaEJp?oc=5",
+   "pub": "Fri, 18 Dec 2026 15:48:00 GMT",
    "keywords": [
-    "140m",
-    "capital",
-    "close",
-    "closes",
-    "continues",
-    "internet",
-    "north",
-    "project"
+    "caused",
+    "city",
+    "citywide",
+    "fire",
+    "mayor",
+    "niles",
+    "power",
+    "restored"
    ]
   },
   {
-   "score": 2,
+   "score": 3,
    "outlets": [
-    "Business Insider",
-    "Business Insider Africa"
+    "Electric Choice",
+    "KETV",
+    "timesdaily.com"
    ],
-   "headline": "Southwest’s CEO predicts 18 more months of whack-a-mole against software outage-causing AI agents - Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaGU4amJpVVdmSGF4ZzNtYVFzRG1mSjZpbjdDUF9LT0h2SWZxMU9jMWxNS3B2LVgtNjBJcjBWdFNlLXRsbXlPT0tmcXU5ZW5OZ1loc3RGSnJIb0xkM2hGS3hXS0dLa0J6aEpQQTZ3Yy0wLURpVWt5c3BQenkwNFpFcW5Dd3lFNFRiRTEtbXc4SnQwUzJQUVdiaF9xSDVZaUl0djFj?oc=5",
-   "pub": "Fri, 18 Dec 2026 06:21:00 GMT",
+   "headline": "City, county officials identify source of cyberattack causing metro outages - KETV",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNczhJOHVRazk3WGxuN3JCRTR1YmQ4Nk5DY1kzUy1aMW4xejhzdjAtVjFCdG90WUEtUkhwVTdsV2pwWWgtYVZVdjZSNVZEdzlCbHZNbEc1ajNXUS1aV0lqd2x5VzFIYXFUUk9Fcm9NQzJzWm40UUhJaUVONGtzVVhBam01ZGRzc2kxLVNveQ?oc=5",
+   "pub": "Fri, 18 Dec 2026 16:12:00 GMT",
    "keywords": [
-    "against",
-    "agents",
     "causing",
-    "mole",
-    "months",
-    "more",
-    "predicts",
-    "software"
+    "city",
+    "county",
+    "cyberattack",
+    "identify",
+    "leaves",
+    "metro",
+    "officials"
+   ]
+  },
+  {
+   "score": 3,
+   "outlets": [
+    "AP News",
+    "ETV Bharat",
+    "Stamford Advocate"
+   ],
+   "headline": "National power grid failure plunges much of Nigeria into darkness - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmJqaHRUQzZaZHFnSktpbG85ZjRwSlk4SWFWY2tBS3VSU0U3UXlWUGpCM3hVaXdyQV91Q3pPZy12WXVkcm1EbGhfRUYzQ2hwamphQ2syeGZJeGNqT0pRXzZnQWdwcU1GMUpCVTAxdWdfQl9fVUV2TjFfY3VvcHBDWTlwcEx6NWxMM0g1NUZ0WkllUnRFalFwM1ctVklSeVlMUmt3U0lyR2JIbjBp?oc=5",
+   "pub": "Fri, 18 Dec 2026 09:16:00 GMT",
+   "keywords": [
+    "darkness",
+    "electricity",
+    "faces",
+    "failure",
+    "grid",
+    "into",
+    "much",
+    "national"
+   ]
+  },
+  {
+   "score": 3,
+   "outlets": [
+    "Crypto News",
+    "Decrypt",
+    "The Defiant"
+   ],
+   "headline": "Coinbase Drops Identity Verification Provider After Customer Data Breach - Decrypt",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV1FMUnQ0QkRLeExSMTB2aVZrUlc4ZVVabUN6UkJuYU14c2txclFzdXp6ajNreVIyM0RsNWo2LVR4VmMxdGlxaG1RMnJUVWFhenBMNVhkalRXT1pFWWJqajNXVjhoeGM3WTZPM1ZWcU95RzNKaE9veEtkZmZ0TXR5UzMxS2ZydUNqOVM1UnlmZU80M0dMb1ZN?oc=5",
+   "pub": "Fri, 18 Dec 2026 17:52:03 GMT",
+   "keywords": [
+    "au10tix",
+    "breach",
+    "coinbase",
+    "customer",
+    "data",
+    "drops",
+    "identity",
+    "provider"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "Cloudflare Blog",
+    "MLQ.ai"
+   ],
+   "headline": "Observing BGP during an RPKI outage - Cloudflare Blog",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SVVxWU1fUjhqcTRZR2h1emJBeTNESnpOd2FieFRROU0yRUtKRS1VRlp2bFNPdDBlSFh3Rks5QjYzYmVBU2l2ei0zOE5zXzlmZEJwU08wQjZSS1NndzBTbw?oc=5",
+   "pub": "Fri, 18 Dec 2026 16:52:30 GMT",
+   "keywords": [
+    "cloudflare",
+    "during",
+    "exposed",
+    "invalid",
+    "november",
+    "observing",
+    "ripe",
+    "routes"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "International Business Times Australia",
+    "Quartz"
+   ],
+   "headline": "Charles Schwab is restoring trading app access after two-day security outage - Quartz",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHVpUWE4ak03S01TY3lQTVo0T1BteW1aRXV6NFlYREpMVXZFN2VvdVk3dmdsdjFxTkhmLW9UYWhldWZNTDVhYmZXY3VrT1BUdDl3UlZuNUdocEY2Q21QLXB1LTBZOEY0UW9lYml4SktpVWJyRE1nSFZfWjN5TGdPWlRjWFFoZEU?oc=5",
+   "pub": "Fri, 18 Dec 2026 13:05:15 GMT",
+   "keywords": [
+    "access",
+    "activity",
+    "charles",
+    "continues",
+    "desktop",
+    "flags",
+    "into",
+    "restoring"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "Akron Beacon Journal",
+    "Mahoning Matters"
+   ],
+   "headline": "Spectrum says Akron outage Wednesday caused by vandals cutting cables - Akron Beacon Journal",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMFFlRzJOd1ZqLWZwcVpkZmM2YnB2Q2pnbXpvc01aSnNsUnJfaUQxdEM2TTI4T3NqdFBCbEl4aW1nRl8zUlVxNmxXUE5KaHdsVzVtOXo3WUZSX0ptdmNZTWtYS05hWHk5TV9VN0pFdktUelNZS3hndWZvdk1RMGtaVlFIWEVxSm44d0V0cnRqc04xRGFYZWxUU3ZuS1l5NVRoY29JQWgtQ09CMmNOZGNCVXg2Ul9RaVJMODlHN09md2tLNTA?oc=5",
+   "pub": "Fri, 18 Dec 2026 14:47:00 GMT",
+   "keywords": [
+    "akron",
+    "cables",
+    "caused",
+    "cutting",
+    "spectrum",
+    "vandals",
+    "wednesday"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "International Business Times Australia",
+    "재경일보"
+   ],
+   "headline": "Spotify Down? Users Report Problems With Music Streaming Service Friday Morning, According to Downdetector - International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaC1IOF9OVFlTVS0ycmtPakVkRnpydGFURWFGNGlZSXkxMFhOU29Lc19jdGViTDkxT1ZiaXp1UHdvRmNpbnFjV0ZGSTF4Z0VoMXVjMjNIZklvSEFFWVJsaWwxZER3ckNqb1hBMVJwdkRDR052SXZ3RmlJeURkb0FzdVZmbVY2eHVpYnVj?oc=5",
+   "pub": "Fri, 18 Dec 2026 16:57:51 GMT",
+   "keywords": [
+    "according",
+    "characterai",
+    "downdetector",
+    "friday",
+    "hits",
+    "members",
+    "morning",
+    "music"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "Cryptonews.net",
+    "The Defiant"
+   ],
+   "headline": "IOTA EVM to Shut Down Jan. 31 as Withdrawals Reopen - The Defiant",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQjcxSTJsRUwzZzVUSEpZNHJXaUxRNnFhT1ZLSVZfbmVXNEZJbXdOelpPOUlINndWQzMyUm5tRXR1X24xc3p3OVlFaVNoRXRTWlBuQXM0N3dpVXA1OTZGb2Z6YUV2TVl5MHJUTGl2WmdvV0lUTTZJUllmUGRKdEtvSm15NDZzWlRPbkFxMUpUZEw4Yms?oc=5",
+   "pub": "Fri, 18 Dec 2026 17:40:09 GMT",
+   "keywords": [
+    "december",
+    "exploits",
+    "iota",
+    "network",
+    "reopen",
+    "shut",
+    "withdrawals"
    ]
   },
   {
@@ -141,9 +281,9 @@
     "Nacionale",
     "The Independent"
    ],
-   "headline": "Is ITVX down? Viewers were locked out of the app on Friday morning while live ITV kept broadcasting - Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRFNPWXpwZ0xCcjNaMjJtdmFHZ3k4cDRqMjJ6SkpBQnl0ZDB5OVZrRjNVOVY2TUs2MGdoV1NSRldpTU1GT0FFOUFBX1BjVFNwdEd0NzNFVmFtOWZmckFaa2lqS2VnNXo3dTROd1A0YUZvbDlZa1dwQ1BHNzZyNUJBWlZYWEw4d1FMb2FBSkNqckUwWGN1US1uVmZDUEtvZw?oc=5",
-   "pub": "Fri, 18 Dec 2026 09:23:09 GMT",
+   "headline": "ITVX down as viewers report not being able to log into the app - The Independent",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3A5LTRhZG5SZUF4UEhPMnRXS0ZIRkNndVpUZWtHYW9fVHZKcU1TSVJibjdWM2J0N183cnE4NGxDSHp2VFZweXBuRUNBVnVGNVNuck9BclBsN0tJUzh5YzRFVjhmTkZ1T3dTZzVLSGN2VlFsVW15elNBcXZSMzNKeXFWa2E5dF9Qcm1XSkFLNDVaQ1BpbWx0MHh2eE0xVjlC?oc=5",
+   "pub": "Fri, 18 Dec 2026 09:04:00 GMT",
    "keywords": [
     "able",
     "being",
@@ -158,219 +298,60 @@
   {
    "score": 2,
    "outlets": [
-    "Bioengineer.org",
-    "Meduza"
+    "Bloomberg",
+    "EventFAQs"
    ],
-   "headline": "Pediatric Residents Report AI Use Without Formal Training - Bioengineer.org",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcVdZMm9ld2dyaW9vTG80cjU0NDh1dW1sbWNlSjIwRGNKYU5hYklSQWJFOEZGVk1ucFhSSzl2NGpCVFBHRE44cXJCOXVJOEx5cU9QVU9hSHRVRzl1MDM2MzJ6d2Zfc0E3OHhtcWZNNUg0a2MxODNWcUI2b2J2dUVVdFZNUFBQWFN4OXc?oc=5",
-   "pub": "Fri, 18 Dec 2026 08:26:15 GMT",
+   "headline": "Melissa Hobley Steps Down as Tinder’s Global Chief Marketing Officer - EventFAQs",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXRsZkNfRDFLU3FyU0dvVXc5d1FoZmRUVUFGRmdxYkRZRm9LdlBxb0xZVGMxWTZTdUljWEFTcHE4MzJWWm1uZWJrRUtXeHlxRnFPUGZZWC15OHBQWHZhWV8zV2JlTVFZZDNpUkRXXzlLN2Y3U3RHV2NZcndKTjBpQ0oteWprM2d5YUtpazVoU2E1cklRMllacUtXQVF6SkRQajdMWlI2VQ?oc=5",
+   "pub": "Fri, 18 Dec 2026 09:14:51 GMT",
    "keywords": [
-    "coping",
-    "formal",
-    "have",
-    "here",
-    "kyiv",
-    "leaving",
-    "pediatric",
-    "residents"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Pasquale Pillitteri",
-    "TheStreet"
-   ],
-   "headline": "Users bemoan changes to usage limits after massive ChatGPT update - TheStreet",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDJzSjBScGtDdFZMTFBRMHJVck9kMVhCYlFyY2Nlc2ZoSWY3aGgwQzV4Vzl3aG1HZWE4bXBFUUs4clJBdmhfYk5MakVOYXhTbWFsRzFRWVY3RW9TSWtDX3BzM0FtbUIyUDFwLWJzSFlCOVB6WTdETEJaUjhyaXp5b2E3Zm1tSXpGS0oxQ2JJRzMzbG9P?oc=5",
-   "pub": "Fri, 18 Dec 2026 02:17:00 GMT",
-   "keywords": [
-    "bemoan",
-    "cancel",
-    "changes",
-    "chatgpt",
-    "codex",
-    "limits",
-    "massive",
-    "plus"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "FOX5 Vegas",
-    "KLAS 8 News Now"
-   ],
-   "headline": "Data breach impacts approximately 41,000 Nevada Health Link customers - KLAS 8 News Now",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUHBTNExrV3Y2YUVOT28zQmRhTF90WDVua2ttdkJ5YmN1a0tpTmN0cHh6dE1PZXlIM2dTQTZlLUIwdGdBWXI2ZU9qdnAzM1hjMF9BNHNJU2UxbkpZeUJ5eGFvU1BCcnhfSjN4Um5zOEJGZ3k2eTg1MXFWVUstak1Xb0N6dFBpQ1paYzQ1UzRNbnh5Y1B0dkdkOGZ3VjlWeGV0RmxlTW1HeXJrYmsyOEZV0gG0AUFVX3lxTE9jaERad2ZkSm5wTjV6TFFzQThNV1hIa2pZQzhsWHdFbmI0SmdqanR1MnJRZEpjX3RKVzJZZ0owNHFPTkZWSVZrWkI1SWg1MGFhcHIxclpjd2paTTRWR0c0N25KazBVVFZYVWJ3dFRtWlB3TDNXV21aSkU0dFZzeGJxUktqX1h5ZjJBWUlwMzhyR2c3M3VHTTVMZHZxREVBUDQwRlZscklMUF93MWRsWkZIMjRHdA?oc=5",
-   "pub": "Fri, 18 Dec 2026 02:11:45 GMT",
-   "keywords": [
-    "affected",
-    "approximately",
-    "breach",
-    "consumers",
-    "customers",
-    "data",
-    "health",
-    "impacts"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "BleepingComputer",
-    "The Hacker News"
-   ],
-   "headline": "1Password links November security breach to fake job interview - BleepingComputer",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSHZrM3U3VE1iU3dlc29rNTd6by1UTk8zUFN3cHMxc0VWMFZUNTVadmE5Z3ZxY0xpOVF3bEctZXBmOUIyNGRtUmZReVdDZ2FzMEhFSFdHQmwxR1RQOThtc2MtZ3FxVzFiSGZCV3VXXzZIQkZYdlJVb3RlbWpzbFB1dUs1a0lGdUR0Qlo2UVY5OU10cDh1bzZ4Q05odVJFcTktR0l5OE01UGFLRDVoamxZ0gG0AUFVX3lxTE5vajZ2TFNuTnFhdkJtX3ZLTksxb1JabWpXa1Z2OThPZl9lU3ptdzQ4bHM2dTBEVmlxQzB5TXlIeVJ5ckZrV0VEamRLVGpWdzA3dDlCUGJZWW1nczRTMHVlMWhlRXcwYVJla2xzN1g3N19XdmdLOFY1RGY4cno5TnJWRnVlOWVIblpkaG5wb2x0NXpnVFdjTWRYVWVCdDEwX2VwYU13eTRLYkkyXzNDdWNiUTBLWg?oc=5",
-   "pub": "Fri, 18 Dec 2026 08:13:51 GMT",
-   "keywords": [
-    "1password",
-    "account",
-    "began",
-    "breach",
-    "customer",
-    "data",
-    "fake",
-    "hack"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "TechPana",
-    "TradingView"
-   ],
-   "headline": "IndiGo Cancels 269 Flights After Microsoft Azure Outage Disrupts Airline Systems - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUVNPYUZvbEdoMkxaaU9rSGtPXzhKQ2FVc3p3bG51ZVRidE11NmlJTzVaZ1Yyc01EZ3E4dVN6UEw0NnpZS1V1MzFyaWgxc1ExMUtzZG44Z2xvUWZKQnc2dHNBOHVkYW9TeUhKNjBhZDY3Nkc0MHZTOTVHTlVuZ1pRMDdZdUdoQjlDbzhKZ3ZFZm9COFZvNVAtT2dtZHFTbUxJYXI3MjR6OW9HWUtFWFNuYTNmbENieU00U2ctT1FWVTFsYm9odlZkVW5LVUlTTXpqNHc0?oc=5",
-   "pub": "Fri, 18 Dec 2026 07:59:00 GMT",
-   "keywords": [
-    "airline",
-    "azure",
-    "cancelled",
-    "cancels",
-    "cloud",
-    "disrupts",
-    "flights",
-    "indigo"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "The Kathmandu Post",
-    "TransPennine Express"
-   ],
-   "headline": "RMT strike action set to cause disruption to TPE services - TransPennine Express",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVZseUVRZGZTZHhiNXYxcUw5d0Rzc2hSX2pKVXpfX1ZYY2JPNWx0MmVkb1kxU0ctTTNZbVVwU0NTTTUwbHJKTm14Q2RQRDhjQzZTd1VLX0dTTWFnZEpJblJOMndpSlQ5WmI1QXRFOWZRNFF6WUprZXo5ZzBaWlo5ZWxfZTkzWlBmNEppRHJWWExHUkwxMkN1LThva0U1eFRjNW1hVkxuMDF6R1Z3TGpPVVdZeEdxcUhJcnZPSw?oc=5",
-   "pub": "Fri, 18 Dec 2026 13:07:40 GMT",
-   "keywords": [
-    "action",
-    "cause",
-    "disruption",
-    "fresh",
-    "nepal",
-    "passport",
-    "services",
-    "strike"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "The Financial Express",
-    "The Malta Independent Online"
-   ],
-   "headline": "Microsoft 365 faces third disruption in a month - The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbUFnS0xZVENuckJFX0NqdWYzYnlPcy1uNllvQ21DNHRRaWp6S1pTSGZlVm9YYkQ0X1A4cTRXT1VlWkpxb0lad2txSjVoTk9OZkFvU0p4UTNsRk80anBaUGxDZ0RJM1JPeFFuVlpSakpOZ3o1TFoxSHlBSGp3ZDFza29zeTZWbXpiNEVwOHVvQkhHbUpObF9CQl90SlJ6dWdyRDQ5MVRXOTDSAa8BQVVfeXFMUHk3Qzg0ZHhvd25GeWpWZ0QwMm1Kb2ZfUHBXT1dJU0s4QS1Ea1VfUGk3ZFNOZnhuQkhTNkRlaDlJQ2RfM085dzAwUndmWlJsYkdBaEJsaXRnMGRTQlh4WjRPLUkzeWZ5cFhnbElDTF9zUVJCVVlhd3JsMDZLdVUtaDd3WE83aTBoeTZoRkNYSXloNzAwQ2ZTUG9mcXhkeVBxRU9HREdIdjJXRXVsc19ucw?oc=5",
-   "pub": "Fri, 18 Dec 2026 06:36:45 GMT",
-   "keywords": [
-    "channel",
-    "disruption",
-    "faces",
-    "gozo",
-    "hours",
-    "impose",
-    "limit",
-    "microsoft"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Daily Freeman",
-    "Hoodline"
-   ],
-   "headline": "High Winds Knock Out Power, Snap Trees Across DC Region, Officials Urge Caution - Hoodline",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZFVteXAyMWF1WVY3U21DT1BqTFJzNnZfcEp3YmM5ZUVobHlTWms5c1N6QkNvbEEtbjRndFpzOW0xM0FLMGVlX21hQ01ya01MSGJDZUVNeXJOd2JLTEMwblZEa1doMDlOQjJ3emwwSWFmV2NWSnJLZEEyU19CVkVxMkdyY2x0SHVCTDNMVFZ0eHNJUnpKZlNDUUZPc2xkNndrZm0wdFFlNUVEQm8?oc=5",
-   "pub": "Fri, 18 Dec 2026 12:10:31 GMT",
-   "keywords": [
-    "across",
-    "caution",
-    "county",
-    "high",
-    "knock",
-    "officials",
-    "power",
-    "region"
+    "ahead",
+    "chief",
+    "global",
+    "hobley",
+    "lead",
+    "marketing",
+    "melissa",
+    "officer"
    ]
   }
  ],
  "google_trends_flagged": [
   {
-   "geo": "KE",
-   "term": "nema crackdown murang'a market traders",
+   "geo": "US",
+   "term": "syrup breakfast restaurant",
    "traffic": "1000+",
    "news": [
     [
-     "NEMA officers conduct an operation against the use of outlawed plastic carrier bags at Kangari Market in Murang’a County.",
-     "Facebook"
+     "Popular Breakfast Restaurant Chain Closes After 16 Years, Months After Shutting Down Original Location to ‘Focus on the Future’",
+     "People.com"
     ],
     [
-     "NEMA cracks down on banned plastic bags, arrests five Murang’a traders",
-     "Citizen Digital"
+     "Popular local breakfast restaurant closing all locations in Denver metro area",
+     "9News"
     ],
     [
-     "Five arrested as NEMA intensifies plastic bag crackdown",
-     "Kenya News Agency"
-    ]
-   ]
-  },
-  {
-   "geo": "NG",
-   "term": "iru ekun",
-   "traffic": "1000+",
-   "news": [
-    [
-     "Igboho asks court to strike out Oyo suit against ‘Iru-Ekun’",
-     "Punch Newspapers"
-    ],
-    [
-     "Iru Ekun registered with FG — members can carry local guns, Igboho insists",
-     "TheCable"
-    ],
-    [
-     "Falana Declares Sunday Igboho’s Iru Ekun Outfit Illegal, Calls For Immediate Disbandment",
-     "Sahara Reporters"
+     "Syrup’s pancake run ends Sunday. Here’s which one returns",
+     "Rolling Out"
     ]
    ]
   },
   {
    "geo": "AU",
-   "term": "bbl score",
-   "traffic": "100+",
+   "term": "kmart australia",
+   "traffic": "500+",
    "news": [
     [
-     "All-round Labuschagne stars for Heat as wounded Hurricanes go down",
-     "Cricinfo"
+     "Kmart shoppers stunned by major change in the toy aisle",
+     "Nine.com.au"
     ],
     [
-     "Labuschagne stars with bat and ball as Brisbane Heat pick up first points",
-     "Cricbuzz"
+     "Yotpo data breach hits Australian major retailers. Here's what you should know",
+     "ABC News & Headlines – Australian Broadcasting Corporation"
     ],
     [
-     "Owen, Meredith injured on horror night for Hobart",
-     "cricket.com.au"
+     "Kmart embroiled in growing hack crisis",
+     "News.com.au"
     ]
    ]
   }
@@ -385,11 +366,6 @@
      "name": "Incorrect geo location for some Cloudflare WARP users",
      "impact": "minor",
      "status": "investigating"
-    },
-    {
-     "name": "Increased HTTP Response Times",
-     "impact": "minor",
-     "status": "identified"
     },
     {
      "name": "Changes to Cloudflare Workers are not producing Event Subscription events",
@@ -421,11 +397,6 @@
    "desc": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Messaging Delivery Status Information Issues",
-     "impact": "minor",
-     "status": "monitoring"
-    },
-    {
      "name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
      "impact": "minor",
      "status": "identified"
@@ -435,10 +406,10 @@
  ],
  "hackernews": [
   {
-   "title": "The irony behind Anna's Archive shutdown",
-   "points": 38,
-   "comments": 6,
-   "id": "50950493"
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "points": 26,
+   "comments": 3,
+   "id": "50955223"
   }
  ],
  "status_pages_checked": 12
