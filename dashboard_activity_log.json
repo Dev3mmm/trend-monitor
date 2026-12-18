@@ -1,43 +1,5 @@
 [
   {
-    "id": "x-1797462151334-bx68y4",
-    "source": "x",
-    "ts": "2026-12-16T23:02:31.334Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T23:00:23.000Z",
-    "reason": "No notable move in crypto related news.",
-    "text": "🚨 BIG: India’s Reliance Industries joins Repsol and ONGC in a Venezuelan heavy oil project requiring an estimated $7.5 billion in investment.",
-    "url": "https://x.com/Cointelegraph/status/2133336463605428322",
-    "images": [
-      "https://pbs.twimg.com/media/HZsiM4CWEAAyfx7.jpg",
-      "https://pbs.twimg.com/media/HZsiNF1WUAEPHGq.jpg",
-      "https://pbs.twimg.com/media/HZsiNRiXQAAwS0u.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797462154615-8zuahl",
-    "source": "x",
-    "ts": "2026-12-16T23:02:34.615Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T23:00:03.000Z",
-    "reason": "Potential security vulnerability in Bitcoin signatures discovered.",
-    "text": "AI just found a new way to attack $BTC.\n\nA Tsinghua University researcher used OpenAI's Codex to design a non-quantum attack on the cryptography behind Bitcoin's signatures. The author admits \"no part has been both checked and understood by a human.\"\n\nIt is not a practical break",
-    "url": "https://x.com/BSCNews/status/2133336382177267812",
-    "images": [
-      "https://pbs.twimg.com/media/HZrrxSwXsAA34zH.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797462157946-1gdjmw",
     "source": "x",
     "ts": "2026-12-16T23:02:37.946Z",
@@ -7831,5 +7793,44 @@
       "https://pbs.twimg.com/media/HZ05cE3WoAA9Q5v.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797609747082-6vp718",
+    "source": "x",
+    "ts": "2026-12-18T16:02:27.082Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T16:01:02.000Z",
+    "reason": "Specific institutional compliance change affecting the AI cloud providers sector.",
+    "text": "⚡️ LATEST: Nvidia is tightening export compliance checks for AI cloud providers, per CNBC. \n\nThe new requirements could delay some chip shipments.",
+    "url": "https://x.com/Cointelegraph/status/2133955710245331161",
+    "images": [
+      "https://pbs.twimg.com/media/HZ1VZrnWQAA5nBX.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797609749057-n2hz0p",
+    "source": "x",
+    "ts": "2026-12-18T16:02:29.057Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T16:00:39.000Z",
+    "reason": "Notable partnership between crypto and traditional finance platforms.",
+    "text": "The world of finance is coming together.\n\nFrom crypto to traditional market exposure.\n\nOne account. One Binance.",
+    "url": "https://x.com/binance/status/2133955609854685613",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/ext_tw_video/2133955488790315008/pu/vid/avc1/720x900/bga2kvcWcjmVcveI.mp4?tag=12",
+      "duration": 20,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/ext_tw_video_thumb/2133955488790315008/pu/img/omRaFYpopAta39il.jpg"
+    }
   }
 ]
