@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797474127779-awuw92",
-    "source": "x",
-    "ts": "2026-12-17T02:22:07.779Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-17T02:18:00.000Z",
-    "reason": "New supply cut for a stablecoin, impacting its total supply.",
-    "text": "🚨 NEW: Bittensor (@opentensor) just switched on a burn of about 1,000 $TAO a day.\n\nThat cuts new supply from 3,600 to about 2,600 TAO daily, and the 21 million max supply is now shrinking for good.",
-    "url": "https://x.com/BSCNews/status/2133386196248322406",
-    "images": [
-      "https://pbs.twimg.com/media/HZs4eyhWwAEPjgt.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797474727653-kmv7rc",
-    "source": "x",
-    "ts": "2026-12-17T02:32:07.653Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T02:30:13.000Z",
-    "reason": "Regulatory probe into major crypto company CEO.",
-    "text": "🇺🇸 LATEST: New York's Attorney General Letitia James has reportedly opened a probe into Nvidia.\n\nThe focus is what the board knew about Jensen Huang's relationship with a woman suspected of being a Chinese intelligence asset.",
-    "url": "https://x.com/Cointelegraph/status/2133389270039589262",
-    "images": [
-      "https://pbs.twimg.com/media/HZtSOqlXQAAwGzp.jpg",
-      "https://pbs.twimg.com/media/HZtSPA2W0AEJILb.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797474732117-n8kpv2",
     "source": "x",
     "ts": "2026-12-17T02:32:12.117Z",
@@ -7817,5 +7780,40 @@
     "reason": "No factual claim or specific event mentioned.",
     "text": "China is the biggest and toughest market in the world",
     "url": "https://x.com/elonmusk/status/2133976424419852688"
+  },
+  {
+    "id": "x-1797615789656-8dntul",
+    "source": "x",
+    "ts": "2026-12-18T17:43:09.656Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T17:38:07.000Z",
+    "reason": "Legal dispute leading to potential security concerns for users.",
+    "text": "🚨JUST IN: TRON founder Justin Sun urges holders to exit USD1 immediately amid his escalating legal battle with World Liberty Financial.\n\nSun claims solana:WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g could introduce malicious code to freeze or seize users’ funds, urging holders",
+    "url": "https://x.com/coinbureau/status/2133980138799005698",
+    "images": [
+      "https://pbs.twimg.com/media/HZ1rb4TbgAAzrtP.jpg",
+      "https://pbs.twimg.com/media/HZ1rdqDaMAAYkKS.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797615793747-xhwauc",
+    "source": "x",
+    "ts": "2026-12-18T17:43:13.747Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T17:37:00.000Z",
+    "reason": "Specific data point about USDC usage on the Arc blockchain.",
+    "text": "DATA: Stablecoins on @arc pass $2 BILLION and 99% of it is $USDC",
+    "url": "https://x.com/BSCNews/status/2133979857931624454",
+    "images": [],
+    "video": null
   }
 ]
