@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797445382541-dkw0w8",
-    "source": "x",
-    "ts": "2026-12-16T18:23:02.541Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 34,
-    "originTimestamp": "2026-12-16T17:48:29.000Z",
-    "reason": "No notable move or specific event identified.",
-    "text": "Neuralink",
-    "url": "https://x.com/elonmusk/status/2133264056345878737"
-  },
-  {
-    "id": "x-1797445953347-2vdur9",
-    "source": "x",
-    "ts": "2026-12-16T18:32:33.347Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T18:31:00.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "🚨 ALERT: Bitcoin holders have been selling at a loss for eight months, compared with over a year in each of the last three bear markets, per Glassnode.",
-    "url": "https://x.com/Cointelegraph/status/2133268672751747239"
-  },
-  {
-    "id": "x-1797445957626-hr43rc",
-    "source": "x",
-    "ts": "2026-12-16T18:32:37.626Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T18:30:00.000Z",
-    "reason": "Notable institutional use of a stablecoin for trading.",
-    "text": "Raydium Passes $10 Billion in Tokenized Stock Trading Volume on Solana.\n\nRaydium said about 60% of its tokenized stock volume traded outside regular US market hours, and monthly volume grew more than 18x in a year to $1.46 billion in November.",
-    "url": "https://x.com/DecryptMedia/status/2133268421051613613",
-    "images": [
-      "https://pbs.twimg.com/media/HZrXdvzWsAEWkYY.png",
-      "https://pbs.twimg.com/media/HZrXe1TWgAAUSdT.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797445961243-ckha8q",
     "source": "x",
     "ts": "2026-12-16T18:32:41.243Z",
@@ -7808,5 +7763,53 @@
     "reason": "No notable move in price or significant development.",
     "text": "Old way: convert to crypto, then to another currency 😮‍💨\nBinance way: fiat to fiat in one step ⚡\n\nBinance Pay makes it easy.\n\n👉",
     "url": "https://x.com/binance/status/2133895061985476823"
+  },
+  {
+    "id": "x-1797595947922-wr0uv8",
+    "source": "x",
+    "ts": "2026-12-18T12:12:27.922Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T12:07:03.000Z",
+    "reason": "Jamie Dimon's statement about JPMorgan's quantum encryption efforts is notable and specific, potentially impacting Bitcoin's development timeline.",
+    "text": "JUST IN: Jamie Dimon says JPMorgan is targeting July 1, 2027 to begin rolling out post-quantum encryption.\n\nMeanwhile, Bitcoin developers are targeting draft proposals by the end of JANUARY.\n\nBitcoin is leading the quantum race! 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2133896825757483393",
+    "images": [
+      "https://pbs.twimg.com/media/HZ0f2p5XQAAS53x.jpg",
+      "https://pbs.twimg.com/media/HZ0f2p0XEAAWguG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797595950614-lzpm0w",
+    "source": "x",
+    "ts": "2026-12-18T12:12:30.614Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T12:05:00.000Z",
+    "reason": "Specific regulatory approval for a major crypto exchange.",
+    "text": "🇦🇪JUST IN: @bitget secures a full crypto license from Dubai's regulator VARA",
+    "url": "https://x.com/BSCNews/status/2133896308914262047",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797595953654-t43gz8",
+    "source": "x",
+    "ts": "2026-12-18T12:12:33.654Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-18T12:02:17.000Z",
+    "reason": "No notable move in crypto prices or events.",
+    "text": "When was the last time you checked your account security?\n\n🔑 Enable passkeys or security keys\n🛡️ Set an anti-phishing code\n🔒 Whitelist withdrawal addresses\n📱 Review connected devices\n\nAnd remember: never share your passwords or 2FA codes.\nMake security a habit.",
+    "url": "https://x.com/binance/status/2133895625200517210"
   }
 ]
