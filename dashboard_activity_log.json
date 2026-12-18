@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1797451089170-vs93kj",
-    "source": "x",
-    "ts": "2026-12-16T19:58:09.170Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-16T19:47:15.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-    "url": "https://x.com/DecryptMedia/status/2133287860849545529",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797451091550-ynca4b",
-    "source": "x",
-    "ts": "2026-12-16T19:58:11.550Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Wu Blockchain",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-16T19:45:21.000Z",
-    "reason": "Noteworthy data breach exposing personal information",
-    "text": "Bybit Card Third-Party Payment Processor Suffers Data Breach, Exposing Some Cardholders’ Personal Information\n\nAccording to emails shared by community members, Bybit notified some affected users that Thredd, one of the third-party payment processors supporting the Bybit Card",
-    "url": "https://x.com/WuBlockchain/status/2133287385475772702",
-    "images": [
-      "https://pbs.twimg.com/media/HZr1i73bYAAZ41i.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797451332676-hipzn4",
-    "source": "x",
-    "ts": "2026-12-16T20:02:12.676Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T20:01:10.000Z",
-    "reason": "Specific regulatory move by Robinhood.",
-    "text": "🔥 NEW: Robinhood has applied for a national trust bank charter with the OCC to expand its crypto custody and related transactional services.",
-    "url": "https://x.com/Cointelegraph/status/2133291362514522206",
-    "images": [
-      "https://pbs.twimg.com/media/HZr5MAwWsAAsYTp.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797451337781-fpt7e5",
     "source": "x",
     "ts": "2026-12-16T20:02:17.781Z",
@@ -7805,5 +7753,47 @@
     "reason": "No notable crypto-related news or use of crypto in the tweet.",
     "text": "⚡UPDATE: The US will not allow AI chip exports to China more advanced than NVIDIA’s H200 for now, but that limit is expected to rise, says Treasury Secretary Scott Bessent.\n\nAs NVIDIA and AMD introduce newer generations of processors, Washington could allow China to buy more",
     "url": "https://x.com/coinbureau/status/2133908318024614235"
+  },
+  {
+    "id": "x-1797599533892-oyj8z2",
+    "source": "x",
+    "ts": "2026-12-18T13:12:13.892Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T13:09:37.000Z",
+    "reason": "No notable move in ETH price is mentioned.",
+    "text": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+    "url": "https://x.com/DecryptMedia/status/2133912569362432435"
+  },
+  {
+    "id": "x-1797599536905-e4uskf",
+    "source": "x",
+    "ts": "2026-12-18T13:12:16.905Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T13:07:00.000Z",
+    "reason": "Specific institutional adoption of a gold-backed token.",
+    "text": "🇭🇰JUST IN: Gold backed by the Hong Kong Gold Exchange is coming to @BNBCHAIN",
+    "url": "https://x.com/BSCNews/status/2133911910332661819",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797599540906-d1nct0",
+    "source": "x",
+    "ts": "2026-12-18T13:12:20.906Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-18T13:03:21.000Z",
+    "reason": "Generic, non-news related meme.",
+    "text": "Bitcoin's price every time the Avengers assembled:\n\n2012 — The Avengers: $5\n2015 — Age of Ultron: $232\n2018 — Infinity War: $8,987\n2019 — Endgame: $5,279\n2026 — Doomsday: $44,430\n\n$100 in $BTC when The Avengers premiered would be worth over $871,000 today.",
+    "url": "https://x.com/Cointelegraph/status/2133910994799800771"
   }
 ]
