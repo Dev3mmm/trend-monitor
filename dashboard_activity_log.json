@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797484981327-mzkm9s",
-    "source": "x",
-    "ts": "2026-12-17T05:23:01.327Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T05:21:55.000Z",
-    "reason": "Specific and notable institutional move in a new market.",
-    "text": "🇺🇦 NOW: Binance plans to launch a local exchange in Ukraine and apply for a license once the country's crypto law takes effect in July 2027, Forbes Ukraine reports.",
-    "url": "https://x.com/Cointelegraph/status/2133432480451453125",
-    "images": [
-      "https://pbs.twimg.com/media/HZt5iDHWIAABjTM.jpg",
-      "https://pbs.twimg.com/media/HZt5iPEXoAAzMo0.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797484984156-n3ltjs",
-    "source": "x",
-    "ts": "2026-12-17T05:23:04.156Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-17T05:19:58.000Z",
-    "reason": "No notable crypto-related news.",
-    "text": "🇳🇿 BREAKING: New Zealand joins more than two dozen countries urging citizens to prepare for emergencies and major disruptions, amid cyberattack fears.\n\nNew Zealand's National Emergency Management Agency is urging households to keep emergency cash, three days' worth of essential",
-    "url": "https://x.com/coinbureau/status/2133431989109989509"
-  },
-  {
-    "id": "x-1797485541532-v8jas7",
-    "source": "x",
-    "ts": "2026-12-17T05:32:21.533Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T05:30:00.000Z",
-    "reason": "Generic price call with no basis given",
-    "text": "⚡️ LATEST: Strategy CEO Phong Le wouldn't say if the firm will buy $BTC this week but added, \"I certainly think there's an opportunity to buy what fear has put on sale.\"",
-    "url": "https://x.com/Cointelegraph/status/2133434515616080227"
-  },
-  {
     "id": "x-1797486127974-ibze49",
     "source": "x",
     "ts": "2026-12-17T05:42:07.974Z",
@@ -7800,5 +7755,50 @@
     "reason": "No notable move, tweet is a nostalgic question without a concrete price or event.",
     "text": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
     "url": "https://x.com/DecryptMedia/status/2134010121084641710"
+  },
+  {
+    "id": "x-1797623517170-pzjzr0",
+    "source": "x",
+    "ts": "2026-12-18T19:51:57.170Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-18T19:48:00.000Z",
+    "reason": "Notable exploit of crypto wallet protection detected",
+    "text": "🚨 BREAKING: $ETH Foundation researchers say they found a new attack on the cryptography that protects crypto wallets, and are telling big holders to move funds now.",
+    "url": "https://x.com/BSCNews/status/2134012825114706018",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797623522239-yr3gvd",
+    "source": "x",
+    "ts": "2026-12-18T19:52:02.239Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 95,
+    "originTimestamp": "2026-12-18T18:16:34.000Z",
+    "reason": "No notable move or newsworthy information provided.",
+    "text": ".@UTXOmgmt's @tylev on the new Bitcoin post-quantum proposal:\n\n\"It maximizes optionality for the users of the Bitcoin network, and it lets them choose which security assumptions they want to trust.\"\n\n\"SHRINCS relies critically only on SHA-256 as the single kind of cryptographic",
+    "url": "https://x.com/BitcoinMagazine/status/2134012514195382769"
+  },
+  {
+    "id": "x-1797623526771-qxq79l",
+    "source": "x",
+    "ts": "2026-12-18T19:52:06.771Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T19:46:33.000Z",
+    "reason": "Regulatory relief for crypto investors reduces withholding tax.",
+    "text": "🚨 NEW: The IRS and U.S. Treasury issued temporary relief allowing foreign investors to receive qualifying crypto staking rewards without the 30% U.S. withholding tax.",
+    "url": "https://x.com/Cointelegraph/status/2134012462634836466",
+    "images": [],
+    "video": null
   }
 ]
