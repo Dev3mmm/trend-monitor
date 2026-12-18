@@ -6756,5 +6756,19 @@
     "fetchedAt": "2026-12-18T15:25:21.046Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-86e338ead27e7674",
+    "title": "BP silently stuck on an orphaned fork for 18 days, no errors — cardano-node 11.0.1",
+    "url": "https://forum.cardano.org/t/bp-silently-stuck-on-an-orphaned-fork-for-18-days-no-errors-cardano-node-11-0-1/159021",
+    "description": "Our BP forged a block that lost a short fork (never adopted into the canonical chain — confirmed via explorer). Instead of rolling back, the node just froze: ChainDB stopped writing, nodeIsLeader/blocksForged metrics stopped incrementing, query tip returned the same block for 18 days straight. No Error/Critical logs, connection to our single relay stayed established the whole time but ChainSync sh",
+    "publishedAt": "2026-12-18T15:31:03.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-18T15:35:20.412Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
