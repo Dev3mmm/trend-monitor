@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797456768314-7azsm6",
-    "source": "x",
-    "ts": "2026-12-16T21:32:48.314Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-16T21:24:23.000Z",
-    "reason": "No notable move in price, price is well within recent range.",
-    "text": "🚨 JUST IN: Elon Musk's SpaceX $SPCX is developing its own AI chip with Broadcom $AVGO, per Reuters.\n\nThe chip could reduce SpaceX's reliance on Nvidia.\n\nRight now, SpaceX has committed up to $51.3 BILLION to leasing Nvidia hardware.\n\nMusk even said in August that SpaceX would",
-    "url": "https://x.com/coinbureau/status/2133312307333902456"
-  },
-  {
     "id": "x-1797457338106-ndd1xw",
     "source": "x",
     "ts": "2026-12-16T21:42:18.106Z",
@@ -7797,6 +7784,24 @@
     "text": "🇲🇨JUST IN: Monaco passes a crypto bill allowing advice and portfolio management for licensed firms",
     "url": "https://x.com/BSCNews/status/2133934559792132264",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797605546605-zopwby",
+    "source": "x",
+    "ts": "2026-12-18T14:52:26.605Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T14:51:00.000Z",
+    "reason": "Notable change in EIGEN token dynamics and potential for reducing inflation.",
+    "text": "EigenLayer Builder Turns to AI and Moves to End EIGEN Inflation\n\n@eigenlabs has proposed setting new $EIGEN issuance to 0%. The plan would end staking rewards paid from new tokens and burn the tokens still held by the Incentives Committee.\n\nIt also plans to wind down EigenDA, its",
+    "url": "https://x.com/BSCNews/status/2133938083171033172",
+    "images": [
+      "https://pbs.twimg.com/media/HZ0yso9XMAEUqWc.jpg"
+    ],
     "video": null
   }
 ]
