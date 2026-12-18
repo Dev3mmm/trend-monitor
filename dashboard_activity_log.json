@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797413704817-roky0p",
-    "source": "x",
-    "ts": "2026-12-16T09:35:04.817Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-16T09:24:38.000Z",
-    "reason": "No crypto-related content",
-    "text": "The Dow Has Wiped Out All of Its 2026 Gains After a 786-Point Drop.\n\nThe Dow closed Tuesday at 47,713.51, below its 2025 finish of 48,063.29, as Nvidia, Apple, and Microsoft weighed on the market even as Oracle jumped after earnings.",
-    "url": "https://x.com/DecryptMedia/status/2133131173639373191"
-  },
-  {
     "id": "x-1797414129964-kwwtu2",
     "source": "x",
     "ts": "2026-12-16T09:42:09.964Z",
@@ -7821,6 +7808,24 @@
     "text": "NEW: GameStop (@GameStop) no longer holds any Bitcoin $BTC.\n\nIts latest SEC filing shows it sold about 3,858 BTC for $328.7 million last quarter and ended October with none.",
     "url": "https://x.com/BSCNews/status/2133715113970377051",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797553330633-4gkmmu",
+    "source": "x",
+    "ts": "2026-12-18T00:22:10.634Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T00:20:00.000Z",
+    "reason": "Notable SEC guidance affecting DeFi lending pools.",
+    "text": "NEW: SEC staff say DeFi lending pools that lend non-security crypto like Bitcoin $BTC and Ethereum $ETH are not securities sales.\n\nUsers and pool providers in these pools do not need to register the transactions with the SEC.",
+    "url": "https://x.com/BSCNews/status/2133718888483561983",
+    "images": [
+      "https://pbs.twimg.com/media/HZxJ060XIAA-Obn.jpg"
+    ],
     "video": null
   }
 ]
