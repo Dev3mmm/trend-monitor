@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797432148835-lw5c6c",
-    "source": "x",
-    "ts": "2026-12-16T14:42:28.835Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-16T14:38:00.000Z",
-    "reason": "Price far outside recent range suggests a significant event.",
-    "text": "👀FACT: It has been 5,848 days (16 years) since Satoshi Nakamoto last posted on the Bitcoin forum. $BTC",
-    "url": "https://x.com/BSCNews/status/2133210035693953467",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797432713856-sdzu64",
-    "source": "x",
-    "ts": "2026-12-16T14:51:53.856Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-16T14:48:00.000Z",
-    "reason": "Noteworthy institutional partnership involving a major tokenized fund.",
-    "text": "Ethena Backs USDe With One of the World's Largest Tokenized Funds.\n\n@ethena is partnering with Spiko (@Spiko_finance) and adding its SAFO fund to the assets backing $USDe. Ethena's Risk Committee has approved an allocation.\n\nSAFO is a tokenized cash fund launched in March and",
-    "url": "https://x.com/BSCNews/status/2133212552335089704",
-    "images": [
-      "https://pbs.twimg.com/media/HZqrijFXEAANQEn.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797432719199-pt2cgn",
     "source": "x",
     "ts": "2026-12-16T14:51:59.199Z",
@@ -7827,5 +7793,34 @@
     "reason": "No notable crypto-related move or news in the tweet.",
     "text": "Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3.\n\nOptimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters.",
     "url": "https://x.com/elonmusk/status/2133795777302368552"
+  },
+  {
+    "id": "x-1797573187757-zgi7zq",
+    "source": "x",
+    "ts": "2026-12-18T05:53:07.757Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T05:52:13.000Z",
+    "reason": "No notable crypto-related event or data point.",
+    "text": "🚨 This is really scary.\n\nA San Francisco startup tested OpenAI's GPT-6.3 Astra on videos filmed from behind an iPhone to see if it could crack the passcode.\n\nThe AI cracked the 4-digit PIN in 4 out of 5 tests by tracking subtle thumb movements alone, even with the screen",
+    "url": "https://x.com/coinbureau/status/2133802496632234379"
+  },
+  {
+    "id": "x-1797573190980-qkx234",
+    "source": "x",
+    "ts": "2026-12-18T05:53:10.980Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-18T05:50:00.000Z",
+    "reason": "Notable yield generation from a stablecoin.",
+    "text": "🚨MONEY: @Ripple's $RLUSD has now generated nearly $77 MILLION from yield on assets backing the stablecoin.",
+    "url": "https://x.com/BSCNews/status/2133801935493087333",
+    "images": [],
+    "video": null
   }
 ]
