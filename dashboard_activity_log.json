@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797497701605-rhbpve",
-    "source": "x",
-    "ts": "2026-12-17T08:55:01.605Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-17T08:49:32.000Z",
-    "reason": "Tweet is in Chinese and appears to be a meme or joke without providing any specific crypto-related news.",
-    "text": "😂我最近 AI 用到 AI 都给我限流的程度了。昨天才续费了 500 美元 。",
-    "url": "https://x.com/PhyrexNi/status/2133484728347222051"
-  },
-  {
-    "id": "x-1797498132289-2452i5",
-    "source": "x",
-    "ts": "2026-12-17T09:02:12.289Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T09:00:48.000Z",
-    "reason": "Notable comment on quantum cryptography algorithms.",
-    "text": "🚨 UPDATE:  Adam Back says proposed quantum ECDL algorithms offer no improvement over Pollard's rho at current key sizes.",
-    "url": "https://x.com/Cointelegraph/status/2133487566024286277",
-    "images": [
-      "https://pbs.twimg.com/media/HZurnjtXMAAzROn.png",
-      "https://pbs.twimg.com/media/HZuroZxXkAA0mr4.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797498740703-13rz6v",
     "source": "x",
     "ts": "2026-12-17T09:12:20.703Z",
@@ -7813,5 +7781,34 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "🔥 INTERESTING: The Solana vs. Ethereum debate has never mattered, says @backpack CEO @armaniferrante in an interview with @itsciaranlyons on #ChainReaction.\n\nHe says the focus should always be on building great products that users love.",
     "url": "https://x.com/Cointelegraph/status/2134046479899660561"
+  },
+  {
+    "id": "x-1797632558514-6zdus6",
+    "source": "x",
+    "ts": "2026-12-18T22:22:38.515Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-18T22:19:20.000Z",
+    "reason": "No notable financial regulatory or market event described.",
+    "text": "FACT: Your $250,000 FDIC insurance does NOT cover cyberattacks, theft, or fraud.\n\nIt only kicks in if the bank goes under.\n\nWild how Bitcoin is still the one dealing with security FUD 📣",
+    "url": "https://x.com/BitcoinMagazine/status/2134050910083174654"
+  },
+  {
+    "id": "x-1797632564218-6fu6m5",
+    "source": "x",
+    "ts": "2026-12-18T22:22:44.218Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-18T22:12:00.000Z",
+    "reason": "Whale loss news with a specific and notable price movement",
+    "text": "🚨 WHALE: A whale who bought 29,189 $ETH at an average of $4,752 ($138.7M) is now sending it to exchanges at around $1,416, facing a loss of about $97M.",
+    "url": "https://x.com/BSCNews/status/2134049063893111261",
+    "images": [],
+    "video": null
   }
 ]
