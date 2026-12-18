@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797487957283-eane9c",
-    "source": "x",
-    "ts": "2026-12-17T06:12:37.283Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-17T06:00:20.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🔥 JUST IN: SpaceX announces a lock-up waiver that lets Elon Musk give one Class A share to each eligible child with a Trump Account.",
-    "url": "https://x.com/Cointelegraph/status/2133442150587117716"
-  },
-  {
-    "id": "x-1797487959855-ong91d",
-    "source": "x",
-    "ts": "2026-12-17T06:12:39.855Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-17T06:00:01.000Z",
-    "reason": "Meme or typo without clear content.",
-    "text": "The perfect blend doesn’t exi—",
-    "url": "https://x.com/binance/status/2133442069322502602"
-  },
-  {
     "id": "x-1797487962539-su3cez",
     "source": "x",
     "ts": "2026-12-17T06:12:42.539Z",
@@ -7814,6 +7788,40 @@
     "text": "🚨 BREAKING: The FBI warns North Korean hackers are running a fake crypto company to target industry workers. North Korea has stolen $7.4B in crypto this year, 83% of all crypto stolen in 2026.",
     "url": "https://x.com/BSCNews/status/2134016600323817848",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797625397746-kg5j8r",
+    "source": "x",
+    "ts": "2026-12-18T20:23:17.746Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-18T20:20:00.000Z",
+    "reason": "Margin trading removal and delisting indicate significant regulatory and user impact.",
+    "text": "🚨 $PI UPDATE: @okx removed Pi Network margin trading today, and CEX IO will fully delist $PI on January 11.",
+    "url": "https://x.com/BSCNews/status/2134020878245535986",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797625400800-ng6xh9",
+    "source": "x",
+    "ts": "2026-12-18T20:23:20.800Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T20:16:25.000Z",
+    "reason": "Specific institutional Bitcoin adoption event.",
+    "text": "JUST IN: 🇺🇸 Jack Dorsey's Cash App has begun rolling out a feature that lets users pay bills directly with Bitcoin 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2134019975811666418",
+    "images": [
+      "https://pbs.twimg.com/media/HZ2Ofa5XcAEF0bU.jpg"
+    ],
     "video": null
   }
 ]
