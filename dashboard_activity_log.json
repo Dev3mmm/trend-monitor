@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797460326998-a7kydk",
-    "source": "x",
-    "ts": "2026-12-16T22:32:06.998Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Phyrex",
-    "ageMin": 94,
-    "originTimestamp": "2026-12-16T20:57:53.000Z",
-    "reason": "No notable move as the price is within the recent range.",
-    "text": "昨晚 $BTC 从44,000美元以上一路下跌，最低价格在42,400美元附近。\n\n刚刚把 Glassnode 的现货买卖数据拆开看了一下，发现从昨晚九点到今天凌晨一点十分，主动卖出金额最高的十分钟，恰恰也是 BTC 涨幅最大的十分钟。",
-    "url": "https://x.com/PhyrexNi/status/2133328666985926998",
-    "images": [
-      "https://pbs.twimg.com/media/HZsLDWea8AAHU7K.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797460995255-uupzv6",
-    "source": "x",
-    "ts": "2026-12-16T22:43:15.255Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-16T22:40:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "This new partnership could see @Avax become THE go-to chain for tokenisation and RWAs.\n\nLearn now:",
-    "url": "https://x.com/BSCNews/status/2133331334533681246"
-  },
-  {
     "id": "x-1797461519755-37e7vr",
     "source": "x",
     "ts": "2026-12-16T22:51:59.755Z",
@@ -7823,5 +7792,39 @@
       "https://pbs.twimg.com/media/HZ1OZd4XsAErqm2.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797608541741-e94u4h",
+    "source": "x",
+    "ts": "2026-12-18T15:42:21.741Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 31,
+    "originTimestamp": "2026-12-18T15:10:31.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Bitcoin developers gave themselves until the end of January for a post-quantum proposal.\n\nIt’s halfway through December and they’re already on version two.\n\nThe revised proposal, called Waystone, drops the controversial Tripwire that would have switched off P-521 spending after",
+    "url": "https://x.com/BitcoinMagazine/status/2133950251929108653",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133940707282878464/vid/avc1/1280x720/HRnE4RmLIjK9QzYw.mp4?tag=29",
+      "duration": 123,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133940707282878464/img/orEc33cpfz2mQJmx.jpg"
+    }
+  },
+  {
+    "id": "x-1797608545758-39ufxg",
+    "source": "x",
+    "ts": "2026-12-18T15:42:25.758Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T15:36:00.000Z",
+    "reason": "No notable use of a token/stablecoin described.",
+    "text": "DATA: 77 MILLION wallets on @trondao now hold a combined 91 BILLION $USDT.",
+    "url": "https://x.com/BSCNews/status/2133949407423008882"
   }
 ]
