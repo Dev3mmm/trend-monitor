@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1797468189996-h4fght",
-    "source": "x",
-    "ts": "2026-12-17T00:43:09.996Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-17T00:34:00.000Z",
-    "reason": "Notable increase in USDC supply on Injective, significant for stablecoin ecosystem.",
-    "text": "Supply of USDC on Injective Rips +500%\n\nThe total supply of @Circle's $USDC on @Injective has soared 5x in the past week.\n\nCurrently @USDC accounts for over 94% of stablecoins on $INJ, so take the data with a pinch of salt.\n\nAt time of writing, Injective is only the 27th biggest",
-    "url": "https://x.com/BSCNews/status/2133360023807910308",
-    "images": [
-      "https://pbs.twimg.com/media/HZqmOfVW8AAzN2o.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797469329207-t525i8",
-    "source": "x",
-    "ts": "2026-12-17T01:02:09.207Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T01:00:16.000Z",
-    "reason": "Specific institutional involvement and a substantial deal amount in the crypto world.",
-    "text": "🔥 BIG: Anthropic is reportedly in talks with lenders on a $17B debt deal to buy Nvidia chips, per Bloomberg.",
-    "url": "https://x.com/Cointelegraph/status/2133366635209654762",
-    "images": [
-      "https://pbs.twimg.com/media/HZs9pKeWUAAL49I.jpg",
-      "https://pbs.twimg.com/media/HZs9paiWAAAgCgQ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797469930632-2tn849",
-    "source": "x",
-    "ts": "2026-12-17T01:12:10.632Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-17T00:59:56.000Z",
-    "reason": "Notable use of a token for revenue generation.",
-    "text": "Solana (@solana) apps pulled in more revenue last week than any other chain 💰\n\n@Pumpfun alone accounted for about 40% of the $SOL app revenue total, DefiLlama data shows.\n\nSee the numbers ⬇️\nRead it here:",
-    "url": "https://x.com/BSCNews/status/2133367908986392923",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797469933311-x8nsbq",
     "source": "x",
     "ts": "2026-12-17T01:12:13.311Z",
@@ -7819,5 +7766,57 @@
     "reason": "The tweet is about the stock market and not the cryptocurrency market.",
     "text": "🇺🇸 BIG: The U.S. stock market has added $1.2 trillion in market capitalization since the opening bell.",
     "url": "https://x.com/Cointelegraph/status/2133969358724411677"
+  },
+  {
+    "id": "x-1797613940160-1112u0",
+    "source": "x",
+    "ts": "2026-12-18T17:12:20.160Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T17:10:16.000Z",
+    "reason": "New sanctions affecting cryptocurrency exchanges.",
+    "text": "🚨 NEW: Binance has halted transactions involving KuCoin and other sanctioned entities following the EU’s 22nd sanctions package, effective December 18.",
+    "url": "https://x.com/Cointelegraph/status/2133973133438697872",
+    "images": [
+      "https://pbs.twimg.com/media/HZ1lQSCWoAA1v8K.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797613944791-1lwssm",
+    "source": "x",
+    "ts": "2026-12-18T17:12:24.791Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T17:06:00.000Z",
+    "reason": "Unlikely to be a real event, speculative and not verified.",
+    "text": "🔥DATA: $LUNC burns pass 471 BILLION tokens on Terra Classic",
+    "url": "https://x.com/BSCNews/status/2133972056647631210",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797613951727-2i4ys3",
+    "source": "x",
+    "ts": "2026-12-18T17:12:31.727Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Michael Saylor",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-18T16:54:35.000Z",
+    "reason": "The tweet indicates a significant financial turnaround for the company, highlighting a dramatic change in their financial position related to Bitcoin holdings.",
+    "text": "In 2022, our net debt exceeded the value of our $BTC. Today, we hold over 6x the bitcoin, worth nearly 3x our net debt and preferreds. $MSTR $STRC",
+    "url": "https://x.com/saylor/status/2133972013731463261",
+    "images": [
+      "https://pbs.twimg.com/media/HZ1hdHAXsAAM3Sn.jpg"
+    ],
+    "video": null
   }
 ]
