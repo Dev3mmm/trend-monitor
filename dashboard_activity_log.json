@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797444154889-2ol61s",
-    "source": "x",
-    "ts": "2026-12-16T18:02:34.889Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-16T17:57:45.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🇺🇸 NEW: Hakeem Jeffries unveils an “AI Bill of Rights” outlining Democrats’ plans to regulate AI, data centers, cybersecurity and worker protections.",
-    "url": "https://x.com/Cointelegraph/status/2133260306927280501"
-  },
-  {
     "id": "x-1797444705445-kdtz9z",
     "source": "x",
     "ts": "2026-12-16T18:11:45.445Z",
@@ -7800,5 +7787,23 @@
     "reason": "No notable move, price is well within its recent range.",
     "text": "JUST IN: @injective names the top 5 projects from its first $INJ Hacker House in Bangkok",
     "url": "https://x.com/BSCNews/status/2133888506401321183"
+  },
+  {
+    "id": "x-1797594790347-mcon0t",
+    "source": "x",
+    "ts": "2026-12-18T11:53:10.347Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-18T11:49:00.000Z",
+    "reason": "Notable development in quantum-safe cryptocurrency signatures.",
+    "text": "Kaspa Gets a Second Option for Quantum-Safe Signatures\n\nKaspa developer @OriNewman has proposed code that lets $KAS scripts check WOTS+C signatures, a type built to resist quantum computers. Developers are also weighing a larger type called SPHINCS+.\n\nHis tests show the cost: a",
+    "url": "https://x.com/BSCNews/status/2133892281161949485",
+    "images": [
+      "https://pbs.twimg.com/media/HZ0Z4udW8AIXjud.jpg"
+    ],
+    "video": null
   }
 ]

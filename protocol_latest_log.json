@@ -6714,5 +6714,19 @@
     "fetchedAt": "2026-12-18T06:23:33.323Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-003f49e7581344b5",
+    "title": "Designing native Defi tokens on Cardano : policy locking, liquidity pools, and upgrades",
+    "url": "https://forum.cardano.org/t/designing-native-defi-tokens-on-cardano-policy-locking-liquidity-pools-and-upgrades/159011",
+    "description": "When designing DeFi tokens on Cardano for staking, rewards, and DEX liquidity, structuring minting policies and upgrade paths carefully before launch is a major focus. Context Native tokens and smart-contract-controlled minting policies are commonly evaluated for protocols with ongoing reward emissions. Locking a policy permanently prevents future emissions, whereas keeping flexible minting can ra",
+    "publishedAt": "2026-12-18T11:48:26.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-18T11:53:22.365Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
