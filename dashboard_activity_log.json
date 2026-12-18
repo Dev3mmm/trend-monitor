@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797499329452-7a0131",
-    "source": "x",
-    "ts": "2026-12-17T09:22:09.452Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-17T09:19:00.000Z",
-    "reason": "No notable move in the token's price.",
-    "text": "MARKETS: @MidnightNtwrk's $NIGHT token has now tumbled -24% in the past week.",
-    "url": "https://x.com/BSCNews/status/2133492144472256691"
-  },
-  {
-    "id": "x-1797499948323-pp2dwy",
-    "source": "x",
-    "ts": "2026-12-17T09:32:28.323Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T09:30:17.000Z",
-    "reason": "Notable institutional Bitcoin activity by Tether through Bitfinex",
-    "text": "🔥 UPDATE:  Tether has acquired 111,561 $BTC across 21 purchases through Bitfinex since September 2022, per Arkham.",
-    "url": "https://x.com/Cointelegraph/status/2133494984632402090",
-    "images": [
-      "https://pbs.twimg.com/media/HZuyXtTXoAA-22l.jpg",
-      "https://pbs.twimg.com/media/HZuyYUBXgAE8YZe.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797500541501-yvoyqe",
     "source": "x",
     "ts": "2026-12-17T09:42:21.501Z",
@@ -7805,5 +7773,42 @@
     "reason": "No notable crypto-related event or move mentioned.",
     "text": "🤖 UPDATE: Paid AI adoption among households more than doubled in 2026, rising from 2.7% to 6.1%, with average monthly spending per paying household reaching $29.24, according to PNC Economics.",
     "url": "https://x.com/Cointelegraph/status/2134053735575761109"
+  },
+  {
+    "id": "x-1797633710892-84o0x7",
+    "source": "x",
+    "ts": "2026-12-18T22:41:50.892Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T22:36:00.000Z",
+    "reason": "Investors are showing confidence in ETH despite BTC's negative ETF flows.",
+    "text": "Investors Turn Bullish on $ETH Once Again.\n\nWhile $BTC ETFs are on a six-day outflow streak, spot @Ethereum ETFs clocked a staggering +$49.29M in net inflows on December 17.\n\nThe ETFs are on track for their first positive week since September.",
+    "url": "https://x.com/BSCNews/status/2134055103736713579",
+    "images": [
+      "https://pbs.twimg.com/media/HZ00yd3W0AA6dbs.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797633713866-r53ki9",
+    "source": "x",
+    "ts": "2026-12-18T22:41:53.866Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T22:35:00.000Z",
+    "reason": "Notable IRS ruling on staking crypto for US residents outside the US.",
+    "text": "🇺🇸 JUST IN: If you stake crypto on a US platform from outside the US, the IRS now lets it pay your rewards without 30% withholding.\n\nUnder Notice 2027-4, platforms may now treat foreign investors' qualifying staking rewards as foreign-source income, so no 30% is withheld.\n\nIt",
+    "url": "https://x.com/coinbureau/status/2134054852565295487",
+    "images": [
+      "https://pbs.twimg.com/media/HZ2jxxpbMAAnUc7.png",
+      "https://pbs.twimg.com/media/HZ2kSgpboAAek7B.png"
+    ],
+    "video": null
   }
 ]
