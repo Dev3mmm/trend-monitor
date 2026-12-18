@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797442920830-fruvzt",
-    "source": "x",
-    "ts": "2026-12-16T17:42:00.830Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-16T17:35:00.000Z",
-    "reason": "Significant account growth and corresponding TRX value spike",
-    "text": "DATA: Tron (@trondao) has passed 421 million accounts after adding 265,941 in a single day $TRX",
-    "url": "https://x.com/BSCNews/status/2133254579051508210",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797442922918-5prjt2",
-    "source": "x",
-    "ts": "2026-12-16T17:42:02.918Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 36,
-    "originTimestamp": "2026-12-16T17:06:11.000Z",
-    "reason": "Prediction without basis or concrete price point.",
-    "text": "Strive CEO Matt Cole on where Bitcoin could be in June 2027:\n\n\"Think about June 2027. If the Fed is done hiking then, and Bitcoin has upgraded its network, what do you think the price of Bitcoin will be then?\"\n\n\"My view is it's gonna be higher.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2133254025373958529"
-  },
-  {
     "id": "x-1797443514050-62n46l",
     "source": "x",
     "ts": "2026-12-16T17:51:54.050Z",
@@ -7797,5 +7768,34 @@
       "https://pbs.twimg.com/media/HZ0NI1sX0AADP69.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797592350222-ndhe6q",
+    "source": "x",
+    "ts": "2026-12-18T11:12:30.222Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T11:11:07.000Z",
+    "reason": "Specific proposal from Bitcoin developers for enhancing security against quantum attacks.",
+    "text": "🔥 NEW: Bitcoin developers propose “Waystone” to protect BTC from future quantum attacks.\n\nThe revised proposal makes quantum-resistant backups optional and drops automatic spending restrictions following community pushback.",
+    "url": "https://x.com/Cointelegraph/status/2133882749962297742",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797592353690-01jcme",
+    "source": "x",
+    "ts": "2026-12-18T11:12:33.690Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T11:06:00.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "🚨DATA: 2026 is set to be the first year $BTC mining difficulty ends lower than it started",
+    "url": "https://x.com/BSCNews/status/2133881459895058492"
   }
 ]
