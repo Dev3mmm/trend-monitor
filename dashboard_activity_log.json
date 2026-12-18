@@ -1,41 +1,5 @@
 [
   {
-    "id": "x-1797463916914-ahcx7o",
-    "source": "x",
-    "ts": "2026-12-16T23:31:56.914Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T23:30:00.000Z",
-    "reason": "Security flaw could undermine Claude Opus 4's security.",
-    "text": "🚨 JUST IN: Anthropic weakened a security rule 8 days before launching Claude Opus 4, its ex-safeguards lead says under oath.\n\nThe rules stopped covering \"sophisticated\" and \"state-compromised\" insiders who could steal the model's weights.\n\nAnthropic publicly called it \"a minor",
-    "url": "https://x.com/coinbureau/status/2133343918486122768",
-    "images": [
-      "https://pbs.twimg.com/media/HZse5iVbUAA4Yy6.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797463919160-cg1jhb",
-    "source": "x",
-    "ts": "2026-12-16T23:31:59.160Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-16T23:27:00.000Z",
-    "reason": "Announcement of governance system overhaul and increased holder participation.",
-    "text": "Zebec is Planning an Overhaul of its Governance System\n\n@Zebec_HQ has announced that a new 'vote protocol' is coming to Zebec DAO.\n\nIt promises that ZBCN holders will be given a \"clearer say\" in protocol plans.\n\nFurther details TBA.",
-    "url": "https://x.com/BSCNews/status/2133343162550849748",
-    "images": [
-      "https://pbs.twimg.com/media/HZqmfj2WEAAGNEP.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797464530661-x0bfgj",
     "source": "x",
     "ts": "2026-12-16T23:42:10.661Z",
@@ -7835,5 +7799,31 @@
       "https://pbs.twimg.com/media/HZ1YNJOXwAAk9AG.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797611558829-wudruv",
+    "source": "x",
+    "ts": "2026-12-18T16:32:38.829Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T16:30:26.000Z",
+    "reason": "No notable crypto-related event or market movement referenced.",
+    "text": "🚨 INSIGHT: 91% of country indexes are below their 50 and 200-day moving averages, signaling oversold stocks, says BofA.",
+    "url": "https://x.com/Cointelegraph/status/2133963105721790880"
+  },
+  {
+    "id": "x-1797611564580-xh21ir",
+    "source": "x",
+    "ts": "2026-12-18T16:32:44.580Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-18T16:27:15.000Z",
+    "reason": "No notable move, price is well outside the recent trading range for an altcoin.",
+    "text": "🚨BREAKING: Anthropic ($ANT) surges to a fresh ALL-TIME HIGH hitting a record $1.9 TRILLION valuation.\n\nThe AI giant is now up 73% from its IPO price and 97% from its November 25 low.\n\nAnthropic has nearly doubled in value in just over THREE WEEKS.",
+    "url": "https://x.com/coinbureau/status/2133962307537699035"
   }
 ]
