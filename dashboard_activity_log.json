@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797438147039-fif43b",
-    "source": "x",
-    "ts": "2026-12-16T16:22:27.039Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-16T16:17:28.000Z",
-    "reason": "Noise: Generic tweet without specific content.",
-    "text": "About Neuralink",
-    "url": "https://x.com/elonmusk/status/2133235475754500318"
-  },
-  {
-    "id": "x-1797438151357-6t825e",
-    "source": "x",
-    "ts": "2026-12-16T16:22:31.357Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-16T16:18:00.000Z",
-    "reason": "Regulatory change affecting cryptocurrency landscape.",
-    "text": "Now that the CLARITY Act is dead, power over crypto's future in America rests with two key agencies.\n\nThe @SECGov and The @CFTC - Here's what each has power over.",
-    "url": "https://x.com/BSCNews/status/2133235201333731699",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797438155805-4d4qj8",
-    "source": "x",
-    "ts": "2026-12-16T16:22:35.805Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 94,
-    "originTimestamp": "2026-12-16T14:48:06.000Z",
-    "reason": "No notable move in price or event.",
-    "text": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. \n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely",
-    "url": "https://x.com/elonmusk/status/2133234026949595541"
-  },
-  {
     "id": "x-1797438741004-w8k2pr",
     "source": "x",
     "ts": "2026-12-16T16:32:21.004Z",
@@ -7801,5 +7759,47 @@
       "https://pbs.twimg.com/media/HZzxoP7WwAAoNI3.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797588785257-452yq1",
+    "source": "x",
+    "ts": "2026-12-18T10:13:05.257Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 29,
+    "originTimestamp": "2026-12-18T09:44:15.000Z",
+    "reason": "No notable financial move or announcement.",
+    "text": "既然你说我只看了一半，那就把 Circle 三季度的财报、财报电话会和分析师会议纪要放在一起看，顺便把你这几条回复一次性都回答了。\n\n首先，11月4日 的财报电话会上，讲“Circulation is the stock, transaction volume is the flow”的是 CEO Jeremy Allaire。CFO Jeremy Fox-Geen",
+    "url": "https://x.com/PhyrexNi/status/2133867260729033059"
+  },
+  {
+    "id": "x-1797588789513-ck24uh",
+    "source": "x",
+    "ts": "2026-12-18T10:13:09.513Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T10:06:00.000Z",
+    "reason": "Notable regulatory/institutional move with potential real-world impact.",
+    "text": "🚨JUST IN: @Mysten_Labs ($SUI) co-founder @EmanAbio is building bank accounts with FDIC-style insurance for AI agents",
+    "url": "https://x.com/BSCNews/status/2133866360174440596",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797588792139-pfhdkp",
+    "source": "x",
+    "ts": "2026-12-18T10:13:12.139Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-18T10:04:10.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "If Satoshi joined X today, what would their first post be?",
+    "url": "https://x.com/binance/status/2133865898062610942"
   }
 ]
