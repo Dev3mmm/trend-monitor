@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1797411793780-v1fo36",
-    "source": "x",
-    "ts": "2026-12-16T09:03:13.780Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-16T08:58:00.000Z",
-    "reason": "Significant price collapse with notable financial impact.",
-    "text": "Binance Delists Solana Memecoin After -99% Collapse.\n\n@Binance has announced it will remove $PNUT for trading today, December 16.\n\nAt all-time highs in 2024, $PNUT's value stood at nearly $1.8 BILLION. Today, it sits at less than $11 million.",
-    "url": "https://x.com/BSCNews/status/2133124471523324182",
-    "images": [
-      "https://pbs.twimg.com/media/HZpYX8PWgAAnyky.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797412944438-tam9n5",
-    "source": "x",
-    "ts": "2026-12-16T09:22:24.438Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-16T09:13:00.000Z",
-    "reason": "Concrete, verifiable event with potential historical significance.",
-    "text": "🚨NOW: Early Bitcoin wallet wakes up after 16 years, moved 50 $BTC.",
-    "url": "https://x.com/BSCNews/status/2133128246522986760",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797413700538-86gie1",
-    "source": "x",
-    "ts": "2026-12-16T09:35:00.538Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-16T09:30:56.000Z",
-    "reason": "Notable price movement and institutional action in BNB.",
-    "text": "🚨 UPDATE: BNB Standard adds 32,300 $BNB to loan collateral after a price decline triggers a margin top-up.",
-    "url": "https://x.com/Cointelegraph/status/2133132761997173237",
-    "images": [
-      "https://pbs.twimg.com/media/HZpo7vAWMAAUVh6.jpg",
-      "https://pbs.twimg.com/media/HZpo8KFWYAAR0Rw.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797413702816-k17io0",
     "source": "x",
     "ts": "2026-12-16T09:35:02.816Z",
@@ -7831,5 +7778,49 @@
       "https://pbs.twimg.com/media/HZxhyxHXYAALPK4.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797552129388-1djz8b",
+    "source": "x",
+    "ts": "2026-12-18T00:02:09.388Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 64,
+    "originTimestamp": "2026-12-17T22:58:08.000Z",
+    "reason": "No notable crypto-related event or movement is mentioned.",
+    "text": "I was criticized in 2004 for warning that Muslim immigration and Europe’s declining birth rate would transform the Continent. Now that transformation is well underway. 1/5",
+    "url": "https://x.com/elonmusk/status/2133714265894953119"
+  },
+  {
+    "id": "x-1797552133946-4jhc9q",
+    "source": "x",
+    "ts": "2026-12-18T00:02:13.946Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T00:00:24.000Z",
+    "reason": "New development in Bitcoin's cryptography upgrades.",
+    "text": "🔥 LATEST: Bitcoin developers unveil \"Waystone,\" a new proposal to upgrade Bitcoin's cryptography that drops the Tripwire plan after community pushback.",
+    "url": "https://x.com/Cointelegraph/status/2133713958045409464",
+    "images": [
+      "https://pbs.twimg.com/media/HZx5iW8WEAAuG5V.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797552139485-k3uplv",
+    "source": "x",
+    "ts": "2026-12-18T00:02:19.485Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T00:00:01.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Vitalik: The Cryptography Crisis Has Revived Ethereum's Early Community Spirit\n\nOn December 9, 2026, Ethereum co-founder Vitalik Buterin @VitalikButerin said on the Bitcoin Takeover podcast @BTCTKVR that cryptographic security threats have brought teams closer together, easing",
+    "url": "https://x.com/WuBlockchain/status/2133713862452977822"
   }
 ]
