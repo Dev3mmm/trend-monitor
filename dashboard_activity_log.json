@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797457942013-b2ltns",
-    "source": "x",
-    "ts": "2026-12-16T21:52:22.013Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-16T21:45:48.000Z",
-    "reason": "No notable crypto-related event.",
-    "text": "🚨 UPDATE: Google agrees to pay $1 billion and allow parents and schools to opt out of AI Mode in search as part of an FTC settlement.",
-    "url": "https://x.com/Cointelegraph/status/2133317696192229628"
-  },
-  {
-    "id": "x-1797457945684-fexp8f",
-    "source": "x",
-    "ts": "2026-12-16T21:52:25.684Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-16T21:45:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: CryptoQuant CEO Ki Young Ju (@ki_young_ju) now says $BTC could bottom at $40K, with $30K as his worst case.",
-    "url": "https://x.com/BSCNews/status/2133317493846421815",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797458539209-firvod",
-    "source": "x",
-    "ts": "2026-12-16T22:02:19.209Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T22:01:03.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "🔥 BULLISH: CryptoQuant CEO Ki Young Ju says he checks Bitcoin’s hashrate whenever he starts doubting $BTC.",
-    "url": "https://x.com/Cointelegraph/status/2133321533745479716"
-  },
-  {
     "id": "x-1797458543574-nqjioe",
     "source": "x",
     "ts": "2026-12-16T22:02:23.574Z",
@@ -7814,5 +7772,55 @@
       "https://pbs.twimg.com/media/HZ1EMI3aQAAHmBJ.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797606709105-su1xm6",
+    "source": "x",
+    "ts": "2026-12-18T15:11:49.105Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-18T15:11:05.000Z",
+    "reason": "On-chain data point with potential regulatory implications.",
+    "text": "JUST IN: 92% of Bitcoin’s supply could move to post-quantum addresses in just 1 day of full blocks, according to Galaxy Research 👀\n\nFive days of full blocks could cover 97.7%, assuming the largest Bitcoin outputs move first.",
+    "url": "https://x.com/BitcoinMagazine/status/2133943137613517264",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133943101655760896/vid/avc1/1280x720/851QSKMMH6OuArgR.mp4?tag=29",
+      "duration": 19,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZ1KAuoW4AAOW1M.jpg"
+    }
+  },
+  {
+    "id": "x-1797606711731-gurdar",
+    "source": "x",
+    "ts": "2026-12-18T15:11:51.731Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-18T15:04:00.000Z",
+    "reason": "Notable institutional payment for a security audit using a stablecoin.",
+    "text": "🚨JUST IN: A 1.05 BILLION $LUNC payment for the Terra Classic security audit is set to go to a vote today",
+    "url": "https://x.com/BSCNews/status/2133941355579629870",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797606713587-yz45qi",
+    "source": "x",
+    "ts": "2026-12-18T15:11:53.587Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-18T15:03:23.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Santa Rally, Claude Conjectures Pumps $ANT, Google’s AI Boom and ETH’s Strength",
+    "url": "https://x.com/DecryptMedia/status/2133941199375397247"
   }
 ]
