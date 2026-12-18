@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797453745418-mcn2qu",
-    "source": "x",
-    "ts": "2026-12-16T20:42:25.418Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-16T20:37:15.000Z",
-    "reason": "Notable exploit involving cryptography and Bitcoin.",
-    "text": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
-    "url": "https://x.com/DecryptMedia/status/2133300443732222005",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797454395288-s1o14g",
-    "source": "x",
-    "ts": "2026-12-16T20:53:15.288Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-16T20:50:00.000Z",
-    "reason": "Notable institutional move involving two major crypto exchanges.",
-    "text": "🚨 BREAKING: Binance (@binance) and Upbit have moved 700,000+ $BTC into quantum-safe wallets.",
-    "url": "https://x.com/BSCNews/status/2133303652198568337",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797454398411-6ip45m",
-    "source": "x",
-    "ts": "2026-12-16T20:53:18.411Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-16T20:45:00.000Z",
-    "reason": "No notable cryptocurrency related events mentioned.",
-    "text": "JUST IN: More than $500 MILLION in Nvidia chips have been caught up in theft and smuggling cases this year.\n\nThis week, police reported recovering an estimated $200 MILLION in stolen Nvidia chips from two tractor-trailers after a freeway chase near Los Angeles.\n\nIn October, a",
-    "url": "https://x.com/coinbureau/status/2133302395027562909"
-  },
-  {
     "id": "x-1797454924544-5ngmg0",
     "source": "x",
     "ts": "2026-12-16T21:02:04.544Z",
@@ -7800,6 +7755,56 @@
     "text": "JUST IN: The @SeiNetwork quantum security vote has passed its minimum turnout and closes Sunday",
     "url": "https://x.com/BSCNews/status/2133919460062798094",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797602529962-qg5iyw",
+    "source": "x",
+    "ts": "2026-12-18T14:02:09.962Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T14:01:11.000Z",
+    "reason": "Generic opinion without supporting data or evidence.",
+    "text": "🚨 INSIGHT: Peter Schiff argues Strategy’s Bitcoin strategy was great for early investors but disaster for later investors.\n\nHe says Strategy stock has fallen 90% from its November 2024 peak of $543.",
+    "url": "https://x.com/Cointelegraph/status/2133925545045897637"
+  },
+  {
+    "id": "x-1797602533466-q9a5ah",
+    "source": "x",
+    "ts": "2026-12-18T14:02:13.466Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T13:54:20.000Z",
+    "reason": "Exploit and security incident affecting crypto platform Chainflip",
+    "text": "Chainflip Reopens Deposits and Withdrawals Across All Chains Nearly a Month After About $12.3M Vault Exploit.\n\nChainflip says liquidity providers are next to return after the Nov. 21 attack drained its Bitcoin and Ethereum vaults.",
+    "url": "https://x.com/DecryptMedia/status/2133923821425947131",
+    "images": [
+      "https://pbs.twimg.com/media/HZ026PfXUAATLCL.png",
+      "https://pbs.twimg.com/media/HZ04ZWnX0AA9GUa.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797602537255-86fru3",
+    "source": "x",
+    "ts": "2026-12-18T14:02:17.255Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-18T13:52:00.000Z",
+    "reason": "Notable use case for quantum-resistant cryptography in a major blockchain network.",
+    "text": "Avalanche's Quill Brings Quantum-Safe Signing to Testnet\n\nQuill, built by @AvaLabs for Avalanche (@avax), adds quantum-resistant signatures to existing @safe accounts.\n\nA Quill key is added as an extra owner, and the account can then require its signature on every transaction. No",
+    "url": "https://x.com/BSCNews/status/2133923237142626491",
+    "images": [
+      "https://pbs.twimg.com/media/HZ0oOqfXYAAyK-d.jpg"
+    ],
     "video": null
   }
 ]
