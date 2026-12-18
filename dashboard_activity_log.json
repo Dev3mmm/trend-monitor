@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797477800835-uzkco0",
-    "source": "x",
-    "ts": "2026-12-17T03:23:20.835Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-17T03:19:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Understanding Dogecoin's Unique Tokenomics.\n\nAt this point, everyone knows the world's biggest memecoin @dogecoin.\n\nBut very few actually understand the tokenomics behind $DOGE itself. We've got you covered ⬇️",
-    "url": "https://x.com/BSCNews/status/2133401547434340535"
-  },
-  {
-    "id": "x-1797478984366-hwb9wg",
-    "source": "x",
-    "ts": "2026-12-17T03:43:04.366Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T03:41:00.000Z",
-    "reason": "High concentration of a key token in a small number of wallets indicates potential price manipulation or significant on-chain activity.",
-    "text": "🚨ONCHAIN: Top 100 wallet addresses on $BNB Chain hold 91.37% of $FLOKI's supply.",
-    "url": "https://x.com/BSCNews/status/2133407083806491129",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797478988999-mti611",
     "source": "x",
     "ts": "2026-12-17T03:43:08.999Z",
@@ -7814,5 +7785,45 @@
     "reason": "No notable move, block count is not considered newsworthy.",
     "text": "TODAY: @Algorand has produced its 68 MILLIONTH block",
     "url": "https://x.com/BSCNews/status/2133988162720677922"
+  },
+  {
+    "id": "x-1797618162041-i3uqaf",
+    "source": "x",
+    "ts": "2026-12-18T18:22:42.041Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T18:21:15.000Z",
+    "reason": "Notable new use of Bitcoin in a cutting-edge security module.",
+    "text": "🔥 NEW: Anchorage Digital has locked and spent Bitcoin on mainnet using a post-quantum vault that keeps secrets in a hardware security module.",
+    "url": "https://x.com/Cointelegraph/status/2133990993229984174",
+    "images": [
+      "https://pbs.twimg.com/media/HZ11fzuaEAAJ7hL.jpg",
+      "https://pbs.twimg.com/media/HZ11fzwaAAAsWkU.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797618165492-l3dq2g",
+    "source": "x",
+    "ts": "2026-12-18T18:22:45.492Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T18:19:54.000Z",
+    "reason": "Noteworthy institutional adoption of Bitcoin by a state official.",
+    "text": "JUST IN: Arizona State Senator Wendy Rogers has pre-filed legislation for the 2027 session that would let the state treasurer and public retirement systems invest in Bitcoin. 👀\n\nEach could invest up to 10% of the money they manage in Bitcoin and digital currencies.",
+    "url": "https://x.com/BitcoinMagazine/status/2133990656075080089",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133990627050180608/vid/avc1/1280x720/p8swbwMkg9c2D_ho.mp4?tag=29",
+      "duration": 19,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HZ11O48XUAAFH-X.jpg"
+    }
   }
 ]
