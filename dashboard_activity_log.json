@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797438741004-w8k2pr",
-    "source": "x",
-    "ts": "2026-12-16T16:32:21.004Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T16:31:02.000Z",
-    "reason": "An exploit leads to a significant theft of funds.",
-    "text": "🚨 ALERT: Initia halts its Layer 1 blockchain and several rollups after an attacker exploits a MoveVM vulnerability to steal approximately $3.5 million in $USDC.",
-    "url": "https://x.com/Cointelegraph/status/2133238483430809880",
-    "images": [
-      "https://pbs.twimg.com/media/HZrJFpkXwAAFiEx.jpg",
-      "https://pbs.twimg.com/media/HZrJGBCWYAAq04A.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797438743626-akrftz",
-    "source": "x",
-    "ts": "2026-12-16T16:32:23.626Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-16T16:28:00.000Z",
-    "reason": "Announcement with limited-edition rewards, no verifiable price or significant action.",
-    "text": "JUST IN: @WhiteBIT and @Tangem announce partnership to advance crypto self-custody.\n\nTo celebrate the launch, 20 limited-edition WhiteBIT Coin x Tangem cold wallets are up for grabs. Purchase at least 10 USDT worth of WBT on WhiteBIT between December 16 and January 5 for a chance",
-    "url": "https://x.com/BSCNews/status/2133237718004154778"
-  },
-  {
     "id": "x-1797439344484-eevb8j",
     "source": "x",
     "ts": "2026-12-16T16:42:24.484Z",
@@ -7801,5 +7769,39 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "If Satoshi joined X today, what would their first post be?",
     "url": "https://x.com/binance/status/2133865898062610942"
+  },
+  {
+    "id": "x-1797589368824-or98vv",
+    "source": "x",
+    "ts": "2026-12-18T10:22:48.824Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T10:21:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "JUST IN: @heyibinance says @binance users \"don't need to do anything\" for the quantum upgrade due by Jan 31",
+    "url": "https://x.com/BSCNews/status/2133870134905512322",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797589374110-pgcw7s",
+    "source": "x",
+    "ts": "2026-12-18T10:22:54.110Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-18T10:17:59.000Z",
+    "reason": "Notable change in ETF flows for Bitcoin and Ether.",
+    "text": "🇺🇸 ETF FLOWS: Bitcoin spot ETFs saw net outflows on Dec. 17, while Ether spot ETFs recorded net inflows.\n\nBTC: -$89.35M\nETH: +$49.29M",
+    "url": "https://x.com/Cointelegraph/status/2133869376780538197",
+    "images": [
+      "https://pbs.twimg.com/media/HZ0G47sXYAAmich.png"
+    ],
+    "video": null
   }
 ]
