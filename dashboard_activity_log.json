@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1797471744413-qougda",
-    "source": "x",
-    "ts": "2026-12-17T01:42:24.413Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T01:41:00.000Z",
-    "reason": "Specific institutional announcement in the crypto industry.",
-    "text": "Industry-leading exchanged @krakenfx has announced support for one of @opentensor $TAO's most interesting subnets:",
-    "url": "https://x.com/BSCNews/status/2133376884876652779",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797472961139-zdtbsq",
-    "source": "x",
-    "ts": "2026-12-17T02:02:41.139Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T02:00:14.000Z",
-    "reason": "Notable regulatory and industry move with tokenization.",
-    "text": "🇰🇷 NOW: South Korea's Shinhan Asset Management is the first Korean firm to join DTCC's digital asset working group on tokenization.",
-    "url": "https://x.com/Cointelegraph/status/2133381727112298986",
-    "images": [
-      "https://pbs.twimg.com/media/HZtLXwhWYAAXJdz.png",
-      "https://pbs.twimg.com/media/HZtLX8ZXUAEP6n0.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797473544750-od2qem",
-    "source": "x",
-    "ts": "2026-12-17T02:12:24.750Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-17T02:05:00.000Z",
-    "reason": "Loss of $5M in a week for spot XRP ETFs is noteworthy.",
-    "text": "🚨JUST IN: Spot $XRP ETFs have lost -$5.00M this week so far.",
-    "url": "https://x.com/BSCNews/status/2133382924816847087",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797474127779-awuw92",
     "source": "x",
     "ts": "2026-12-17T02:22:07.779Z",
@@ -7823,5 +7772,50 @@
     "url": "https://x.com/BSCNews/status/2133974321748222429",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797615167872-j26iqn",
+    "source": "x",
+    "ts": "2026-12-18T17:32:47.872Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T17:30:38.000Z",
+    "reason": "Update on Bitcoin signing support for post-quantum cryptography.",
+    "text": "🔥 UPDATE: Trezor is ready to support post-quantum Bitcoin signing once the network adopts it, says Trezor's Tomas Susanka.",
+    "url": "https://x.com/Cointelegraph/status/2133978255023591637",
+    "images": [
+      "https://pbs.twimg.com/media/HZ1p541WwAAswEj.png",
+      "https://pbs.twimg.com/media/HZ1p6QOXkAAYFQ6.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797615172792-mg9c35",
+    "source": "x",
+    "ts": "2026-12-18T17:32:52.792Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 112,
+    "originTimestamp": "2026-12-18T15:40:00.000Z",
+    "reason": "No notable move in ETH price provided.",
+    "text": "@UTXOmgmt @tylev on the new post-quantum proposals:\n\n\"What I like about Waystone and the other proposals is that they preserve the optionality for elliptic curve signatures.\"\n\n\"For the rest of the Bitcoin that's not sitting behind exposed public keys today, there really is much,",
+    "url": "https://x.com/BitcoinMagazine/status/2133977687693967554"
+  },
+  {
+    "id": "x-1797615176253-tsls7s",
+    "source": "x",
+    "ts": "2026-12-18T17:32:56.253Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-18T17:15:39.000Z",
+    "reason": "No factual claim or specific event mentioned.",
+    "text": "China is the biggest and toughest market in the world",
+    "url": "https://x.com/elonmusk/status/2133976424419852688"
   }
 ]
