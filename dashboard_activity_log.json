@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797487372014-6z59hv",
-    "source": "x",
-    "ts": "2026-12-17T06:02:52.014Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T06:00:01.000Z",
-    "reason": "Noise: meme or typo",
-    "text": "The perfect blend doesn’t exi—",
-    "url": "https://x.com/binance/status/2133442069322502602"
-  },
-  {
-    "id": "x-1797487376047-zdytc4",
-    "source": "x",
-    "ts": "2026-12-17T06:02:56.047Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-17T05:56:00.000Z",
-    "reason": "No notable move; negative month for an ETF is typical noise.",
-    "text": "MARKETS: Spot @Avax $AVAX ETFs saw their first ever negative month in November 2026.",
-    "url": "https://x.com/BSCNews/status/2133441057589449216"
-  },
-  {
     "id": "x-1797487957283-eane9c",
     "source": "x",
     "ts": "2026-12-17T06:12:37.283Z",
@@ -7809,5 +7783,37 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134014739470766080/img/YWyUJaVdhd4Wm7cO.jpg"
     }
+  },
+  {
+    "id": "x-1797624688442-9fvz8v",
+    "source": "x",
+    "ts": "2026-12-18T20:11:28.442Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-18T20:07:24.000Z",
+    "reason": "Price is well outside the recent trading range for Bitcoin.",
+    "text": "🚨 Buckle UP. \n\nThe biggest options expiry EVER is in its final hour, and Wall Street's dealers are set up to AMPLIFY the moves.\n\nA record $7.6 TRILLION in options expires today on 'quad witching' day, per Citigroup, with $5.7 TRILLION of it in S&amp;P 500 options alone.\n\nMorgan",
+    "url": "https://x.com/coinbureau/status/2134017709474279469",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797624690756-menpom",
+    "source": "x",
+    "ts": "2026-12-18T20:11:30.756Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-18T20:03:00.000Z",
+    "reason": "Notifiable FBI warning about crypto fraud by North Korean hackers.",
+    "text": "🚨 BREAKING: The FBI warns North Korean hackers are running a fake crypto company to target industry workers. North Korea has stolen $7.4B in crypto this year, 83% of all crypto stolen in 2026.",
+    "url": "https://x.com/BSCNews/status/2134016600323817848",
+    "images": [],
+    "video": null
   }
 ]
