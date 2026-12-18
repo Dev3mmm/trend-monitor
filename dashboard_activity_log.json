@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797415386431-fnne9p",
-    "source": "x",
-    "ts": "2026-12-16T10:03:06.431Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 99,
-    "originTimestamp": "2026-12-16T08:24:00.000Z",
-    "reason": "Noise: Generic hype with no real content.",
-    "text": "An injustice",
-    "url": "https://x.com/elonmusk/status/2133139671651864708"
-  },
-  {
-    "id": "x-1797415950316-1pporj",
-    "source": "x",
-    "ts": "2026-12-16T10:12:30.316Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T10:10:24.000Z",
-    "reason": "Generic promotion without a specific action or verified outcome.",
-    "text": "Spot Trading Tournament Season 17 is here.\n\nTrade on Binance Spot for a chance to share up to 400 BNB in token vouchers.\n\nMore info 👉",
-    "url": "https://x.com/binance/status/2133142693429530694"
-  },
-  {
-    "id": "x-1797415954866-yvywab",
-    "source": "x",
-    "ts": "2026-12-16T10:12:34.866Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-16T10:04:00.000Z",
-    "reason": "Galaxy Digital making significant ETH deposits to major exchanges.",
-    "text": "JUST IN: Galaxy Digital deposits 36,000 $ETH [$50.3M] to @Bybit_Official and @OKX.",
-    "url": "https://x.com/BSCNews/status/2133141081550102748",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797415960402-ujpvbp",
     "source": "x",
     "ts": "2026-12-16T10:12:40.402Z",
@@ -7823,5 +7781,50 @@
     "url": "https://x.com/BSCNews/status/2133726438087930132",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797555718735-rc3081",
+    "source": "x",
+    "ts": "2026-12-18T01:01:58.735Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T01:00:23.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "🚨 NOW: US banks face a wave of AI-powered cyberattacks that several megabanks believe China and other state actors are largely behind, per WSJ.",
+    "url": "https://x.com/Cointelegraph/status/2133729052972220648",
+    "images": [
+      "https://pbs.twimg.com/media/HZyHQrqWcAAz8ze.jpg",
+      "https://pbs.twimg.com/media/HZyHRAVW4AE-Uhs.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797555722273-4rj84h",
+    "source": "x",
+    "ts": "2026-12-18T01:02:02.273Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T01:00:03.000Z",
+    "reason": "No notable move in token/coin price or significant news event.",
+    "text": "Senate Banking Asks Nvidia Board Chair Harvey Jones and Top Lawyer Tim Teter to Testify by Jan. 29, and Says It Is Prepared to Use Subpoenas.\n\nSenate Banking's letters also seek public testimony from three directors and transcribed interviews with six more board members.",
+    "url": "https://x.com/DecryptMedia/status/2133728968201445836"
+  },
+  {
+    "id": "x-1797555724954-x6odwf",
+    "source": "x",
+    "ts": "2026-12-18T01:02:04.954Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "CZ 🔶 BNB",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T00:54:48.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Don't fall for narratives. They want your crypto.",
+    "url": "https://x.com/cz_binance/status/2133727648056840367"
   }
 ]
