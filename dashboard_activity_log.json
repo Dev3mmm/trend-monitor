@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797453137646-2k28bt",
-    "source": "x",
-    "ts": "2026-12-16T20:32:17.646Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T20:31:00.000Z",
-    "reason": "No notable DeFi sector dominance shift highlighted.",
-    "text": "The @Solana ecosystem is one of the biggest in the entire industry.\n\nBut its nearly $4 BILLION DeFi sector is still dominated by a small number of platforms. In particular...\n\n- @JupiterExchange solana:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN [18%]\n- @kamino",
-    "url": "https://x.com/BSCNews/status/2133298870952288725"
-  },
-  {
-    "id": "x-1797453141486-4g9j8b",
-    "source": "x",
-    "ts": "2026-12-16T20:32:21.486Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-16T20:23:47.000Z",
-    "reason": "No notable crypto-related news.",
-    "text": "🤖 NEW: The OpenAI Foundation has committed $200 million in grants to researchers in the US, UK and South Africa to combat tuberculosis and reduce newborn mortality.",
-    "url": "https://x.com/Cointelegraph/status/2133297054260576669"
-  },
-  {
-    "id": "x-1797453739451-k707aj",
-    "source": "x",
-    "ts": "2026-12-16T20:42:19.451Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T20:40:48.000Z",
-    "reason": "Notable regulatory and institutional perspective on AI technology.",
-    "text": "🇺🇸 INSIGHT: US Treasury Secretary Scott Bessent says a slowdown in AI infrastructure expansion could be healthy, pointing to the speculative tech bubble of the 1990s.",
-    "url": "https://x.com/Cointelegraph/status/2133301336644964854",
-    "images": [
-      "https://pbs.twimg.com/media/HZsCQeiXsAINBK2.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797453742863-yjzc6m",
     "source": "x",
     "ts": "2026-12-16T20:42:22.863Z",
@@ -7795,5 +7751,55 @@
     "reason": "No notable move in ETH price.",
     "text": "JUST IN: $244 billion VanEck says Bitcoin's next major catalyst is the post-quantum draft proposals due at the end of January 👀\n\nThe firm calls it \"the first test\" while keeping its 12-month outlook \"cautiously optimistic.\"",
     "url": "https://x.com/BitcoinMagazine/status/2133914728552632681"
+  },
+  {
+    "id": "x-1797600730570-tvjgko",
+    "source": "x",
+    "ts": "2026-12-18T13:32:10.570Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-18T13:30:18.000Z",
+    "reason": "No notable move in crypto related to stock market averages.",
+    "text": "🚨 INSIGHT: 91% of country indexes are below their 50 and 200-day moving averages, signaling oversold stocks, BofA says.",
+    "url": "https://x.com/Cointelegraph/status/2133917775991091394"
+  },
+  {
+    "id": "x-1797600735967-7qemf8",
+    "source": "x",
+    "ts": "2026-12-18T13:32:15.967Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T13:30:01.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "🇦🇪 BlackRock, UBS, Grayscale and Bybit all said the same thing at LONGITUDE Abu Dhabi: the next wave of capital won't look like the last one.\n\nWhat we heard:\n\n• Tokenization is becoming a distribution play for asset managers\n• Institutions are moving from crypto exposure to",
+    "url": "https://x.com/Cointelegraph/status/2133917703295717738",
+    "images": [
+      "https://pbs.twimg.com/media/HZ0xOmAbQAAQCoN.jpg",
+      "https://pbs.twimg.com/media/HZ0xVA5aQAE6Iod.jpg",
+      "https://pbs.twimg.com/media/HZ0xVx7bEAAJRmv.jpg",
+      "https://pbs.twimg.com/media/HZ0xW0HaMAEMlXo.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797600740389-2xyco2",
+    "source": "x",
+    "ts": "2026-12-18T13:32:20.389Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-18T13:22:00.000Z",
+    "reason": "Notable institutional listing and trading on a significant blockchain protocol.",
+    "text": "JUST IN: @LayerZero_Core lists OpenAI pre-IPO and Samsung perps on ATLAS with up to 10x leverage",
+    "url": "https://x.com/BSCNews/status/2133915685327880306",
+    "images": [],
+    "video": null
   }
 ]
