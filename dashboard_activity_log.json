@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797435157613-dtopyq",
-    "source": "x",
-    "ts": "2026-12-16T15:32:37.613Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-16T15:23:12.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Fedi's Frank Corva on how the Bitcoin community is reacting to the quantum scare:\n\n\"It feels like we're in this sort of existential crisis moment.\"\n\n\"One of the best things that could have happened is the developers taking this threat seriously, even if it's just to put people's",
-    "url": "https://x.com/BitcoinMagazine/status/2133221510689009941"
-  },
-  {
-    "id": "x-1797435743338-shc48r",
-    "source": "x",
-    "ts": "2026-12-16T15:42:23.338Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-16T15:35:00.000Z",
-    "reason": "A significant event in Bitcoin's history with a notable financial value.",
-    "text": "🚨 JUST IN: A second solo-mined Bitcoin block has landed today, paying 3.13 $BTC worth about $137,000",
-    "url": "https://x.com/BSCNews/status/2133224380767367300",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797436370611-flgvs1",
     "source": "x",
     "ts": "2026-12-16T15:52:50.611Z",
@@ -7798,6 +7769,38 @@
     "text": "🚨JUST IN: @Binance has completed 80% of its post-quantum upgrades.",
     "url": "https://x.com/BSCNews/status/2133844969186357550",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797584065465-8b3o3i",
+    "source": "x",
+    "ts": "2026-12-18T08:54:25.465Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 25,
+    "originTimestamp": "2026-12-18T08:28:44.000Z",
+    "reason": "No notable move in the price or any concrete event mentioned.",
+    "text": "笑我一直在用数据，用事实，甚至用 CEO 自己的话来解释，也希望小伙伴们能用事实来补足我的盲点，我都说了，就当是给我上课都没问题，我希望的还真就是不同意见的碰撞，但最好是“事实”，是“数据”，而不是“我认为”。",
+    "url": "https://x.com/PhyrexNi/status/2133847057245049017"
+  },
+  {
+    "id": "x-1797584070580-f88rz4",
+    "source": "x",
+    "ts": "2026-12-18T08:54:30.580Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T08:48:01.000Z",
+    "reason": "Notable regulatory and institutional move by a major crypto exchange.",
+    "text": "🇦🇪 JUST IN: Bitget secures a full VASP license from Dubai’s VARA.\n\nThe exchange plans to offer spot and margin trading with up to 5x leverage to eligible UAE residents, subject to further approvals.",
+    "url": "https://x.com/Cointelegraph/status/2133846735424286875",
+    "images": [
+      "https://pbs.twimg.com/media/HZzySzQWoAAARFK.jpg",
+      "https://pbs.twimg.com/media/HZzyS_jWAAAMD1L.png"
+    ],
     "video": null
   }
 ]
