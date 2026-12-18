@@ -1,61 +1,5 @@
 [
   {
-    "id": "x-1797433967400-7bonth",
-    "source": "x",
-    "ts": "2026-12-16T15:12:47.400Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-16T15:02:43.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: More than 1 million Bitcoin have moved to addresses to keep their public keys hidden since December 3rd. \n\nNearly 70% of Bitcoin's supply now has an additional layer of protection, reducing exposure to potential future quantum attacks. 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2133216258183053808",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2133216037336227840/vid/avc1/1280x720/Terto1TZIiqcFfhl.mp4?tag=29",
-      "duration": 19,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/media/HZq0wkPXQAA0627.jpg"
-    }
-  },
-  {
-    "id": "x-1797434545215-bhunj5",
-    "source": "x",
-    "ts": "2026-12-16T15:22:25.215Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T15:20:00.000Z",
-    "reason": "Regulatory move impacting virtual assets market.",
-    "text": "🇱🇰 NOW: Sri Lanka's SEC plans to bring virtual assets into its regulated market by mid-2027, starting with tokenized stocks.",
-    "url": "https://x.com/BSCNews/status/2133220605373665377",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797434548805-kzhdo8",
-    "source": "x",
-    "ts": "2026-12-16T15:22:28.805Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-16T15:15:51.000Z",
-    "reason": "No notable crypto-related move or use.",
-    "text": "🚨 ALERT: The US mortgage market remains “frozen” despite 30-year mortgage rates easing to 7.32%, according to the MBA. \n\nRefinancing applications fell 56% year-over-year, while home purchase applications dropped 16%.",
-    "url": "https://x.com/Cointelegraph/status/2133219561256165688",
-    "images": [
-      "https://pbs.twimg.com/media/HZq34Q3WkAAZoMv.jpg",
-      "https://pbs.twimg.com/media/HZq34q2X0AEGphj.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797435149365-4c8q8r",
     "source": "x",
     "ts": "2026-12-16T15:32:29.365Z",
@@ -7804,5 +7748,55 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Monad $MON Surges +38%, Leading Market Gains\n\n@Monad's native token is outpacing every other major, with a +14% increase on the day, and a +38% increase on the week.",
     "url": "https://x.com/BSCNews/status/2133838776015241619"
+  },
+  {
+    "id": "x-1797582778797-p1c717",
+    "source": "x",
+    "ts": "2026-12-18T08:32:58.797Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-18T08:26:00.000Z",
+    "reason": "Notable institutional investment in NEAR Protocol ETF.",
+    "text": "🚨JUST IN: @Bitwise's spot @NEARProtocol ETF shocks with +$973.04K net inflow.",
+    "url": "https://x.com/BSCNews/status/2133841194278965382",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797582782107-mdcas2",
+    "source": "x",
+    "ts": "2026-12-18T08:33:02.107Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 47,
+    "originTimestamp": "2026-12-18T07:46:10.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "🚨The most important technology event of 2027 is now less than 6 weeks away...\n\n@BlockDownFest has already announced some incredible speakers for its January 26–27 event in Dubai, with representation from...\n\n- @Blackrock \n- @Tether \n- @Google \n\n... and many other tier-one firms.",
+    "url": "https://x.com/BSCNews/status/2133840554353951023"
+  },
+  {
+    "id": "x-1797582786098-wxzrr8",
+    "source": "x",
+    "ts": "2026-12-18T08:33:06.098Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-18T08:22:27.000Z",
+    "reason": "Discussion on tokenization could lead to regulatory or industry changes.",
+    "text": "Is tokenisation overhyped? And has it become an easy marketing buzzword?\n\n@itsciaranlyons puts the tough questions to @nchakar, former head of digital assets at @The_DTCC. #CHAINREACTION",
+    "url": "https://x.com/Cointelegraph/status/2133840303824011467",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2133839458734620672/vid/avc1/1280x720/TXI-Wa98DaeKx-rh.mp4?tag=16",
+      "duration": 515,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133839458734620672/img/SNtrp6W8ci_gjxQ6.jpg"
+    }
   }
 ]
