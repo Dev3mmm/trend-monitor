@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797444705445-kdtz9z",
-    "source": "x",
-    "ts": "2026-12-16T18:11:45.445Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-16T18:01:56.000Z",
-    "reason": "No notable move or concrete information provided.",
-    "text": "my honest reaction to this information:",
-    "url": "https://x.com/coinbase/status/2133261705329221917"
-  },
-  {
-    "id": "x-1797445380933-s11hiw",
-    "source": "x",
-    "ts": "2026-12-16T18:23:00.933Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-16T18:20:45.000Z",
-    "reason": "US Justice Department faces potential cybersecurity threat from AI-powered hackers.",
-    "text": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-    "url": "https://x.com/DecryptMedia/status/2133266092436906037",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797445382541-dkw0w8",
     "source": "x",
     "ts": "2026-12-16T18:23:02.541Z",
@@ -7805,5 +7776,37 @@
       "https://pbs.twimg.com/media/HZ0Z4udW8AIXjud.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797595323344-ibf4oy",
+    "source": "x",
+    "ts": "2026-12-18T12:02:03.344Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T12:00:05.000Z",
+    "reason": "Notable institutional launch of crypto futures contracts in Australia.",
+    "text": "Coinbase Launches Perpetual and Dated Futures on Over 100 Crypto, Equity, and Commodity Markets in Australia.\n\nCoinbase Australia says the leveraged contracts are live for eligible customers, backed by global orderbooks across two types of futures.",
+    "url": "https://x.com/DecryptMedia/status/2133895071028376026",
+    "images": [
+      "https://pbs.twimg.com/media/HZ0bR5MXkAALT2q.png",
+      "https://pbs.twimg.com/media/HZ0bUM9XUAARA43.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797595326109-3jyw8q",
+    "source": "x",
+    "ts": "2026-12-18T12:02:06.109Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T12:00:03.000Z",
+    "reason": "No notable move in price or significant development.",
+    "text": "Old way: convert to crypto, then to another currency 😮‍💨\nBinance way: fiat to fiat in one step ⚡\n\nBinance Pay makes it easy.\n\n👉",
+    "url": "https://x.com/binance/status/2133895061985476823"
   }
 ]
