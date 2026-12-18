@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797465763291-7d856t",
-    "source": "x",
-    "ts": "2026-12-17T00:02:43.291Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T00:00:01.000Z",
-    "reason": "Potential legal development impacting cryptocurrency privacy tool",
-    "text": "UPDATE: A judge will rule on throwing out Tornado Cash (@TornadoCash) dev Roman Storm's (@rstormsf) conviction on January 8th.",
-    "url": "https://x.com/BSCNews/status/2133351470858666002",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797466329718-wa548r",
-    "source": "x",
-    "ts": "2026-12-17T00:12:09.718Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-17T00:08:52.000Z",
-    "reason": "No notable move in crypto related to the tweet.",
-    "text": "🇺🇸 BREAKING: President Trump lets Amazon $AMZN and Microsoft $MSFT sign his AI safety accord, 78 days after both skipped it.\n\nUnder the accord, they'll commit to the same 4 layers of AI safety checks as Anthropic, Google, Meta, Nvidia, OpenAI and SpaceXSI:\n\n- Internal controls",
-    "url": "https://x.com/coinbureau/status/2133353701301698741"
-  },
-  {
-    "id": "x-1797466940945-fdh6i2",
-    "source": "x",
-    "ts": "2026-12-17T00:22:20.945Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-17T00:17:00.000Z",
-    "reason": "Whale highlights significant longevity in Bitcoin ownership.",
-    "text": "WHALE: Bitcoin's oldest coins just had their biggest month ever. 23,100 $BTC untouched for 15+ years moved in 30 days, 10x the old record.",
-    "url": "https://x.com/BSCNews/status/2133355746389590139",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797467515950-ky7ken",
     "source": "x",
     "ts": "2026-12-17T00:31:55.950Z",
@@ -7815,5 +7770,49 @@
       "https://pbs.twimg.com/media/HZ1c__ZbgAIyPTL.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797612736502-flhtc1",
+    "source": "x",
+    "ts": "2026-12-18T16:52:16.502Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-18T16:50:00.000Z",
+    "reason": "New use of a token/stablecoin.",
+    "text": "Aptos Opens Vote on Quantum-Safe Signatures for Mainnet\n\n@Aptos has put proposal AIP-137 before its token holders. If it passes, accounts can opt in to a signature type built to resist quantum computers and keep the same address and assets.\n\nCurrent signature types stay",
+    "url": "https://x.com/BSCNews/status/2133968030203863429",
+    "images": [
+      "https://pbs.twimg.com/media/HZ1KJp8X0AAYCqE.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797612741212-8b76y1",
+    "source": "x",
+    "ts": "2026-12-18T16:52:21.212Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T16:45:42.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Excited to introduce Gemini Helium! Best-in-class intelligence, super fast &amp; token efficient: it’s great for high-volume workloads, parallel subagents, coding &amp; everyday tasks. Rolling out today across @GeminiApp, @Antigravity, &amp; more, enjoy!",
+    "url": "https://x.com/elonmusk/status/2133967238289862957"
+  },
+  {
+    "id": "x-1797612744700-qzhl8h",
+    "source": "x",
+    "ts": "2026-12-18T16:52:24.700Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-18T16:46:18.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "🤖 NEW: Google launches Gemini Helium, a new AI model that can reduce some coding costs by 20% to 30%, according to the company.",
+    "url": "https://x.com/Cointelegraph/status/2133967100183998491"
   }
 ]
