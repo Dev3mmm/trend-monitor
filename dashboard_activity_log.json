@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797520956904-hhmtcq",
-    "source": "x",
-    "ts": "2026-12-17T15:22:36.904Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-17T15:16:20.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🇺🇸 JUST IN: Nvidia $NVDA jumps over 8% as Commerce Secretary Lutnick testifies before the Senate.",
-    "url": "https://x.com/BSCNews/status/2133582070190600200"
-  },
-  {
     "id": "x-1797520960590-c0kmqv",
     "source": "x",
     "ts": "2026-12-17T15:22:40.590Z",
@@ -7768,5 +7755,21 @@
     "reason": "No notable move in ETH, price is within its recent range.",
     "text": "🚨 HUGE: Anthropic drops its own programming language, Rattle, targeting debug builds up to 10x faster than Rust.\n\nRattle is designed for a future where AI writes most of the code, aiming to mathematically verify programs all the way down to the raw x86 machine code.\n\nThe",
     "url": "https://x.com/coinbureau/status/2134222845257339224"
+  },
+  {
+    "id": "x-1797674597032-u8c2nm",
+    "source": "x",
+    "ts": "2026-12-19T10:03:17.032Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-19T10:00:01.000Z",
+    "reason": "New use of a token for training robots and physical AI.",
+    "text": "🚨 $PI NEWS: The first task on Pi Network's (@PiCoreTeam) DataLab is now live, letting Pioneers supply first-person video to help train robots and physical AI.",
+    "url": "https://x.com/BSCNews/status/2134227243559698681",
+    "images": [],
+    "video": null
   }
 ]
