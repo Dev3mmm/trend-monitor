@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797528137072-96udph",
-    "source": "x",
-    "ts": "2026-12-17T17:22:17.072Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 61,
-    "originTimestamp": "2026-12-17T16:21:23.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "bitHedge founder Daniel Holbrook on how quickly the quantum outlook changed:\n\n\"They were mostly saying, 'This is beyond 2030, maybe even 2040, maybe not even feasible at all.'\"\n\n\"I would say AI's progress has surprised a lot of people in accelerating timelines. It's definitely",
-    "url": "https://x.com/BitcoinMagazine/status/2133613341956587803"
-  },
-  {
     "id": "x-1797528140253-ipj9fg",
     "source": "x",
     "ts": "2026-12-17T17:22:20.253Z",
@@ -7763,6 +7750,25 @@
     "images": [
       "https://pbs.twimg.com/media/HZ6JclsbsAAlIw3.jpg",
       "https://pbs.twimg.com/media/HZ6Jg8lboAAFgRN.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797699774047-o76dcn",
+    "source": "x",
+    "ts": "2026-12-19T17:02:54.047Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-19T17:00:01.000Z",
+    "reason": "Key-dev proposals could impact security and usability of Ethereum.",
+    "text": "Ethereum Core Devs Schedule Key-Retirement Proposals EIP-7851 and EIP-8151 for Hegotá.\n\nEIP-7851 lets upgraded accounts permanently switch off old keys and EIP-8151 stops contracts from accepting them via ecRecover, though Hegotá still has no mainnet date.",
+    "url": "https://x.com/DecryptMedia/status/2134332937751466300",
+    "images": [
+      "https://pbs.twimg.com/media/HZ6B3ExWAAAciO1.png",
+      "https://pbs.twimg.com/media/HZ6CUTPWAAAHmPE.jpg"
     ],
     "video": null
   }
