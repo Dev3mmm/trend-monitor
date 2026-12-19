@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T08:10:07+00:00",
+ "generated": "2026-12-19T14:22:10+00:00",
  "note": "Candidates only. Cross-check in Reddit/LinkedIn/X (logged-in Chrome) and 2+ news/tracker sources before writing.",
  "news_clusters": [
   {
@@ -7,11 +7,11 @@
    "outlets": [
     "ABC7 Los Angeles",
     "CBS News",
-    "Los Angeles Times",
     "MyNewsLA.com",
     "NBC Los Angeles",
     "Reuters",
-    "U.S. News & World Report"
+    "U.S. News & World Report",
+    "shattered.io"
    ],
    "headline": "LAX ground stop: Partial radar outage prompts FAA to issue brief ground stop at Los Angeles International Airport - ABC7 Los Angeles",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPU3RFN3M1cVBMVnNrV1dBMDJaWUVZdXBRWmxPVnd4NlpFZVhUdVpheGxfbXpYYnExTElDakgwY0NwbW9kSmtNdGltemd6TjRNdHFYMHo1T2hWaG0xWWpMZ2xSd085eExEUE9qOTF4U1R6ME1TbjJ1OVZQZm1SQWVvMXN0QTNFaVMwX1hrZ3VIOS1CV1JrUnIyM2s2Q2JjeXhPX2ZWWTVMR3FjcEpJVVdLZTNZQVAyZ0xSQnhBRtIBwgFBVV95cUxNTnc2TDNJUVd4UUN6YWl1Y1I3ejJqU3Y3aExicDRVN2NqZXNmRXNDSzJTNUJHeUFyYVl4WlJyTkdhRjAxV3B1bmpueEdYekVQSnBRQ1Zta05PekJSdEoyclhnSzA1eXRxQk5tdkl4OEtldkpSMUVUOG9TOFR3RDcxVlFoM1RZSlRSOXlvNEh6NmZKOXRWMHVCeDEyV2JlSV9VWmQ5RGFlNTgzTEcwZDFHZTZxN2JhZWcyX3ltM3MwZm83QQ?oc=5",
@@ -20,89 +20,203 @@
     "airport",
     "angeles",
     "brief",
+    "cause",
     "equipment",
     "ground",
     "imposes",
-    "international",
-    "issue"
-   ]
-  },
-  {
-   "score": 6,
-   "outlets": [
-    "CBS News",
-    "Facebook",
-    "NewsBreak: Local News & Alerts",
-    "TheTravel",
-    "WFLX",
-    "WSVN"
-   ],
-   "headline": "Wet weather and a network outage causes a travel headache for Miami International Airport - CBS News",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUVF1SEtUdzRKamxlMnNBR2tOUDB0ODI2aTB5WW9nQ2poNGlldDNPS3haRFlsN0ZIZndTeGZfZGVPX1F4MVllcVBPNkNjUzNlS2QwNzFCVW93TkEwVl8tVmgxSEt1S1U2RTdsVWlwMlAtNUg0V3VVMllmRVVMWTFZOEhqYmh5ZWd1cHVJWTBRYmVsZ3dzaXJHMW0ta1puTVdDT2V6UW53cXlxdlZwUGdtQVc0Z2wxcjQxOExHb09iSE9rT0Np?oc=5",
-   "pub": "Sat, 19 Dec 2026 04:35:00 GMT",
-   "keywords": [
-    "affected",
-    "affecting",
-    "airlines",
-    "airport",
-    "allow",
-    "also",
-    "american",
-    "americanairlines"
-   ]
-  },
-  {
-   "score": 5,
-   "outlets": [
-    "FOX 2",
-    "KSDK",
-    "Leader Publications",
-    "Spectrum News",
-    "Yahoo"
-   ],
-   "headline": "Ameren, Schnucks partner to help customers affected by Thanksgiving power outage - Leader Publications",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZmFTMTBBaElnR0dKcWJMUDQta1pLenZlZk5GeEk2dFRGbDluTHpiTnY1T0l3aFlSTWMyYzA1MTdmN0I4UGpXTXF5TVdZUGNiNlBCWDdiZ28xaG1sbGRRUVp6SlpOSy1kdXZVcGFNTWItSlE5STdDQndoWmI0LTR3RE1falIzQTZ2QzNLVVB3T2g2MEFlallyS3BtYS1mZlRCUjFDNGFwNk1pbHJCQmdpNHNOTmtKb3RYc1phWHNLQ3JmeFVRRXJXdTdJLUVJamxzaWFWdUgxbHc?oc=5",
-   "pub": "Fri, 18 Dec 2026 23:15:00 GMT",
-   "keywords": [
-    "affected",
-    "ameren",
-    "customers",
-    "during",
-    "giving",
-    "grocery",
-    "help",
-    "here"
+    "international"
    ]
   },
   {
    "score": 4,
+   "outlets": [
+    "Crowdfund Insider",
+    "Crypto Briefing",
+    "ForkLog",
+    "Startup Fortune"
+   ],
+   "headline": "Coinbase Severs Ties With AU10TIX Following Third-Party Identity Verification Data Breach - Crowdfund Insider",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX044dENVU0xjYWg0eHU3XzJZZmJOT2FfSkk2Ty1Wdy1CaEVwZ2RtUGtOR0xSNFBuVXZ6TlRLTDJyQzE5QU5KUWdFVDI3YXJZS3c3V3FHZDhiQXpUTUhUQktWbFVFWE9JYkU2VXJ1YlZnSzhzUF82ZWZucGE1Mnl5YllSaThFczBlZVRVUzhkY2lVSUw1Z2pTNDViM19LakhKRTA3YVVVeFR5aldxMFJMNWg0enJVWXU2Y0hEd0NyUm5PZy1BRWkwQ3pnOEtaeVNsM2tONA?oc=5",
+   "pub": "Sat, 19 Dec 2026 07:49:20 GMT",
+   "keywords": [
+    "au10tix",
+    "australia",
+    "breach",
+    "coinbase",
+    "customer",
+    "cuts",
+    "data",
+    "emails"
+   ]
+  },
+  {
+   "score": 4,
+   "outlets": [
+    "Bloomberg",
+    "NL Times",
+    "Nacionale",
+    "Rampart"
+   ],
+   "headline": "Football association reports data breach after cyber incident at site provider - NL Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSjhtLWxTbDZsRWdUeEhzWnJ3d29TbWF0elBXWThvcHFwVEYxd2ktblVnWF9ETmUtb3ZydEl6b3FJWVlXdEY0MHRjd0I3ckQwWHFJWTVZbUNYcUNtaC13QlF4LXk1N0FjN0MwZzZjZUh4ejd6SWFLSzlrcktmaGljbEJyTmZoTnptYVFrS2NDNGlYQ2ZpQ3JFVzJSZlBLMlBS?oc=5",
+   "pub": "Sat, 19 Dec 2026 10:25:00 GMT",
+   "keywords": [
+    "affected",
+    "aldi",
+    "association",
+    "australian",
+    "breach",
+    "confirms",
+    "customer",
+    "cyber"
+   ]
+  },
+  {
+   "score": 3,
+   "outlets": [
+    "Beinsure",
+    "Yahoo",
+    "shattered.io"
+   ],
+   "headline": "Australian retailer Officeworks confirms separate Bazaarvoice data breach - Beinsure",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQUZGaFNjWUY4T0pYQy1DUWxnS0lBX2RQMGRJcWdUQVpEWm1Tb3RXaU12SVNNVWJTdDM4UUNyX2U2UjdIU21RLUpxbzNKdEw3VFQ5R3c5c3F2d1BySW9YaGJjLUNRaHNlRnJaTUNFMWlvejgxNkIzeXNxNnAwaWpxTjdEMXhrRXJOSndnbkhRUzZkem1wVER4NjhyY3NSVUFKTWc?oc=5",
+   "pub": "Sat, 19 Dec 2026 14:20:26 GMT",
+   "keywords": [
+    "australian",
+    "bazaarvoice",
+    "breach",
+    "confirms",
+    "counts",
+    "cyberattack",
+    "data",
+    "mobirix"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "Electric Choice",
+    "ZDNET"
+   ],
+   "headline": "Harris County Power Outages — 222 Without Power - Electric Choice",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81cTB6eWxuSmhWX3JtSG93c3Y4V3prUWgzbnNqMTZLLTVGaklEQ2RnSWh1dmdkOGpaUVI4Qk5jUkM5YmM5dEZqbF9LQmlNc1dOMkVOZUVKdnJ2WXljUlBOcHI1N0s1WUtjN3U0?oc=5",
+   "pub": "Sat, 19 Dec 2026 04:45:01 GMT",
+   "keywords": [
+    "avoid",
+    "business",
+    "cost",
+    "could",
+    "county",
+    "damage",
+    "harris",
+    "outages"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "Digg",
+    "Hawaii Tribune-Herald"
+   ],
+   "headline": "US making ‘significant oversight changes’ after aviation telecom outage - Hawaii Tribune-Herald",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc2hJOEw5aGJLZW1iSVlWOXltRVZqZkRFWjE4STlJcVlSNTlRT0huRGFRZDAxeDMwUWp4cmFFVFI5VVdCNVlkUmlWbXplMnRUaGpBa2x4UndyWTVYMl8yeENvTEtpWHVXemloQ0VOUkdJaHFPTk9NWHJqM25TVUxXdVREc092Y3Z4VzZBSVdpTGZFYi1iVXF2MFNKOTNXNFBUdlV2U2paMTZJRk55eVpoVURtZjFYc0tGT2NodjI3a252SWVqcUFRc2VhMW1zYlh5YVE?oc=5",
+   "pub": "Sat, 19 Dec 2026 10:05:00 GMT",
+   "keywords": [
+    "aviation",
+    "changes",
+    "duffy",
+    "ground",
+    "hawaii",
+    "herald",
+    "making",
+    "nationwide"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "Dallas News",
+    "Yahoo Tech"
+   ],
+   "headline": "Dealing with widespread tech outages in the workplace - Dallas News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjhFZEM0ODZxMm9nRnlwMEdaYmVSVHJLRi1QR1lWY3c4b3BTeVpvVW4yR2hpV0JtTTRpTG0xT05uY2ZDMDVoWjJoQ29iVWx4UEtrc05nU3ViNno1RXdzOWd6UEtUQThqM00zZGMzWnZ1SDNReXRqX1VfaHZPdE1aVnA2UFBmVkZRNGVWZzVpQjd0am5hTkh4akxVeFFiYXJ0aHFfQl9wRnYwaGhENmc?oc=5",
+   "pub": "Sat, 19 Dec 2026 12:10:16 GMT",
+   "keywords": [
+    "dealing",
+    "getting",
+    "only",
+    "outages",
+    "tech",
+    "widespread",
+    "workplace",
+    "worse"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "International Business Times",
+    "International Business Times Australia"
+   ],
+   "headline": "Hulu Down? Users Report Streaming Problems Across the US - International Business Times",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sU2hjallqREF4MXpiY1gzYkg3RFNRQU1aQzZBbDBZaEZXUThRdzJWelRtVlNCbU1wSnJMOGY1NlJ4UDZVLXZKbC1hd0k2ZEphU1RGNmJJLXRSR1VtUkpMSXBaRVppS1FF?oc=5",
+   "pub": "Sat, 19 Dec 2026 14:04:16 GMT",
+   "keywords": [
+    "across",
+    "disrupts",
+    "friday",
+    "hulu",
+    "night",
+    "problems",
+    "states",
+    "streaming"
+   ]
+  },
+  {
+   "score": 2,
    "outlets": [
     "Mashable",
-    "SC Media",
-    "WHAS11",
-    "WKYT"
+    "shattered.io"
    ],
-   "headline": "DoorDash suffers massive data breach, with 270 million customers affected - Mashable",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4SXlLTzZCUEc5aTJLbG56bWpwcjlOa0FtblZJTEJ5TW5BTmtaT1RQdkNzaVU3YTIxZGw2V0lCYmdpTGpRYnpUVEdZNWc5WFQ1ZjhLazFJQXBXQQ?oc=5",
-   "pub": "Fri, 18 Dec 2026 23:57:36 GMT",
+   "headline": "Facebook’s Repost Button: 5 Countries, 0 Meta Quotes - shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWklYTTJ4VHV3czlKWkgwUDlIY3VjRWVEWGdxaW96TnlTQktUU2RLanB4Ylh1bXdub1lhNmN0VVV3OE1Ld1ZEdWhyYURkSm5TYzY1Zjd6aGp4Z0N1ZW1kQXplbnZmWUhvNVRNdXFVQ05LXzNIN1ZxUTRaSjk3TDNFNlZwRWRtbmhTMXhoa3FtN2FQUQ?oc=5",
+   "pub": "Sat, 19 Dec 2026 10:30:00 GMT",
    "keywords": [
-    "869k",
-    "affected",
-    "breach",
-    "case",
-    "customers",
-    "data",
-    "doordash",
-    "following"
+    "button",
+    "countries",
+    "facebook",
+    "instagram",
+    "like",
+    "meta",
+    "quotes",
+    "repost"
    ]
   },
   {
-   "score": 4,
+   "score": 2,
+   "outlets": [
+    "Hawaii News Now",
+    "Yahoo Finance"
+   ],
+   "headline": "Should Data Breach Settlement Require Action From AT&T (T) Investors? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTFV3Wmlrb2NhTU1aWm1LclpBOTBDX3FjdFBFTGZlNVdOQWFUVk5IOVkxNW1pSnlPX2d1LWR4bGJEOGJ0V3ZOdG9jOFlqTDNsUXc4TUFiODZsS1lqWEgwS0MwUXJlMVZUVFVDbDlEdHNBMlNKZ0RWbFgzbXFIUkQ5SkxWWTZTbWpUZzdQSGZ3MDhFMFZKLXdMWWplVlFDV25IdEd5MQ?oc=5",
+   "pub": "Sat, 19 Dec 2026 10:08:30 GMT",
+   "keywords": [
+    "action",
+    "agrees",
+    "breach",
+    "data",
+    "hawaii",
+    "investors",
+    "million",
+    "other"
+   ]
+  },
+  {
+   "score": 2,
    "outlets": [
     "101 WIXX",
-    "BleepingComputer",
-    "Bushwick Daily",
-    "JD Supra"
+    "Bushwick Daily"
    ],
    "headline": "AG James Wins $1.1M From Evolve Bank Over NY Data Breach - Bushwick Daily",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQlNWa2RiVmNDMmhkSTcwVkNJYWkyREF2VGpEa1VxTWYyNEhUR3ZmRmpVSllvRXZ6dVdYSjlad0VKOFVFcm1FYTVFVWFuS0o0TWlieTVaUzVtZ0RHVVR1bUlpZnJGYVRhS2ZDTUZZZUl2d19aTUNsZTk5TXVBb1ZybHRaMEN6SzExVmdXZl9mM1pBVWtHX0ZZc0R5VkxKRFoyQmtjRWw2RmhOZU5vc253VmlWLVgyMlRaZUd1bFJSaWtZSHRLb0lRQTF1WGRJYjg?oc=5",
@@ -113,282 +227,126 @@
     "data",
     "diagnostics",
     "evolve",
-    "exposes",
-    "failures",
-    "health"
-   ]
-  },
-  {
-   "score": 3,
-   "outlets": [
-    "Electric Choice",
-    "KESQ",
-    "The Cool Down"
-   ],
-   "headline": "Harris County Power Outages — 222 Without Power - Electric Choice",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81cTB6eWxuSmhWX3JtSG93c3Y4V3prUWgzbnNqMTZLLTVGaklEQ2RnSWh1dmdkOGpaUVI4Qk5jUkM5YmM5dEZqbF9LQmlNc1dOMkVOZUVKdnJ2WXljUlBOcHI1N0s1WUtjN3U0?oc=5",
-   "pub": "Sat, 19 Dec 2026 04:45:01 GMT",
-   "keywords": [
-    "california",
-    "collin",
-    "county",
-    "customers",
-    "dallas",
-    "electricity",
-    "harris",
-    "hours"
-   ]
-  },
-  {
-   "score": 3,
-   "outlets": [
-    "Bitcoin News",
-    "Crowdfund Insider",
-    "Reuters"
-   ],
-   "headline": "AMP says third-party breach exposed data of nearly 4,950 individuals - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDBIdGpzeW9qNGdVZjhiS1E2UHgwMVlqQkpiQUdvNHBqX0tqWHJjd0FqcnN3Qk5KZ1czZHNCS3Z2cDRVaWlOSUhkUTcyd3ZEYzEtNkZtUERKQzZGYm1MRE1jSURQSktRajJOcVJwSl9jaEtuM3BBektnWTNWdUtaOVNtZzZwTzZnNjEzMHJtYl9KV1lHOHZqN0FSRy1HSDlLYkt6S3FnckstUGVRSU1TbFRTc3kySkI4?oc=5",
-   "pub": "Fri, 18 Dec 2026 21:41:28 GMT",
-   "keywords": [
-    "au10tix",
-    "breach",
-    "coinbase",
-    "customer",
-    "cuts",
-    "data",
-    "exposed",
-    "following"
+    "james",
+    "million",
+    "october"
    ]
   },
   {
    "score": 2,
    "outlets": [
-    "KY3",
-    "Mashable"
+    "AOL.co.uk",
+    "Daily Express"
    ],
-   "headline": "Microsoft Azure outage took out software used by Taney County ambulance dispatchers - KY3",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPa0o3UVZMbVZ6UGtpNnFjZ3JYVnpKRWt0OWw4MGYwdUFYZ3Yzb0YtSVF0dnE3dUUyQUZxYVR5Q3NHN3BQcXNheDJkSlhialF0aGlIanFxRi03YVVBNnVxVHZsTmxGZklEMlp6M2tQMzZuSzZISEVyeGM4LVJoY0htVHAyZXRVLTV2MDhXNU1aSUhFY3hSbTMteUNTR29wbGFveVdwZnhwNVJEOTNfSzBybkdnV3I5UdIBygFBVV95cUxPNHU1S0x4SVlCS08yRFl3TEtpZnh6RzZLUzBacDk5QndqNGlaNUlQZ0hnbmJ0aG05WTM4VC1ialBtUjlKZ21CSVEtNzdnbnhiZUZEblBYQkg0c0ZVeGVxN082bDVHM2doUUNBQjJ2Z0t4Y0c0Z09uWktFU3g1X2JSdEVTM2UtVDlhZ2FfVHhFNENicXhGTVNOMC1jYWd4c0FwUGkwR1pOR2NUbUJfRjBnSUJWME1lNlZ1VjVJX3Etb0ttQWI0TC11aGNn?oc=5",
-   "pub": "Sat, 19 Dec 2026 03:41:00 GMT",
+   "headline": "Nationwide issues emergency cash stockpile advice after ‘be ready' warning - AOL.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM21ad1RNLWlQYklPaVJqaVFHOF9iZGtkUzZuOHM1dy1sM3dLN0lYNVVwZGpsYkg1X2tjMXVSZG9IMjN3aDBlOUNELXM0YllRNmg0WnpiajRONjlyYnRxV1lKNWlYSmFqemc0RWNOZjgzUTNfc2NXUk5YWHJUam0yZDdEQ0tjazhUbHZfOWdNdGdNUQ?oc=5",
+   "pub": "Sat, 19 Dec 2026 09:46:00 GMT",
    "keywords": [
-    "ambulance",
-    "azure",
-    "caused",
-    "county",
-    "dispatchers",
-    "explains",
-    "microsoft",
-    "software"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "KY3",
-    "RiverheadLOCAL"
-   ],
-   "headline": "Outage at payment processor disrupts credit card payments at some Riverhead Town departments - RiverheadLOCAL",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSnNzM0RGUnVKX3JScjV1ZkpSMHRWbWlydVdNZm9lbmxLSzl5R0pzT2pncTRxNkpJQ0M4TUl2dkV1VXkyUmFFNVZjcFNuSHdPdnU0anhRM3JLTndoUXVycURfdFk5T1lham1QSUVJLTA2eE1ZRVRTMC0tX2xwZ2JxT0ZCZHhIVzdFQUJkQUpkMjBBYkV2Q2ZvWWh1Z19iWFhiMUM5amNVMG9ZaWY3VkRQdGo5RVdreWd1czB3alZ0bkJveTNZazF2WGpETQ?oc=5",
-   "pub": "Fri, 18 Dec 2026 23:27:41 GMT",
-   "keywords": [
-    "card",
-    "christian",
-    "county",
-    "credit",
-    "departments",
-    "disrupts",
-    "nationwide",
-    "payment"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "102.7 WBOW",
-    "740 The FAN"
-   ],
-   "headline": "US making ‘significant oversight changes’ after aviation telecom outage - 740 The FAN",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaEtFdG9jSTZwNTk0TDM4X2loSTEzSFR3MEF5WW9sZDhReHJkdWRBcVdBVXdOOEFjZTQ2YTI3YjgycnRmQ0FoUnNwcVpFQzBIdzQ1M0wyT3Vhbjd2WlA5cXdUUU5palhTbjF2cWYyWl9SQlRpcm1OVGl2MGlJLUJaZ2RFbnpZZFRYeFFlM04xaWo1dGNtV2djZ0Y2bW9idmlvT1ZCYjJ3?oc=5",
-   "pub": "Sat, 19 Dec 2026 03:01:21 GMT",
-   "keywords": [
-    "aviation",
-    "changes",
-    "making",
-    "oversight",
-    "significant",
-    "telecom"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Sky News",
-    "The Business Standard"
-   ],
-   "headline": "Meta faces fifth service disruption this year as Facebook, Instagram, WhatsApp go down - The Business Standard",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN1U2QURZWkYydEdzTlV3c1hlOVhqMFlBbjd0WEpaYXJVWGhqbUVCQTQyemxONTd3NkxqUmdUbU5iRTRrNnFKZjhDWE01UmR4MUdGZlYwTVBqQ1l6UE9DVkljbG43UEpwdU94eTZPQ3cwYlJ0T3FpX2N5Q1VJWjdhZ0lsS2l0QXFPTjB0QTlTY0dmb056bXJGVzZiS0hpSmJHUkdtQW11ejUxaUlFd25JQTZpa2g?oc=5",
-   "pub": "Sat, 19 Dec 2026 05:59:01 GMT",
-   "keywords": [
-    "disruption",
-    "disruptions",
-    "facebook",
-    "faces",
-    "fifth",
-    "high",
-    "instagram",
-    "meta"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "KLAS 8 News Now",
-    "KRXI2"
-   ],
-   "headline": "Data breach impacts approximately 41,000 Nevada Health Link customers – KLAS - KLAS 8 News Now",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3p2S3A5Ykx6RjAzTWIxdEFGX1ZPMjYtTjF4ZjBOWWdEc2sySTJXYkZQaVdUZGZfRjBGbXFOSUFKdWRCSlFaWWlPOEs2Q00wak9vV3JrTTNIMmhINXYzUHVKY1hTRXFnY29mb1Q0ZExfTy1EY0xfb0JlZVl4aVJ4Y1VxZUgtelZ3Y2JLSHB4MV9rOENyZ0lxWWJ0WjBJRUJQQ01rU0tNZm9IMnl0N0E?oc=5",
-   "pub": "Sat, 19 Dec 2026 00:12:45 GMT",
-   "keywords": [
-    "approximately",
-    "breach",
-    "customers",
-    "data",
-    "health",
-    "impacted",
-    "impacts",
-    "investigates"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "GBHackers News",
-    "SC Media"
-   ],
-   "headline": "Microsoft identifies internal security scan as cause of Azure outage - SC Media",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnd2c3hVMVNBcTVLZDNQaGxVX2otcVFtSUNtc1RST0J0VHZocW1xWVhHMEd0eE5xcWExQ3RSRkZVTHNvWk83N3c1a2JERks2dnFvRUJqVVJhTkpjWVVKQVpGeGZPQlo3aUliX2pxdTh1NWR3ZmZmN096NkY0ZS1RRUljX2E4SjdEcTljZk9oY04yUHNNd0xYcHVjNk52aWs?oc=5",
-   "pub": "Sat, 19 Dec 2026 01:56:24 GMT",
-   "keywords": [
-    "azure",
-    "cause",
-    "failures",
-    "identifies",
-    "internal",
-    "microsoft",
-    "scan",
-    "security"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "KGW",
-    "localmemphis.com"
-   ],
-   "headline": "Reservation app Resy back online after major outage - KGW",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR2dLMnlhSzRIZmtsYUVUNmplblFkaWRrT2ktVFoyYmVNZmFVYnNLdWxUaGg2QTRSV3BmZjZjaDNrRUJKOGVpTW5XVHgxakg0WGdBZDVVZ212UXVkMFNWOU9GMG1mVkJZc2pWc1hkUVE5S3lnWmlvZElsQVliRTY4R0k0dGVleEdLQy0zbXN5aFNDQW1jWF9fXzdXRFVZZmFfbzZDR2JuWDFoV3lrUWdGblNISURJTEEzaVo3S1ZkNlkwdw?oc=5",
-   "pub": "Fri, 18 Dec 2026 22:27:00 GMT",
-   "keywords": [
-    "major",
-    "online",
-    "reservation",
-    "resy"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Nairobi Leo",
-    "People Daily"
-   ],
-   "headline": "Equity Announces 6-Day System Maintenance, Warns of Service Interruptions - Nairobi Leo",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTTZKelJnNWNFUk41RzNONks5WERtc1ZqQWJJNUFmVFFONXU4c0FvZXNmSjFIRlMwT2J6dV9qOUR3Zk5zRzdKOWh2OExHbmN1THJPZjJneHpVT0hTemkzd2hkQVItRTI0YzF2SXh5dnlJc1F2aWx2T0dfbENJSGYwYXAwR2FHWWtzUGVWQ2FMS2xETmc3Yy0wV1hNSU9ZVVhvVUhxeUhYSjlBWUpaVWVwSlpObVZJSnJjdTNURA?oc=5",
-   "pub": "Sat, 19 Dec 2026 04:01:14 GMT",
-   "keywords": [
-    "announces",
+    "advice",
     "bank",
-    "complaints",
-    "customer",
-    "equity",
-    "explains",
-    "frequent",
-    "interruptions"
+    "brits",
+    "cash",
+    "emergency",
+    "fears",
+    "grow",
+    "issues"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "East Renfrewshire News",
+    "Howl.link"
+   ],
+   "headline": "LIVE updates as EIGHT train lines hit by cancellations amid major rail chaos - East Renfrewshire News",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUnFhM2JlRWNNLV9TYko4V1R4d1JRbzJfTDc3RmJHZWl2a3ZYUG9PVXpJdVZWVXFQcTNjbm9ZN1kwYjBxdTJYOUZwczc1OW9wTE5HQXZ4NkM1MDk0UFF6MHd2dUd4cVhDemwxSVZxSFlDaTBjbXRQclIxRjUzY3V5aHVjb08wWlQybDNpel9lWDU5b2tGV2dtemFVeXVXYWtBSFFNd1Mzdk5UYlN2bGd2YTNQTXo?oc=5",
+   "pub": "Sat, 19 Dec 2026 10:01:57 GMT",
+   "keywords": [
+    "cancellations",
+    "chaos",
+    "eight",
+    "lines",
+    "major",
+    "rail",
+    "train"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "CBS News",
+    "Hoodline"
+   ],
+   "headline": "Network Outage Snarls Baggage Handling at Miami International Airport - Hoodline",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPN1ltbktSZk1OMlFhdzQtdzhMWmVmb3YwOHBWZTVqc1BmOHVLaWM3VHdSTXowekFyZWFhQVhiRjhnNUZrdFJEaEY0VFBiS3ZrVGVxdDV1NVRTWlhOQzRDVnFRUXhnSkhXS2JHVXNEcjlvYUlManZqX3lmYUtOd2h0VFdMS05sdEMtQ2M1S0RDeVItZ0tid0ZSWXdsNURxcUhZ?oc=5",
+   "pub": "Sat, 19 Dec 2026 13:18:45 GMT",
+   "keywords": [
+    "airport",
+    "baggage",
+    "causes",
+    "handling",
+    "headache",
+    "international",
+    "miami",
+    "network"
    ]
   }
  ],
  "google_trends_flagged": [
   {
-   "geo": "GB",
-   "term": "product recall",
-   "traffic": "500+",
+   "geo": "IN",
+   "term": "rohit sharma",
+   "traffic": "20000+",
    "news": [
     [
-     "Urgent Christmas decoration recall over asbestos fears",
-     "Daily Express"
+     "Rohit eyes double ton | Can India breach 400?",
+     "Cricbuzz"
     ],
     [
-     "Retailer withdraws Christmas elf ornament due to asbestos risk",
-     "Irish Independent"
+     "IND vs SL: Rohit Sharma becomes 4th Indian batter to complete 21,000 international runs",
+     "India Today"
     ],
     [
-     "Tesco, Asda, Next and Argos recalls as shoppers told 'stop using immediately'",
-     "Cambs Times"
-    ]
-   ]
-  },
-  {
-   "geo": "GB",
-   "term": "data breach",
-   "traffic": "500+",
-   "news": [
-    [
-     "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-     "Yahoo Finance"
-    ],
-    [
-     "Coinbase, PayPal, Uber, LinkedIn: their identity verification specialist hit by a cyberattack",
-     "FrenchBreaches"
-    ],
-    [
-     "Coinbase's third-party vendor faces security incident; COIN systems, customer funds secure",
-     "TradingView"
-    ]
-   ]
-  },
-  {
-   "geo": "KE",
-   "term": "play store",
-   "traffic": "100+",
-   "news": [
-    [
-     "Some Samsung Galaxy phones are crashing when users try to install apps from the Play Store",
-     "Android Authority"
-    ],
-    [
-     "A few Galaxy phones are crashing after downloading apps from the Play Store",
-     "Android Central"
-    ],
-    [
-     "Samsung Galaxy Update Triggers Play Store Installation Crashes",
-     "Demokratis.co.id"
+     "History beckons! Rohit Sharma eyes record no Indian has ever achieved",
+     "The Times of India"
     ]
    ]
   },
   {
    "geo": "NG",
-   "term": "p",
+   "term": "gas explosion in festac town lagos",
+   "traffic": "200+",
+   "news": [
+    [
+     "Three Rescued With Burns As Fire Guts Gas Plant In Lagos",
+     "Channels Television"
+    ],
+    [
+     "Panic as gas explosion rocks fuel station in FESTAC",
+     "Vanguard News"
+    ],
+    [
+     "42 Cars, 3 Tricycles Razed As NIPCO Gas Explosion Rocks Festac Town In Lagos",
+     "Sahara Reporters"
+    ]
+   ]
+  },
+  {
+   "geo": "AU",
+   "term": "rohit sharma",
    "traffic": "100+",
    "news": [
     [
-     "David P Jacobson",
-     "The Missoulian"
+     "IND vs SL: Rohit Sharma becomes 4th Indian batter to complete 21,000 international runs",
+     "India Today"
     ],
     [
-     "‘P-Valley’ Creator Katori Hall Breaks Down That Beetle Metaphor in Episode 4",
-     "IMDb"
+     "Rohit eyes double ton | Can India breach 400?",
+     "Cricbuzz"
     ],
     [
-     "'P-Valley' Creator Breaks Down That Beetle Symbolism",
-     "TV Insider"
+     "Vizag welcomes Team India ahead of the IND v SL ODIs",
+     "BCCI"
     ]
    ]
   }
@@ -412,23 +370,12 @@
    ]
   },
   {
-   "service": "Zoom",
-   "indicator": "maintenance",
-   "desc": "Service Under Maintenance",
-   "incidents": []
-  },
-  {
    "service": "Twilio",
    "indicator": "minor",
    "desc": "Partially Degraded Service",
    "incidents": [
     {
      "name": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
-     "impact": "minor",
-     "status": "identified"
-    },
-    {
-     "name": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
      "impact": "minor",
      "status": "identified"
     },
