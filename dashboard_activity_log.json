@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797523961332-8850zs",
-    "source": "x",
-    "ts": "2026-12-17T16:12:41.332Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T16:09:51.000Z",
-    "reason": "The tweet is unclear about which specific bill and its impact.",
-    "text": "🇨🇳 JUST IN: The U.S. House passes a bill to ban Chinese cars from the American market.",
-    "url": "https://x.com/Cointelegraph/status/2133595539086491955"
-  },
-  {
     "id": "x-1797523966540-qymx9t",
     "source": "x",
     "ts": "2026-12-17T16:12:46.540Z",
@@ -7783,6 +7770,24 @@
     "text": "🚨JUST IN: @veloprotocol says it found unauthorised transfers of 829.2M $VELO from a third-party bridge partner's @StellarOrg account.",
     "url": "https://x.com/BSCNews/status/2134276814885224859",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797687121045-3c1gln",
+    "source": "x",
+    "ts": "2026-12-19T13:32:01.045Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-19T13:30:28.000Z",
+    "reason": "Notable institutional event with significant financial impact.",
+    "text": "⚡ BIG: Binance just overtook CME in Bitcoin open interest after a $23B leverage flush across the two venues, per Darkfost.",
+    "url": "https://x.com/Cointelegraph/status/2134280206881849405",
+    "images": [
+      "https://pbs.twimg.com/media/HZ58iJGXAAAm9gO.jpg"
+    ],
     "video": null
   }
 ]
