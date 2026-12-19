@@ -1,8 +1,5 @@
 {
   "seen": [
-    "x-1796569922691-zlma1i",
-    "x-1796570536023-w8ia7c",
-    "x-1796571129220-t32gqa",
     "x-1796571134584-lbneb8",
     "x-1796571715502-cp0umy",
     "x-1796571717661-df4c7y",
@@ -1999,9 +1996,22 @@
     "x-1797712365877-7vcgdi",
     "x-1797714719131-upr2ur",
     "x-1797715871330-blvre8",
-    "x-1797716054372-iwv8tw"
+    "x-1797716054372-iwv8tw",
+    "x-1797717727412-qvuinv",
+    "x-1797717731108-ywezxu",
+    "x-1797717734959-y1q3f2"
   ],
-  "queue": [],
+  "queue": [
+    {
+      "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice.",
+      "url": "https://x.com/BitcoinMagazine/status/2134407466150478082",
+      "images": [
+        "https://pbs.twimg.com/media/HZ7wR4_XkAAjmfI.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1797717735523
+    }
+  ],
   "posted": [
     {
       "text": "JUST IN: 🇧🇷 Brazil's largest crypto exchange Mercado Bitcoin reopens withdrawals after experiencing a ~$40 million hack six weeks ago. 👏",
@@ -2591,7 +2601,17 @@
       "at": 1797714721255,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/400685264234840?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "LayerZero to Move Governance Natively to Zero Blockchain After March 31, 2027 Hard Fork.\n\nLayerZero Core said the protocol's next fee switch vote will happen directly onchain with no quorum requirement, with further voting details to follow ahead of the vote.",
+      "final": "LayerZero to Move Governance Natively to Zero Blockchain After March 31, 2027 Hard Fork.\n\nLayerZero Core said the protocol's next fee switch vote will happen directly onchain with no quorum requirement, with further voting details to follow ahead of the vote.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HZ6FjXTXgAAeLB9.png",
+        "https://pbs.twimg.com/media/HZ6GNytXcAEoWlx.jpg"
+      ],
+      "at": 1797717735523,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797714721255
+  "lastPostAt": 1797717735523
 }
