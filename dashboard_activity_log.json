@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797518558186-hdj6ag",
-    "source": "x",
-    "ts": "2026-12-17T14:42:38.186Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-17T14:36:00.000Z",
-    "reason": "Specific number of holders for a token, with context of Ethereum network.",
-    "text": "DATA: @quantnetwork $QNT has passed 192,000 holders on Ethereum.",
-    "url": "https://x.com/BSCNews/status/2133571920213803178",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797518562512-kw1xud",
-    "source": "x",
-    "ts": "2026-12-17T14:42:42.512Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-17T14:35:07.000Z",
-    "reason": "The date and event mentioned are far in the future and not current.",
-    "text": "LIVE: The Dollar Wrecking Ball Cometh? Bitcoin Rebounds to $45k | BMTV Dec. 17, 2026",
-    "url": "https://x.com/BitcoinMagazine/status/2133571699962507590"
-  },
-  {
     "id": "x-1797519163600-56qfxi",
     "source": "x",
     "ts": "2026-12-17T14:52:43.600Z",
@@ -7771,5 +7742,31 @@
     "url": "https://x.com/BSCNews/status/2134181436051660847",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797664329360-sc8csv",
+    "source": "x",
+    "ts": "2026-12-19T07:12:09.360Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 72,
+    "originTimestamp": "2026-12-19T06:00:02.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Yes, this is the way",
+    "url": "https://x.com/elonmusk/status/2134184809169829960"
+  },
+  {
+    "id": "x-1797664333409-unsz1o",
+    "source": "x",
+    "ts": "2026-12-19T07:12:13.409Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-19T07:03:00.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Along with $BTC, $KAS is one of few blockchains to stay true to its proof-of-work origins.\n\nHere's why that decision makes sense for @kaspaunchained:",
+    "url": "https://x.com/BSCNews/status/2134182694691254548"
   }
 ]
