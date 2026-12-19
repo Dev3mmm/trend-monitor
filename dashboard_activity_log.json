@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797522825773-qdmvqg",
-    "source": "x",
-    "ts": "2026-12-17T15:53:45.773Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 29,
-    "originTimestamp": "2026-12-17T15:24:08.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Theya's Joe Consorti on the AI and quantum scare:\n\n\"The fact that this fear, uncertainty and doubt led to such an extreme price sell off in Bitcoin is actually a bit of a silver lining.\"\n\n\"It rallied the devs, it rallied the community around creating new BIPs and creating new",
-    "url": "https://x.com/BitcoinMagazine/status/2133591079463141607"
-  },
-  {
-    "id": "x-1797522832495-ubrb2r",
-    "source": "x",
-    "ts": "2026-12-17T15:53:52.495Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T15:52:00.000Z",
-    "reason": "Notable adoption by a major tech firm, specifically AWS, for a major L1 protocol.",
-    "text": "AWS Picks Chainlink for Its Tokenized Asset Blueprint\n\nAWS (@awscloud) has published a new reference architecture, a ready-made design that developers can copy, and it runs on @chainlink ($LINK).\n\nThe design pairs AWS cloud services with the Chainlink Runtime Environment.",
-    "url": "https://x.com/BSCNews/status/2133591046215151906",
-    "images": [
-      "https://pbs.twimg.com/media/HZv6710XgAAQL8F.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797523326991-yhd95i",
-    "source": "x",
-    "ts": "2026-12-17T16:02:06.991Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T16:01:14.000Z",
-    "reason": "Noteworthy EU sanctions challenge and user fund withdrawal alert.",
-    "text": "🚨 UPDATE: KuCoin Global plans to challenge the EU’s transaction ban over Russia sanctions and urges affected users to withdraw their funds before Jan. 7, 2027.",
-    "url": "https://x.com/Cointelegraph/status/2133593372270961036",
-    "images": [
-      "https://pbs.twimg.com/media/HZwL2F6XAAAnWeH.jpg",
-      "https://pbs.twimg.com/media/HZwL3C9XwAAISIv.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797523329761-uza3ym",
     "source": "x",
     "ts": "2026-12-17T16:02:09.761Z",
@@ -7797,5 +7747,44 @@
     "url": "https://x.com/BSCNews/status/2134268258408689712",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797685329042-2yk3q5",
+    "source": "x",
+    "ts": "2026-12-19T13:02:09.042Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-19T13:01:00.000Z",
+    "reason": "No notable move in ETH; price is within its recent range.",
+    "text": "ICYMI: @Fetch_ai $FET might have just secured the world's biggest hype man in the form of @Tyson_Fury.\n\nCatch up now:",
+    "url": "https://x.com/BSCNews/status/2134272788693209224"
+  },
+  {
+    "id": "x-1797685333549-n9vksc",
+    "source": "x",
+    "ts": "2026-12-19T13:02:13.549Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-19T13:00:04.000Z",
+    "reason": "No notable crypto-related news mentioned.",
+    "text": "🚨BREAKING: The head of the FAA is pushing to let AI take over some duties currently performed by human air traffic controllers, per NYT.\n\nFAA officials are reportedly considering allowing AI to direct aircraft at high altitudes, with human controllers serving only in a \"control",
+    "url": "https://x.com/coinbureau/status/2134272553573306596"
+  },
+  {
+    "id": "x-1797685338682-t2izu5",
+    "source": "x",
+    "ts": "2026-12-19T13:02:18.682Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-19T12:57:46.000Z",
+    "reason": "No notable move in token/coin price or significant news.",
+    "text": "Could AI swarms help cure cancer?\n\n@Tyler_Did_It breaks down @AnthropicAI's Claude Conjectures: 270 AI-generated molecular biology leads paired with up to $100M in grants for labs to test them. \"We're not there yet, but this is the path.\"",
+    "url": "https://x.com/DecryptMedia/status/2134271974541287457"
   }
 ]
