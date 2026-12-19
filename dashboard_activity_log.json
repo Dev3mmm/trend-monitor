@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797537408745-zbyd30",
-    "source": "x",
-    "ts": "2026-12-17T19:56:48.745Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 26,
-    "originTimestamp": "2026-12-17T19:30:13.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "🚨 UPDATE: The odds of Jensen Huang being out as Nvidia CEO before January 1, 2028, have fallen to 41% on Kalshi.",
-    "url": "https://x.com/Cointelegraph/status/2133645963466015178"
-  },
-  {
-    "id": "x-1797537414179-66yh5z",
-    "source": "x",
-    "ts": "2026-12-17T19:56:54.179Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Decrypt",
-    "ageMin": 26,
-    "originTimestamp": "2026-12-17T19:30:01.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Circle Launches PQ Registry to Link Existing Wallet Addresses to Post-Quantum Keys.\n\nCircle says the record may be used as evidence of ownership if recovery is ever needed, but registration does not protect funds, make USDC quantum-safe, or guarantee recovery.",
-    "url": "https://x.com/DecryptMedia/status/2133645910932660512",
-    "images": [
-      "https://pbs.twimg.com/media/HZw3PacXkAAnG0x.png",
-      "https://pbs.twimg.com/media/HZw3QwlXoAAYx3w.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797537420002-lzlik5",
-    "source": "x",
-    "ts": "2026-12-17T19:57:00.002Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "BSCN",
-    "ageMin": 32,
-    "originTimestamp": "2026-12-17T19:24:00.000Z",
-    "reason": "Specific, verifiable institutional and technical advancement in cryptocurrency payments technology.",
-    "text": "🚨MoneyGram Completes First Post-Quantum Transaction on Stellar\n\nPayments giant @MoneyGram has announced the completion of its first post-quantum @StellarOrg txn.\n\nThe test also involved @crossmint and is a testament to Stellar's leading position when it comes to quantum",
-    "url": "https://x.com/BSCNews/status/2133644397627502635",
-    "images": [
-      "https://pbs.twimg.com/media/HZwI90rXcAAvKvJ.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797382320051-c3xpnk",
     "source": "x",
     "ts": "2026-12-16T00:52:00.051Z",
@@ -7755,6 +7705,48 @@
     "ageMin": 6,
     "originTimestamp": "2026-12-19T21:25:00.000Z",
     "reason": "No notable economic or market move described.",
+    "text": "JUST IN: Gold has crashed by a THIRD since its January record, but tokenized gold holders kept BUYING.\n\nThey now hold about 52% more ounces than at the start of 2026, per Birdeye.",
+    "url": "https://x.com/coinbureau/status/2134399624052154409"
+  },
+  {
+    "id": "x-1797716049140-56j5yn",
+    "source": "x",
+    "ts": "2026-12-19T21:34:09.140Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-19T21:31:04.000Z",
+    "reason": "Vague market prediction without specific prices or events.",
+    "text": "📈 MARKETS: Wall Street can't find a single bear for 2027, per Rand Group.\n\nEvery major S&amp;P 500 target lands above Friday's 7,301 close, and even Bank of America, one of the most cautious, sees 7,800.",
+    "url": "https://x.com/Cointelegraph/status/2134401149851640198"
+  },
+  {
+    "id": "x-1797716054372-iwv8tw",
+    "source": "x",
+    "ts": "2026-12-19T21:34:14.372Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-19T21:30:01.000Z",
+    "reason": "EU sanctions list placement for a crypto exchange constitutes a notable regulatory move.",
+    "text": "NEW: The EU just put @kucoincom ($KCS) on its Russia sanctions list, banning EU transactions with the exchange.",
+    "url": "https://x.com/BSCNews/status/2134400885468037141",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797716058719-fhc2ms",
+    "source": "x",
+    "ts": "2026-12-19T21:34:18.719Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-19T21:25:00.000Z",
+    "reason": "No notable financial event or price movement is reported.",
     "text": "JUST IN: Gold has crashed by a THIRD since its January record, but tokenized gold holders kept BUYING.\n\nThey now hold about 52% more ounces than at the start of 2026, per Birdeye.",
     "url": "https://x.com/coinbureau/status/2134399624052154409"
   }
