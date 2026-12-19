@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797531754811-7lt2g4",
-    "source": "x",
-    "ts": "2026-12-17T18:22:34.811Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 115,
-    "originTimestamp": "2026-12-17T16:26:58.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "UPDATE: Rep. Clay Higgins (@RepClayHiggins), one of only five to vote against overriding Trump's Epstein veto, says he remains \"a firm NO.\" He says the first release exposed victims' names, photos and Social Security numbers.",
-    "url": "https://x.com/BSCNews/status/2133626278221918572"
-  },
-  {
     "id": "x-1797532389165-ef9ud1",
     "source": "x",
     "ts": "2026-12-17T18:33:09.165Z",
@@ -7754,6 +7741,24 @@
     "url": "https://x.com/Cointelegraph/status/2134355708661432785",
     "images": [
       "https://pbs.twimg.com/media/HZ7BM2UW8AA0qvX.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797706338256-5hk2qw",
+    "source": "x",
+    "ts": "2026-12-19T18:52:18.256Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-19T18:50:00.000Z",
+    "reason": "Specific institutional announcement about BNB Chain's post-quantum roadmap.",
+    "text": "QUANTUM: BNB Chain (@BNBCHAIN) just proposed a four-phase post-quantum roadmap for $BNB, covering how accounts sign, how nodes talk and how the network verifies data.",
+    "url": "https://x.com/BSCNews/status/2134360616945201323",
+    "images": [
+      "https://pbs.twimg.com/media/HZ6wJzuW0AAkikf.jpg"
     ],
     "video": null
   }
