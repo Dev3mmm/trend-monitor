@@ -6840,5 +6840,19 @@
     "fetchedAt": "2026-12-18T18:52:33.770Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-c63bfca3ca3e982e",
+    "title": "Where do builders get newl1-cli for the post-quantum example?",
+    "url": "https://forum.bnbchain.org/t/where-do-builders-get-newl1-cli-for-the-post-quantum-example/5875",
+    "description": "Follow-up to our Devnet-3 builder report ( Devnet-3 builder report: bridge works, but bridged-in funds don't show in the explorer history ): we run beepit.fun, a token launchpad and bridge on New L1, and we want to test post-quantum signing for our launchpad users on Devnet-3. We followed the Post-Quantum Accounts page and the “Sign a Transaction with a Post-Quantum Key” example. The Examples page",
+    "publishedAt": "2026-12-19T05:29:00.000Z",
+    "source": "BNB Chain Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-19T05:33:10.475Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
