@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797536814761-hj8c55",
-    "source": "x",
-    "ts": "2026-12-17T19:46:54.761Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-17T19:40:00.000Z",
-    "reason": "Coinbase allows staking for Bittensor token TAO.",
-    "text": "JUST IN: Coinbase (@coinbase) now lets users stake Bittensor $TAO, with reward tracking and automatic staking on future purchases.",
-    "url": "https://x.com/BSCNews/status/2133648423996039195",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797536817945-dwo77h",
-    "source": "x",
-    "ts": "2026-12-17T19:46:57.945Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-17T19:30:13.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "🚨 UPDATE: The odds of Jensen Huang being out as Nvidia CEO before January 1, 2028, have fallen to 41% on Kalshi.",
-    "url": "https://x.com/Cointelegraph/status/2133645963466015178"
-  },
-  {
     "id": "x-1797536821252-hb42i1",
     "source": "x",
     "ts": "2026-12-17T19:47:01.252Z",
@@ -7759,5 +7730,34 @@
     "reason": "No notable move in cryptocurrency prices or events.",
     "text": "🇯🇵 JUST IN: Japan issues its 3rd \"megaquake\" advisory since December 2025 after a magnitude 7.4 earthquake off Hokkaido.\n\nThe chance of a magnitude 8 or stronger quake within a week has risen from 0.1% to 1%, per the Japan Meteorological Agency.\n\nThe advisory covers 182",
     "url": "https://x.com/coinbureau/status/2134382410041336309"
+  },
+  {
+    "id": "x-1797712361697-ogocdi",
+    "source": "x",
+    "ts": "2026-12-19T20:32:41.697Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-19T20:30:38.000Z",
+    "reason": "No notable move in Stablecoin MarketCap.",
+    "text": "⚡ STABLES: The Stablecoin MarketCap dropped by over $33B since its May 2026 peak.",
+    "url": "https://x.com/Cointelegraph/status/2134385942509113680"
+  },
+  {
+    "id": "x-1797712365877-7vcgdi",
+    "source": "x",
+    "ts": "2026-12-19T20:32:45.877Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-19T20:30:00.000Z",
+    "reason": "Hack-related loss and security concern in a major bank.",
+    "text": "🚨 BREAKING: Hackers stole ₹92 crore (about $9.9M) from India's state-owned Bank of Maharashtra.\n\nIt comes as the UK and Canada urge people to keep emergency cash at home in case cyberattacks lock them out of their banks.",
+    "url": "https://x.com/BSCNews/status/2134385782593118546",
+    "images": [],
+    "video": null
   }
 ]
