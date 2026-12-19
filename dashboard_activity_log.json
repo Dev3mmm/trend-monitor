@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797520963536-zoit6t",
-    "source": "x",
-    "ts": "2026-12-17T15:22:43.536Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-17T15:12:53.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "🚨BULLISH: US Commerce Secretary Howard Lutnick says it is “unlikely” NVIDIA ($NVDA) sold chips directly to Megaspeed.\n\n“It's likely they went to someone who packaged them, like Dell or Supermicro.”\n\nLutnick explained that intermediaries and shell companies could have diverted",
-    "url": "https://x.com/coinbureau/status/2133581201730347317"
-  },
-  {
     "id": "x-1797521518641-upfd7x",
     "source": "x",
     "ts": "2026-12-17T15:31:58.641Z",
@@ -7773,6 +7760,24 @@
     "text": "🚨HUGE: Whale sends 9,430,020 $LINK to @Coinbase, worth $72.6 million.",
     "url": "https://x.com/BSCNews/status/2134233277917442143",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797676925451-qdm2c0",
+    "source": "x",
+    "ts": "2026-12-19T10:42:05.451Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-19T10:32:41.000Z",
+    "reason": "Ethereum developers have made significant upgrades affecting wallet security.",
+    "text": "⚡ NEW: Ethereum devs just locked EIP-7851 and EIP-8151 into the Hegotá upgrade, letting accounts permanently retire their old keys.\n\nThat gives existing wallets a path off quantum-vulnerable keys while keeping the same address.\n\nEIP-8151 also blocks contracts from accepting",
+    "url": "https://x.com/Cointelegraph/status/2134235464924045498",
+    "images": [
+      "https://pbs.twimg.com/media/HZ5T2EaW4AAQwAT.jpg"
+    ],
     "video": null
   }
 ]
