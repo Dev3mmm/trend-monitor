@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797524560681-wt70m1",
-    "source": "x",
-    "ts": "2026-12-17T16:22:40.681Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-17T16:15:00.000Z",
-    "reason": "The tweet is about EU fines TikTok, not directly related to cryptocurrency or blockchain technology.",
-    "text": "EU Fines TikTok €1.91 Billion Over Its Addictive Design, Says It Must Disable Infinite Scroll.\n\nThe Commission says TikTok breached the Digital Services Act by failing to assess and mitigate the well-being risks of its design, with an action plan due by the end of May 2027.",
-    "url": "https://x.com/DecryptMedia/status/2133596834371170633"
-  },
-  {
     "id": "x-1797525177836-as08jl",
     "source": "x",
     "ts": "2026-12-17T16:32:57.836Z",
@@ -7784,6 +7771,24 @@
     "images": [
       "https://pbs.twimg.com/media/HZ6AaXdXgAAvAoQ.png",
       "https://pbs.twimg.com/media/HZ6A17uW4AA96e4.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797689581069-coe403",
+    "source": "x",
+    "ts": "2026-12-19T14:13:01.069Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-19T14:07:00.000Z",
+    "reason": "Notable change in development activity for Polkadot and comparison to Dashpay.",
+    "text": "Polkadot Development Falls -13%.\n\nAccording to data from @SantimentData, @Polkadot has seen a -12.92% slump in development activity in the past 30 days.\n\n@Dashpay $DASH, meanwhile, saw a +81% increase in the period.",
+    "url": "https://x.com/BSCNews/status/2134289397604569361",
+    "images": [
+      "https://pbs.twimg.com/media/HZ494yPXMAAM6uc.jpg"
     ],
     "video": null
   }
