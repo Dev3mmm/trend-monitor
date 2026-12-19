@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797382320051-c3xpnk",
-    "source": "x",
-    "ts": "2026-12-16T00:52:00.051Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T00:50:00.000Z",
-    "reason": "New use of a token/stablecoin (SOL) by apps on the Solana blockchain.",
-    "text": "Apps on Solana made $18.3M in revenue last week, more than any other blockchain.\n\nThat puts $SOL ahead of Hyperliquid ($15.6M) and Ethereum ($13.2M), per DefiLlama.",
-    "url": "https://x.com/BSCNews/status/2133001662654828577",
-    "images": [
-      "https://pbs.twimg.com/media/HZmNDocXkAA_aF2.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797382324601-t3glod",
-    "source": "x",
-    "ts": "2026-12-16T00:52:04.601Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-16T00:47:07.000Z",
-    "reason": "No relation to crypto or digital assets.",
-    "text": "🚨 JUST IN: Nvidia $NVDA CEO Jensen Huang has now reportedly admitted affairs with at least 4 women, including one in Taiwan.\n\nHe admitted at a closed-door House Intelligence Committee hearing last week to having sex with more foreign women than he had previously acknowledged,",
-    "url": "https://x.com/coinbureau/status/2133000936666915160"
-  },
-  {
-    "id": "x-1797382969455-8j9f7a",
-    "source": "x",
-    "ts": "2026-12-16T01:02:49.455Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-16T01:00:57.000Z",
-    "reason": "Vitalik Buterin's statement about potential Ethereum scalability improvement is noteworthy but lacks concrete action or verification.",
-    "text": "🔥 LATEST: Vitalik Buterin says Glamsterdam's ~3x gas limit increase will help Ethereum absorb bigger, more expensive post-quantum signatures.",
-    "url": "https://x.com/Cointelegraph/status/2133004419155345886",
-    "images": [
-      "https://pbs.twimg.com/media/HZn0NcjXgAAFHJi.png",
-      "https://pbs.twimg.com/media/HZn0NqUWQAAY1cj.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797537726300-zw1rxy",
     "source": "x",
     "ts": "2026-12-17T20:02:06.300Z",
@@ -7749,5 +7699,58 @@
     "reason": "No notable financial event or price movement is reported.",
     "text": "JUST IN: Gold has crashed by a THIRD since its January record, but tokenized gold holders kept BUYING.\n\nThey now hold about 52% more ounces than at the start of 2026, per Birdeye.",
     "url": "https://x.com/coinbureau/status/2134399624052154409"
+  },
+  {
+    "id": "x-1797717727412-qvuinv",
+    "source": "x",
+    "ts": "2026-12-19T22:02:07.412Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-19T22:00:01.000Z",
+    "reason": "Notable change in governance structure and on-chain voting mechanism.",
+    "text": "LayerZero to Move Governance Natively to Zero Blockchain After March 31, 2027 Hard Fork.\n\nLayerZero Core said the protocol's next fee switch vote will happen directly onchain with no quorum requirement, with further voting details to follow ahead of the vote.",
+    "url": "https://x.com/DecryptMedia/status/2134408435907043769",
+    "images": [
+      "https://pbs.twimg.com/media/HZ6FjXTXgAAeLB9.png",
+      "https://pbs.twimg.com/media/HZ6GNytXcAEoWlx.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797717731108-ywezxu",
+    "source": "x",
+    "ts": "2026-12-19T22:02:11.108Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-19T21:56:09.000Z",
+    "reason": "New crypto development proposal unveiled by Bitcoin developers.",
+    "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice.",
+    "url": "https://x.com/BitcoinMagazine/status/2134407466150478082",
+    "images": [
+      "https://pbs.twimg.com/media/HZ7wR4_XkAAjmfI.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797717734959-y1q3f2",
+    "source": "x",
+    "ts": "2026-12-19T22:02:14.959Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-19T21:55:00.000Z",
+    "reason": "No notable move or specific event is mentioned.",
+    "text": "So what actually is @openmind_agi and what gave @PiCoreTeam the confidence to invest through @PiCoreTeam Ventures...?",
+    "url": "https://x.com/BSCNews/status/2134407173673238918",
+    "images": [],
+    "video": null
   }
 ]
