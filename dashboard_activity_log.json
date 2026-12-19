@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797527457484-ln5efk",
-    "source": "x",
-    "ts": "2026-12-17T17:10:57.484Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-17T17:04:13.000Z",
-    "reason": "Specific quote from an influential figure in the crypto space.",
-    "text": "JUST IN: AnchorWatch CEO Rob Hamilton says Bitcoin is tip of the spear for breakthroughs in cryptography. 👀\n\n“We will make it to the other side faster than most of the finance and technology ecosystem.” 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2133609219899449753",
-    "images": [
-      "https://pbs.twimg.com/media/HZwaRveWoAAi8r1.jpg",
-      "https://pbs.twimg.com/media/HZwaRuiWgAANUlU.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797527461555-0tzqmb",
-    "source": "x",
-    "ts": "2026-12-17T17:11:01.555Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-17T17:01:00.000Z",
-    "reason": "No concrete price movement is stated, only percentage gains are mentioned without specific price levels.",
-    "text": "🚨 BULLISH: Crypto is ripping in the last 24 hours.\n\nBitcoin $BTC +7.1%\nEthereum $ETH +12.1%\n$XRP +6.9%\nChainlink $LINK +12.3%",
-    "url": "https://x.com/BSCNews/status/2133608410839138396"
-  },
-  {
     "id": "x-1797527465399-qylszm",
     "source": "x",
     "ts": "2026-12-17T17:11:05.399Z",
@@ -7776,6 +7744,37 @@
     "text": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
     "url": "https://x.com/DecryptMedia/status/2134304807942762515",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797693731863-tvc175",
+    "source": "x",
+    "ts": "2026-12-19T15:22:11.863Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 43,
+    "originTimestamp": "2026-12-19T14:38:59.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "我实话，我设计了很多层的保险，但最后都没有非常好的方案，所以目前我做的就是类似于“末日期权”，但没有做的那么夸张，就是在我清醒的时候开期权，不论是 Sell Call 还是 Sell Put 都可以。\n\n开完就盯着，设好止损线，虽然保证金仍然是 14,000 美元，但在亏损超过 300",
+    "url": "https://x.com/PhyrexNi/status/2134307369643606365"
+  },
+  {
+    "id": "x-1797693735628-z1jpm9",
+    "source": "x",
+    "ts": "2026-12-19T15:22:15.628Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-19T15:15:00.000Z",
+    "reason": "Price well outside recent range for stablecoin.",
+    "text": "Ripple's $RLUSD Explodes to New All-Time High.\n\n@Ripple's own stablecoin has just reached a record market cap of some $3.06 BILLION.\n\nThis is the second time in history that $XRP's own stablecoin has grown above the $3 billion mark.",
+    "url": "https://x.com/BSCNews/status/2134306510771540144",
+    "images": [
+      "https://pbs.twimg.com/media/HZ5J7oDXAAAoSs8.jpg"
+    ],
     "video": null
   }
 ]
