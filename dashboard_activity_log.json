@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797537400049-aldtew",
-    "source": "x",
-    "ts": "2026-12-17T19:56:40.049Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T19:55:00.000Z",
-    "reason": "Specific and notable institutional announcement from a major player in the crypto space.",
-    "text": "JUST IN: Binance (@binance) releases its post-quantum roadmap: system upgrades by Jan 31, single-use addresses for cold wallets by end of March, and $10M+ for network upgrades.",
-    "url": "https://x.com/BSCNews/status/2133652198987071714",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797537404815-lh1k5q",
-    "source": "x",
-    "ts": "2026-12-17T19:56:44.815Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-17T19:40:00.000Z",
-    "reason": "Coinbase allows staking of a new token (TAO)",
-    "text": "JUST IN: Coinbase (@coinbase) now lets users stake Bittensor $TAO, with reward tracking and automatic staking on future purchases.",
-    "url": "https://x.com/BSCNews/status/2133648423996039195",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797537408745-zbyd30",
     "source": "x",
     "ts": "2026-12-17T19:56:48.745Z",
@@ -7760,5 +7728,34 @@
       "https://pbs.twimg.com/media/HZ6FIBkXAAEbhkD.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797715871330-blvre8",
+    "source": "x",
+    "ts": "2026-12-19T21:31:11.330Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-19T21:30:01.000Z",
+    "reason": "EU sanctions on a major crypto exchange",
+    "text": "NEW: The EU just put @kucoincom ($KCS) on its Russia sanctions list, banning EU transactions with the exchange.",
+    "url": "https://x.com/BSCNews/status/2134400885468037141",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797715874352-wftlly",
+    "source": "x",
+    "ts": "2026-12-19T21:31:14.352Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-19T21:25:00.000Z",
+    "reason": "No notable economic or market move described.",
+    "text": "JUST IN: Gold has crashed by a THIRD since its January record, but tokenized gold holders kept BUYING.\n\nThey now hold about 52% more ounces than at the start of 2026, per Birdeye.",
+    "url": "https://x.com/coinbureau/status/2134399624052154409"
   }
 ]
