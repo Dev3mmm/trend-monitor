@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797523966540-qymx9t",
-    "source": "x",
-    "ts": "2026-12-17T16:12:46.540Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-17T16:07:59.000Z",
-    "reason": "Potential regulatory scrutiny affecting chip access.",
-    "text": "🇺🇸 SENATE SHOWDOWN: Commerce Sec. Lutnick grilled over China's access to NVIDIA's advanced chips.\n\nSen. Kennedy: \"If your department has done such a swell job of enforcing our export control laws, then how did the CCP get this many Nvidia advanced chips?\"\n\nLutnick: \"Incredibly,",
-    "url": "https://x.com/coinbureau/status/2133595071199223948",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2133595004786647040/vid/avc1/848x464/6gOsbgAmIncLgIXh.mp4?tag=29",
-      "duration": 87,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133595004786647040/img/KSdl92XCSS-CRlQ1.jpg"
-    }
-  },
-  {
-    "id": "x-1797523971045-vjd6vk",
-    "source": "x",
-    "ts": "2026-12-17T16:12:51.045Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-17T16:05:00.000Z",
-    "reason": "PayPal's PYUSD showing significant growth relative to USDT",
-    "text": "DATA: @PayPal's $PYUSD grew 6.5% over 30 days, while $USDT shrank by 2.2%.",
-    "url": "https://x.com/BSCNews/status/2133594318157856881",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797523976101-dx7b9q",
     "source": "x",
     "ts": "2026-12-17T16:12:56.101Z",
@@ -7787,6 +7750,40 @@
     "url": "https://x.com/Cointelegraph/status/2134280206881849405",
     "images": [
       "https://pbs.twimg.com/media/HZ58iJGXAAAm9gO.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797687751677-nurns1",
+    "source": "x",
+    "ts": "2026-12-19T13:42:31.677Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-19T13:41:00.000Z",
+    "reason": "New use of a token with a notable platform launch",
+    "text": "🚨NOW: @PiCoreTeam $PI launches the first ever task on its brand new Pi DataLab platform.",
+    "url": "https://x.com/BSCNews/status/2134282854544883744",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797687756909-fta0pf",
+    "source": "x",
+    "ts": "2026-12-19T13:42:36.909Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-19T13:39:53.000Z",
+    "reason": "U.S. Bitcoin ETFs saw significant net outflows.",
+    "text": "JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs saw $902.4 million in net outflows this week.\n\nFriday brought $12.6 million in net inflows, snapping a six-day outflow streak. 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2134282573190676943",
+    "images": [
+      "https://pbs.twimg.com/media/HZ5-sGgWUAEzDVt.jpg"
     ],
     "video": null
   }
