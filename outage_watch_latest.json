@@ -1,27 +1,50 @@
 {
- "generated": "2026-12-19T22:19:36+00:00",
+ "generated": "2026-12-20T01:09:27+00:00",
  "note": "Candidates only. Cross-check in Reddit/LinkedIn/X (logged-in Chrome) and 2+ news/tracker sources before writing.",
  "news_clusters": [
   {
-   "score": 6,
+   "score": 7,
    "outlets": [
-    "CTV News",
+    "CT Insider",
+    "Global News",
     "Gridinsoft",
-    "News-Times",
     "Pasquale Pillitteri",
+    "The Globe and Mail",
     "Ventura County Star",
-    "https://www.misslobang.com/"
+    "thecanadianpressnews.ca"
    ],
    "headline": "Oxnard Union confirms data breach two weeks after cyberattack - Ventura County Star",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOExra3Q4dFdtdTNOeVAxak9XdHFrcWJkLTVWYTQ2SzJraFJsVUNXM2pzbGw4VVRrRWs4Q0pVbVV6ZEN2dTVUSUdQR3pZejE3cl9NdEZralFiWkszNGt2ZUhVWjBLX0dwenlMU3dUU0JrcmhkM1N1MWVEejl5bm9mdTh3Y3EyYk5LU0ZQdTVpRVh5R3RUY0dJYzJhR1ZOVDdRUlRWWDZDdG1ScHZjSHdjaWlUVHlrNUJ6Tjg2enRsV1JGYmYzNzdJV2NWQjN4bnFwRVZ4NWNoOEE?oc=5",
    "pub": "Sat, 19 Dec 2026 13:30:00 GMT",
    "keywords": [
+    "350k",
     "affect",
     "alberta",
-    "balances",
+    "approximately",
     "bank",
     "breach",
     "confirms",
+    "could"
+   ]
+  },
+  {
+   "score": 4,
+   "outlets": [
+    "CBC",
+    "FOX 8 News",
+    "Gridinsoft",
+    "MLQ.ai"
+   ],
+   "headline": "OhioHealth data breach: Names, social security numbers of 3 million possibly accessed - FOX 8 News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0otZDF2UmlGelRYRzlLMURPVF9SNUtSTlNHLXlvZ2ZBYlRHdUJmUGpfX0ZlYVpqTmd2NWF0cnQyZFVvREY1a250cVRVU29TTE1ZQ3hTWUpNZDVzVTZZX1F4T012OWt0aDFGcjFNV3hMdFlNVUtxQmtia3Yxd1ZqU2I4WHpWWTZydnd1WUlzc3cyZUYyR1R5cXdIT29OYUt6TEZ0WGh0bmtrd9IBrwFBVV95cUxOM2xFc1pic0VxWUJ6RVVObFNlbUxRVS1IeUtoRG96cWRyYnl0aDdsSC16b1lrVjQ1eVd5ZlVGUTgwUDg5RWhPVEJqWW0xR1k3X3hLX1JOcHZwcm5xUGQ4ZWVYaVRtTzMtMzg0RC1wdndFQjlFWTVQelFBbklUMHV5OGIxOUdITkJRTVA2dnowV09zb0kwOHpfMDQ0RENMUHdrblE1YXJRRVFzcWx4WmFv?oc=5",
+   "pub": "Sat, 19 Dec 2026 16:49:11 GMT",
+   "keywords": [
+    "accessed",
+    "affected",
+    "alberta",
+    "albertans",
+    "breach",
+    "contained",
     "cyberattack",
     "data"
    ]
@@ -29,145 +52,50 @@
   {
    "score": 3,
    "outlets": [
-    "KFI AM 640",
-    "Travel Pulse",
-    "shattered.io"
+    "NBC Sports",
+    "RG.org",
+    "Wichita Eagle"
    ],
-   "headline": "Radar Outage Prompts Brief Ground Stop at LAX - KFI AM 640",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR253d1o4Rkd1OF9BMmtRT0tSWEFDR2dnWlJGUG5EOWVFN0tybkZPUFdqb1FnOHhNQWdlUnJaUjBuSVl6WUx3M25KYm1tT2RfcGVwTlY2MXpndlc0S244S2VDWGpmQ3RpNmxhWW82MXluQmlIQ3JTM2hzMjJQRTR2WmtmWURNNE8ySm5FYUUwd3l3aWZKY1FwbdIBoAFBVV95cUxPSkZWNEVLUklxNHZDNjNZaDBaSjlFR0RnNnNuLXFHeGpMTGFTSlA3M0VVaVhqQ1Jfb29ubm5NZUpZNHlmb0pSUFZXVEJOWjNPT3BCaHlHcTM4NTJVbkVRZ1k2RjlUZGN0Nk9hR0I5Y1N5TGVMbnpPSXNrQVpkcE43RUJ3b0RWVUxnaE5qS3d3Z2t4aFJjaVJMT3A2Y2hmMk9o?oc=5",
-   "pub": "Sat, 19 Dec 2026 16:00:00 GMT",
+   "headline": "Unpacking NFL's memo on Week 14 headset outage - NBC Sports",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQkhnNHhGU3NBWER5ZERnZUt6OTRxS3VBRGk5enJidlFaV0tEcTRQaUwzMGhGN3Y0LWRBZElHdE43eEN2LUM3RjJjOXZiMklXRWhaSW9xMWtNSWUwWU5Nc3V3TnNiZGEzaC0yand5TEhpN0ZnQTJLZUw4VmNFMG51enZHRnZfSUNfRWpOcFo3QkNfYlJRY2lvUWVBY3Vpdlg3YjhDMEw3dWJIcjgyWGtUVjhGVWs4NzhVWllv?oc=5",
+   "pub": "Sat, 19 Dec 2026 22:20:46 GMT",
    "keywords": [
-    "airport",
-    "angeles",
-    "brief",
-    "cause",
-    "ground",
-    "prompts",
-    "radar",
-    "still"
+    "broncos",
+    "coach",
+    "communication",
+    "explains",
+    "headset",
+    "lost",
+    "memo",
+    "sent"
    ]
   },
   {
    "score": 3,
    "outlets": [
-    "620 CKRM",
-    "The Economic Times",
-    "TheTravel"
-   ],
-   "headline": "Do you know how to prepare for a digital disruption? - 620 CKRM",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbDhpbnVHOUo4VUlUMFVBVUI1RjVocE8xb3FyYnUzeTVRTzNsSy0yUzgxRkl6UkVhLWhRTU9VS25WaEdlcHlLM1Z0d09Ec19iUlRJanhPSmdIVWRDMmRkbGNnYndQWG1DdzR5WlJXY3dTaERLZE84N3dLaXdpb1ZKSjVBUVowYWMzejIwQ1preU8?oc=5",
-   "pub": "Sat, 19 Dec 2026 20:00:00 GMT",
-   "keywords": [
-    "banks",
-    "canada",
-    "digital",
-    "disruption",
-    "essential",
-    "happens",
-    "internet",
-    "issues"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
+    "FOX 56 News",
     "NewsBreak: Local News & Alerts",
-    "Raleigh News & Observer"
+    "WTRF"
    ],
-   "headline": "‘Security concern’ causes healthcare technology outage across NC, US - Raleigh News & Observer",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HSy13Ml9WMmF5MzBhYTVxUHVYaGpDSFRhblBBWFlsdXd6czk4eDRPSThmMGZiN0o5Wnl0Z2YtRzhjbHk5XzhKR0JteDdVTWZBR0E4STlBekZRT0twM0FoM0xvY3EycTctTDFaMW96UHlxZ9IBckFVX3lxTE9rdF94N2JLanl4ME93RTgwX2tRdWlwWjctd0NtNUdVaGgzdVN1dzhock9ZNGxSSWxkOGRhQk9XQUxWZHhhLUlvNzM4MFlzUVhyemstRTh3SEdzd1VlN0VkV2JxcnFwYXNlR3VkTFVVTUdYQQ?oc=5",
-   "pub": "Sat, 19 Dec 2026 20:45:00 GMT",
+   "headline": "No. 10 BYU earns first CFP win by taking down Indiana with top-ranked Georgia up next - NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSFJ4WFpENThRa1d1UldVY2d3OW5mWXBjY0gxN3dCNGhKMzZMWEtfYl9CMFZBVmZQdEZWQ05VTmNieG5rSi1hbnhGMFlBWVhQczNGbGxURk9LRXZvYUVadTRJRlVIcVdaMDZmU2Y2WVVicDdPRmRnaTRJaDlwdENfcWVDSEltU01QQ0RWRS1oOW5CZkluTUVJMmxHbEhMa0o2YTRqaXFJMkJuNWgzWVM2dGVHVTh5OTRFYS1ZaTljMG9wbGsxeGZEWC0tVS1KY3JBWUQ5TmZ6Tlh2WC1oWWJHeFdKdw?oc=5",
+   "pub": "Sat, 19 Dec 2026 18:05:25 GMT",
    "keywords": [
-    "across",
-    "causes",
-    "concern",
-    "healthcare",
-    "security",
-    "technology"
+    "earns",
+    "first",
+    "georgia",
+    "indiana",
+    "next",
+    "ranked",
+    "taking"
    ]
   },
   {
-   "score": 2,
-   "outlets": [
-    "WAVY.com",
-    "Yahoo"
-   ],
-   "headline": "Camden County residents experiencing water outage - WAVY.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbHZHSHVpRlZJZ3dBalRFOFczeXBxUENCUmR6ZnlYaEd2RDFxVXdKT25ad0h4SlVTUW9SWW5UYUh1OG1JNmZNcHlWRFFSRk5FRHpSd2E0ZlU0RVk2Zm9YRGdQd2JlMFdRM3RaS2NHY1BtbnJnMUtIelZnV2gtbXBDU2I4WVI2ZXhMVkpqVVo4Y1VSZWZjY1HSAZsBQVVfeXFMUGJqb01WNDNvSGFoM2V0RG1rRFllMW1mTkFzamE1ZWZBZmpxWmpoMGMxWnc5anNHaVBzSEp6SU5FOTU3TWMxRk85V1ZFdDIwamtHS3Z1SGRhZk1sOFRSb015dnZWTmxIaDZyck1BOU9EQnoxN0Z3TURUY1VQMjYtM3U4T0h1UFhiVzlLUFpHR2tfU2ZaZDhQVEk3RFk?oc=5",
-   "pub": "Sat, 19 Dec 2026 18:31:47 GMT",
-   "keywords": [
-    "camden",
-    "county",
-    "experiencing",
-    "residents",
-    "water"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Bleacher Report",
-    "RG.org"
-   ],
-   "headline": "Update: NFL Memo Explains Week 14 Coach-Headset Outage - RG.org",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjNvdDJQNGcySDVHdWllR3Y4eU1vc0dBUGhOMVBvTm9FTXVDdlBBYWZjNzJUbjNFTXViS2xHeE5XQkpIdUh2aGlUa3NuZEo3R0ZhOEc4NlBYeXdZMmdmaXhqaWkyV2U4UzhabjBSVXp6NW92WnVEOG1ldlhQbWk3NTFUWW42a1Vtd1FTSEJfRVcxeHJaQnVKOGVpTU9qcTQ?oc=5",
-   "pub": "Sat, 19 Dec 2026 19:31:39 GMT",
-   "keywords": [
-    "cause",
-    "coach",
-    "explains",
-    "headset",
-    "issues",
-    "league",
-    "memo",
-    "reportedly"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Hoodline",
-    "The Denver Post"
-   ],
-   "headline": "Colorado weather: Power outages possible amid strong winds, critical fire danger, Xcel warns - The Denver Post",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWGxwU3V2SVUwVlVuaWJlaGEwcjIwdFdsWTdUcmJPSVp1OEdNODlWOW85VHVPUWFvMnRCN05xOGFlTk1xclFNa1ZXZzVGbnJhYVZrNWZjOUVlWm1XN1R3SndEYXR3bnNLTDZWem16N3k2cFYwS0gtRjN5blAwODB2clVacHdBOC16MDRXV0hRd3hpZlp3amM4anVwbnZSVzlraU5TbldIWTBqb0ZVZy1rT2lkSi14QzBzeC1JXzI5dHJkUWswVC1F?oc=5",
-   "pub": "Sat, 19 Dec 2026 18:49:55 GMT",
-   "keywords": [
-    "braces",
-    "colorado",
-    "critical",
-    "danger",
-    "energy",
-    "fire",
-    "front",
-    "longer"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Dallas News",
-    "SFGATE"
-   ],
-   "headline": "Dealing with widespread tech outages in the workplace - Dallas News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjhFZEM0ODZxMm9nRnlwMEdaYmVSVHJLRi1QR1lWY3c4b3BTeVpvVW4yR2hpV0JtTTRpTG0xT05uY2ZDMDVoWjJoQ29iVWx4UEtrc05nU3ViNno1RXdzOWd6UEtUQThqM00zZGMzWnZ1SDNReXRqX1VfaHZPdE1aVnA2UFBmVkZRNGVWZzVpQjd0am5hTkh4akxVeFFiYXJ0aHFfQl9wRnYwaGhENmc?oc=5",
-   "pub": "Sat, 19 Dec 2026 12:10:16 GMT",
-   "keywords": [
-    "dealing",
-    "getting",
-    "only",
-    "outages",
-    "shows",
-    "tech",
-    "widespread",
-    "workplace"
-   ]
-  },
-  {
-   "score": 2,
+   "score": 3,
    "outlets": [
     "BleepingComputer",
-    "KarloBag.eu"
+    "KarloBag.eu",
+    "MLQ.ai"
    ],
    "headline": "GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware - BleepingComputer",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeHFyOEFZVmVoQ2VRdk5WRFFwbGNSYnRzak5obUczNVZwZ2hOckVROTZUZ1RWREFVcmhuYW0zVTRKVXlncHpuNDJvRkVLWDR1cG54cUNQZ29qRXl1Y2FaUHJ6RHpvN0FRQXdIS240ZXdwc202U3R1RFM0QzdnMmFwX0twRDNURUUxa3ZselZINnJud3B0T3RhRGdiNG5WMUNnaXdKVnI2UGNRU1FJc1RHQ2N3WdIBuAFBVV95cUxOYTkwMmI0VFZUWXVYSzdjZTZMZ2NhcnpHa0toaGVJUTlkOXFWVElDWHdwUkN4S0NONF9xSFBPRnNORjJmNlpMQXFKaGpkejlYd2FpZ1ljSlZJSlh3NU52ZGU2dXBrdm03RXhuZ0twU2xlTDUzUTFvMWZIeWNJU1N0YnRLZVJxZmlYYWdzd1UweUlmSFE3OEMwRmx0aXM2ZXlObXpjNkZYd1BfaTRxNEhwRDB1SFdyd1pC?oc=5",
@@ -177,10 +105,109 @@
     "claude",
     "code",
     "codex",
+    "fake",
     "fixes",
     "github",
-    "malware",
-    "openai"
+    "malware"
+   ]
+  },
+  {
+   "score": 3,
+   "outlets": [
+    "Beinsure",
+    "Briefs Finance",
+    "WEEX"
+   ],
+   "headline": "Coinbase Drops AU10TIX After Customer Data Breach - Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGYxTDR2YURBRElEMzVTLU9ZX0dIR2FoWFZ3SFpzZFpEZEpkLXBFNTFMMUdEeHFwQ2hFQ2FtZVk5X0piOHFSSEN2UW9GN3ZIazdvdlRMLWl3UXptTXZUbFJCc0lCOVZHdXh0SERlMGpCbTVWd2R3bGtUSjVxd1FlMVhnSzFEV0pLZ3Q4dmJmR2w?oc=5",
+   "pub": "Sat, 19 Dec 2026 23:30:00 GMT",
+   "keywords": [
+    "attacks",
+    "au10tix",
+    "australia",
+    "breach",
+    "coinbase",
+    "customer",
+    "cuts",
+    "cyber"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "ABC11 News",
+    "Electric Choice"
+   ],
+   "headline": "Tarrant County Power Outages — 15 Without Power - Electric Choice",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KYzQwX3pmSGFUQnlQaW5NN2tTOHhwOGh3NEVDRGZXN1pLZUQtclVrUHI5dHJtU1ZwVVZqYlJlUkdJQVpfaHVmSWJDYnJNRWFqaVhnWGs3OW5qZjJUUE1tdjJuNVFaUHNxSDVHNw?oc=5",
+   "pub": "Sat, 19 Dec 2026 22:29:18 GMT",
+   "keywords": [
+    "carolina",
+    "county",
+    "dallas",
+    "energy",
+    "generators",
+    "north",
+    "outages",
+    "power"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "MSC News",
+    "WIBW"
+   ],
+   "headline": "Holton postpones planned power outage to Wednesday - WIBW",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOS2t6RUhwTV9iMHNnN29sTnpsUUgtaFBoU195cm9JaGZaXy1zTWJiME1JZWxoWnZnQmZZWnJCZ0NRNHFFRVZ5WkNHZmJjWXEzaS1uZXkwa05NU09JWHI0UktCcU9aZzI1THVkdmx2bGtNUk1tQ3F0WUJBMGNsMkUxUmFHeWRsdW8?oc=5",
+   "pub": "Sat, 19 Dec 2026 22:21:00 GMT",
+   "keywords": [
+    "again",
+    "holton",
+    "planned",
+    "postponed",
+    "postpones",
+    "power",
+    "wednesday"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "WGAL",
+    "Yahoo"
+   ],
+   "headline": "Traffic lights are out as power cuts hit Manheim Township - WGAL",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOVNmM3NRNHB6ZzlmLUd3WE1wSWJqSmFtS0dRNW04cHNSSDI0OXBPQ0oyanpXRkFKVkFoNk9JdFNvUEZIQlRLaDJoT29hbGdMd0oxampFNmZnajRPU1FUdkxXRnROSFJkQVk5U3ZUaHdZc3Jhbm8zcHlEM19wd3ZPM0JFZEtUTlVV?oc=5",
+   "pub": "Sat, 19 Dec 2026 23:31:00 GMT",
+   "keywords": [
+    "crews",
+    "cuts",
+    "lights",
+    "manheim",
+    "outages",
+    "power",
+    "repair",
+    "township"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "KFI AM 640",
+    "Travel Pulse"
+   ],
+   "headline": "Radar Outage Prompts Brief Ground Stop at LAX - KFI AM 640",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR253d1o4Rkd1OF9BMmtRT0tSWEFDR2dnWlJGUG5EOWVFN0tybkZPUFdqb1FnOHhNQWdlUnJaUjBuSVl6WUx3M25KYm1tT2RfcGVwTlY2MXpndlc0S244S2VDWGpmQ3RpNmxhWW82MXluQmlIQ3JTM2hzMjJQRTR2WmtmWURNNE8ySm5FYUUwd3l3aWZKY1FwbdIBoAFBVV95cUxPSkZWNEVLUklxNHZDNjNZaDBaSjlFR0RnNnNuLXFHeGpMTGFTSlA3M0VVaVhqQ1Jfb29ubm5NZUpZNHlmb0pSUFZXVEJOWjNPT3BCaHlHcTM4NTJVbkVRZ1k2RjlUZGN0Nk9hR0I5Y1N5TGVMbnpPSXNrQVpkcE43RUJ3b0RWVUxnaE5qS3d3Z2t4aFJjaVJMT3A2Y2hmMk9o?oc=5",
+   "pub": "Sat, 19 Dec 2026 16:00:00 GMT",
+   "keywords": [
+    "airport",
+    "angeles",
+    "brief",
+    "ground",
+    "prompts",
+    "radar",
+    "stop"
    ]
   },
   {
@@ -206,138 +233,100 @@
   {
    "score": 2,
    "outlets": [
-    "FOX 8 News",
-    "Gridinsoft"
+    "620 CKRM",
+    "The Economic Times"
    ],
-   "headline": "OhioHealth data breach: Names, social security numbers of 3 million possibly accessed - FOX 8 News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0otZDF2UmlGelRYRzlLMURPVF9SNUtSTlNHLXlvZ2ZBYlRHdUJmUGpfX0ZlYVpqTmd2NWF0cnQyZFVvREY1a250cVRVU29TTE1ZQ3hTWUpNZDVzVTZZX1F4T012OWt0aDFGcjFNV3hMdFlNVUtxQmtia3Yxd1ZqU2I4WHpWWTZydnd1WUlzc3cyZUYyR1R5cXdIT29OYUt6TEZ0WGh0bmtrd9IBrwFBVV95cUxOM2xFc1pic0VxWUJ6RVVObFNlbUxRVS1IeUtoRG96cWRyYnl0aDdsSC16b1lrVjQ1eVd5ZlVGUTgwUDg5RWhPVEJqWW0xR1k3X3hLX1JOcHZwcm5xUGQ4ZWVYaVRtTzMtMzg0RC1wdndFQjlFWTVQelFBbklUMHV5OGIxOUdITkJRTVA2dnowV09zb0kwOHpfMDQ0RENMUHdrblE1YXJRRVFzcWx4WmFv?oc=5",
-   "pub": "Sat, 19 Dec 2026 16:49:11 GMT",
+   "headline": "Do you know how to prepare for a digital disruption? - 620 CKRM",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbDhpbnVHOUo4VUlUMFVBVUI1RjVocE8xb3FyYnUzeTVRTzNsSy0yUzgxRkl6UkVhLWhRTU9VS25WaEdlcHlLM1Z0d09Ec19iUlRJanhPSmdIVWRDMmRkbGNnYndQWG1DdzR5WlJXY3dTaERLZE84N3dLaXdpb1ZKSjVBUVowYWMzejIwQ1preU8?oc=5",
+   "pub": "Sat, 19 Dec 2026 20:00:00 GMT",
    "keywords": [
-    "accessed",
-    "breach",
-    "contained",
-    "data",
-    "hmrc",
-    "million",
-    "names",
-    "numbers"
+    "banks",
+    "canada",
+    "digital",
+    "disruption",
+    "essential",
+    "happens",
+    "internet",
+    "phones"
    ]
   },
   {
    "score": 2,
    "outlets": [
-    "LakelandToday.ca",
-    "The Globe and Mail"
+    "KarloBag.eu",
+    "Nacionale"
    ],
-   "headline": "Alberta data breach could affect 350,000 people, provincial government says - The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEZ1NTgwa0ZfZU9NNkFyblIxcjFXbG82TlNValFpYlJfc3ltb3JtaXJla0RoT0NsSlZfLTRHNVZQNnBVb0JnQ1hVYnlZUVdkQTJxODhlMkxlbW9qYU85a2c4dl9scEd2TzlIeEw2Si1qX0YwMXRZVXpSQjhHUDJjVWpUZTdiUE5VUGFrZmtOeXNtX0FSOWJ1amJpWnA1dw?oc=5",
-   "pub": "Sat, 19 Dec 2026 20:32:35 GMT",
+   "headline": "Storm Diane in Spain: Madrid–Andalusia trains running again on one track, with delays - Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaTJMNWhsSGVybXpKUGhGdGFRQ2FzQVNxSDYwZm1oQy1ocFN4RWI2UDJxdG0tQ2NGLUNyZF9hdk1KVndQcHB3czdfOGpKQWkzaWdPUXVvd0NKckQ2bXZDZ1djQm9BZ3ZURmxzWExTZ2FxRWZiTGd2eWt6SlEzX2FGV3lrT2ZyQjZyQm1wMTk3c0VLbjY3VURBeHVudDF5NzhpTFJWTy1oeUpnYjA?oc=5",
+   "pub": "Sat, 19 Dec 2026 17:03:50 GMT",
    "keywords": [
-    "affect",
-    "alberta",
-    "beyond",
-    "breach",
-    "could",
-    "data",
-    "government",
-    "info"
+    "again",
+    "andalusia",
+    "delays",
+    "diane",
+    "disrupts",
+    "high",
+    "madrid",
+    "running"
    ]
   },
   {
    "score": 2,
    "outlets": [
-    "Leader-Telegram",
-    "WPLG Local 10"
+    "BigGo Finance",
+    "TIKR.com"
    ],
-   "headline": "No. 10 BYU earns first CFP win by taking down Indiana with top-ranked Georgia up next - WPLG Local 10",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQT2dJTDh2Q3gtSGJLTjIxeWN0dmZ1YzFtbEh5UkpLZ3JHbmJPQklRM2c0LU5TTGxGdU5pSXh4RFg4N2M3aC1kS2laNGttbVpxaERkRFZsUGlCdjUwek5UemNkRUpRN0JfdjlCX0k4a2VEOEl3OXBsZWZ2Y1pSSGFzUDQ2Z3Bya2ZOcV9CY2N3WHRsejBER2dvcU5HajFicEU3NjlRc0ttRUsta1lOZGREVGs5RHBRVEtTbDFEeWM0cEZRWFQ3OUE?oc=5",
-   "pub": "Sat, 19 Dec 2026 17:47:27 GMT",
+   "headline": "Oppenheimer Sees Citigroup, Wells Fargo Leading Bank Stock Rebound After Bear-Market Plunge - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JZ2NhQWFPaWZKYkVuNTh4TTIyNE9oLVVlYy1jQm5PdHBWT25OTkU3RWxfOW1wc3M2b0lnN2VlQ0VrZ0hIUjB6QTA3dU5zQWNENUVyemp6RjJDYXlTeTRpWWRET2dQQXdYc3E4R3JkczFIamFoQkE?oc=5",
+   "pub": "Sun, 20 Dec 2026 00:55:00 GMT",
    "keywords": [
-    "earns",
-    "first",
-    "georgia",
-    "indiana",
-    "leader",
-    "next",
-    "ranked",
-    "taking"
+    "2026",
+    "bank",
+    "bear",
+    "citigroup",
+    "fargo",
+    "here",
+    "leading",
+    "market"
    ]
   }
  ],
  "google_trends_flagged": [
   {
-   "geo": "IN",
-   "term": "barca",
-   "traffic": "1000+",
-   "news": [
-    [
-     "João Cancelo fires home a goal to give Barcelona a 3-0 lead",
-     "ESPN"
-    ],
-    [
-     "Video: Cancelo reignites controversy with \"glasses\" celebration after thunderbolt strike",
-     "Goal.com"
-    ],
-    [
-     "Trademark Cancelo screamer seals 3-0 cushion for Barca",
-     "BeSoccer Livescore"
-    ]
-   ]
-  },
-  {
-   "geo": "KE",
-   "term": "barca",
+   "geo": "AU",
+   "term": "united nations",
    "traffic": "100+",
    "news": [
     [
-     "João Cancelo fires home a goal to give Barcelona a 3-0 lead",
-     "ESPN"
+     "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+     "CNN"
     ],
     [
-     "Video: Cancelo reignites controversy with \"glasses\" celebration after thunderbolt strike",
-     "Goal.com"
+     "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
+     "Al Jazeera"
     ],
     [
-     "Trademark Cancelo screamer seals 3-0 cushion for Barca",
-     "BeSoccer Livescore"
+     "‘Human error’ in preventive strike caused peacekeepers’ deaths: IDF",
+     "The Australian"
     ]
    ]
   },
   {
-   "geo": "NG",
-   "term": "barcelona match today",
-   "traffic": "5000+",
+   "geo": "AU",
+   "term": "australia",
+   "traffic": "50000+",
    "news": [
     [
-     "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-     "BBC"
+     "Live: Aussies desperate for wickets as Black Caps build lead on day four",
+     "ABC News & Headlines – Australian Broadcasting Corporation"
     ],
     [
-     "Barcelona 2 -0 Real Sociedad LIVE - La Liga updates as Raphinha scores twice in first five minutes, but Barca down to ten men",
-     "TNT Sports"
+     "FOLLOW LIVE: Australia strike early with big blow",
+     "The West Australian"
     ],
     [
-     "FC Barcelona announce squad for La Liga match against Real Sociedad",
-     "Barca Blaugranes"
-    ]
-   ]
-  },
-  {
-   "geo": "NG",
-   "term": "barca",
-   "traffic": "2000+",
-   "news": [
-    [
-     "João Cancelo fires home a goal to give Barcelona a 3-0 lead",
-     "ESPN"
-    ],
-    [
-     "Video: Cancelo reignites controversy with \"glasses\" celebration after thunderbolt strike",
-     "Goal.com"
-    ],
-    [
-     "Trademark Cancelo screamer seals 3-0 cushion for Barca",
-     "BeSoccer Livescore"
+     "‘Not got the answer’: The Smith problem no one can solve",
+     "CODE Sports"
     ]
    ]
   }
@@ -366,17 +355,29 @@
    ]
   },
   {
+   "service": "OpenAI",
+   "indicator": "major",
+   "desc": "Partial System Outage",
+   "incidents": [
+    {
+     "name": "Elevated errors and latency across several APIs",
+     "impact": "major",
+     "status": "investigating"
+    }
+   ]
+  },
+  {
    "service": "Twilio",
    "indicator": "minor",
    "desc": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+     "name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
      "impact": "minor",
      "status": "identified"
     },
     {
-     "name": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+     "name": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
      "impact": "minor",
      "status": "identified"
     }
