@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797573785035-1xvo7d",
-    "source": "x",
-    "ts": "2026-12-18T06:03:05.035Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-18T05:50:00.000Z",
-    "reason": "Price outside the recent range for a stablecoin suggests significant yield generation.",
-    "text": "🚨MONEY: @Ripple's $RLUSD has now generated nearly $77 MILLION from yield on assets backing the stablecoin.",
-    "url": "https://x.com/BSCNews/status/2133801935493087333",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797574996676-tz3fxt",
-    "source": "x",
-    "ts": "2026-12-18T06:23:16.676Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 38,
-    "originTimestamp": "2026-12-18T05:45:17.000Z",
-    "reason": "Noise: generic hype without real content.",
-    "text": "Prompt: “Let it snow”",
-    "url": "https://x.com/elonmusk/status/2133807898425700759"
-  },
-  {
-    "id": "x-1797574999498-a6ghnu",
-    "source": "x",
-    "ts": "2026-12-18T06:23:19.498Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-18T06:13:00.000Z",
-    "reason": "No notable move in an on-chain data point.",
-    "text": "🚨SPEED: @Dfinity's $ICP still the #1 fastest blockchain, with 1,879 tps.",
-    "url": "https://x.com/BSCNews/status/2133807723640979826"
-  },
-  {
     "id": "x-1797575524456-zepzmy",
     "source": "x",
     "ts": "2026-12-18T06:32:04.456Z",
@@ -7722,5 +7680,44 @@
     "reason": "No notable move, price is well within the recent range.",
     "text": "🚨RWAS: Tokenised Stocks in $SOL DeFi Protocols have surged +800% in 2026.",
     "url": "https://x.com/BSCNews/status/2134681984676876645"
+  },
+  {
+    "id": "x-1797783748338-hnn9hm",
+    "source": "x",
+    "ts": "2026-12-20T16:22:28.338Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-20T16:15:00.000Z",
+    "reason": "No concrete newsworthy information provided.",
+    "text": "⚠️WARNING: Signal's president Meredith Whittaker says AI could END private messaging within 2 years.\n\nShe says Signal \"might not be able to provide meaningful privacy\" by then.\n\nThe threat isn't broken encryption, but AI agents built into your phone's software.\n\nSignal's",
+    "url": "https://x.com/coinbureau/status/2134683998366622155"
+  },
+  {
+    "id": "x-1797783752945-l12jj3",
+    "source": "x",
+    "ts": "2026-12-20T16:22:32.945Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 25,
+    "originTimestamp": "2026-12-20T15:56:35.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production to include Cybercab in 2029, plant manager André Thierig said.\n\n\"I'm fairly certain that a substantial four-digit number of additional employees will be needed.\" The factory",
+    "url": "https://x.com/elonmusk/status/2134683856402014637"
+  },
+  {
+    "id": "x-1797783757525-2r6tl1",
+    "source": "x",
+    "ts": "2026-12-20T16:22:37.525Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 45,
+    "originTimestamp": "2026-12-20T15:37:01.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, rather than broadly learning from every user interaction.\n\nHe compares the approach to Tesla FSD training, where rare mistakes provide more valuable learning",
+    "url": "https://x.com/elonmusk/status/2134683397276516747"
   }
 ]
