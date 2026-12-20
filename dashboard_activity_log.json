@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797544385468-2ikh36",
-    "source": "x",
-    "ts": "2026-12-17T21:53:05.468Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-17T21:50:00.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "POV: Santa is a Web3 native.\n\nWhat's on his gift wishlist?",
-    "url": "https://x.com/binance/status/2133681142330986821"
-  },
-  {
-    "id": "x-1797545000340-xdw9z0",
-    "source": "x",
-    "ts": "2026-12-17T22:03:20.340Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T22:02:00.000Z",
-    "reason": "Noisy tweet without clear actionable information or details.",
-    "text": "We used Etherscan to take a closer look at $PEPE's tokenomics. What we found may surprise you...",
-    "url": "https://x.com/BSCNews/status/2133684160015323588",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797545004857-yl2svq",
     "source": "x",
     "ts": "2026-12-17T22:03:24.858Z",
@@ -7739,6 +7710,45 @@
     "url": "https://x.com/BSCNews/status/2134483426052853953",
     "images": [
       "https://pbs.twimg.com/media/HZ8SrmjWEAAfqyD.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797736329342-f56xdo",
+    "source": "x",
+    "ts": "2026-12-20T03:12:09.342Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-20T03:08:31.000Z",
+    "reason": "POTENTIAL REGULATORY AND TECHNOLOGY IMPACT NEWS, COVERS CHINA TECH ORGANIZATIONS AND US POLICY ISSUES",
+    "text": "🔥HOT: President Trump says NVIDIA chips are \"made in China\", before specifying Taiwan.\n\n“Everyone thinks we make the chips. We make almost no chips.”\n\n“They’re made in Taiwan to be exact. They’re made in China. They are made over there where we talk about not sending them.”",
+    "url": "https://x.com/coinbureau/status/2134486071929143322",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2134485787387580416/vid/avc1/1280x720/K0PD63F1Z7xkswSh.mp4?tag=29",
+      "duration": 55,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134485787387580416/img/fqds6K4zdPpRwCTS.jpg"
+    }
+  },
+  {
+    "id": "x-1797736332502-rk69q9",
+    "source": "x",
+    "ts": "2026-12-20T03:12:12.502Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-20T03:05:00.000Z",
+    "reason": "New use of a token enabling native Monero swaps.",
+    "text": "NEW: @THORChain ($RUNE) nodes voted YES on a Monero vault, opening the door to native $XMR swaps.\n\n@Thorwallet already supports native Monero wallets and says fully decentralized XMR swaps are next.",
+    "url": "https://x.com/BSCNews/status/2134485188709122523",
+    "images": [
+      "https://pbs.twimg.com/media/HZ8V_5HWQAAHmqK.jpg"
     ],
     "video": null
   }
