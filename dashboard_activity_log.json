@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1797549842282-0vu5e8",
-    "source": "x",
-    "ts": "2026-12-17T23:24:02.282Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-17T23:16:00.000Z",
-    "reason": "Specific, notable institutional achievement in tokenized stock volume on Solana.",
-    "text": "BULLISH: Raydium (@Raydium) just passed $10 billion in tokenized stock volume on Solana $SOL, with about 60% of trades happening outside US market hours.",
-    "url": "https://x.com/BSCNews/status/2133702782251114942",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797550332192-dr3ay4",
-    "source": "x",
-    "ts": "2026-12-17T23:32:12.192Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T23:30:22.000Z",
-    "reason": "Notable regulatory settlement involving a major crypto-related company.",
-    "text": "🇺🇸 JUST IN: Jack Dorsey's Block Inc. agrees to pay $964M to settle DOJ charges over Cash App's anti-money laundering failures.",
-    "url": "https://x.com/Cointelegraph/status/2133706398471004524",
-    "images": [
-      "https://pbs.twimg.com/media/HZxypP8XAAAnLzd.jpg",
-      "https://pbs.twimg.com/media/HZxyp_UWgAAEh1A.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797550334863-nxsswc",
-    "source": "x",
-    "ts": "2026-12-17T23:32:14.863Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-17T23:28:00.000Z",
-    "reason": "No notable regulatory move, price is not outside the recent range.",
-    "text": "Nigerian Police to Help Regulate Crypto?!\n\nThis week saw Nigerian President Tinubu expanded Nigeria's Virtual Assets Council to include Nigeria Police Force (NPF), as well as several other agencies.\n\nA 'Joint Virtual Assets Taskforce' was also created, to help prevent risks",
-    "url": "https://x.com/BSCNews/status/2133705802276110640",
-    "images": [
-      "https://pbs.twimg.com/media/HZwKjw0WkAAZm33.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797550337005-hxnjpm",
     "source": "x",
     "ts": "2026-12-17T23:32:17.005Z",
@@ -7734,5 +7681,49 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "From zero to hero - The story of how @Shibtoken $SHIB rose to become a gold-standard in memecoins is one you need to know.",
     "url": "https://x.com/BSCNews/status/2134541810844467617"
+  },
+  {
+    "id": "x-1797753117801-jx95qh",
+    "source": "x",
+    "ts": "2026-12-20T07:51:57.801Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-20T07:50:59.000Z",
+    "reason": "No new actionable information, just an insightful prediction.",
+    "text": "⏳ INSIGHT: CryptoQuant CEO Ki Young Ju says Bitcoin may have to wait for stocks to bottom first.\n\nHe suggests building long-term positions slowly before February.",
+    "url": "https://x.com/Cointelegraph/status/2134557158591058383",
+    "images": [
+      "https://pbs.twimg.com/media/HZ94bG3XsAAowHB.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797753121225-hr2qoc",
+    "source": "x",
+    "ts": "2026-12-20T07:52:01.225Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-20T07:45:13.000Z",
+    "reason": "Vague opinion without a factual claim.",
+    "text": "🚨 QUESTION: Will AI save humanity, or doom it?",
+    "url": "https://x.com/Cointelegraph/status/2134555708288811039"
+  },
+  {
+    "id": "x-1797753125973-zmskb2",
+    "source": "x",
+    "ts": "2026-12-20T07:52:05.973Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-20T07:43:16.000Z",
+    "reason": "No notable move in price or significant news event.",
+    "text": "🚨 HUGE: Sam Altman just shared an OpenAI paper claiming a proof of part of the Birch and Swinnerton-Dyer conjecture, a $1M Millennium Prize problem.\n\nBitcoin holders can relax. It's about elliptic curves over the rational numbers, while Bitcoin's keys sit on a curve over a",
+    "url": "https://x.com/Cointelegraph/status/2134555217756672073"
   }
 ]
