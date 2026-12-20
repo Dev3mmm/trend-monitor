@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797539559294-bm644b",
-    "source": "x",
-    "ts": "2026-12-17T20:32:39.294Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T20:30:14.000Z",
-    "reason": "Notable change in supply for a high-profile stablecoin.",
-    "text": "🚨 LATEST: The Trump family’s USD1 stablecoin supply has fallen by roughly 33% over the past month to $2 billion, down from its February peak of $5.4 billion, according to Bloomberg.",
-    "url": "https://x.com/Cointelegraph/status/2133661068253630599",
-    "images": [
-      "https://pbs.twimg.com/media/HZxJaxaXAAADIGM.jpg",
-      "https://pbs.twimg.com/media/HZxJbhIW8AAnJxn.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797540145053-8terw3",
-    "source": "x",
-    "ts": "2026-12-17T20:42:25.053Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-17T20:41:11.000Z",
-    "reason": "Bitcoin price has just surpassed the current 30-day high of $46,099.",
-    "text": "🚨 BREAKING: Bitcoin $BTC is back over $46,000.",
-    "url": "https://x.com/BSCNews/status/2133663822564991463",
-    "images": [
-      "https://pbs.twimg.com/media/HZxL7NCXQAASRl9.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797540148178-epq8fk",
     "source": "x",
     "ts": "2026-12-17T20:42:28.178Z",
@@ -7740,6 +7703,40 @@
     "images": [
       "https://pbs.twimg.com/media/HZ5Le3RXIAAQpaA.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797726770449-yev3uy",
+    "source": "x",
+    "ts": "2026-12-20T00:32:50.449Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-20T00:30:28.000Z",
+    "reason": "Notable price-to-earnings ratio for a crypto asset.",
+    "text": "📊 NEW: Grayscale says HYPE trades at just 10x to 23x its expected 2027 earnings, cheaper than listed exchanges at 26x.",
+    "url": "https://x.com/Cointelegraph/status/2134446298900177093",
+    "images": [
+      "https://pbs.twimg.com/media/HZ8Tl9XXwAAD6PV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797726775292-g82edu",
+    "source": "x",
+    "ts": "2026-12-20T00:32:55.292Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-20T00:30:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "📉 NEW: The 20 biggest US crypto stocks are on track for a median drop of almost 45% this year, per Bloomberg.\n\nHacks, AI risk and the midterms are weighing on the sector.",
+    "url": "https://x.com/BSCNews/status/2134446182550397353",
+    "images": [],
     "video": null
   }
 ]
