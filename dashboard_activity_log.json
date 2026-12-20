@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797590643858-lplefr",
-    "source": "x",
-    "ts": "2026-12-18T10:44:03.858Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-18T10:35:00.000Z",
-    "reason": "Upcoming XRP Ledger upgrade with significant voting and live date provided.",
-    "text": "🚨DATA: The next @XRP Ledger upgrade gets 31 of 35 votes and is set to go live Dec 31",
-    "url": "https://x.com/BSCNews/status/2133873658477392220",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797590647867-6c1u06",
-    "source": "x",
-    "ts": "2026-12-18T10:44:07.867Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-18T10:32:15.000Z",
-    "reason": "Notable development involving high-profile crypto scandal.",
-    "text": "Lutnick Expects Indictment 'Very Soon' for Alice Huang, Woman at Center of Nvidia Scandal",
-    "url": "https://x.com/DecryptMedia/status/2133872966135849252",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797590655058-rnl0d2",
     "source": "x",
     "ts": "2026-12-18T10:44:15.058Z",
@@ -7692,5 +7660,40 @@
     "reason": "The tweet is about AI chips and not directly related to cryptocurrencies.",
     "text": "🇺🇸 NEW: The US Senate passed a bill limiting China's access to advanced AI chips and chipmaking equipment.",
     "url": "https://x.com/BSCNews/status/2134738104221393294"
+  },
+  {
+    "id": "x-1797796930974-w18fci",
+    "source": "x",
+    "ts": "2026-12-20T20:02:10.974Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-20T20:01:20.000Z",
+    "reason": "Notable regulatory move affecting encryption and quantum computing security.",
+    "text": "🔥 JUST IN: Microsoft has pulled its quantum-safe deadline forward two years, to the end of 2027.\n\nAzure CTO Mark Russinovich says AI can now find new attacks on the math behind today's encryption.",
+    "url": "https://x.com/Cointelegraph/status/2134740957618647191",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797796934692-2k6t99",
+    "source": "x",
+    "ts": "2026-12-20T20:02:14.692Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-20T20:00:01.000Z",
+    "reason": "South Korean investors facing retirement fears due to Bitcoin's decline.",
+    "text": "BIG: Bitcoin’s 63% plunge from its peak is fueling retirement fears among South Korean investors aged 40 and above.\n\nThis age group holds nearly 80% of the country’s crypto assets, with quantum computing concerns adding to investor anxiety, per The Korea Times.\n\nIndividual",
+    "url": "https://x.com/coinbureau/status/2134740627174875347",
+    "images": [
+      "https://pbs.twimg.com/media/HZ_3G2Pa4AAMs3t.png",
+      "https://pbs.twimg.com/media/HZ_3JsgaYAAuCtQ.jpg"
+    ],
+    "video": null
   }
 ]
