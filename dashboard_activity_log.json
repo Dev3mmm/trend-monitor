@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797548625934-ia6g9k",
-    "source": "x",
-    "ts": "2026-12-17T23:03:45.934Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-17T23:00:03.000Z",
-    "reason": "Specific and verifiable crypto technology advancement.",
-    "text": "Solana Says It Will Go Post-Quantum in February 2027, a Month Earlier Than Previous Guidance.\n\nAnza tested Falcon-512, ML-DSA-44 and SLH-DSA-128s on a post-quantum cluster, and Solana added post-quantum consensus safety to the February upgrade, 9 months ahead of schedule.",
-    "url": "https://x.com/DecryptMedia/status/2133698767463366968",
-    "images": [
-      "https://pbs.twimg.com/media/HZw4aIfW0AAr7v3.png",
-      "https://pbs.twimg.com/media/HZw4fiUWQAA3BzO.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797549140118-0ovpzj",
-    "source": "x",
-    "ts": "2026-12-17T23:12:20.118Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 40,
-    "originTimestamp": "2026-12-17T22:32:18.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "starting a new cult called effective optimism",
-    "url": "https://x.com/elonmusk/status/2133700451262689688"
-  },
-  {
     "id": "x-1797549144160-ni8wfa",
     "source": "x",
     "ts": "2026-12-17T23:12:24.160Z",
@@ -7739,5 +7707,31 @@
     "reason": "No notable move in ETH price.",
     "text": "NEW: @Starlink will start offering near-gigabit internet to homes and businesses in 2027, says @SpaceX ($SPCX) exec @michaelnicollsx.\n\nThe boost comes from the new V3 satellites, now launching on Starship.",
     "url": "https://x.com/BSCNews/status/2134517903261045221"
+  },
+  {
+    "id": "x-1797745315829-l34a5b",
+    "source": "x",
+    "ts": "2026-12-20T05:41:55.829Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 30,
+    "originTimestamp": "2026-12-20T05:11:10.000Z",
+    "reason": "Noise: Generic tweet without actionable information.",
+    "text": "Grok",
+    "url": "https://x.com/elonmusk/status/2134523494780051622"
+  },
+  {
+    "id": "x-1797745319920-gds40e",
+    "source": "x",
+    "ts": "2026-12-20T05:41:59.920Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-20T05:33:35.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "🤖 NEW: Robinhood now lets ChatGPT and Grok trade for you, and Grok users can switch off the approval step.\n\nOver 250,000 customers have opened AI trading accounts since May.",
+    "url": "https://x.com/Cointelegraph/status/2134522582825152815"
   }
 ]
