@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797570771875-sf138f",
-    "source": "x",
-    "ts": "2026-12-18T05:12:51.875Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-18T05:10:00.000Z",
-    "reason": "On-chain data point verifying significant holder growth.",
-    "text": "🚨TODAY: Number of $ETH wallets holding @Shibtoken $SHIB back above 1.7M.",
-    "url": "https://x.com/BSCNews/status/2133791869129642435",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797571327110-tdxlli",
-    "source": "x",
-    "ts": "2026-12-18T05:22:07.110Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-18T05:15:15.000Z",
-    "reason": "Crypto firms pushing for quantum-resistant signatures in Ethereum upgrades.",
-    "text": "⚡️ LATEST: Crypto firms, led by Circle, are pressing Ethereum developers to support NIST-standardized quantum-resistant signatures in the upcoming upgrade, citing compliance and cost.",
-    "url": "https://x.com/Cointelegraph/status/2133793190025007604",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797571328951-cti1sn",
-    "source": "x",
-    "ts": "2026-12-18T05:22:08.951Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 50,
-    "originTimestamp": "2026-12-18T04:32:15.000Z",
-    "reason": "No notable move, tweet is vague and lacks factual claim.",
-    "text": "Flake it till you make it ❄️",
-    "url": "https://x.com/elonmusk/status/2133793074295738419"
-  },
-  {
     "id": "x-1797571330582-v7u4et",
     "source": "x",
     "ts": "2026-12-18T05:22:10.582Z",
@@ -7729,5 +7684,47 @@
     "url": "https://x.com/DecryptMedia/status/2134667059774513232",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797780138356-k6fsz1",
+    "source": "x",
+    "ts": "2026-12-20T15:22:18.356Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-20T15:21:00.000Z",
+    "reason": "Significant institutional adoption with high stake participation.",
+    "text": "ONCHAIN: 41% of all $SEI tokens now staked on @SeiNetwork.",
+    "url": "https://x.com/BSCNews/status/2134670408611709226",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797780140487-91dnhv",
+    "source": "x",
+    "ts": "2026-12-20T15:22:20.487Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 108,
+    "originTimestamp": "2026-12-20T13:34:06.000Z",
+    "reason": "No notable move or concrete information provided.",
+    "text": "Stacking more.",
+    "url": "https://x.com/saylor/status/2134669190707478614"
+  },
+  {
+    "id": "x-1797780142768-ldg1l8",
+    "source": "x",
+    "ts": "2026-12-20T15:22:22.768Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 25,
+    "originTimestamp": "2026-12-20T14:56:35.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "When Michael asks for an orange dot, Laura delivers. 🟠",
+    "url": "https://x.com/saylor/status/2134669091180822788"
   }
 ]
