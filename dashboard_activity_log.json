@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797586934113-p7rorr",
-    "source": "x",
-    "ts": "2026-12-18T09:42:14.113Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "CertiK Alert",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-18T09:38:32.000Z",
-    "reason": "Exploit of a significant amount detected on the Ethereum network.",
-    "text": "#CertiKInsight 🚨\n\nOn 14 Dec, Dymension Hub was exploited via a missing success check in delayed IBC transfer finalization, resulting in a loss of ~$379K.\n\nRead our full analysis here👇\n\n\nCertiK Report Security Dashboard 👇",
-    "url": "https://x.com/CertiKAlert/status/2133859449164968225",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797586938650-kbd9od",
-    "source": "x",
-    "ts": "2026-12-18T09:42:18.650Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-18T09:38:00.000Z",
-    "reason": "Large and notable change in AVAX stablecoin supply.",
-    "text": "LATEST: $AVAX' stablecoin supply has lost -$96.3M, falling -10.38%, in the past week.",
-    "url": "https://x.com/BSCNews/status/2133859313688920110",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797586945602-8wjorw",
     "source": "x",
     "ts": "2026-12-18T09:42:25.602Z",
@@ -7696,5 +7664,31 @@
       "https://pbs.twimg.com/media/HZ_yT_2boAEjtEz.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797791536860-t01jv9",
+    "source": "x",
+    "ts": "2026-12-20T18:32:16.860Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 19,
+    "originTimestamp": "2026-12-20T18:12:27.000Z",
+    "reason": "No notable move in cryptocurrency prices or events.",
+    "text": "Allowing us to improve Grok Bot would be super appreciated!\n\nOn Wednesday this week, I will do an hour of Q&amp;A with the SpaceX team about what we can do to make Bot more useful.",
+    "url": "https://x.com/elonmusk/status/2134718289553346720"
+  },
+  {
+    "id": "x-1797791541785-i9lzrh",
+    "source": "x",
+    "ts": "2026-12-20T18:32:21.785Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-20T18:25:00.000Z",
+    "reason": "No notable crypto-related event or market movement mentioned.",
+    "text": "🚨 IRAN: A car bombing near Tehran has killed two people in what Iranian media are calling a targeted assassination.\n\n- The blast hit Safadasht, west of the capital, on Sunday morning\n- A specialist at an Iranian technology company and his driver were killed\n- Early reports named",
+    "url": "https://x.com/BSCNews/status/2134716713400996266"
   }
 ]
