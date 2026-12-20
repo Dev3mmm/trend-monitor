@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797543710972-eeh2k5",
-    "source": "x",
-    "ts": "2026-12-17T21:41:50.972Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-17T21:40:00.000Z",
-    "reason": "No short sentence provided, missing reasoning.",
-    "text": "NEW: ARK Invest (@ARKInvest) says Bitcoin $BTC may come out of the quantum scare stronger.\n\nIts reason: when US security agencies issued a warning this month, Bitcoin developers responded within 12 hours.",
-    "url": "https://x.com/BSCNews/status/2133678623013933539",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797543713090-qas8d0",
     "source": "x",
     "ts": "2026-12-17T21:41:53.090Z",
@@ -7735,5 +7719,23 @@
     "reason": "No notable crypto-related event mentioned.",
     "text": "SpaceX Cape team has conducted the first propellant loading operation with Super Heavy Booster 24 on the Starship pad at LC-39A. The booster will now return to the Gigabay in Florida for engine installs ahead of a planned static fire in January",
     "url": "https://x.com/elonmusk/status/2134475018369454530"
+  },
+  {
+    "id": "x-1797734594006-jubz3h",
+    "source": "x",
+    "ts": "2026-12-20T02:43:14.006Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-20T02:40:00.000Z",
+    "reason": "EU cash payment limits will affect traditional monetary transactions but not crypto.",
+    "text": "🇪🇺 NEW: The EU is capping cash payments at €10,000.\n\nFrom July 2027, businesses across the bloc won't be allowed to take or make cash payments above that, and countries can set even lower limits. The limit covers cash only, not Bitcoin ($BTC).",
+    "url": "https://x.com/BSCNews/status/2134478896313577678",
+    "images": [
+      "https://pbs.twimg.com/media/HZ8KeVTXQAAT4XW.jpg"
+    ],
+    "video": null
   }
 ]
