@@ -2001,17 +2001,7 @@
     "x-1797730365589-hnhnxy",
     "x-1797730941191-xkyzw6"
   ],
-  "queue": [
-    {
-      "text": "🔥 BIG: USDC added $1.1B over the past 30 days, per Token Terminal.",
-      "url": "https://x.com/Cointelegraph/status/2134461394200191050",
-      "images": [
-        "https://pbs.twimg.com/media/HZ8hUzyWIAAJayv.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1797730366151
-    }
-  ],
+  "queue": [],
   "posted": [
     {
       "text": "🇺🇸 JUST IN: Jack Dorsey's Block Inc. agrees to pay $964M to settle DOJ charges over Cash App's anti-money laundering failures.",
@@ -2619,7 +2609,16 @@
       "at": 1797730366151,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/400749267958093?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🔥 BIG: USDC added $1.1B over the past 30 days, per Token Terminal.",
+      "final": "🔥 BIG: USDC added $1.1B over the past 30 days, per Token Terminal.\n\n#Crypto #Stablecoin",
+      "images": [
+        "https://pbs.twimg.com/media/HZ8hUzyWIAAJayv.jpg"
+      ],
+      "at": 1797732137563,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797730366151
+  "lastPostAt": 1797732137563
 }
