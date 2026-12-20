@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797571958126-fyn4oq",
-    "source": "x",
-    "ts": "2026-12-18T05:32:38.126Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-18T05:29:00.000Z",
-    "reason": "Kaspa is issuing its own stablecoin backed by $KAS token.",
-    "text": "Kaspa is 3.2 Million $KAS Away From Its Own Stablecoin.\n\n@KaspaDollar has raised 1,789,388 $KAS out of its target 5,000,000.\n\nOnce the funding goal is complete, it will issue a USD-based stablecoin on @kaspaunchained, itself backed by the $KAS token.",
-    "url": "https://x.com/BSCNews/status/2133796650653286889",
-    "images": [
-      "https://pbs.twimg.com/media/HZwIuMGWoAAWkOP.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797571963106-x2vc6k",
-    "source": "x",
-    "ts": "2026-12-18T05:32:43.106Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-18T05:21:18.000Z",
-    "reason": "No notable crypto-related move or news in the tweet.",
-    "text": "Tesla has added snow in Reality View with Santa Mode in FSD V15.1.3.\n\nOptimus also sits on the back of the sleigh and points in the direction you're signaling to turn, the arrows in Reality View are red and green and the sleigh has rocket thrusters.",
-    "url": "https://x.com/elonmusk/status/2133795777302368552"
-  },
-  {
-    "id": "x-1797573187757-zgi7zq",
-    "source": "x",
-    "ts": "2026-12-18T05:53:07.757Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-18T05:52:13.000Z",
-    "reason": "No notable crypto-related event or data point.",
-    "text": "🚨 This is really scary.\n\nA San Francisco startup tested OpenAI's GPT-6.3 Astra on videos filmed from behind an iPhone to see if it could crack the passcode.\n\nThe AI cracked the 4-digit PIN in 4 out of 5 tests by tracking subtle thumb movements alone, even with the screen",
-    "url": "https://x.com/coinbureau/status/2133802496632234379"
-  },
-  {
     "id": "x-1797573190980-qkx234",
     "source": "x",
     "ts": "2026-12-18T05:53:10.980Z",
@@ -7721,5 +7677,53 @@
     "reason": "No notable move in the crypto market referenced.",
     "text": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. \n\nIt’s like Tesla FSD:\n\nWe don’t need another million easy examples where the AI/SI gets everything right.\n\nWhat we need to improve Grok Bot are cases",
     "url": "https://x.com/elonmusk/status/2134671113447731499"
+  },
+  {
+    "id": "x-1797782531341-jz2who",
+    "source": "x",
+    "ts": "2026-12-20T16:02:11.341Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-20T16:01:08.000Z",
+    "reason": "Notable legal and custody change involving crypto, especially Bitcoin.",
+    "text": "🇧🇷 TODAY: A Rio court told the wife of the \"Bitcoin Pharaoh\" to hand over every unfrozen wallet's private keys and seed phrases within 30 days.\n\nDo it, and she gets out of custody.",
+    "url": "https://x.com/Cointelegraph/status/2134680507333943544",
+    "images": [
+      "https://pbs.twimg.com/media/HZ_omlUWIAEKU5m.png",
+      "https://pbs.twimg.com/media/HZ_om5aXwAAL_nm.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797782533906-hqkaw3",
+    "source": "x",
+    "ts": "2026-12-20T16:02:13.906Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-20T16:01:00.000Z",
+    "reason": "No notable move in Bitcoin's price or significant news event mentioned.",
+    "text": "Michael Saylor: Bitcoin Needs No Rushed Post-Quantum Upgrade as \"Satoshi's Armor\" Holds\n\nMichael Saylor argued in a new article that Satoshi Nakamoto's ~1.1 million BTC, worth about $50 billion across 21,954 public keys, has remained unbroken for nearly 18 years, serving as",
+    "url": "https://x.com/WuBlockchain/status/2134680474912236026"
+  },
+  {
+    "id": "x-1797782536488-1iq0dv",
+    "source": "x",
+    "ts": "2026-12-20T16:02:16.488Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-20T15:49:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "So who actually used @dfinity's Internet Computer...?\n\nWe took a closer look at the $ICP community:",
+    "url": "https://x.com/BSCNews/status/2134677455096918488",
+    "images": [],
+    "video": null
   }
 ]
