@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797549144160-ni8wfa",
-    "source": "x",
-    "ts": "2026-12-17T23:12:24.160Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-17T23:05:00.000Z",
-    "reason": "Bitcoin miner sale for a significant amount and large BTC holding change",
-    "text": "JUST IN: Bitcoin miner CleanSpark (@CleanSpark_Inc) has sold 7,442 $BTC for $372M since September to fund Texas data centers. It now holds 7,543.",
-    "url": "https://x.com/BSCNews/status/2133700014463734260",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797549147983-ohnhjp",
     "source": "x",
     "ts": "2026-12-17T23:12:27.983Z",
@@ -7733,5 +7717,23 @@
     "reason": "No notable move in ETH price.",
     "text": "🤖 NEW: Robinhood now lets ChatGPT and Grok trade for you, and Grok users can switch off the approval step.\n\nOver 250,000 customers have opened AI trading accounts since May.",
     "url": "https://x.com/Cointelegraph/status/2134522582825152815"
+  },
+  {
+    "id": "x-1797745950546-pjlfqn",
+    "source": "x",
+    "ts": "2026-12-20T05:52:30.546Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-20T05:42:00.000Z",
+    "reason": "Notable institutional adoption and innovation in the stablecoin space.",
+    "text": "Canton Now Offers Native $USDC.\n\nA brand-new native version of @Circle's @USDC stablecoin is now live on @CantonNetwork mainnet.\n\nIt replaces an effectively wrapped version in the form of USDCx, and should give institutions additional confidence when it comes to building on and",
+    "url": "https://x.com/BSCNews/status/2134524698142953690",
+    "images": [
+      "https://pbs.twimg.com/media/HZ5Uu6VWIAAI5GV.jpg"
+    ],
+    "video": null
   }
 ]
