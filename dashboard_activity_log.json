@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797595326109-3jyw8q",
-    "source": "x",
-    "ts": "2026-12-18T12:02:06.109Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-18T12:00:03.000Z",
-    "reason": "No notable move in price or significant development.",
-    "text": "Old way: convert to crypto, then to another currency 😮‍💨\nBinance way: fiat to fiat in one step ⚡\n\nBinance Pay makes it easy.\n\n👉",
-    "url": "https://x.com/binance/status/2133895061985476823"
-  },
-  {
     "id": "x-1797595947922-wr0uv8",
     "source": "x",
     "ts": "2026-12-18T12:12:27.922Z",
@@ -7687,6 +7674,22 @@
       "https://pbs.twimg.com/media/HaAdfPhboAAQFQr.jpg",
       "https://pbs.twimg.com/media/HaAdm3yaQAA_9YO.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797808324555-fkmfs5",
+    "source": "x",
+    "ts": "2026-12-20T23:12:04.555Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-20T23:10:00.000Z",
+    "reason": "Exploit could affect thousands of Bitcoin addresses.",
+    "text": "🚨 NOW: A @Ledger bug could expose the private keys of anyone who reused a Bitcoin Taproot address. Galaxy Research estimates about 1,211 $BTC across 52,000 addresses could be at risk. Ledger patched it in November, but devices don't update on their own.",
+    "url": "https://x.com/BSCNews/status/2134788435827118401",
+    "images": [],
     "video": null
   }
 ]
