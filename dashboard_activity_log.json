@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797588789513-ck24uh",
-    "source": "x",
-    "ts": "2026-12-18T10:13:09.513Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-18T10:06:00.000Z",
-    "reason": "Notable regulatory/institutional move with potential real-world impact.",
-    "text": "🚨JUST IN: @Mysten_Labs ($SUI) co-founder @EmanAbio is building bank accounts with FDIC-style insurance for AI agents",
-    "url": "https://x.com/BSCNews/status/2133866360174440596",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797588792139-pfhdkp",
-    "source": "x",
-    "ts": "2026-12-18T10:13:12.139Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-18T10:04:10.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "If Satoshi joined X today, what would their first post be?",
-    "url": "https://x.com/binance/status/2133865898062610942"
-  },
-  {
     "id": "x-1797589368824-or98vv",
     "source": "x",
     "ts": "2026-12-18T10:22:48.824Z",
@@ -7698,5 +7669,36 @@
       "https://pbs.twimg.com/media/HZ_07VUagAAsz55.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797793938785-x0emd9",
+    "source": "x",
+    "ts": "2026-12-20T19:12:18.785Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-20T19:09:00.000Z",
+    "reason": "Significant institutional selling by Blackrock and Grayscale",
+    "text": "Blackrock and Other ETF Issuers Sold $902.33M Worth of Bitcoin.\n\n@Blackrock and other ETF issuers like @Grayscale collectively sold -$902.33M worth of $BTC this week on behalf of clients.\n\nThey have sold $1.71B worth of $BTC in December already.",
+    "url": "https://x.com/BSCNews/status/2134727786199736428",
+    "images": [
+      "https://pbs.twimg.com/media/HZ-HEtUW0AAni45.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797793942492-yjd7u3",
+    "source": "x",
+    "ts": "2026-12-20T19:12:22.492Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-20T19:08:42.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "JUST IN: Adam Back says he thinks Satoshi Nakamoto will move his Bitcoin 👀\n\n“i think he'll move them :) let's see...”",
+    "url": "https://x.com/BitcoinMagazine/status/2134727710341484565"
   }
 ]
