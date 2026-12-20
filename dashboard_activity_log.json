@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797575524456-zepzmy",
-    "source": "x",
-    "ts": "2026-12-18T06:32:04.456Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-18T06:30:15.000Z",
-    "reason": "No specific actionable news, misleading sentiment analysis.",
-    "text": "⚡ INSIGHT: North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.\n\nAsia Express this week:",
-    "url": "https://x.com/Cointelegraph/status/2133812064405623215",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797576233751-m4augk",
-    "source": "x",
-    "ts": "2026-12-18T06:43:53.751Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-18T06:36:00.000Z",
-    "reason": "No notable news, just a highlight of lesser-known players.",
-    "text": "🇳🇬Nigeria's Most Important Crypto Players\n\nThough platforms like @Binance and @blockchain are getting involved in the region...\n\n... we've highlight 6 lesser-known platforms and players that have helped make Nigeria the #3 crypto country in the entire world.\n\n@QuidaxGlobal",
-    "url": "https://x.com/BSCNews/status/2133813511860199819",
-    "images": [
-      "https://pbs.twimg.com/media/HZvW5RvWwAADLjN.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797577438806-jkq3e3",
     "source": "x",
     "ts": "2026-12-18T07:03:58.806Z",
@@ -7719,5 +7685,31 @@
     "reason": "No notable crypto-related news in the tweet.",
     "text": "Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, rather than broadly learning from every user interaction.\n\nHe compares the approach to Tesla FSD training, where rare mistakes provide more valuable learning",
     "url": "https://x.com/elonmusk/status/2134683397276516747"
+  },
+  {
+    "id": "x-1797784352784-yp6be0",
+    "source": "x",
+    "ts": "2026-12-20T16:32:32.784Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-20T16:30:12.000Z",
+    "reason": "No notable move, the tweet is about Microsoft CEO warning but no specific concrete price or event is mentioned.",
+    "text": "🚨JUST IN: Microsoft ($MSFT) CEO Satya Nadella warns AI is creating cybersecurity threats faster than they can be fixed.\n\n“Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state.”\n\nNadella warns",
+    "url": "https://x.com/coinbureau/status/2134687823391498515"
+  },
+  {
+    "id": "x-1797784357093-ytn5lf",
+    "source": "x",
+    "ts": "2026-12-20T16:32:37.093Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-20T16:28:00.000Z",
+    "reason": "No notable move, price is not news just because a number is stated.",
+    "text": "MARKETS: Price of Gold has collapsed -35% since reaching all-time highs in January.",
+    "url": "https://x.com/BSCNews/status/2134687269600604542"
   }
 ]
