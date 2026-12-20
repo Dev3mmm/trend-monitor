@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1796610177044-2p9cp5",
-    "x-1796610180243-0sdb25",
     "x-1796611338817-rtpwwl",
     "x-1796611958405-g0p9vr",
     "x-1796612537494-wv80lz",
@@ -1999,20 +1997,23 @@
     "x-1797757940417-0784ph",
     "x-1797759132907-wp8etc",
     "x-1797760352911-1qdpy2",
-    "x-1797760495954-ouonnh"
+    "x-1797760495954-ouonnh",
+    "x-1797760968930-8sxf96",
+    "x-1797760973611-y1watd"
   ],
-  "queue": [],
-  "posted": [
+  "queue": [
     {
-      "text": "⚡️ UPDATE: Ethereum is on track for its worst Q4 on record, down 46.7% so far this quarter.",
-      "final": "⚡️ UPDATE: Ethereum is on track for its worst Q4 on record, down 46.7% so far this quarter.\n\n#Ethereum $ETH",
+      "text": "⚠️ ALERT: Gala Games hacked for $4.5 MILLION as the attacker minted nearly 188 BILLION $GALA and dumped 157 BILLION for just $13,400.\n\n$GALA crashed 22% within minutes and now trades 99.9% below its 2021 all-time high.\n\nIt's Gala's 2nd hack of 2026, after an attacker drained",
+      "url": "https://x.com/coinbureau/status/2134588367845347676",
       "images": [
-        "https://pbs.twimg.com/media/HZzpbtKXcAAeJC5.png"
+        "https://pbs.twimg.com/media/HZ-QwONawAAk3lj.png",
+        "https://pbs.twimg.com/media/HZ-QydSbwAAHfUn.png"
       ],
-      "at": 1797588138528,
-      "status": "posted",
-      "link": "https://app.binance.com/uni-qr/cpos/400166688369687?r=XAQZ06ZX&l=en"
-    },
+      "video": null,
+      "enqueuedAt": 1797760974200
+    }
+  ],
+  "posted": [
     {
       "text": "⚡️ NEW: Forward Industries, the world's largest Solana treasury firm, has reported a preliminary $548M net loss for fiscal 2026.",
       "final": "⚡️ NEW: Forward Industries, the world's largest Solana treasury firm, has reported a preliminary $548M net loss for fiscal 2026.\n\n#Solana $SOL",
@@ -2545,7 +2546,16 @@
       "at": 1797757940926,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/400862262535824?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "US spot XRP ETFs recorded no net flow on seven of the eight trading days to Dec 18. December's net flow is -$36.12M, and fund trading fell to $10.98M that day from $95.05M on Dec 7.",
+      "final": "US spot XRP ETFs recorded no net flow on seven of the eight trading days to Dec 18. December's net flow is -$36.12M, and fund trading fell to $10.98M that day from $95.05M on Dec 7.\n\n#XRP $XRP #ETF",
+      "images": [
+        "https://pbs.twimg.com/media/HZ-WXkNXgAAQ8vu.png"
+      ],
+      "at": 1797760974200,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797757940926
+  "lastPostAt": 1797760974200
 }
