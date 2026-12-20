@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1797558762855-by28a5",
-    "source": "x",
-    "ts": "2026-12-18T01:52:42.855Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-18T01:50:00.000Z",
-    "reason": "Specific action on a notable token leading to daily token reduction.",
-    "text": "HUGE: @opentensor has just implemented $TAO burns, removing around 1,000 tokens every single day.\n\nStay in the loop:",
-    "url": "https://x.com/BSCNews/status/2133741537557361012",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797559413957-wfx78u",
-    "source": "x",
-    "ts": "2026-12-18T02:03:33.957Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-18T02:00:23.000Z",
-    "reason": "Notable alert about crypto security threat",
-    "text": "🚨 ALERT: The FBI warns that North Korean hackers ran a fake firm, \"CITA Lab,\" to lure crypto DevOps staff with job offers and malware-laced code tests.\n\nNever clone or run code from an unverified recruiter, especially on a work device.",
-    "url": "https://x.com/Cointelegraph/status/2133744152005251165",
-    "images": [
-      "https://pbs.twimg.com/media/HZyU_lOXUAAnVF5.jpg",
-      "https://pbs.twimg.com/media/HZyU_yZWsAA8Lui.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797559417667-iwu7j5",
-    "source": "x",
-    "ts": "2026-12-18T02:03:37.668Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-18T02:00:02.000Z",
-    "reason": "No notable crypto-related event or use of crypto mentioned.",
-    "text": "🚨Trump vs the Fed is happening AGAIN.\n\nIn January, Trump said Kevin Warsh \"will never let you down\" and would \"go down as one of the GREAT Fed Chairmen, maybe the best.\"\n\nInstead, with Warsh in charge, the Fed raised rates in September for the first time since 2023, then again",
-    "url": "https://x.com/coinbureau/status/2133744064227094556"
-  },
-  {
     "id": "x-1797559420255-sng9fp",
     "source": "x",
     "ts": "2026-12-18T02:03:40.255Z",
@@ -7728,5 +7680,49 @@
     "url": "https://x.com/BSCNews/status/2134620832207077530",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797769932153-4c1whm",
+    "source": "x",
+    "ts": "2026-12-20T12:32:12.153Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-20T12:30:45.000Z",
+    "reason": "Market performance data is provided by Bloomberg and does not constitute news or analysis.",
+    "text": "📉 MARKETS: The median US crypto stock is down nearly 45% this year, while the S&amp;P 500 is up 6.7%, per Bloomberg.\n\nCoinbase is down 59%, Circle 43%, and Strategy over 60%, wiping out all its gains since Trump's election.",
+    "url": "https://x.com/Cointelegraph/status/2134627566124208160",
+    "images": [
+      "https://pbs.twimg.com/media/HZ-4c_TXYAABqu4.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797769935274-hw10rh",
+    "source": "x",
+    "ts": "2026-12-20T12:32:15.274Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-20T12:30:00.000Z",
+    "reason": "No notable crypto-related news mentioned.",
+    "text": "🚨 Nvidia and Anthropic are moving in OPPOSITE directions on AI.\n\nNvidia is going OPEN:\n\nIt plans to spend $26 BILLION over five years building open AI models, per Wired.\n\nNemotron 4 Super, its next open frontier model, lands in early 2027.\n\nIt will release both base and fully",
+    "url": "https://x.com/coinbureau/status/2134627374809673885"
+  },
+  {
+    "id": "x-1797769939043-rbbuad",
+    "source": "x",
+    "ts": "2026-12-20T12:32:19.043Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-20T12:29:00.000Z",
+    "reason": "No notable move in price, $1B gain within the recent range.",
+    "text": "The $XRP Ledger Adds $1 BILLION RWAs in One Month.\n\n@Ripple's $XRP Ledger has added a staggering $1B worth of tokenised RWAs to its chain in the last 30-days.\n\nThis works to a +54% gain in the period, outpacing growth from every other chain, including majors like @Ethereum and",
+    "url": "https://x.com/BSCNews/status/2134627123105300837"
   }
 ]
