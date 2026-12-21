@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1797708787043-be2s6d",
-    "source": "x",
-    "ts": "2026-12-19T19:33:07.043Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-19T19:25:00.000Z",
-    "reason": "Coinbase denial contradicted by breach exposure.",
-    "text": "UPDATE: @coinbase ($COIN) says it was NOT hacked. ID-check vendor Au10tix was breached, exposing data on a small group of Coinbase users, and Coinbase has cut ties with it.",
-    "url": "https://x.com/BSCNews/status/2134369424937463901",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797709337298-5ss7ay",
-    "source": "x",
-    "ts": "2026-12-19T19:42:17.298Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-19T19:27:17.000Z",
-    "reason": "Exploit and DeFi hack details revealed.",
-    "text": "Today's BSCN Debrief: about 829M $VELO drained from a third-party bridge account and dumped for roughly $372K.\n\nAlso inside: 3.5B $GALA minted in a second bridge hack, @coinbase maintenance, and an IRS staking tax break.\n\nDetails here:",
-    "url": "https://x.com/BSCNews/status/2134373022337466561",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797710524945-c17xs4",
-    "source": "x",
-    "ts": "2026-12-19T20:02:04.945Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T19:59:47.000Z",
-    "reason": "Space mining of Bitcoin by satellites is a novel and speculative development.",
-    "text": "⚡️NEW: Your next Bitcoin could one day be mined in SPACE.\n\nInventor Nickolas Moran's US patent application lays out solar-powered satellites that would mine Bitcoin from orbit on up to 25 kilowatts each.\n\nEach would run radiation-hardened miners on par with a Bitmain Antminer S21",
-    "url": "https://x.com/coinbureau/status/2134378177665659264",
-    "images": [
-      "https://pbs.twimg.com/media/HZ7Vg6-boAE7AoW.jpg",
-      "https://pbs.twimg.com/media/HZ7ViuvbwAAIHbl.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797711138634-msqtoi",
     "source": "x",
     "ts": "2026-12-19T20:12:18.634Z",
@@ -7718,5 +7667,47 @@
     "url": "https://x.com/BSCNews/status/2135146293978857879",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797894747891-wg5nsg",
+    "source": "x",
+    "ts": "2026-12-21T23:12:27.891Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-21T23:08:14.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "这些都是我个人看板的数据，当然主要看的还是引用的那篇。\n\n未来所有的代码都会逐渐在订阅区开源的。",
+    "url": "https://x.com/PhyrexNi/status/2135151262190739530"
+  },
+  {
+    "id": "x-1797894751893-tzcvsa",
+    "source": "x",
+    "ts": "2026-12-21T23:12:31.893Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T23:10:00.000Z",
+    "reason": "Notable institutional futures listing with major tech and semiconductor companies.",
+    "text": "JUST IN: Binance (@binance) is listing 24/7 perpetual futures on Intel, Micron, $NVDA and SK hynix, with up to 20x leverage.",
+    "url": "https://x.com/BSCNews/status/2135150823734947880",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797894755734-ab4ylj",
+    "source": "x",
+    "ts": "2026-12-21T23:12:35.735Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-21T22:59:12.000Z",
+    "reason": "No notable move in token pricing or significant news related to crypto.",
+    "text": "这个页面是我个人看的，目前我接受订阅区的小伙伴找我自定义开发一些数据，只要不需要我动用服务器的全部都免费，基本上数据精度都能控制在 1 分钟以内，不需要任何第三方数据依赖，明年开始，订阅费要涨价了。\n\n以前总是想不好能给订阅区的小伙伴提供什么福利，现在有了 AI",
+    "url": "https://x.com/PhyrexNi/status/2135150382171271572"
   }
 ]
