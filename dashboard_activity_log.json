@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1797595953654-t43gz8",
-    "source": "x",
-    "ts": "2026-12-18T12:12:33.654Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-18T12:02:17.000Z",
-    "reason": "No notable move in crypto prices or events.",
-    "text": "When was the last time you checked your account security?\n\n🔑 Enable passkeys or security keys\n🛡️ Set an anti-phishing code\n🔒 Whitelist withdrawal addresses\n📱 Review connected devices\n\nAnd remember: never share your passwords or 2FA codes.\nMake security a habit.",
-    "url": "https://x.com/binance/status/2133895625200517210"
-  },
-  {
-    "id": "x-1797596528175-91pzue",
-    "source": "x",
-    "ts": "2026-12-18T12:22:08.175Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-18T12:20:00.000Z",
-    "reason": "New token reward pool for a stablecoin on a popular derivatives platform.",
-    "text": "LATEST: @worldlibertyfi stablecoin $USD1 gets a new 500,000 token reward pool on @Bybit_Official",
-    "url": "https://x.com/BSCNews/status/2133900082403529136",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797596531318-5kdv9l",
-    "source": "x",
-    "ts": "2026-12-18T12:22:11.318Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-18T12:14:26.000Z",
-    "reason": "Significant legal settlement involving a high-profile crypto figure.",
-    "text": "⚡️ UPDATE: World Liberty Financial agrees to cover $36,523 in legal costs for Justin Sun and his fellow plaintiffs.\n\nBoth sides have asked the court to dismiss the federal lawsuit.",
-    "url": "https://x.com/Cointelegraph/status/2133898683313692853",
-    "images": [
-      "https://pbs.twimg.com/media/HZ0hikMWMAMeCx3.png",
-      "https://pbs.twimg.com/media/HZ0hiynWoAAazdg.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797597159415-cxkw1n",
     "source": "x",
     "ts": "2026-12-18T12:32:39.416Z",
@@ -7688,5 +7640,47 @@
     "reason": "Noise: Generic news with no specific crypto-related impact.",
     "text": "🚨WAR: Russian Army to Grow to 2.5 MILLION Soldiers\n\nRussia's President Putin has signed a decree increasing the strength of Russia's armed forces to 2,443,830.\n\nThis is the 5th time he has decreed an increase in 2026.\n\nThe ongoing war in Ukraine has hit the Russia military HARD.",
     "url": "https://x.com/BSCNews/status/2134794727547351471"
+  },
+  {
+    "id": "x-1797811386018-ful61b",
+    "source": "x",
+    "ts": "2026-12-21T00:03:06.018Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T00:00:08.000Z",
+    "reason": "No notable move or concrete event is described.",
+    "text": "🚨 INSIGHT: It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. \n\nHodler’s Digest 2026 year in review.",
+    "url": "https://x.com/Cointelegraph/status/2134801053807718680"
+  },
+  {
+    "id": "x-1797811389499-dmdl5n",
+    "source": "x",
+    "ts": "2026-12-21T00:03:09.499Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T00:00:01.000Z",
+    "reason": "No notable move or specific, verifiable event.",
+    "text": "Cathie Wood Admits Underestimating Quantum Risk, Some Crypto Stocks Should Have Been Halved\n\nOn December 17, 2026, Cathie Wood @CathieDWood, founder of ARK Invest, said on ARK's FYI podcast that her team had long viewed quantum computing as a risk and that the rapid pace of AI",
+    "url": "https://x.com/WuBlockchain/status/2134801024368197964"
+  },
+  {
+    "id": "x-1797811393743-x47m32",
+    "source": "x",
+    "ts": "2026-12-21T00:03:13.743Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-20T23:55:00.000Z",
+    "reason": "Price increase is well outside the recent range, indicating a significant move.",
+    "text": "UPDATE: @Starknet ($STRK) is up 83% in a month and still climbing. It's up 19% today and 41% this week, as traders pile into the quantum-resistance narrative.",
+    "url": "https://x.com/BSCNews/status/2134799760489849234",
+    "images": [],
+    "video": null
   }
 ]
