@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797630749882-ovv9z6",
-    "source": "x",
-    "ts": "2026-12-18T21:52:29.882Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-18T21:37:35.000Z",
-    "reason": "Tweet is unrelated to crypto or blockchain technology.",
-    "text": "Driving next to a lake at sunset with Tesla’s new snowy Santa Mode in FSD V15.1.3",
-    "url": "https://x.com/elonmusk/status/2134042563917037956"
-  },
-  {
-    "id": "x-1797630754721-vuwvnx",
-    "source": "x",
-    "ts": "2026-12-18T21:52:34.721Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-18T21:46:00.000Z",
-    "reason": "Specific and notable regulatory move affecting the crypto sector.",
-    "text": "Nigerian Police to help regulate crypto in the country...?!\n\nNigeria's President has just made some HUGE moves when it comes to who holds power over the blockchain sector.\n\nRead now:",
-    "url": "https://x.com/BSCNews/status/2134042520980201671",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797630759429-i7i6qh",
     "source": "x",
     "ts": "2026-12-18T21:52:39.429Z",
@@ -7685,5 +7656,39 @@
     "reason": "No notable financial data or price movement mentioned.",
     "text": "Gold and Bitcoin both fell hard in 2026.\n\nBut investors treated them VERY differently.\n\nGold: -14%\nGold ETFs: +$40 BILLION in INFLOWS\n\nBitcoin: -45%\nBitcoin ETFs: -$7 BILLION in OUTFLOWS\n\nSame storm. \n\nHowever, one got bought, the other got sold.\n\nThat tells you how investors see",
     "url": "https://x.com/coinbureau/status/2134992490621182150"
+  },
+  {
+    "id": "x-1797857530753-k3817k",
+    "source": "x",
+    "ts": "2026-12-21T12:52:10.753Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T12:49:30.000Z",
+    "reason": "Notable regulatory move affecting crypto markets.",
+    "text": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
+    "url": "https://x.com/DecryptMedia/status/2134994669561958506",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797857536712-482tk1",
+    "source": "x",
+    "ts": "2026-12-21T12:52:16.712Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-21T12:47:00.000Z",
+    "reason": "Notable use of a token with a specific burn rate and institutional participation.",
+    "text": "Canton Network's Burn Covers 77% of Newly Minted Reward Coins\n\nThe $CC burn on @CantonNetwork reached that level in the five weeks to Dec 10, after a vote capped app rewards. In Q3 it was 69%, per @AleaResearch.\n\nThree onchain exchanges, Temple, Kora and Cantex, burned 56.5% of",
+    "url": "https://x.com/BSCNews/status/2134994040961614192",
+    "images": [
+      "https://pbs.twimg.com/media/HaDyI-ZWcAA4p3i.jpg"
+    ],
+    "video": null
   }
 ]
