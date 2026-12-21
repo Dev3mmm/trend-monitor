@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797681732416-naeivr",
-    "source": "x",
-    "ts": "2026-12-19T12:02:12.416Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-19T11:56:00.000Z",
-    "reason": "Chainlink team sells a significant amount of LINK tokens, potentially for sale.",
-    "text": "🚨Chainlink Team Sells 4 MILLION $LINK?!\n\nPer OnchainLens, the @chainlink team has sent some 4 million $LINK, worth around $31 million, to @Coinbase, \"likely for sale\".\n\nThat team wallet still holds more than $200 million worth of the token.",
-    "url": "https://x.com/BSCNews/status/2134256430395912574",
-    "images": [
-      "https://pbs.twimg.com/media/HZ48Qz2XIAAz2H7.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797682902440-5vftkm",
-    "source": "x",
-    "ts": "2026-12-19T12:21:42.440Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-19T12:16:00.000Z",
-    "reason": "Notable loss by a major crypto institution.",
-    "text": "🚨RWAS: @StellarOrg has lost -$108.3 MILLION worth of tokenised RWAs in the last month.",
-    "url": "https://x.com/BSCNews/status/2134261463787434089",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797682904636-zt1ahf",
     "source": "x",
     "ts": "2026-12-19T12:21:44.636Z",
@@ -7749,5 +7715,44 @@
       "https://pbs.twimg.com/media/HaFd2cRWoAAKx1h.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797881524529-j98axr",
+    "source": "x",
+    "ts": "2026-12-21T19:32:04.529Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-21T19:23:00.000Z",
+    "reason": "Notable stablecoin launch and funding.",
+    "text": "🚨Kaspa's First Stablecoin Now 45% Funded.\n\n@KaspaDollar has raised more than 2.2M $KAS out of its target 5M.\n\nIf successful, the @kaspaunchained ecosystem will receive its first native stabelcoin, settled on the Kaspa base layer itself.",
+    "url": "https://x.com/BSCNews/status/2135093697301676337",
+    "images": [
+      "https://pbs.twimg.com/media/HaEP4rSXUAAU7iI.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797881529056-3jyzik",
+    "source": "x",
+    "ts": "2026-12-21T19:32:09.056Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 99,
+    "originTimestamp": "2026-12-21T17:53:08.000Z",
+    "reason": "Crypto developer and expert Carl Dong expresses confidence in P-521 curve, dismissing the NSA backdoor theory.",
+    "text": "Is P-521 an NSA backdoor curve? Carl Dong says that's highly unlikely.\n\nThe former Bitcoin Core developer and Obscura VPN CEO on why he trusts it 👇\n\n\"Nobody knows a public method to make a curve with a backdoor.\"\n\n\"The confidence, at least I have in P-521 is very strong.\"",
+    "url": "https://x.com/BitcoinMagazine/status/2135093431403970978",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135036007288320000/vid/avc1/1280x720/Nyb01EPJJG22aVNm.mp4?tag=29",
+      "duration": 95,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135036007288320000/img/ttxjkQEjGgP1RAWY.jpg"
+    }
   }
 ]
