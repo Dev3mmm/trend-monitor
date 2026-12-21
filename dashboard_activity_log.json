@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797684784710-lwk3hv",
-    "source": "x",
-    "ts": "2026-12-19T12:53:04.710Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-19T12:43:00.000Z",
-    "reason": "Coinbase's planned system outage at a specific time and date could impact users.",
-    "text": "🚨TODAY: @Coinbase will go offline today at around 7am Pacific Time.",
-    "url": "https://x.com/BSCNews/status/2134268258408689712",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797685329042-2yk3q5",
-    "source": "x",
-    "ts": "2026-12-19T13:02:09.042Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T13:01:00.000Z",
-    "reason": "No notable move in ETH; price is within its recent range.",
-    "text": "ICYMI: @Fetch_ai $FET might have just secured the world's biggest hype man in the form of @Tyson_Fury.\n\nCatch up now:",
-    "url": "https://x.com/BSCNews/status/2134272788693209224"
-  },
-  {
-    "id": "x-1797685333549-n9vksc",
-    "source": "x",
-    "ts": "2026-12-19T13:02:13.549Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T13:00:04.000Z",
-    "reason": "No notable crypto-related news mentioned.",
-    "text": "🚨BREAKING: The head of the FAA is pushing to let AI take over some duties currently performed by human air traffic controllers, per NYT.\n\nFAA officials are reportedly considering allowing AI to direct aircraft at high altitudes, with human controllers serving only in a \"control",
-    "url": "https://x.com/coinbureau/status/2134272553573306596"
-  },
-  {
     "id": "x-1797685338682-t2izu5",
     "source": "x",
     "ts": "2026-12-19T13:02:18.682Z",
@@ -7750,6 +7708,61 @@
     "text": "🇺🇸 JUST IN: U.S. Congress passes bipartisan legislation banning prediction market bets on deaths, assassinations and wars, sending the bill to President Trump for approval.",
     "url": "https://x.com/Cointelegraph/status/2135098936964604070",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797883368467-4tjv22",
+    "source": "x",
+    "ts": "2026-12-21T20:02:48.467Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-21T20:01:07.000Z",
+    "reason": "Notable institutional adoption and integration of USDC in crypto futures market.",
+    "text": "🔥 TODAY: ICE Futures US now allows eligible members to accept Circle’s USDC as customer margin for crypto futures.",
+    "url": "https://x.com/Cointelegraph/status/2135103288894693599",
+    "images": [
+      "https://pbs.twimg.com/media/HaFpHtWXsAAGyzw.jpg",
+      "https://pbs.twimg.com/media/HaFpH9KWUAAAqm4.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797883371256-o6sijg",
+    "source": "x",
+    "ts": "2026-12-21T20:02:51.256Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T20:00:01.000Z",
+    "reason": "Specific blockchain update with security improvement.",
+    "text": "🔥 UPDATE: BNB Chain's Hooke hardfork goes live on BSC Testnet with post-quantum signature verification.",
+    "url": "https://x.com/Cointelegraph/status/2135103014092550579",
+    "images": [
+      "https://pbs.twimg.com/media/HaEM3Eja8AAyUmy.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797883374916-rjp697",
+    "source": "x",
+    "ts": "2026-12-21T20:02:54.916Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-21T19:58:00.000Z",
+    "reason": "Notable price and investment move in a crypto-related stock.",
+    "text": "🚨 NOW: Strategy (@Strategy) bought 1,500 $BTC last week at $45,551 each, but spent nearly 5x as much, $328M, buying back its own STRC preferred stock.",
+    "url": "https://x.com/BSCNews/status/2135102505382187081",
+    "images": [
+      "https://pbs.twimg.com/media/HaFS3WEWwAAXHB2.jpg"
+    ],
     "video": null
   }
 ]
