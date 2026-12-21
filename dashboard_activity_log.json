@@ -1,68 +1,5 @@
 [
   {
-    "id": "x-1797646766525-v1gsb7",
-    "source": "x",
-    "ts": "2026-12-19T02:19:26.525Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T02:18:00.000Z",
-    "reason": "On-chain activity milestone with specific transaction count",
-    "text": "🚨ONCHAIN: @Algorand has processed 500,000+ transactions for four consecutive days.",
-    "url": "https://x.com/BSCNews/status/2134110971840901275",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797647551980-wq4rcm",
-    "source": "x",
-    "ts": "2026-12-19T02:32:31.980Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T02:30:25.000Z",
-    "reason": "New quantum-resistant security feature for Bittensor token.",
-    "text": "⚡ NEW: Bittensor just went quantum-resistant, with a kill switch that shuts off old signatures in under five minutes.",
-    "url": "https://x.com/Cointelegraph/status/2134114098040209712",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797648138295-ip371f",
-    "source": "x",
-    "ts": "2026-12-19T02:42:18.295Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T02:40:00.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🇺🇸 Trump says he doesn't want AI guardrails unless China does them too.\n\nReporter: \"Even if Congress passes something?\"\n\nTrump: \"We have guardrails, automatic guardrails. It's called the DOJ.\"",
-    "url": "https://x.com/coinbureau/status/2134116508209152232"
-  },
-  {
-    "id": "x-1797648142313-aikfkx",
-    "source": "x",
-    "ts": "2026-12-19T02:42:22.313Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-19T02:39:00.000Z",
-    "reason": "No notable move as the price is within the recent range.",
-    "text": "Litecoin's Smart Contract Ecosystem is Getting Close...\n\n@LitecoinVM's sole mission is to bring smart contracts and real apps to the @Litecoin L1, and its Liteforge testnet already boasts some impressive stats:\n\n(1) ~800M completed transactions.\n(2) &gt;22.8M active addresses.\n(3)",
-    "url": "https://x.com/BSCNews/status/2134116257083384222",
-    "images": [
-      "https://pbs.twimg.com/media/HZ1C6_pXIAAFLKs.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797649335851-wdetxa",
     "source": "x",
     "ts": "2026-12-19T03:02:15.851Z",
@@ -7761,6 +7698,75 @@
     "url": "https://x.com/BSCNews/status/2135039590998409524",
     "images": [
       "https://pbs.twimg.com/media/HaEZBSHWQAAitx0.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797868925197-oc3zow",
+    "source": "x",
+    "ts": "2026-12-21T16:02:05.197Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-21T16:01:31.000Z",
+    "reason": "Notable institutionally significant hack recovery and accountability.",
+    "text": "Binance Recovers $20.51M in ETH and ARB Frozen by Arbitrum Following October Hack\n\nAccording to Arkham data, 8,426 ETH and 74.56 million ARB frozen by the Arbitrum Security Council following Binance’s October 29 hack have been returned to a Binance hot wallet via its designated",
+    "url": "https://x.com/WuBlockchain/status/2135042994881654959",
+    "images": [
+      "https://pbs.twimg.com/media/HaEyR5DaUAALxg2.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797868930206-zzqcu3",
+    "source": "x",
+    "ts": "2026-12-21T16:02:10.206Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-21T16:00:57.000Z",
+    "reason": "Coinbase reaching a significant security milestone by making its Bitcoin wallets quantum-resistant.",
+    "text": "JUST IN: Coinbase says 92% of the Bitcoin on its platform is now quantum-resistant, targeting 100% by January 19, 2027 🚀\n\nCSO Jeff Lunglhofer says “100% of our BTC cold wallets now use single-use keys...” 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2135042852736365054",
+    "images": [
+      "https://pbs.twimg.com/media/HaEyKORW0AAEfV1.png",
+      "https://pbs.twimg.com/media/HaEyKOSWYAAqXQj.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797868933803-g1aav0",
+    "source": "x",
+    "ts": "2026-12-21T16:02:13.803Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T16:00:01.000Z",
+    "reason": "No notable crypto-related news or movement mentioned.",
+    "text": "European Commission to Assess Nvidia's Proposed Acquisition of Hugging Face.\n\nThe proposed acquisition does not reach the notification thresholds under the EU Merger Regulation, and Nvidia cannot implement the transaction before obtaining clearance from the Commission.",
+    "url": "https://x.com/DecryptMedia/status/2135042615250960654"
+  },
+  {
+    "id": "x-1797868938495-on33i7",
+    "source": "x",
+    "ts": "2026-12-21T16:02:18.495Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T16:00:00.000Z",
+    "reason": "Notable financial institution shutting down services due to cyberattacks.",
+    "text": "🚨BREAKING: Portugal’s largest bank, Caixa Geral de Depósitos, SHUTS DOWN online banking services following cyberattacks.\n\nThe state-owned bank, with €109.1 BILLION in assets, has temporarily suspended access after days of disruptions.\n\nThe bank says it has found no evidence of",
+    "url": "https://x.com/coinbureau/status/2135042613547769962",
+    "images": [
+      "https://pbs.twimg.com/media/HaEomPVaQAEfBj6.png",
+      "https://pbs.twimg.com/media/HaEouFracAAr58f.png"
     ],
     "video": null
   }
