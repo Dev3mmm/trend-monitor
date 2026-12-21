@@ -2001,20 +2001,7 @@
     "x-1797848590195-yxepfh",
     "x-1797848593108-hdyt81"
   ],
-  "queue": [
-    {
-      "text": "Is Bitcoin dead? 👀\n\n@1inch Co-Founder @deacix answers the question skeptics keep asking.",
-      "url": "https://x.com/Cointelegraph/status/2134957138032111754",
-      "images": [],
-      "video": {
-        "url": "https://video.twimg.com/amplify_video/2134957088073719808/vid/avc1/1280x720/yfB0m6yGP0VcE_rg.mp4?tag=16",
-        "duration": 91,
-        "gif": false,
-        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134957088073719808/img/694ivpacFVElZ6vb.jpg"
-      },
-      "enqueuedAt": 1797848593586
-    }
-  ],
+  "queue": [],
   "posted": [
     {
       "text": "⚡ NEW: Ethereum devs just locked EIP-7851 and EIP-8151 into the Hegotá upgrade, letting accounts permanently retire their old keys.\n\nThat gives existing wallets a path off quantum-vulnerable keys while keeping the same address.\n\nEIP-8151 also blocks contracts from accepting",
@@ -2571,7 +2558,14 @@
       "at": 1797847331109,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/401228360969071?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "Is Bitcoin dead? 👀\n\n@1inch Co-Founder @deacix answers the question skeptics keep asking.",
+      "final": "Is Bitcoin dead? 👀\n @1inch Co-Founder @deacix answers the question skeptics keep asking.\n\n#Bitcoin $BTC",
+      "images": [],
+      "at": 1797849189258,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797847331109
+  "lastPostAt": 1797849189258
 }
