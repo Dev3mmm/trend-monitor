@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1797637946998-exx21n",
-    "source": "x",
-    "ts": "2026-12-18T23:52:26.998Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-18T23:44:55.000Z",
-    "reason": "Regulatory change clearing path for tokenized stocks.",
-    "text": "🚨HUGE: Paul Atkins' SEC officially kills the 2005 Wall Street rule he voted against, clearing the way for tokenized stocks.\n\nRule 611, introduced 21 years ago in 2005, bars venues from filling your US stock order at a worse price than another exchange is showing.\n\nOnce it's",
-    "url": "https://x.com/coinbureau/status/2134072450359185842",
-    "images": [
-      "https://pbs.twimg.com/media/HZ28OPWagAAFnFB.png",
-      "https://pbs.twimg.com/media/HZ2-X4waUAAdItk.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797638586397-1ly2u8",
-    "source": "x",
-    "ts": "2026-12-19T00:03:06.397Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-18T23:57:00.000Z",
-    "reason": "Notified of significant regulatory change affecting crypto staking rewards.",
-    "text": "🚨🇺🇸 BREAKING: The IRS is dropping the 30% U.S. withholding tax on crypto staking rewards paid to foreign investors, including rewards from staking ETFs.",
-    "url": "https://x.com/BSCNews/status/2134075488016752959",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797639125531-79186q",
-    "source": "x",
-    "ts": "2026-12-19T00:12:05.531Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-19T00:05:00.000Z",
-    "reason": "Senate actions could impact global crypto regulation and adoption.",
-    "text": "🇺🇸 NEW: Sen. Lummis (@SenLummis) blames Senate Democrats for killing the CLARITY Act, saying they voted against even debating a bill they helped write.\n\nShe warns another country will now write the rules for crypto while America \"will watch from the sidelines.\"",
-    "url": "https://x.com/BSCNews/status/2134077501794054616",
-    "images": [
-      "https://pbs.twimg.com/media/HZ2qKFKWUAA6xZ-.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797639746039-gsdona",
     "source": "x",
     "ts": "2026-12-19T00:22:26.039Z",
@@ -7716,5 +7663,53 @@
     "reason": "No notable move or specific event, price is within recent range.",
     "text": "🚨️LATEST: @michaelsuttonil says $KAS \"needs more of this\" as he backs the @KaspaDollar stablecoin plan",
     "url": "https://x.com/BSCNews/status/2135004107035259297"
+  },
+  {
+    "id": "x-1797860527787-ndcdta",
+    "source": "x",
+    "ts": "2026-12-21T13:42:07.787Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coinbase 🛡️",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-21T13:29:28.000Z",
+    "reason": "Milestone progress in quantum resistance of Bitcoin wallets.",
+    "text": "An update on progress so far:\n\n92% of Bitcoin stored on Coinbase is now resistant to quantum and other known cryptographic attacks.\n\nWe’re now working to complete the remaining migrations by January 19, 2027.\n\n100% of our BTC cold wallets now use single-use keys and every",
+    "url": "https://x.com/coinbase/status/2135007053869465659",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797860532174-o15fyo",
+    "source": "x",
+    "ts": "2026-12-21T13:42:12.174Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-21T13:37:57.000Z",
+    "reason": "Bitmine reaching a significant percentage of Ethereum's supply is noteworthy.",
+    "text": "🔥 BIG: Bitmine reaches 5% of Ethereum’s supply with 6.12 million ETH after 76 consecutive weeks of buying.",
+    "url": "https://x.com/Cointelegraph/status/2135006865830609107",
+    "images": [
+      "https://pbs.twimg.com/media/HaERRyVasAA82hs.jpg",
+      "https://pbs.twimg.com/media/HaERTQibcAAB21F.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797860535700-ot62bf",
+    "source": "x",
+    "ts": "2026-12-21T13:42:15.700Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-21T13:36:45.000Z",
+    "reason": "No notable move as the price is within the recent range.",
+    "text": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+    "url": "https://x.com/DecryptMedia/status/2135006560837419508"
   }
 ]
