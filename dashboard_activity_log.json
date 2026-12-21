@@ -1,63 +1,5 @@
 [
   {
-    "id": "x-1797640930079-h4uq2o",
-    "source": "x",
-    "ts": "2026-12-19T00:42:10.079Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-19T00:34:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Gold is finding a new home on @BNBChain, the asset expected to see a growing role in $BNB's DeFi ecosystem.\n\nCatch up now:",
-    "url": "https://x.com/BSCNews/status/2134084799581110565",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797641539166-fh9uxf",
-    "source": "x",
-    "ts": "2026-12-19T00:52:19.166Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T00:51:09.000Z",
-    "reason": "No notable move, price is well within the recent trading range.",
-    "text": "🚨BREAKING: Hackers breach the medical records of 2.45 MILLION patients at US lab giant Quest Diagnostics.\n\nQuest is one of the biggest medical lab testing companies in the US, serving 1 in 3 American adults every year.\n\nThe hackers broke into the system doctors use to order",
-    "url": "https://x.com/coinbureau/status/2134089115520168328"
-  },
-  {
-    "id": "x-1797641542700-6ubrmd",
-    "source": "x",
-    "ts": "2026-12-19T00:52:22.700Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T00:50:00.000Z",
-    "reason": "Specific institutional partnership and product launch.",
-    "text": "🚨 NEW: @Binance is launching USDC-settled TradFi perpetuals with @Circle, letting users trade traditional assets 24/7 with $USDC as collateral.\n\nCEO Richard Teng (@_RichardTeng) says TradFi now makes up 35% of Binance's perpetual futures volume.",
-    "url": "https://x.com/BSCNews/status/2134088826163278127",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797643345096-mxy0yq",
-    "source": "x",
-    "ts": "2026-12-19T01:22:25.096Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 116,
-    "originTimestamp": "2026-12-18T23:25:52.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Creator monetization is getting better",
-    "url": "https://x.com/elonmusk/status/2134094308823159053"
-  },
-  {
     "id": "x-1797643351322-tnvemi",
     "source": "x",
     "ts": "2026-12-19T01:22:31.322Z",
@@ -7715,6 +7657,79 @@
     "url": "https://x.com/BSCNews/status/2135008637030383723",
     "images": [
       "https://pbs.twimg.com/media/HaEHQxfXQAA51TG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797861797258-4sv1z1",
+    "source": "x",
+    "ts": "2026-12-21T14:03:17.258Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-21T14:01:43.000Z",
+    "reason": "Strive's purchase of BTC is a notable move involving institutional investment in crypto.",
+    "text": "🔥 UPDATE: Strive buys 40 $BTC for $1.8 million, bringing its total Bitcoin holdings to 44,350 $BTC.",
+    "url": "https://x.com/Cointelegraph/status/2135012843208515621",
+    "images": [
+      "https://pbs.twimg.com/media/HaEW3JjWkAAX38f.jpg",
+      "https://pbs.twimg.com/media/HaEW3Y2XYAAUFZc.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797861800418-n369w2",
+    "source": "x",
+    "ts": "2026-12-21T14:03:20.418Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T14:01:00.000Z",
+    "reason": "Specific event with notable duration for a token lottery.",
+    "text": "🚨️JUST IN: @PancakeFi is retiring its $CAKE lottery after 6 years, with the final draw on December 23",
+    "url": "https://x.com/BSCNews/status/2135012664510136740",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797861803754-m2kgnw",
+    "source": "x",
+    "ts": "2026-12-21T14:03:23.754Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 54,
+    "originTimestamp": "2026-12-21T13:08:31.000Z",
+    "reason": "Coinbase CEO suggests end of speculative phase for crypto",
+    "text": "🚨HOT TAKE: Coinbase CEO Brian Armstrong says crypto’s speculative token era is OVER.\n\n“Most crypto tokens were noise and speculation. That phase is over.”\n\nArmstrong says Bitcoin, stablecoins, 24/7 tokenized stocks, instant DeFi lending and AI-powered money management are what",
+    "url": "https://x.com/coinbureau/status/2135012430933541026",
+    "images": [
+      "https://pbs.twimg.com/media/HaEOLmRbsAE6asN.png",
+      "https://pbs.twimg.com/media/HaEON0VbkAA4Tr_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797861806903-hk0nhp",
+    "source": "x",
+    "ts": "2026-12-21T14:03:26.903Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T14:00:03.000Z",
+    "reason": "Strive's significant Bitcoin purchase is a notable use of crypto.",
+    "text": "🔥 UPDATE: Strive buys 40 $BTC for $1.8 million, bringing its total Bitcoin holdings to 44,350 $BTC.",
+    "url": "https://x.com/Cointelegraph/status/2135012425430671368",
+    "images": [
+      "https://pbs.twimg.com/media/HaEMWzpagAAZqIM.jpg",
+      "https://pbs.twimg.com/media/HaEMYOzbMAAw0YV.jpg"
     ],
     "video": null
   }
