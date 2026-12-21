@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1796657631567-m0jfe4",
-    "x-1796658366470-t58hrq",
     "x-1796658913676-lcxp11",
     "x-1796659397689-lkw96j",
     "x-1796659410944-cgmhc3",
@@ -1999,9 +1997,24 @@
     "x-1797846176627-b33a5e",
     "x-1797847325926-iqoo8p",
     "x-1797847328659-dtzd22",
-    "x-1797847929702-mpzgt8"
+    "x-1797847929702-mpzgt8",
+    "x-1797848590195-yxepfh",
+    "x-1797848593108-hdyt81"
   ],
-  "queue": [],
+  "queue": [
+    {
+      "text": "Is Bitcoin dead? 👀\n\n@1inch Co-Founder @deacix answers the question skeptics keep asking.",
+      "url": "https://x.com/Cointelegraph/status/2134957138032111754",
+      "images": [],
+      "video": {
+        "url": "https://video.twimg.com/amplify_video/2134957088073719808/vid/avc1/1280x720/yfB0m6yGP0VcE_rg.mp4?tag=16",
+        "duration": 91,
+        "gif": false,
+        "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134957088073719808/img/694ivpacFVElZ6vb.jpg"
+      },
+      "enqueuedAt": 1797848593586
+    }
+  ],
   "posted": [
     {
       "text": "⚡ NEW: Ethereum devs just locked EIP-7851 and EIP-8151 into the Hegotá upgrade, letting accounts permanently retire their old keys.\n\nThat gives existing wallets a path off quantum-vulnerable keys while keeping the same address.\n\nEIP-8151 also blocks contracts from accepting",
