@@ -7022,5 +7022,47 @@
     "fetchedAt": "2026-12-21T10:52:52.426Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-c9df9b3c2a398ba6",
+    "title": "May 21, 2026 | Parameter Committee Triweekly - meeting notes",
+    "url": "https://forum.cardano.org/t/may-21-2026-parameter-committee-triweekly-meeting-notes/159084",
+    "description": "Summary Committee members reviewed parameter update protocols and debated technical implications for increasing the K parameter to 1000. Parameter Update Protocols The team established that parameter updates should be chained to ensure system safety and prevent unpredictable outcomes. They decided to organize a community sentiment check via an X poll to gauge interest in bundling the Plutus cost m",
+    "publishedAt": "2026-12-21T12:02:09.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-21T12:15:42.335Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-709885745327ef50",
+    "title": "Jul 23, 2026 | Parameter Committee Triweekly - meeting notes",
+    "url": "https://forum.cardano.org/t/jul-23-2026-parameter-committee-triweekly-meeting-notes/159085",
+    "description": "Linear Leios Draft proposals for Linear Leios effort were requested for presentation at the next meeting. Governance action enactment The reduction in Constitutional Committee size took effect on mainnet. Changes to the minimum cost and Plutus memory unit limits are pending enactment on the preview network. Metadata submission for mainnet is underway. Proposed K increase (Case 1000) The draft is b",
+    "publishedAt": "2026-12-21T12:06:50.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-21T12:15:42.335Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-d188777a56b08726",
+    "title": "Aug 13, 2026 | Parameter Committee Triweekly - meeting notes",
+    "url": "https://forum.cardano.org/t/aug-13-2026-parameter-committee-triweekly-meeting-notes/159086",
+    "description": "Discussion focused on funding for economic analysis and the risks of deploying parameter changes in time for the planned hard fork. Parameter Committee funding Approximately 304,000 ada was allocated to the Parameter Committee. How the funds will be used remains open. (As has been the case in the past, employees of so-called “funding entities,” such as the Cardano Foundation, do not receive any co",
+    "publishedAt": "2026-12-21T12:11:19.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-21T12:15:42.335Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
