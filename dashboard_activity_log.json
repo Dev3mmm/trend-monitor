@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797606711731-gurdar",
-    "source": "x",
-    "ts": "2026-12-18T15:11:51.731Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-18T15:04:00.000Z",
-    "reason": "Notable institutional payment for a security audit using a stablecoin.",
-    "text": "🚨JUST IN: A 1.05 BILLION $LUNC payment for the Terra Classic security audit is set to go to a vote today",
-    "url": "https://x.com/BSCNews/status/2133941355579629870",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797606713587-yz45qi",
-    "source": "x",
-    "ts": "2026-12-18T15:11:53.587Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-18T15:03:23.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Santa Rally, Claude Conjectures Pumps $ANT, Google’s AI Boom and ETH’s Strength",
-    "url": "https://x.com/DecryptMedia/status/2133941199375397247"
-  },
-  {
     "id": "x-1797607289370-5hvmuk",
     "source": "x",
     "ts": "2026-12-18T15:21:29.370Z",
@@ -7680,5 +7651,39 @@
     "reason": "No notable move in a widely quoted statement without supporting data or specific data point.",
     "text": "Coinbase CEO: The Era When Most Crypto Tokens Were Just Noise and Speculation Is Over; Bitcoin, Digital Dollars, Tokenized Stocks, Instant DeFi Lending and AI Money Management Are What Actually Work\n\nCoinbase CEO Brian Armstrong said on X that most crypto tokens were noise and",
     "url": "https://x.com/WuBlockchain/status/2134844651865874836"
+  },
+  {
+    "id": "x-1797823420706-yc48sn",
+    "source": "x",
+    "ts": "2026-12-21T03:23:40.706Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "PeckShieldAlert",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-21T03:06:12.000Z",
+    "reason": "Potential exploit reported for a significant loss of funds.",
+    "text": "#PeckShieldAlert Specter has reported that the #TAC Bridge may have been exploited, with estimated losses of $4.97 million.\nThe attacker drained 4.3B $TAC, 439K $USDT, 5.55 \n$cbBTC, 107 $WETH, 156K ethereum:0x87c9053c819bb28e0d73d33059e1b3da80afb0cf, and 130K $Re7USDTv2. The",
+    "url": "https://x.com/PeckShieldAlert/status/2134847880515158230",
+    "images": [
+      "https://pbs.twimg.com/media/HaCAvP-aIAA9cSv.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797823425980-0p6xno",
+    "source": "x",
+    "ts": "2026-12-21T03:23:45.980Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 18,
+    "originTimestamp": "2026-12-21T03:05:00.000Z",
+    "reason": "No notable move; price is within the recent range.",
+    "text": "🚨 NOW: @BitwayOfficial ($BTW) has crashed 64% in just 8 days, wiping out more than $2 billion in value.\n\nThe token fell 40% today alone, and the team hasn't said a word since December 8.",
+    "url": "https://x.com/BSCNews/status/2134847576616681920",
+    "images": [],
+    "video": null
   }
 ]
