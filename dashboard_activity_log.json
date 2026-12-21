@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797635543224-9w4b29",
-    "source": "x",
-    "ts": "2026-12-18T23:12:23.224Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 62,
-    "originTimestamp": "2026-12-18T22:09:52.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "NEIL DEGRASSE TYSON SAYS BEFORE ELON MUSK'S SPACEX, GOING TO SPACE WAS LIKE PUSHING A 747 OFF A CLIFF AFTER EVERY FLIGHT\n\n\"If every time you flew to Europe in a 747, they pushed it off the cliff and rolled out a brand new one to fly back to the United States, it would be really",
-    "url": "https://x.com/elonmusk/status/2134063191009141108"
-  },
-  {
-    "id": "x-1797636004884-71znnk",
-    "source": "x",
-    "ts": "2026-12-18T23:20:04.884Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-18T23:12:00.000Z",
-    "reason": "SEC approval for new crypto ETFs could increase institutional interest.",
-    "text": "NEWS: The SEC has cleared Nasdaq to list 3x leveraged $BTC and $ETH ETFs from @GraniteShares.",
-    "url": "https://x.com/BSCNews/status/2134064163437900088",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797636788873-fm8doe",
-    "source": "x",
-    "ts": "2026-12-18T23:33:08.873Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-18T23:20:00.000Z",
-    "reason": "No notable crypto-related content detected.",
-    "text": "What is going on inside OpenAI? \n\nIts own AI agents are secretly rewriting how new AI gets trained, keeping more than half of their decisions from researchers.\n\nOpenAI studied about 150,000 internal sessions where its staff worked with Codex, its AI agent, from April to November.",
-    "url": "https://x.com/coinbureau/status/2134066176938398076"
-  },
-  {
     "id": "x-1797637946998-exx21n",
     "source": "x",
     "ts": "2026-12-18T23:52:26.998Z",
@@ -7710,5 +7668,53 @@
     "url": "https://x.com/BSCNews/status/2135000332279378225",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797859955369-xbimr0",
+    "source": "x",
+    "ts": "2026-12-21T13:32:35.369Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T13:30:01.000Z",
+    "reason": "Noteworthy institutional action in the DeFi space.",
+    "text": "Venus Protocol Proposes Winding Down Lending Markets on Arbitrum, zkSync Era, and Base.\n\nVenus urged users on those three chains to withdraw funds and repay loans, proposing to pause borrowing in two weeks and focus on BNB Chain, which holds 99.42% of its TVL, and Ethereum.",
+    "url": "https://x.com/DecryptMedia/status/2135004866707902885",
+    "images": [
+      "https://pbs.twimg.com/media/HaDvLNwXAAAJ9sV.png",
+      "https://pbs.twimg.com/media/HaDvbSpW0AAWXNX.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797859957505-a03xof",
+    "source": "x",
+    "ts": "2026-12-21T13:32:37.505Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T13:29:03.000Z",
+    "reason": "Notable institutional buy of Bitcoin with a substantial amount.",
+    "text": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+    "url": "https://x.com/DecryptMedia/status/2135004623438065869",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797859959499-sfpo2e",
+    "source": "x",
+    "ts": "2026-12-21T13:32:39.499Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-21T13:27:00.000Z",
+    "reason": "No notable move or specific event, price is within recent range.",
+    "text": "🚨️LATEST: @michaelsuttonil says $KAS \"needs more of this\" as he backs the @KaspaDollar stablecoin plan",
+    "url": "https://x.com/BSCNews/status/2135004107035259297"
   }
 ]
