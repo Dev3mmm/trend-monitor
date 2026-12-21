@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797616909945-ol8ro8",
-    "source": "x",
-    "ts": "2026-12-18T18:01:49.945Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-18T18:00:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Introducing new TradFi perpetuals that settle in USDC — extending round-the-clock exposure to traditional assets for users who hold USDC as collateral.\n\nStarting with XAU, XAG, SOXL, and SNDK on December 21, 2026, at launch, the new contracts will span equities, ETFs, and",
-    "url": "https://x.com/binance/status/2133985648042463636"
-  },
-  {
     "id": "x-1797616912654-q1tskh",
     "source": "x",
     "ts": "2026-12-18T18:01:52.654Z",
@@ -7703,6 +7690,22 @@
     "images": [
       "https://pbs.twimg.com/media/HaDThbua4AA1HMx.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797844969868-wcaeon",
+    "source": "x",
+    "ts": "2026-12-21T09:22:49.868Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-21T09:12:00.000Z",
+    "reason": "New feature implementation for BNB token on testnet.",
+    "text": "🚨JUST IN: @BNBChain's Hooke Hardfork goes live on testnet, bringing PQ signatures to $BNB.",
+    "url": "https://x.com/BSCNews/status/2134939934331171035",
+    "images": [],
     "video": null
   }
 ]
