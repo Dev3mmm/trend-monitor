@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797616905225-b5lmnp",
-    "source": "x",
-    "ts": "2026-12-18T18:01:45.225Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-18T18:00:02.000Z",
-    "reason": "Notable institutional adoption of XRP by a major European exchange.",
-    "text": "🇮🇹 JUST IN: @Bitwise will open its $XRP ETP (GXRP) to Italian retail investors on Borsa Italiana from January 11, 2027.",
-    "url": "https://x.com/BSCNews/status/2133985654979625041",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797616907456-jztxz7",
     "source": "x",
     "ts": "2026-12-18T18:01:47.456Z",
@@ -7696,6 +7680,24 @@
     "text": "🚨JUST IN: @Algorand's $ALGO token now has an FDV of more than $1 BILLION.",
     "url": "https://x.com/BSCNews/status/2134932636267364462",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797843734715-y5nqw0",
+    "source": "x",
+    "ts": "2026-12-21T09:02:14.715Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T08:59:00.000Z",
+    "reason": "Exploit of a significant value detected",
+    "text": "🚨Supra Exploited for 2.07 Billion supra:native\n\n@SUPRA_Labs has publicly announced that, on December 18, an attacker exploited a defect in native automation.\n\nThey stole around 2.07 billion supra:native tokens, worth ~$200K, from 25 different accounts.\n\n\"Native automation is",
+    "url": "https://x.com/BSCNews/status/2134936662719512694",
+    "images": [
+      "https://pbs.twimg.com/media/HaDNbrfW8AAhcM2.jpg"
+    ],
     "video": null
   }
 ]
