@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797682904636-zt1ahf",
-    "source": "x",
-    "ts": "2026-12-19T12:21:44.636Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-19T12:13:53.000Z",
-    "reason": "No notable move in price, price is within the recent range.",
-    "text": "🚨 $NVDA's bullish momentum is picking up.\n\n$2 TRILLION  Raymond James issues a STRONG BUY rating on NVIDIA with a $350 price target, implying +150% upside from current levels.\n\nThe firm says AI market fundamentals remain intact and NVIDIA can continue growing even if sales to",
-    "url": "https://x.com/coinbureau/status/2134260930313940994"
-  },
-  {
-    "id": "x-1797683526522-mcz3e6",
-    "source": "x",
-    "ts": "2026-12-19T12:32:06.522Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T12:30:33.000Z",
-    "reason": "Notable regulatory change affecting Bitcoin mining costs.",
-    "text": "🇺🇸 REGULATION: Texas just voted 5-0 to make Bitcoin miners and AI data centers pay more for the grid.\n\nBig users now pay fees on at least 85% of their contracted peak demand, even when they use less, so powering down at peak hours won't save miners as much anymore.\n\nQualifying",
-    "url": "https://x.com/Cointelegraph/status/2134265127557833164",
-    "images": [
-      "https://pbs.twimg.com/media/HZ5uz07WoAAP5iR.png",
-      "https://pbs.twimg.com/media/HZ5u0UHWoAAsZBv.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797684784710-lwk3hv",
     "source": "x",
     "ts": "2026-12-19T12:53:04.710Z",
@@ -7754,5 +7722,34 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135036007288320000/img/ttxjkQEjGgP1RAWY.jpg"
     }
+  },
+  {
+    "id": "x-1797882744710-r59irc",
+    "source": "x",
+    "ts": "2026-12-21T19:52:24.710Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-21T19:45:00.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Meet the founder of @dfinity $ICP.\n\nHere's what we know about @dominic_w:",
+    "url": "https://x.com/BSCNews/status/2135099234248737098"
+  },
+  {
+    "id": "x-1797882748164-80b7gt",
+    "source": "x",
+    "ts": "2026-12-21T19:52:28.164Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-21T19:43:49.000Z",
+    "reason": "Notable regulatory move affecting crypto prediction markets.",
+    "text": "🇺🇸 JUST IN: U.S. Congress passes bipartisan legislation banning prediction market bets on deaths, assassinations and wars, sending the bill to President Trump for approval.",
+    "url": "https://x.com/Cointelegraph/status/2135098936964604070",
+    "images": [],
+    "video": null
   }
 ]
