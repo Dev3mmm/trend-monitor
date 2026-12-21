@@ -1,7 +1,5 @@
 {
   "seen": [
-    "x-1796679724072-s2y4ov",
-    "x-1796681533325-echzsw",
     "x-1796682121529-auxfjz",
     "x-1796682127509-1c3ri9",
     "x-1796682736043-wy9iil",
@@ -1999,19 +1997,11 @@
     "x-1797876811567-82npmb",
     "x-1797879786511-edc1sk",
     "x-1797879790479-h8iq8c",
-    "x-1797879795586-au1s0d"
+    "x-1797879795586-au1s0d",
+    "x-1797880347950-d6hcpk",
+    "x-1797880355771-4x6b1l"
   ],
   "queue": [
-    {
-      "text": "NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀\n\n\"It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do\"",
-      "url": "https://x.com/BitcoinMagazine/status/2135060193742626853",
-      "images": [
-        "https://pbs.twimg.com/media/HaE_tS4WAAIZjit.png",
-        "https://pbs.twimg.com/media/HaE_ujxWIAA4LxU.jpg"
-      ],
-      "video": null,
-      "enqueuedAt": 1797873162973
-    },
     {
       "text": "Coinbase is racing to make all the Bitcoin it stores quantum-resistant by Jan. 19.\n\nCTO @rwitoff on how far along it is, and what he calls the biggest risk:\n\n\"92% of all of the Bitcoin we're storing is now stored in quantum resistant and resilient to all of the risks that we can",
       "url": "https://x.com/BitcoinMagazine/status/2135063825665634363",
@@ -2053,6 +2043,16 @@
       ],
       "video": null,
       "enqueuedAt": 1797879798878
+    },
+    {
+      "text": "🚨BREAKING: Cyberattack HITS Spain’s national traffic authority (DGT), with service disruptions potentially lasting for DAYS, per Reuters.\n\nAuthorities have yet to confirm which services are affected, whether personal data has been compromised or who is behind the attack.",
+      "url": "https://x.com/coinbureau/status/2135090101634175013",
+      "images": [
+        "https://pbs.twimg.com/media/HaFcnhzaQAEOOWZ.png",
+        "https://pbs.twimg.com/media/HaFcqy0aAAAt7w1.jpg"
+      ],
+      "video": null,
+      "enqueuedAt": 1797880356385
     }
   ],
   "posted": [
@@ -2648,7 +2648,17 @@
       "at": 1797878584806,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/401356371098367?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀\n\n\"It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do\"",
+      "final": "NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀\n\n\"It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do\"\n\n#Bitcoin $BTC",
+      "images": [
+        "https://pbs.twimg.com/media/HaE_tS4WAAIZjit.png",
+        "https://pbs.twimg.com/media/HaE_ujxWIAA4LxU.jpg"
+      ],
+      "at": 1797880356385,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797878584806
+  "lastPostAt": 1797880356385
 }
