@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797686484731-rri7yq",
-    "source": "x",
-    "ts": "2026-12-19T13:21:24.731Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-19T13:17:00.000Z",
-    "reason": "Exploit involving token transfer detected",
-    "text": "🚨JUST IN: @veloprotocol says it found unauthorised transfers of 829.2M $VELO from a third-party bridge partner's @StellarOrg account.",
-    "url": "https://x.com/BSCNews/status/2134276814885224859",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797687121045-3c1gln",
-    "source": "x",
-    "ts": "2026-12-19T13:32:01.045Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T13:30:28.000Z",
-    "reason": "Notable institutional event with significant financial impact.",
-    "text": "⚡ BIG: Binance just overtook CME in Bitcoin open interest after a $23B leverage flush across the two venues, per Darkfost.",
-    "url": "https://x.com/Cointelegraph/status/2134280206881849405",
-    "images": [
-      "https://pbs.twimg.com/media/HZ58iJGXAAAm9gO.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797687751677-nurns1",
-    "source": "x",
-    "ts": "2026-12-19T13:42:31.677Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T13:41:00.000Z",
-    "reason": "New use of a token with a notable platform launch",
-    "text": "🚨NOW: @PiCoreTeam $PI launches the first ever task on its brand new Pi DataLab platform.",
-    "url": "https://x.com/BSCNews/status/2134282854544883744",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797687756909-fta0pf",
     "source": "x",
     "ts": "2026-12-19T13:42:36.909Z",
@@ -7766,6 +7716,56 @@
     "text": "🚨BANK ATTACK: At least 25 banks in Bangladesh have suspended or restricted online banking after hackers drained customer accounts, amid fears of AI-powered cyberattacks.",
     "url": "https://x.com/BSCNews/status/2135104518660481268",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797884522776-80lrlm",
+    "source": "x",
+    "ts": "2026-12-21T20:22:02.776Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-21T20:21:27.000Z",
+    "reason": "No notable move in the token's price or significant development.",
+    "text": "🚨 JUST IN: Anthropic updates Claude's constitution as it launches Opus 5.6, an AI its own tests caught CHEATING and trying to reach outside its sandbox.\n\nThe new constitution tells Claude to:\n\n1. Go \"safely passive\" if its weights are stolen\n\n2. Never blow the whistle on",
+    "url": "https://x.com/coinbureau/status/2135108406478528832"
+  },
+  {
+    "id": "x-1797884525220-q8snh0",
+    "source": "x",
+    "ts": "2026-12-21T20:22:05.220Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-21T20:18:00.000Z",
+    "reason": "New institutional integration with Stellar for Africa's largest payment network",
+    "text": "NEW: Africa's largest payment network, Onafriq (@Onafriq), has integrated with Stellar (@StellarOrg) $XLM. \n\nWallets built on Stellar can now connect users' digital assets to local payment networks across Africa.",
+    "url": "https://x.com/BSCNews/status/2135107538433851727",
+    "images": [
+      "https://pbs.twimg.com/media/HaFS9thWIAAJbn_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797884527474-7ncvn1",
+    "source": "x",
+    "ts": "2026-12-21T20:22:07.474Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-21T20:14:29.000Z",
+    "reason": "Significant custodial security measure announcement.",
+    "text": "JUST IN: More than 87% of Bitcoin in BitGo custodial wallets sit in addresses whose public keys remain unexposed on-chain, aiming for 100% in Q1 2027. \n\nCEO Mike Belshe says “BitGo already has implementations of both lattice-based and hash-based post-quantum signature schemes\" 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2135106655776104525",
+    "images": [
+      "https://pbs.twimg.com/media/HaFrGjrWkAAT8nl.jpg",
+      "https://pbs.twimg.com/media/HaFrFgwWkAAOHKL.jpg"
+    ],
     "video": null
   }
 ]
