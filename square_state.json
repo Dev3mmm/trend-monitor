@@ -2003,16 +2003,6 @@
   ],
   "queue": [
     {
-      "text": "🚨 ALERT: Kaspersky uncovers iPhone attacks that steal crypto and compromise social accounts, without users clicking anything.",
-      "url": "https://x.com/Cointelegraph/status/2135058176340848965",
-      "images": [
-        "https://pbs.twimg.com/media/HaFAF8JXoAAd-Eh.png",
-        "https://pbs.twimg.com/media/HaFAGI6XYAAMyyr.png"
-      ],
-      "video": null,
-      "enqueuedAt": 1797872599447
-    },
-    {
       "text": "NEW: Anchorage Digital has successfully tested a post-quantum Bitcoin vault 👀\n\n\"It runs on Bitcoin's consensus rules today, and is a research proof of concept aimed to demonstrate what our HSM fleet can do\"",
       "url": "https://x.com/BitcoinMagazine/status/2135060193742626853",
       "images": [
@@ -2629,7 +2619,17 @@
       "at": 1797876813842,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/401349150985060?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "🚨 ALERT: Kaspersky uncovers iPhone attacks that steal crypto and compromise social accounts, without users clicking anything.",
+      "final": "🚨 ALERT: Kaspersky uncovers iPhone attacks that steal crypto and compromise social accounts, without users clicking anything.\n\n#Crypto",
+      "images": [
+        "https://pbs.twimg.com/media/HaFAF8JXoAAd-Eh.png",
+        "https://pbs.twimg.com/media/HaFAGI6XYAAMyyr.png"
+      ],
+      "at": 1797878584806,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1797876813842
+  "lastPostAt": 1797878584806
 }
