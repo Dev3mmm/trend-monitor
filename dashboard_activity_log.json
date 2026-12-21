@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797611059222-ebhizu",
-    "source": "x",
-    "ts": "2026-12-18T16:24:19.222Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-18T16:20:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "DATA: 64% of all $ATOM is staked on @cosmos",
-    "url": "https://x.com/BSCNews/status/2133960480423367087"
-  },
-  {
     "id": "x-1797611061867-1kflq1",
     "source": "x",
     "ts": "2026-12-18T16:24:21.867Z",
@@ -7691,5 +7678,23 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133940707282878464/img/orEc33cpfz2mQJmx.jpg"
     }
+  },
+  {
+    "id": "x-1797825106651-cm05ws",
+    "source": "x",
+    "ts": "2026-12-21T03:51:46.651Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-21T03:45:00.000Z",
+    "reason": "New borrowing feature for XRP without selling the coin",
+    "text": "NEW: $XRP holders on @UpholdInc can now borrow dollars without selling a single coin.\n\nUsers can borrow up to 55% of their XRP's value in Ripple's $RLUSD, with no credit check and no fixed repayment date. @FlareNetworks ($FLR) says minting of its XRP-backed FXRP has picked up",
+    "url": "https://x.com/BSCNews/status/2134857641981800690",
+    "images": [
+      "https://pbs.twimg.com/media/HaBtCYlW8AAl6Lw.jpg"
+    ],
+    "video": null
   }
 ]
