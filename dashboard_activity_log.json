@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797645790170-tm2i4g",
-    "source": "x",
-    "ts": "2026-12-19T02:03:10.170Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 27,
-    "originTimestamp": "2026-12-19T01:35:50.000Z",
-    "reason": "Generic statement without specific crypto-related action or event.",
-    "text": "I'd like more kids to learn the word shareholder by being one.",
-    "url": "https://x.com/elonmusk/status/2134102550291042486"
-  },
-  {
     "id": "x-1797645793621-vhfafj",
     "source": "x",
     "ts": "2026-12-19T02:03:13.621Z",
@@ -7755,5 +7742,21 @@
     "reason": "No notable crypto-related content or move.",
     "text": "Amazon Signs 20-Year Power Purchase Agreement With Vistra for Nearly 1,900 MW of Existing Beaver Valley Nuclear Capacity.\n\nAmazon is also funding a potential 12-unit X-energy small modular reactor project at Beaver Valley, targeting 960 MW toward a final investment decision.",
     "url": "https://x.com/DecryptMedia/status/2135035312825090301"
+  },
+  {
+    "id": "x-1797867783839-19fnx1",
+    "source": "x",
+    "ts": "2026-12-21T15:43:03.839Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-21T15:33:00.000Z",
+    "reason": "On-chain data point showing stablecoin's market cap growth",
+    "text": "🚨️DATA: @UnitedStables' $U market cap has grown 12 days in a row for an 11% gain",
+    "url": "https://x.com/BSCNews/status/2135035816896512380",
+    "images": [],
+    "video": null
   }
 ]
