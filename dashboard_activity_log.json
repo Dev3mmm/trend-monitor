@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797604957322-5x87w0",
-    "source": "x",
-    "ts": "2026-12-18T14:42:37.322Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-18T14:37:37.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "Bitcoin Developers Release “Waystone” Post-Quantum Proposal | BMTV Dec. 18, 2026",
-    "url": "https://x.com/BitcoinMagazine/status/2133934714998104572"
-  },
-  {
-    "id": "x-1797604961101-wrfyss",
-    "source": "x",
-    "ts": "2026-12-18T14:42:41.101Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-18T14:37:00.000Z",
-    "reason": "Notable regulatory move allowing crypto advice and portfolio management.",
-    "text": "🇲🇨JUST IN: Monaco passes a crypto bill allowing advice and portfolio management for licensed firms",
-    "url": "https://x.com/BSCNews/status/2133934559792132264",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797605546605-zopwby",
     "source": "x",
     "ts": "2026-12-18T14:52:26.605Z",
@@ -7690,5 +7661,37 @@
     "reason": "No notable crypto-related content.",
     "text": "NOW: Prices have outrun Americans' paychecks for 8 straight months as inflation stays high.\n\nUS inflation is running at 3.7% while wages are up just 3%. And for a single earner, 52 cents of every dollar gained since 2022 has gone straight to debt payments.",
     "url": "https://x.com/BSCNews/status/2134832476233343426"
+  },
+  {
+    "id": "x-1797820326978-3zji0c",
+    "source": "x",
+    "ts": "2026-12-21T02:32:06.978Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T02:30:14.000Z",
+    "reason": "Regulator warns of market fragmentation due to state rules.",
+    "text": "🇺🇸 LATEST: CFTC chair Mike Selig says prediction markets fall under federal oversight, and warns that 50 different state rules would fragment the market.",
+    "url": "https://x.com/Cointelegraph/status/2134838825708859830",
+    "images": [
+      "https://pbs.twimg.com/media/HaB4l8DW0AA4wAP.png",
+      "https://pbs.twimg.com/media/HaB4mQxWgAAsc-w.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797820329897-esfoyi",
+    "source": "x",
+    "ts": "2026-12-21T02:32:09.897Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T02:30:00.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🚨 NOW: Iran is shutting down its entire government on Tuesday as blackouts spread and the U.S. blockade squeezes the country.\n\nEvery state office will close nationwide to save energy, the third shutdown this month. War damage to four gas plants has left Iran short of up to 430",
+    "url": "https://x.com/BSCNews/status/2134838770381832456"
   }
 ]
