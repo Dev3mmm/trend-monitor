@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797671537068-mjp4tp",
-    "source": "x",
-    "ts": "2026-12-19T09:12:17.068Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-19T09:07:42.000Z",
-    "reason": "Coinbase confirms data breach exposing customer information.",
-    "text": "⚠️ ALERT: Coinbase confirms a data breach with identity verification provider AU10TIX, exposing some customer information.\n\nThe exposed data reportedly includes coinbase customer names, government-issued ID numbers, dates of birth, and links to identity documents and verification",
-    "url": "https://x.com/coinbureau/status/2134214075362250796",
-    "images": [
-      "https://pbs.twimg.com/media/HZ5AOLCbEAAfcZN.png",
-      "https://pbs.twimg.com/media/HZ5ATeDa0AAJ6gw.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797672728338-pcnr9p",
-    "source": "x",
-    "ts": "2026-12-19T09:32:08.338Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T09:30:28.000Z",
-    "reason": "Sentiment index at its lowest level in 10 years indicates extreme bearishness.",
-    "text": "🔥 BIG: The 7-day average of Bitcoin's Fear and Greed Index just fell to 7, its lowest level in 10 years, according to CryptoQuant analyst Axel Adler Jr.\n\nSentiment hasn't been this bad in a decade.",
-    "url": "https://x.com/Cointelegraph/status/2134219806664491360",
-    "images": [
-      "https://pbs.twimg.com/media/HZ5FmOIX0AA1ltk.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797673932393-abkd3h",
-    "source": "x",
-    "ts": "2026-12-19T09:52:12.393Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-19T09:45:00.000Z",
-    "reason": "No reliable source for such a high volume of tokens withdrawn.",
-    "text": "New Wallet Withdraws 350 BILLION $PEPE from Binance.\n\nA brand new wallet address has just now withdrawn some 350 billion @pepecoineth tokens from the @Binance exchange.",
-    "url": "https://x.com/BSCNews/status/2134223463527448703"
-  },
-  {
     "id": "x-1797673936268-76q76p",
     "source": "x",
     "ts": "2026-12-19T09:52:16.268Z",
@@ -7765,5 +7715,44 @@
     "reason": "No notable crypto-related news in the tweet.",
     "text": "⚠️ ALERT: iPhone users are being targeted by sophisticated zero-click cyberattacks, according to Kaspersky.\n\nThe campaign puts crypto wallets at risk by exploiting two iOS attack kits, allowing hackers to compromise vulnerable iPhones simply by loading malicious web content, even",
     "url": "https://x.com/coinbureau/status/2135077717288906770"
+  },
+  {
+    "id": "x-1797878578991-9px7fl",
+    "source": "x",
+    "ts": "2026-12-21T18:42:58.991Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T18:40:49.000Z",
+    "reason": "Generic opinion with no factual claim or basis.",
+    "text": "Has Bitcoin finally bottomed, or could a historic stock market crash send it even lower?\n\nMark Yusko reveals why he’s accelerating his Bitcoin purchases, why the AI bubble may have further to burst, and what he expects from the markets in 2027.\n\nWatch the full interview:",
+    "url": "https://x.com/Cointelegraph/status/2135083081212039405"
+  },
+  {
+    "id": "x-1797878581268-x52ku1",
+    "source": "x",
+    "ts": "2026-12-21T18:43:01.268Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-21T18:33:42.000Z",
+    "reason": "No concrete news or market movement is reported.",
+    "text": "用 AI 是真花时间啊...🥲",
+    "url": "https://x.com/PhyrexNi/status/2135081290005389437"
+  },
+  {
+    "id": "x-1797878584351-gqirw5",
+    "source": "x",
+    "ts": "2026-12-21T18:43:04.351Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-21T18:32:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "🚨Ripple/XRP is Taking Over All of Asia!\n\n@Ripple and @XRP have both made incredible progress when it comes to adoption in and expansion into APAC.\n\nThe Big Question - Is this enough to secure long-term value for $XRP holders?",
+    "url": "https://x.com/BSCNews/status/2135080862983110981"
   }
 ]
