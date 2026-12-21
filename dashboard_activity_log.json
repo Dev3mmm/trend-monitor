@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797615167872-j26iqn",
-    "source": "x",
-    "ts": "2026-12-18T17:32:47.872Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-18T17:30:38.000Z",
-    "reason": "Update on Bitcoin signing support for post-quantum cryptography.",
-    "text": "🔥 UPDATE: Trezor is ready to support post-quantum Bitcoin signing once the network adopts it, says Trezor's Tomas Susanka.",
-    "url": "https://x.com/Cointelegraph/status/2133978255023591637",
-    "images": [
-      "https://pbs.twimg.com/media/HZ1p541WwAAswEj.png",
-      "https://pbs.twimg.com/media/HZ1p6QOXkAAYFQ6.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797615172792-mg9c35",
-    "source": "x",
-    "ts": "2026-12-18T17:32:52.792Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 112,
-    "originTimestamp": "2026-12-18T15:40:00.000Z",
-    "reason": "No notable move in ETH price provided.",
-    "text": "@UTXOmgmt @tylev on the new post-quantum proposals:\n\n\"What I like about Waystone and the other proposals is that they preserve the optionality for elliptic curve signatures.\"\n\n\"For the rest of the Bitcoin that's not sitting behind exposed public keys today, there really is much,",
-    "url": "https://x.com/BitcoinMagazine/status/2133977687693967554"
-  },
-  {
-    "id": "x-1797615176253-tsls7s",
-    "source": "x",
-    "ts": "2026-12-18T17:32:56.253Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-18T17:15:39.000Z",
-    "reason": "No factual claim or specific event mentioned.",
-    "text": "China is the biggest and toughest market in the world",
-    "url": "https://x.com/elonmusk/status/2133976424419852688"
-  },
-  {
     "id": "x-1797615789656-8dntul",
     "source": "x",
     "ts": "2026-12-18T17:43:09.656Z",
@@ -7688,5 +7643,55 @@
     "reason": "No notable information provided about a regulatory move or significant event.",
     "text": "The US Government forced @Tether to burn nearly HALF A BILLION $USDT tied to Iran. But the story isn't quite that simple...\n\nRead now:",
     "url": "https://x.com/BSCNews/status/2134904450389348852"
+  },
+  {
+    "id": "x-1797836566597-npucak",
+    "source": "x",
+    "ts": "2026-12-21T07:02:46.597Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "CryptoNewsLive",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-21T07:02:07.000Z",
+    "reason": "Square's processing fee change and declining Lightning capacity are notable regulatory and technical developments.",
+    "text": "Square's 0% processing fee on bitcoin payments ends Dec 31, 2026 and a 1% fee starts Jan 1, 2027, per Square's own fee page. Meanwhile public Lightning capacity is 3,794.52 BTC, down 35.4% from the Dec 28, 2025 peak.",
+    "url": "https://x.com/CryptoNwsOrg/status/2134907247742394774",
+    "images": [
+      "https://pbs.twimg.com/media/HaC20rVXcAAzfFJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797836569253-3h7y5k",
+    "source": "x",
+    "ts": "2026-12-21T07:02:49.253Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T07:00:27.000Z",
+    "reason": "Notable regulatory move affecting AI chip exports.",
+    "text": "🇺🇸 LATEST: The US Senate passes a bill to tighten exports of advanced AI chips to China after reports that Nvidia chips were smuggled into the country.",
+    "url": "https://x.com/Cointelegraph/status/2134906829356356015",
+    "images": [
+      "https://pbs.twimg.com/media/HaC2cXtWcAAmqlV.jpg",
+      "https://pbs.twimg.com/media/HaC2cnDWgAArsza.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797836572748-o7qqh0",
+    "source": "x",
+    "ts": "2026-12-21T07:02:52.748Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T07:00:00.000Z",
+    "reason": "No notable economic data or significant market movements are mentioned.",
+    "text": "WuBlockchain Weekly Outlook: U.S. GDP growth was revised up to 4.3%, yet core PCE inflation remains at 3.3%. Fresh data could reshape 2027 Fed rate bets. Anthropic joins the Nasdaq-100 as CoreWeave exits, while crypto options expire into Christmas-thinned markets. Strong growth,",
+    "url": "https://x.com/WuBlockchain/status/2134906716253007912"
   }
 ]
