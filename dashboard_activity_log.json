@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797689090517-qviin8",
-    "source": "x",
-    "ts": "2026-12-19T14:04:50.517Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-19T14:00:02.000Z",
-    "reason": "Regulatory change affecting crypto transactions and tax obligations.",
-    "text": "IRS Grants Temporary U.S. Withholding Relief on Foreign Crypto Staking Rewards.\n\nUnder Notice 2027-4, withholding agents may treat qualifying proof-of-stake rewards paid to non-U.S. investors as foreign-source income not subject to U.S. withholding until Congress legislates.",
-    "url": "https://x.com/DecryptMedia/status/2134287646239445015",
-    "images": [
-      "https://pbs.twimg.com/media/HZ6AaXdXgAAvAoQ.png",
-      "https://pbs.twimg.com/media/HZ6A17uW4AA96e4.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797689581069-coe403",
-    "source": "x",
-    "ts": "2026-12-19T14:13:01.069Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-19T14:07:00.000Z",
-    "reason": "Notable change in development activity for Polkadot and comparison to Dashpay.",
-    "text": "Polkadot Development Falls -13%.\n\nAccording to data from @SantimentData, @Polkadot has seen a -12.92% slump in development activity in the past 30 days.\n\n@Dashpay $DASH, meanwhile, saw a +81% increase in the period.",
-    "url": "https://x.com/BSCNews/status/2134289397604569361",
-    "images": [
-      "https://pbs.twimg.com/media/HZ494yPXMAAM6uc.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797690779464-oc8dwp",
     "source": "x",
     "ts": "2026-12-19T14:32:59.464Z",
@@ -7762,6 +7725,37 @@
     "url": "https://x.com/BSCNews/status/2135115088214548872",
     "images": [
       "https://pbs.twimg.com/media/HaFTTvzWwAA_5Zj.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797886976021-mgiw6n",
+    "source": "x",
+    "ts": "2026-12-21T21:02:56.021Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T21:01:01.000Z",
+    "reason": "The tweet is a news headline, not a verified factual event.",
+    "text": "🇺🇸 JUST IN: U.S. real GDP grew at a 3% annualized rate through the first three quarters of 2026, according to Treasury Secretary Scott Bessent.",
+    "url": "https://x.com/Cointelegraph/status/2135118363474956690"
+  },
+  {
+    "id": "x-1797886980569-dat8y9",
+    "source": "x",
+    "ts": "2026-12-21T21:03:00.569Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Binance",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T21:00:01.000Z",
+    "reason": "New TradFi perps offering leverage trading on Binance Futures.",
+    "text": "New TradFi perps are coming!\n\nTrade the following USDC-priced contracts on Binance Futures:\n\n🔸 Intel (INTC)\n🔸 Micron (MU)\n🔸 NVIDIA (NVDA)\n🔸 SK hynix ADR (SKHY)\n\nAvailable 24/7, up to 20x leverage. \n\nKnow more 👉",
+    "url": "https://x.com/binance/status/2135118114471981098",
+    "images": [
+      "https://pbs.twimg.com/media/HaD9rtxWgAEalrC.jpg"
     ],
     "video": null
   }
