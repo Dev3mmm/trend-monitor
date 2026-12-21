@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1797630759429-i7i6qh",
-    "source": "x",
-    "ts": "2026-12-18T21:52:39.429Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 72,
-    "originTimestamp": "2026-12-18T20:40:11.000Z",
-    "reason": "The tweet is a prediction/price call without basis.",
-    "text": "Prices for used Teslas are rising fast. My guess is that a Model S or X with AI4, since they are no longer in production, will ultimately exceed their original price when they were new. \n\nAn original Tesla Roadster in good condition costs more than it did new.",
-    "url": "https://x.com/elonmusk/status/2134042361693143042"
-  },
-  {
-    "id": "x-1797631925820-v4gtr4",
-    "source": "x",
-    "ts": "2026-12-18T22:12:05.820Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 88,
-    "originTimestamp": "2026-12-18T20:43:57.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Find something everyone needs, nobody can stop, and few understand.",
-    "url": "https://x.com/saylor/status/2134048399703818741"
-  },
-  {
-    "id": "x-1797631930413-s3ozou",
-    "source": "x",
-    "ts": "2026-12-18T22:12:10.413Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-18T22:01:44.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "🔥 INTERESTING: The Solana vs. Ethereum debate has never mattered, says @backpack CEO @armaniferrante in an interview with @itsciaranlyons on #ChainReaction.\n\nHe says the focus should always be on building great products that users love.",
-    "url": "https://x.com/Cointelegraph/status/2134046479899660561"
-  },
-  {
-    "id": "x-1797632558514-6zdus6",
-    "source": "x",
-    "ts": "2026-12-18T22:22:38.515Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-18T22:19:20.000Z",
-    "reason": "No notable financial regulatory or market event described.",
-    "text": "FACT: Your $250,000 FDIC insurance does NOT cover cyberattacks, theft, or fraud.\n\nIt only kicks in if the bank goes under.\n\nWild how Bitcoin is still the one dealing with security FUD 📣",
-    "url": "https://x.com/BitcoinMagazine/status/2134050910083174654"
-  },
-  {
     "id": "x-1797632564218-6fu6m5",
     "source": "x",
     "ts": "2026-12-18T22:22:44.218Z",
@@ -7688,6 +7636,72 @@
     "url": "https://x.com/BSCNews/status/2134994040961614192",
     "images": [
       "https://pbs.twimg.com/media/HaDyI-ZWcAA4p3i.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797858151003-mhatvr",
+    "source": "x",
+    "ts": "2026-12-21T13:02:31.003Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-21T13:01:15.000Z",
+    "reason": "Underperformance of Bitcoin compared to stocks for over a year is noteworthy market analysis.",
+    "text": "🚨 INSIGHT: Bitcoin has underperformed stocks for over a year, a longer stretch than during the 2022 bear market, per @glassnode.",
+    "url": "https://x.com/Cointelegraph/status/2134997629159235842",
+    "images": [
+      "https://pbs.twimg.com/media/HaEI_-wWkAAlxVq.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797858154332-pfk04r",
+    "source": "x",
+    "ts": "2026-12-21T13:02:34.332Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T13:00:09.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Bitcoin’s Next Leg LOWER &amp; AI Cyberattacks",
+    "url": "https://x.com/coinbureau/status/2134997349394952341"
+  },
+  {
+    "id": "x-1797858159164-zkli1y",
+    "source": "x",
+    "ts": "2026-12-21T13:02:39.164Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T13:00:05.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "Is Adam Back Satoshi Nakamoto? 👀\n\n@adam3us previously addressed the rumors with @itsciaranlyons:",
+    "url": "https://x.com/Cointelegraph/status/2134997332403839179",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797858164862-81l66r",
+    "source": "x",
+    "ts": "2026-12-21T13:02:44.862Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T13:00:01.000Z",
+    "reason": "Exploit involving a significant amount of collateral and tokens",
+    "text": "TON Lender EVAA Freezes All Four Pools After Roughly $1.21 Million Exploit With $90 Collateral.\n\nEVAA said an attacker used a contract bug across about 390 rounds to inflate 100 tsTON into roughly 2.2 million tsTON of collateral and borrow USDT and TON in 72 seconds.",
+    "url": "https://x.com/DecryptMedia/status/2134997317518610476",
+    "images": [
+      "https://pbs.twimg.com/media/HaDtR0uWEAAgEjb.png",
+      "https://pbs.twimg.com/media/HaDtnKEXUAABuLw.jpg"
     ],
     "video": null
   }
