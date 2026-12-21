@@ -7064,5 +7064,33 @@
     "fetchedAt": "2026-12-21T12:15:42.335Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-9eab8351a5b727fe",
+    "title": "Sept 3, 2026 | Parameter Committee Triweekly - meeting notes",
+    "url": "https://forum.cardano.org/t/sept-3-2026-parameter-committee-triweekly-meeting-notes/159087",
+    "description": "Summary The meeting covered Cardano protocol parameter reviews, constitutional updates, and the voting process for a proposed increase in K. Technical review. Topics included header diffusion periods, quorum stake thresholds, and Plutus script size limits. An existing rationale document was agreed on as the central reference for explaining why particular parameter values were chosen. Economic impa",
+    "publishedAt": "2026-12-21T12:18:28.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-21T12:22:26.562Z",
+    "userStatus": null,
+    "relevanceRejected": false
+  },
+  {
+    "id": "proto-c0293002dc63985d",
+    "title": "Oct 15, 2026 | Parameter Committee Triweekly - meeting notes",
+    "url": "https://forum.cardano.org/t/oct-15-2026-parameter-committee-triweekly-meeting-notes/159088",
+    "description": "Summary Protocol parameters. Peras parameter changes were separated from the constitutional amendment process to avoid timing conflicts. Nullable protocol parameters were implemented for CIP-50. Testnet experiments. Transactions were tested on the Mousashi testnet. The discussion also addressed community feedback about high minimum UTXO costs. Economic analysis and procurement. The discussion cove",
+    "publishedAt": "2026-12-21T12:20:15.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-21T12:22:26.562Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
