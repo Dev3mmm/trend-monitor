@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797621732700-aydhux",
-    "source": "x",
-    "ts": "2026-12-18T19:22:12.700Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-18T19:17:00.000Z",
-    "reason": "Specific institutional move with notable asset inflows/outflows.",
-    "text": "🚨 BULLISH: Spot $ETH ETFs pull in +$49.29M in a single day as $BTC ETF outflows slow.",
-    "url": "https://x.com/BSCNews/status/2134005023688495297",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797622321491-sa62ve",
-    "source": "x",
-    "ts": "2026-12-18T19:32:01.491Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "CryptoNewsLive",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-18T19:31:25.000Z",
-    "reason": "Potential exploit or security breach in Ledger wallets and solana tokens.",
-    "text": "A paper recovered 678 Bitcoin Taproot keys from public signatures. It does not name Ledger. Ledger says a bias in its OS random numbers exposed Taproot signing. Nobody has shown the two are one event. solana:BTCk1ZAAGrbSq7e4L7mg8oiRKRqafkUbeLQpXeGq9BTC",
-    "url": "https://x.com/CryptoNwsOrg/status/2134008653686444115",
-    "images": [
-      "https://pbs.twimg.com/media/HZ2Fi-XWIAA_Fti.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797622323006-cv4uu6",
     "source": "x",
     "ts": "2026-12-18T19:32:03.006Z",
@@ -7705,6 +7671,37 @@
     "text": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
     "url": "https://x.com/DecryptMedia/status/2134961640135180438",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797850352979-qwcavm",
+    "source": "x",
+    "ts": "2026-12-21T10:52:32.979Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T10:49:56.000Z",
+    "reason": "No notable crypto move or institution's adoption.",
+    "text": "🚨BREAKING: Google $GOOGL is up +3.8% premarket following the launch of its new AI model, Gemini Helium.\n\nThe model promises faster, cheaper coding and AI agents, cutting costs by 20–30%.",
+    "url": "https://x.com/coinbureau/status/2134964581869240551"
+  },
+  {
+    "id": "x-1797850358620-kxq2tt",
+    "source": "x",
+    "ts": "2026-12-21T10:52:38.620Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T10:49:00.000Z",
+    "reason": "Noteworthy institutional action with a specific technical upgrade plan.",
+    "text": "InterLink Publishes 4-Stage Plan Against Quantum Threat\n\n@inter_link released the document on Sunday. It sets out how InterLink Chain will switch to quantum-resistant signatures to protect $ITLG.\n\nA first test network is due in January 2027. The mainnet upgrade is targeted for Q1",
+    "url": "https://x.com/BSCNews/status/2134964346052546662",
+    "images": [
+      "https://pbs.twimg.com/media/HaDh96-XcAAB8L6.jpg"
+    ],
     "video": null
   }
 ]
