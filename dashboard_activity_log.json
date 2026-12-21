@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797629558242-kwg80d",
-    "source": "x",
-    "ts": "2026-12-18T21:32:38.242Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 103,
-    "originTimestamp": "2026-12-18T19:49:30.000Z",
-    "reason": "Mentions Trump Accounts which is irrelevant and not crypto-related.",
-    "text": "And don’t forget: employers can also contribute to their employees’ children’s Trump Accounts - up to $2,500 per year, per employee.\n\nVisit:",
-    "url": "https://x.com/elonmusk/status/2134037017482670311"
-  },
-  {
-    "id": "x-1797629563989-o30fle",
-    "source": "x",
-    "ts": "2026-12-18T21:32:43.989Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 61,
-    "originTimestamp": "2026-12-18T20:31:10.000Z",
-    "reason": "No notable move in ETH. Price is within its recent range.",
-    "text": "Dario Amodei says Anthropic already waits 14 days before using a new AI model to build the next one.\n\n\"I have V5 of my model and I use it to make V6, and then V6 makes V7, and out pops V15 at 10 iterations of that process. And I don't have a clue how V15 works or how it was made",
-    "url": "https://x.com/elonmusk/status/2134036763832111140"
-  },
-  {
-    "id": "x-1797629570216-12jaru",
-    "source": "x",
-    "ts": "2026-12-18T21:32:50.216Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-18T21:23:00.000Z",
-    "reason": "Notable milestone in post-quantum transactions on Algorand mainnet.",
-    "text": "Algorand Hits 6,000,000 Post-Quantum Transactions.\n\n@Algorand has compounded its image as the most quantum-ready blockchain, reaching 6M post-quantum txns on mainnet.\n\n$ALGO has been developing quantum-readiness since 2022, and is well ahead of most other L1 chains.",
-    "url": "https://x.com/BSCNews/status/2134036732655886685",
-    "images": [
-      "https://pbs.twimg.com/media/HZ01k6UWMAAIpXK.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797630118813-yxzhle",
     "source": "x",
     "ts": "2026-12-18T21:41:58.813Z",
@@ -7690,5 +7646,47 @@
     "url": "https://x.com/BSCNews/status/2134986239774179369",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797856322804-u1uny6",
+    "source": "x",
+    "ts": "2026-12-21T12:32:02.804Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-21T12:31:00.000Z",
+    "reason": "Fake job interview leads to real-world hacking and financial loss.",
+    "text": "🇰🇵LATEST: @binance says a fake job interview with CITA Lab led to its $6.3 BILLION hack. The FBI calls the firm a North Korean front.",
+    "url": "https://x.com/BSCNews/status/2134990014497092008",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797856326642-p3i054",
+    "source": "x",
+    "ts": "2026-12-21T12:32:06.642Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T12:30:02.000Z",
+    "reason": "No notable move in crypto related to AI and cryptography.",
+    "text": "Microsoft Pulls Post-Quantum Cryptography Target Forward to End of 2027, Citing AI Risks.\n\nAzure CTO Mark Russinovich said AI may find a critical weakness in classical encryption, accelerating Microsoft's hybrid cryptography transition for critical products from 2029.",
+    "url": "https://x.com/DecryptMedia/status/2134989771189674353"
+  },
+  {
+    "id": "x-1797856329733-uzaplw",
+    "source": "x",
+    "ts": "2026-12-21T12:32:09.733Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T12:30:01.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Drop your best guess. Who is Satoshi Nakamoto? 👀",
+    "url": "https://x.com/Cointelegraph/status/2134989766420844567"
   }
 ]
