@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797702155225-sialle",
-    "source": "x",
-    "ts": "2026-12-19T17:42:35.225Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T17:40:00.000Z",
-    "reason": "US court order to destroy $474.3M worth of Tether linked to Iran's central bank.",
-    "text": "🇺🇸 NOW: The United States ordered Iran's Tether destroyed. 474.3M $USDT tied to Iran's central bank is gone, burned by Tether (@Tether_to) after a US court order.",
-    "url": "https://x.com/BSCNews/status/2134343000960463306",
-    "images": [
-      "https://pbs.twimg.com/media/HZ6v-2EXwAEyOoC.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797702158304-nthpwk",
-    "source": "x",
-    "ts": "2026-12-19T17:42:38.304Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-19T17:39:29.000Z",
-    "reason": "No crypto-related content.",
-    "text": "🤣我要笑死了，最近我再写游戏引擎，其中就有角色创建的一块，今天用 Claude 写了一个引擎，因为 Claude 生成图片太差了，就让 ChatGPT ，GROK 和 Muse 来负责做人物模型。\n\n左边是 ChatGPT 的版本，中间是 Grok 的版本，最右边是 Muse 版本的，我真是的醉了。都是同样的提示词。",
-    "url": "https://x.com/PhyrexNi/status/2134342874024251407"
-  },
-  {
     "id": "x-1797703333730-2dgkh4",
     "source": "x",
     "ts": "2026-12-19T18:02:13.730Z",
@@ -7718,5 +7687,41 @@
     "reason": "No relevant crypto news or market movement mentioned.",
     "text": "Starship now in orbit",
     "url": "https://x.com/elonmusk/status/2135128828116611551"
+  },
+  {
+    "id": "x-1797892407316-v6we9o",
+    "source": "x",
+    "ts": "2026-12-21T22:33:27.316Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T22:30:18.000Z",
+    "reason": "Specific crypto development news affecting the future of Bitcoin.",
+    "text": "🚨 LATEST: Bitcoin developers aim to publish draft proposals for post-quantum migration by the end of January 2027, according to Grayscale.",
+    "url": "https://x.com/Cointelegraph/status/2135140834693525991",
+    "images": [
+      "https://pbs.twimg.com/media/HaGLRWqXcAAxKtT.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797892411289-4n8huh",
+    "source": "x",
+    "ts": "2026-12-21T22:33:31.289Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-21T22:25:00.000Z",
+    "reason": "US Justice Department action against crypto fraud",
+    "text": "🚨 BREAKING: The US Justice Department seized 48 websites tied to a crypto and $BTC ponzi scheme that targeted Americans.",
+    "url": "https://x.com/BSCNews/status/2135139499206475795",
+    "images": [
+      "https://pbs.twimg.com/media/HaGEFWqWQAAOqKr.jpg"
+    ],
+    "video": null
   }
 ]
