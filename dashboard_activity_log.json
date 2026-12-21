@@ -1,60 +1,5 @@
 [
   {
-    "id": "x-1797622323006-cv4uu6",
-    "source": "x",
-    "ts": "2026-12-18T19:32:03.006Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-18T19:30:19.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "🚨 NEW: Anthropic has deployed a fix for elevated error rates affecting Claude Mythos 5.2 and Claude Fable 5.2 and is monitoring recovery.",
-    "url": "https://x.com/Cointelegraph/status/2134008377642537044"
-  },
-  {
-    "id": "x-1797622324755-eo2qar",
-    "source": "x",
-    "ts": "2026-12-18T19:32:04.755Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-18T19:24:18.000Z",
-    "reason": "No concrete or specific event, just speculation.",
-    "text": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket 🚀\n\nNever bet against Bitcoin devs. 👏",
-    "url": "https://x.com/BitcoinMagazine/status/2134006861087064166"
-  },
-  {
-    "id": "x-1797622929378-umd0bm",
-    "source": "x",
-    "ts": "2026-12-18T19:42:09.378Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-18T19:37:15.000Z",
-    "reason": "No notable move, tweet is a nostalgic question without a concrete price or event.",
-    "text": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
-    "url": "https://x.com/DecryptMedia/status/2134010121084641710"
-  },
-  {
-    "id": "x-1797623517170-pzjzr0",
-    "source": "x",
-    "ts": "2026-12-18T19:51:57.170Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-18T19:48:00.000Z",
-    "reason": "Notable exploit of crypto wallet protection detected",
-    "text": "🚨 BREAKING: $ETH Foundation researchers say they found a new attack on the cryptography that protects crypto wallets, and are telling big holders to move funds now.",
-    "url": "https://x.com/BSCNews/status/2134012825114706018",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797623522239-yr3gvd",
     "source": "x",
     "ts": "2026-12-18T19:52:02.239Z",
@@ -7701,6 +7646,77 @@
     "url": "https://x.com/BSCNews/status/2134964346052546662",
     "images": [
       "https://pbs.twimg.com/media/HaDh96-XcAAB8L6.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797850921207-vtyt41",
+    "source": "x",
+    "ts": "2026-12-21T11:02:01.207Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-21T11:00:56.000Z",
+    "reason": "Specific institutional adoption in cross-border payments.",
+    "text": "🇯🇵 NEW: JPMorgan to open its Kinexys blockchain platform to Japanese banks for near-instant cross-border payments, per Nikkei.",
+    "url": "https://x.com/Cointelegraph/status/2134967348759031848",
+    "images": [
+      "https://pbs.twimg.com/media/HaDtdEbXIAAJQQn.png",
+      "https://pbs.twimg.com/media/HaDtdrdXIAApm8n.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797850923103-zic4w7",
+    "source": "x",
+    "ts": "2026-12-21T11:02:03.103Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T11:00:05.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "Passive Income on @StellarOrg Has Never Looked Better.\n\n@ElanInsights' professional Income Dashboard helped us find the highest yield opportunities in the entire stellar:native ecosystem. \n\nTry yourself: \n\n@GamiLabs has by far the highest income opportunity",
+    "url": "https://x.com/BSCNews/status/2134967134878835136"
+  },
+  {
+    "id": "x-1797850925728-vm3mzr",
+    "source": "x",
+    "ts": "2026-12-21T11:02:05.728Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T11:00:01.000Z",
+    "reason": "Notable regulatory and technical advancement in the Aptos blockchain.",
+    "text": "Aptos Governance Approves AIP-137 to Add Opt-In Post-Quantum Signatures on Mainnet.\n\nAptos said the upgrade takes effect after Proposal 208 executes, letting accounts opt in to SLH-DSA signatures while keeping their existing addresses and balances.",
+    "url": "https://x.com/DecryptMedia/status/2134967116533305795",
+    "images": [
+      "https://pbs.twimg.com/media/HaDoRrzWkAAMyjw.png",
+      "https://pbs.twimg.com/media/HaDo3g6XkAAZQUF.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797850927984-rkpift",
+    "source": "x",
+    "ts": "2026-12-21T11:02:07.984Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coinbase 🛡️",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-21T10:57:44.000Z",
+    "reason": "Exploit involving Bitcoin price anomaly.",
+    "text": "Home Alone was set in 1990, where 10 pizzas cost $122.50.\n\nCheap when you compare it to 2026 where it would cost $307.66.\n\nEven cheaper when you remember Laszlo bought 2 for 10,000 Bitcoin ($451.75M today).",
+    "url": "https://x.com/coinbase/status/2134966543947628629",
+    "images": [
+      "https://pbs.twimg.com/media/HaDshbJWEAAnydf.jpg",
+      "https://pbs.twimg.com/media/HaDsiEPXMAA3IRD.jpg",
+      "https://pbs.twimg.com/media/HaDsirAX0AAtyFX.jpg"
     ],
     "video": null
   }
