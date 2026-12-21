@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1797655384433-7uquz7",
-    "source": "x",
-    "ts": "2026-12-19T04:43:04.433Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "PeckShieldAlert",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T04:42:12.000Z",
-    "reason": "Exploit involving drained assets and unauthorized minting.",
-    "text": "#PeckShieldAlert The @GoGalaGames Bridge has been exploited, with ~$1.82M in non-GALA assets drained and 3.50B ethereum:0xd1d2eb1b1e90b638588728b4130137d262c87cae  minted without authorization, for a combined value of ~$5.8M.\n\nExploiter-linked wallets deposited 2,974",
-    "url": "https://x.com/PeckShieldAlert/status/2134147261219377268",
-    "images": [
-      "https://pbs.twimg.com/media/HZ4DIkSaAAAaAhy.jpg",
-      "https://pbs.twimg.com/media/HZ4Dkb7bIAAy4ep.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797655387262-phsm1y",
     "source": "x",
     "ts": "2026-12-19T04:43:07.262Z",
@@ -7749,6 +7730,24 @@
     "text": "So who is actually using the @Algorand blockchain?\n\nWe ran a thorough examination of $ALGO's institutional adoption. Here's what we found:",
     "url": "https://x.com/BSCNews/status/2135050664036508079",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797871907222-8vilb2",
+    "source": "x",
+    "ts": "2026-12-21T16:51:47.222Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-21T16:48:00.000Z",
+    "reason": "DAO revenue tripled from previous reported amounts.",
+    "text": "Arbitrum Report Shows DAO Revenue Tripled to $7.4 MILLION in Q3\n\nThe @arbitrum DAO brought in $6.19M in the whole first half of 2026. Q3 alone beat that.\n\nThe figures are from the Arbitrum Foundation's first Institutional Adoption Report. In it, Standard Chartered's Geoffrey",
+    "url": "https://x.com/BSCNews/status/2135054690718982491",
+    "images": [
+      "https://pbs.twimg.com/media/HaEbdyVW0AASNUf.jpg"
+    ],
     "video": null
   }
 ]
