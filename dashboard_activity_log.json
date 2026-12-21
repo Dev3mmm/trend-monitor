@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1797676321926-dber9y",
-    "source": "x",
-    "ts": "2026-12-19T10:32:01.926Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-19T10:24:00.000Z",
-    "reason": "Significant whale movement of LINK cryptocurrency.",
-    "text": "🚨HUGE: Whale sends 9,430,020 $LINK to @Coinbase, worth $72.6 million.",
-    "url": "https://x.com/BSCNews/status/2134233277917442143",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797676925451-qdm2c0",
-    "source": "x",
-    "ts": "2026-12-19T10:42:05.451Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-19T10:32:41.000Z",
-    "reason": "Ethereum developers have made significant upgrades affecting wallet security.",
-    "text": "⚡ NEW: Ethereum devs just locked EIP-7851 and EIP-8151 into the Hegotá upgrade, letting accounts permanently retire their old keys.\n\nThat gives existing wallets a path off quantum-vulnerable keys while keeping the same address.\n\nEIP-8151 also blocks contracts from accepting",
-    "url": "https://x.com/Cointelegraph/status/2134235464924045498",
-    "images": [
-      "https://pbs.twimg.com/media/HZ5T2EaW4AAQwAT.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797677529500-24ocwi",
-    "source": "x",
-    "ts": "2026-12-19T10:52:09.500Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T10:50:00.000Z",
-    "reason": "Exploit involving a significant loss of tokens.",
-    "text": "⚠️EXPLOIT: 188 Billion $GALA Tokens Stolen\n\n@GoGalaGames has seen an exploit of its Gala Games Bridge Wallet, per Lookonchain.\n\nThe attacker stole 187.88 billion $GALA tokens, and is swapping those tokens for $ETH, before sending assets to Tornado Cash.",
-    "url": "https://x.com/BSCNews/status/2134239820977410130",
-    "images": [
-      "https://pbs.twimg.com/media/HZ47tZKWwAAYify.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797678146999-mwbbcz",
     "source": "x",
     "ts": "2026-12-19T11:02:26.999Z",
@@ -7751,5 +7699,57 @@
     "reason": "No notable move or specific event described.",
     "text": "Cosmos Chains Get 3 Months of Fixes After Quantum-Resistant Release\n\nThe release is planned for Q1 2027. It brings quantum-resistant keys to accounts and validators on chains built with Cosmos software, including Cosmos Hub, the home of cosmos:native.\n\nExisting accounts will be",
     "url": "https://x.com/BSCNews/status/2135084135412830510"
+  },
+  {
+    "id": "x-1797879786511-edc1sk",
+    "source": "x",
+    "ts": "2026-12-21T19:03:06.511Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-21T19:01:48.000Z",
+    "reason": "Specific institutional approval for a new banking model.",
+    "text": "JUST IN: 🇺🇸 Stripe’s Bridge National Trust Bank has received approval from the OCC to operate as a federally chartered national trust bank.",
+    "url": "https://x.com/BitcoinMagazine/status/2135088362218483891",
+    "images": [
+      "https://pbs.twimg.com/media/HaFbPkSW4AAF_f6.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797879790479-h8iq8c",
+    "source": "x",
+    "ts": "2026-12-21T19:03:10.479Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T19:01:09.000Z",
+    "reason": "Notable change in Zcash's Sapling pool balance to Ironwood pool.",
+    "text": "🔥 UPDATE: 41% of Zcash's Sapling pool balance migrated in 30 days, mostly to the quantum-recoverable Ironwood pool.",
+    "url": "https://x.com/Cointelegraph/status/2135088200913748407",
+    "images": [
+      "https://pbs.twimg.com/media/HaFbZvcW8AAnlR_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797879795586-au1s0d",
+    "source": "x",
+    "ts": "2026-12-21T19:03:15.586Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Phyrex",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-21T18:42:54.000Z",
+    "reason": "Notable decline in Bitcoin and Ethereum ETFs流动性缺乏, 投资者流入资金减少。",
+    "text": "从美国 bitcoin:native 和 ethereum:native 现货 ETF 的周数据来看，整体的情况都不好，反应出来了美联储再次调高利率后加密货币市场流动性的缺乏，最近一周的平均价格是略低于上一周的，但现货 ETF 的传统投资者流入资金有明显的降低。\n\n其中 Bitcoin 现货 ETF 在两周前还是净流入了 11,532",
+    "url": "https://x.com/PhyrexNi/status/2135087109065286114",
+    "images": [],
+    "video": null
   }
 ]
