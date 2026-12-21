@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797651134945-bmqsjq",
-    "source": "x",
-    "ts": "2026-12-19T03:32:14.945Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-19T03:24:00.000Z",
-    "reason": "Arbitrum announced plans for transitioning to post-quantum security.",
-    "text": "Arbitrum Just Dropped its Post-Quantum Roadmap.\n\n@arbitrum has shared the official plans to take $ARB post-quantum.\n\nIt consists of multiple steps including...\n\n- Implementing @Ethereum PQ upgrades.\n- Adding PQ accounts.\n- Affordable PQ signatures.\n- and more.\n\nIt did disclaim",
-    "url": "https://x.com/BSCNews/status/2134127581624746171",
-    "images": [
-      "https://pbs.twimg.com/media/HZ1ClVhWsAAY0yX.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797651777807-djv0ha",
-    "source": "x",
-    "ts": "2026-12-19T03:42:57.807Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T03:41:00.000Z",
-    "reason": "Concrete on-chain data point with a specific and notable event.",
-    "text": "🚨BITCOIN: Dormant whale address holding 1,200 $BTC wakes up after 11 years.",
-    "url": "https://x.com/BSCNews/status/2134131859491549383",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797652373758-a2o8lm",
-    "source": "x",
-    "ts": "2026-12-19T03:52:53.758Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-19T03:52:00.000Z",
-    "reason": "Concrete, verifiable price milestone outside recent range.",
-    "text": "JUST IN: Bitcoin $BTC topped $47,000 before pulling back to $46,700.",
-    "url": "https://x.com/BSCNews/status/2134134627782828223",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797652940373-jzig4l",
     "source": "x",
     "ts": "2026-12-19T04:02:20.373Z",
@@ -7762,5 +7712,47 @@
       "https://pbs.twimg.com/media/HaEyTu3XoAAL1L_.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797870129356-7r1zyd",
+    "source": "x",
+    "ts": "2026-12-21T16:22:09.357Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 49,
+    "originTimestamp": "2026-12-21T15:32:24.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "The quantum scare isn't the real threat right now, says @carl_dong.\n\nThe former Bitcoin Core developer and Obscura VPN CEO on what's actually worrying people 👇\n\n\"I will say that the threat right now is not really the quantum threat.\"\n\n\"We talk about a cryptographically relevant",
+    "url": "https://x.com/BitcoinMagazine/status/2135047736865005920"
+  },
+  {
+    "id": "x-1797870133556-r5htgq",
+    "source": "x",
+    "ts": "2026-12-21T16:22:13.556Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-21T16:20:00.000Z",
+    "reason": "Specific number of holders for a new token",
+    "text": "DATA: @ethena's $ENA now has more than 110,000 holders on Ethereum",
+    "url": "https://x.com/BSCNews/status/2135047644070215884",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797870138829-dwle1r",
+    "source": "x",
+    "ts": "2026-12-21T16:22:18.829Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-21T16:16:37.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "People bought a $21,194 Counter-Strike skin and a handcrafted supercar with crypto in 2026.\n\nW Group released The W Files 2026, its first annual review of how people actually used digital finance beyond the trading numbers.\n\nThe most common request to @WhiteBIT’s AI assistant was",
+    "url": "https://x.com/BSCNews/status/2135046793553453193"
   }
 ]
