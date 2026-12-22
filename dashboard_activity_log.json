@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797789162955-uthnf3",
-    "source": "x",
-    "ts": "2026-12-20T17:52:42.955Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 71,
-    "originTimestamp": "2026-12-20T16:40:58.000Z",
-    "reason": "No notable move or specific information provided.",
-    "text": "Much appreciated!",
-    "url": "https://x.com/elonmusk/status/2134706994510532962"
-  },
-  {
-    "id": "x-1797790328418-40x1e5",
-    "source": "x",
-    "ts": "2026-12-20T18:12:08.418Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-20T18:01:07.000Z",
-    "reason": "No notable move or specific action described.",
-    "text": "🔥 NEW: Kaspa plans to carry out a quantum-resistant hard fork in late January 2027.",
-    "url": "https://x.com/Cointelegraph/status/2134710704863088747"
-  },
-  {
     "id": "x-1797790331193-k4rj02",
     "source": "x",
     "ts": "2026-12-20T18:12:11.193Z",
@@ -7807,5 +7781,37 @@
     "url": "https://x.com/BSCNews/status/2135394680628220381",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797953545127-gezbus",
+    "source": "x",
+    "ts": "2026-12-22T15:32:25.127Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-22T15:30:31.000Z",
+    "reason": "Galaxy Digital's appeal indicates significant legal and financial implications for the BitGo case.",
+    "text": "🚨 UPDATE: Galaxy Digital says it disagrees with the Delaware court ruling that awarded BitGo $100 million plus interest, and intends to appeal after final judgment.",
+    "url": "https://x.com/Cointelegraph/status/2135397581660323873",
+    "images": [
+      "https://pbs.twimg.com/media/HaJ0x-oXQAA8bTl.jpg",
+      "https://pbs.twimg.com/media/HaJ0yLRXEAAXWRI.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797953551488-8wr0iu",
+    "source": "x",
+    "ts": "2026-12-22T15:32:31.488Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-22T15:25:08.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨TODAY: An estimated $525 BILLION in market value is wiped out at the US open as six major chip stocks plunge 3% or more.\n\nSemiconductor stocks today:\n\nAMD, $AMD: -7%\nMicron, $MU: -5%\nNvidia, $NVDA: -4%\nIntel, $INTC: -4%\nBroadcom, $AVGO: -3%\nQualcomm, $QCOM: -3%\n\nThe selloff",
+    "url": "https://x.com/coinbureau/status/2135396227273601091"
   }
 ]
