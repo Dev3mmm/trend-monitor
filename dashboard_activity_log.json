@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797753125973-zmskb2",
-    "source": "x",
-    "ts": "2026-12-20T07:52:05.973Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-20T07:43:16.000Z",
-    "reason": "No notable move in price or significant news event.",
-    "text": "🚨 HUGE: Sam Altman just shared an OpenAI paper claiming a proof of part of the Birch and Swinnerton-Dyer conjecture, a $1M Millennium Prize problem.\n\nBitcoin holders can relax. It's about elliptic curves over the rational numbers, while Bitcoin's keys sit on a curve over a",
-    "url": "https://x.com/Cointelegraph/status/2134555217756672073"
-  },
-  {
-    "id": "x-1797753733967-c6g61l",
-    "source": "x",
-    "ts": "2026-12-20T08:02:13.967Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-20T07:59:00.000Z",
-    "reason": "On-chain data point with specific transaction and block metrics.",
-    "text": "DATA: Sonic Celebrates 2 Years Since Mainnet Launch\n\n@SonicLabs' L1 network officially launched on December 18, 2024. Here's where it stands two years on... \n\n- 238.85M transactions processed.\n- 84.3M blocks generated.\n- $53.66M in stablecoins.\n- $1.14B all-time high TVL.",
-    "url": "https://x.com/BSCNews/status/2134559175355387933",
-    "images": [
-      "https://pbs.twimg.com/media/HZ5T6ozW0AASvVM.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797755539284-w0lhcg",
     "source": "x",
     "ts": "2026-12-20T08:32:19.284Z",
@@ -7725,6 +7694,35 @@
     "images": [
       "https://pbs.twimg.com/media/HaITlhEXQAE4V8W.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797929578563-zhaam9",
+    "source": "x",
+    "ts": "2026-12-22T08:52:58.563Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T08:50:46.000Z",
+    "reason": "No notable crypto-related move or news in the tweet.",
+    "text": "🩸 Another ASIAN bloodbath.\n\nAsia's tech-heavy stock markets ERASED over $250,000,000,000 today as new US chip export curbs reignite fears over the AI trade.\n\n🇰🇷 South Korea (KOSPI): −2.2%\n🇹🇼 Taiwan (TAIEX): −2.2%\n🇯🇵 Japan (Nikkei 225): −0.7%\n🇨🇳 China (CSI 300): −0.7%\n\nAll",
+    "url": "https://x.com/coinbureau/status/2135296981111292220"
+  },
+  {
+    "id": "x-1797929582724-m7zqn3",
+    "source": "x",
+    "ts": "2026-12-22T08:53:02.725Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-22T08:42:00.000Z",
+    "reason": "Sui token operates on its own blockchain and this is a significant speed improvement.",
+    "text": "🚨JUST IN: $SUI reaches its fastest block time in history at just 62ms.",
+    "url": "https://x.com/BSCNews/status/2135294772311191792",
+    "images": [],
     "video": null
   }
 ]
