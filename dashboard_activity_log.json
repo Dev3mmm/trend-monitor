@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797745319920-gds40e",
-    "source": "x",
-    "ts": "2026-12-20T05:41:59.920Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-20T05:33:35.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "🤖 NEW: Robinhood now lets ChatGPT and Grok trade for you, and Grok users can switch off the approval step.\n\nOver 250,000 customers have opened AI trading accounts since May.",
-    "url": "https://x.com/Cointelegraph/status/2134522582825152815"
-  },
-  {
-    "id": "x-1797745950546-pjlfqn",
-    "source": "x",
-    "ts": "2026-12-20T05:52:30.546Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-20T05:42:00.000Z",
-    "reason": "Notable institutional adoption and innovation in the stablecoin space.",
-    "text": "Canton Now Offers Native $USDC.\n\nA brand-new native version of @Circle's @USDC stablecoin is now live on @CantonNetwork mainnet.\n\nIt replaces an effectively wrapped version in the form of USDCx, and should give institutions additional confidence when it comes to building on and",
-    "url": "https://x.com/BSCNews/status/2134524698142953690",
-    "images": [
-      "https://pbs.twimg.com/media/HZ5Uu6VWIAAI5GV.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797746517280-jjaj0t",
     "source": "x",
     "ts": "2026-12-20T06:01:57.280Z",
@@ -7702,6 +7671,43 @@
     "text": "JUST IN: The @dogecoin $DOGE L1 blockchain has now processed over 421 MILLION transactions.",
     "url": "https://x.com/BSCNews/status/2135267844824965594",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797924757418-hfjsma",
+    "source": "x",
+    "ts": "2026-12-22T07:32:37.419Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-22T07:26:06.000Z",
+    "reason": "No notable move as the price is within the recent range.",
+    "text": "🚨JUST IN: Tom Lee says Bitmine has officially STOPPED buying $ETH.\n\nThe largest corporate buyer of Ethereum made its LAST purchase last week after hitting its 5% supply target, per CoinDesk.\n\nBitmine now holds 6.12 million ETH, or 1 in every 20 ETH in existence, after 76",
+    "url": "https://x.com/coinbureau/status/2135275671316562096",
+    "images": [
+      "https://pbs.twimg.com/media/HaIFUD2aIAEUeKW.jpg",
+      "https://pbs.twimg.com/media/HaIF3xeaYAAV-A2.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797924762568-85i9nt",
+    "source": "x",
+    "ts": "2026-12-22T07:32:42.568Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-22T07:22:00.000Z",
+    "reason": "Notable bank partnership and adoption of blockchain technology.",
+    "text": "JP Morgan is Offering its Blockchain Platform to Japanese Banks.\n\nFinancial giant @jpmorgan is opening up its 'Kinexys' blockchain deposit platform to some of Japan's biggest banks.\n\nThe platform currently supports 24/7 payments using blockchain-based rails.",
+    "url": "https://x.com/BSCNews/status/2135274639505207378",
+    "images": [
+      "https://pbs.twimg.com/media/HaERFZkWsAA5NCx.jpg"
+    ],
     "video": null
   }
 ]
