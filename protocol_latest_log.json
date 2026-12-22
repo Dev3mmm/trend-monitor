@@ -7278,5 +7278,19 @@
     "fetchedAt": "2026-12-22T01:53:00.041Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-83bad261831f3c6c",
+    "title": "Net Change Limit votes: does an active DRep's Abstain count in the \"active voting stake\"?",
+    "url": "https://forum.cardano.org/t/net-change-limit-votes-does-an-active-dreps-abstain-count-in-the-active-voting-stake/159104",
+    "description": "We’re BlockPinned, an independent research project. While recounting the votes on the 500M ada Net Change Limit (epochs 613 to 713), we got two different results depending on how Abstain votes are treated. The first matches what DRepTalk shows, and Intersect and the Eastern Cardano Council treat the limit as current. We’d like to know where its basis for this kind of vote is written down. The two ",
+    "publishedAt": "2026-12-22T06:30:46.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-22T06:33:13.984Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
