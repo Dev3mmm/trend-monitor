@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797736332502-rk69q9",
-    "source": "x",
-    "ts": "2026-12-20T03:12:12.502Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-20T03:05:00.000Z",
-    "reason": "New use of a token enabling native Monero swaps.",
-    "text": "NEW: @THORChain ($RUNE) nodes voted YES on a Monero vault, opening the door to native $XMR swaps.\n\n@Thorwallet already supports native Monero wallets and says fully decentralized XMR swaps are next.",
-    "url": "https://x.com/BSCNews/status/2134485188709122523",
-    "images": [
-      "https://pbs.twimg.com/media/HZ8V_5HWQAAHmqK.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797737577166-n7idb1",
-    "source": "x",
-    "ts": "2026-12-20T03:32:57.166Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-20T03:29:33.000Z",
-    "reason": "A notable regulatory development affecting stablecoins and crypto wallets.",
-    "text": "🇫🇷 REGULATION: France passed its 2027 budget without a stablecoin swap tax, a crypto exit tax or self-custody wallet reporting.\n\nA separate bill wants to bring most of them back.",
-    "url": "https://x.com/Cointelegraph/status/2134491367313125448",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797738729636-z5kffw",
-    "source": "x",
-    "ts": "2026-12-20T03:52:09.636Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-20T03:45:00.000Z",
-    "reason": "No direct relation to cryptocurrencies or blockchain technology.",
-    "text": "🚨 BREAKING: US intelligence believes Russia's GRU military spy agency was behind the deadly Dec. 12 explosions at a Serbian explosives factory, per the New York Times.\n\nRussia denies involvement.",
-    "url": "https://x.com/BSCNews/status/2134495253986181501"
-  },
-  {
     "id": "x-1797739339089-bn78s6",
     "source": "x",
     "ts": "2026-12-20T04:02:19.089Z",
@@ -7724,5 +7677,49 @@
     "url": "https://x.com/BSCNews/status/2135241169193914634",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797917532587-sgxs8t",
+    "source": "x",
+    "ts": "2026-12-22T05:32:12.587Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-22T05:31:00.000Z",
+    "reason": "Notable profit and significant price appreciation for an old ICO wallet.",
+    "text": "⚠️TODAY: Ethereum ICO Whale Wakes Up, $158M in Profit.\n\nAfter 6 years of inactivity, and @Ethereum ICO whale wallet has woken up, moving 100,000 $ETH into 20 different wallets.\n\nAt ICO, it spent just $31.6K to buy up 102,000 $ETH, now worth nearly $158M, per OnchainLens.",
+    "url": "https://x.com/BSCNews/status/2135246705733845234",
+    "images": [
+      "https://pbs.twimg.com/media/HaERBY_WgAEWDmo.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797917535621-214nlc",
+    "source": "x",
+    "ts": "2026-12-22T05:32:15.621Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 54,
+    "originTimestamp": "2026-12-22T04:37:59.000Z",
+    "reason": "Noise: Generic hype without real content.",
+    "text": "Bastrop is the place for space",
+    "url": "https://x.com/elonmusk/status/2135246523340554318"
+  },
+  {
+    "id": "x-1797917539124-us7jiw",
+    "source": "x",
+    "ts": "2026-12-22T05:32:19.124Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-22T05:28:41.000Z",
+    "reason": "No notable crypto related event.",
+    "text": "🚨 A heartbreaking statistic.\n\nGoogle searches for \"can't afford food\" have surged to their highest level in history.\n\nThe American cost-of-living crisis is deepening.\n\nUS wages are up just 3.0% over the past year, trailing inflation at 3.7%.\n\nWorkers' pay and benefits have",
+    "url": "https://x.com/coinbureau/status/2135246123560542348"
   }
 ]
