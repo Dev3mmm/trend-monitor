@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797796386369-v7lqi0",
-    "source": "x",
-    "ts": "2026-12-20T19:53:06.369Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-20T19:50:00.000Z",
-    "reason": "The tweet is about AI chips and not directly related to cryptocurrencies.",
-    "text": "🇺🇸 NEW: The US Senate passed a bill limiting China's access to advanced AI chips and chipmaking equipment.",
-    "url": "https://x.com/BSCNews/status/2134738104221393294"
-  },
-  {
-    "id": "x-1797796930974-w18fci",
-    "source": "x",
-    "ts": "2026-12-20T20:02:10.974Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-20T20:01:20.000Z",
-    "reason": "Notable regulatory move affecting encryption and quantum computing security.",
-    "text": "🔥 JUST IN: Microsoft has pulled its quantum-safe deadline forward two years, to the end of 2027.\n\nAzure CTO Mark Russinovich says AI can now find new attacks on the math behind today's encryption.",
-    "url": "https://x.com/Cointelegraph/status/2134740957618647191",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797796934692-2k6t99",
     "source": "x",
     "ts": "2026-12-20T20:02:14.692Z",
@@ -7795,5 +7766,36 @@
     "reason": "No notable crypto-related content.",
     "text": "Arizona Attorney General Kris Mayes continues to mislead Arizonans about SpaceX’s proposed supercomputer project in Cochise County.\n\nThe project represents a $50 billion investment, thousands of good paying jobs, and significant tax revenue for local schools and public services.",
     "url": "https://x.com/elonmusk/status/2135408235431514258"
+  },
+  {
+    "id": "x-1797957192875-a5emdv",
+    "source": "x",
+    "ts": "2026-12-22T16:33:12.875Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coinbase 🛡️",
+    "ageMin": 28,
+    "originTimestamp": "2026-12-22T16:04:59.000Z",
+    "reason": "Notable institutional collaboration for Ethereum's future security.",
+    "text": "We're joining the Post-Quantum Institutional Alliance, led by @BitMNR, alongside @ethereuminsti and other key members, to help secure Ethereum's post-quantum future.\n \nThe Alliance is working to get institutional ETH custody and staking platforms ready - launching new validators",
+    "url": "https://x.com/coinbase/status/2135412531602862402",
+    "images": [
+      "https://pbs.twimg.com/media/HaJ8q8pWYAABZEZ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797957196254-zbghvz",
+    "source": "x",
+    "ts": "2026-12-22T16:33:16.254Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-22T16:19:33.000Z",
+    "reason": "Noise: Generic hype with no real content.",
+    "text": "Please inform friends &amp; family about this",
+    "url": "https://x.com/elonmusk/status/2135411044046835886"
   }
 ]
