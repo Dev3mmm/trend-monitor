@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1797832988636-idiha7",
-    "source": "x",
-    "ts": "2026-12-21T06:03:08.636Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-21T06:00:02.000Z",
-    "reason": "Noise: Memes are not news.",
-    "text": "the fit says it all",
-    "url": "https://x.com/binance/status/2134891624773947769"
-  },
-  {
-    "id": "x-1797834340836-df763x",
-    "source": "x",
-    "ts": "2026-12-21T06:25:40.836Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-21T06:15:00.000Z",
-    "reason": "No notable move in crypto prices or relevant institutional events.",
-    "text": "🇺🇸 TODAY: Apple's $250 MILLION Siri settlement deadline is here. \n\niPhone buyers have until December 21 to claim up to $95 per device.\n\nThe settlement covers US residents who originally purchased an iPhone 15 Pro, 15 Pro Max, or any iPhone 16 model between June 10, 2024 and March",
-    "url": "https://x.com/coinbureau/status/2134895391661240353"
-  },
-  {
-    "id": "x-1797834348076-z4fxcl",
-    "source": "x",
-    "ts": "2026-12-21T06:25:48.076Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-21T06:15:00.000Z",
-    "reason": "A16z requesting to unstake and potentially dump a large amount of tokens, indicating a bearish view on HYPE.",
-    "text": "A16z Turns Bearish on $HYPE. \n\nInvesting legend @a16z (@a16zfrontier) has request to unstake some $34.2 MILLION worth of @HyperliquidX tokens, per EmberCN. \n\nThe fund could be looking to dump their tokens into the market, currently sitting on roughly $72 MILLION worth of profit.",
-    "url": "https://x.com/BSCNews/status/2134895390524686545",
-    "images": [
-      "https://pbs.twimg.com/media/HZ-RzruWAAAZ4Ny.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797835353731-3c3wsu",
     "source": "x",
     "ts": "2026-12-21T06:42:33.731Z",
@@ -7726,6 +7682,53 @@
     "url": "https://x.com/coinbureau/status/2135495981248774460",
     "images": [
       "https://pbs.twimg.com/media/HaLNX-1aUAAao2J.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797978737714-sifmtr",
+    "source": "x",
+    "ts": "2026-12-22T22:32:17.714Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-22T22:31:00.000Z",
+    "reason": "Price outside the recent range, potential significant move.",
+    "text": "🚀 BIG DAY: $BTC is up 8.7% today to $48,900, on track for its best day since February.",
+    "url": "https://x.com/BSCNews/status/2135503397138907641",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797978739467-442vny",
+    "source": "x",
+    "ts": "2026-12-22T22:32:19.467Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-22T22:25:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "REPORT: $PI Network in 2026.\n\nCatch up on the biggest and most important updates from @PiCoreTeam this year:",
+    "url": "https://x.com/BSCNews/status/2135501887176675405"
+  },
+  {
+    "id": "x-1797978741301-79xf8v",
+    "source": "x",
+    "ts": "2026-12-22T22:32:21.301Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-22T22:24:48.000Z",
+    "reason": "Concrete price move well outside recent range",
+    "text": "JUST IN: Bitcoin jumps to $49,000 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2135501836165751106",
+    "images": [
+      "https://pbs.twimg.com/media/HaLThCiW8AATGog.jpg"
     ],
     "video": null
   }
