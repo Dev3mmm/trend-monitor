@@ -7348,5 +7348,19 @@
     "fetchedAt": "2026-12-22T17:22:55.788Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-2864b0eadec43791",
+    "title": "The quantum risk hiding in your token's admin keys",
+    "url": "https://algorand.co/blog/the-quantum-risk-hiding-in-your-tokens-admin-keys",
+    "description": "Most conversations about quantum risk in crypto focus on individual wallets: whose coins are exposed, and when. That's a real concern, but it misses a bigger target. On Ethereum and other EVM chains, many tokens and DeFi protocols are controlled by a handful of privileged keys. If a quantum computer could break one of those keys, the damage wouldn't stop with the key's owner. It would reach everyo",
+    "publishedAt": "2026-12-22T17:38:07.000Z",
+    "source": "Algorand",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-22T17:42:13.460Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
