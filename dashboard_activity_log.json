@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797784352784-yp6be0",
-    "source": "x",
-    "ts": "2026-12-20T16:32:32.784Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-20T16:30:12.000Z",
-    "reason": "No notable move, the tweet is about Microsoft CEO warning but no specific concrete price or event is mentioned.",
-    "text": "🚨JUST IN: Microsoft ($MSFT) CEO Satya Nadella warns AI is creating cybersecurity threats faster than they can be fixed.\n\n“Someone can now send a simple message to an AI agent and unleash a persistent attacker with capabilities that once required a nation-state.”\n\nNadella warns",
-    "url": "https://x.com/coinbureau/status/2134687823391498515"
-  },
-  {
-    "id": "x-1797784357093-ytn5lf",
-    "source": "x",
-    "ts": "2026-12-20T16:32:37.093Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-20T16:28:00.000Z",
-    "reason": "No notable move, price is not news just because a number is stated.",
-    "text": "MARKETS: Price of Gold has collapsed -35% since reaching all-time highs in January.",
-    "url": "https://x.com/BSCNews/status/2134687269600604542"
-  },
-  {
-    "id": "x-1797786137288-n2cw47",
-    "source": "x",
-    "ts": "2026-12-20T17:02:17.288Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-20T17:01:12.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "🔥 CHALLENGER: Matt Cole says their stacking more.",
-    "url": "https://x.com/Cointelegraph/status/2134695625304215842"
-  },
-  {
     "id": "x-1797786141976-wrv3nu",
     "source": "x",
     "ts": "2026-12-20T17:02:21.976Z",
@@ -7782,6 +7743,53 @@
       "https://pbs.twimg.com/media/HaJlsw4aAAEd2NO.png",
       "https://pbs.twimg.com/media/HaJlv4qbIAALRue.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797950631844-m8s96v",
+    "source": "x",
+    "ts": "2026-12-22T14:43:51.844Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-22T14:40:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "JUST IN: 🐝 BEE Launcher has announced that its first phase of token repurchases has locked 9.6 million BEE, with the second phase already started.\n\nThe repurchase and burn programme is targeting 10% of the token's total circulating supply, alongside plans for international",
+    "url": "https://x.com/BSCNews/status/2135384865977897136",
+    "images": [
+      "https://pbs.twimg.com/media/HaJkcKFXcAEBaiX.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797950635314-xxtxt6",
+    "source": "x",
+    "ts": "2026-12-22T14:43:55.314Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-22T14:35:27.000Z",
+    "reason": "No notable move in crypto prices or events mentioned.",
+    "text": "美联储三号人物，纽约联储主席威廉姆斯在接受 CNBC 采访的时候再次表示，受到 AI 投资对通胀的影响，美联储可能还需要继续加息。\n\n威廉姆斯认为，虽然能源价格和关税对通胀的影响会逐渐降低，但目前美国的通胀正在从供应端逐渐向需求端转移，尤其是 AI",
+    "url": "https://x.com/PhyrexNi/status/2135383721058750533"
+  },
+  {
+    "id": "x-1797950638799-5gkbkx",
+    "source": "x",
+    "ts": "2026-12-22T14:43:58.799Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-22T14:32:00.000Z",
+    "reason": "Huge amount of BNB being burned, potentially signaling supply dynamics.",
+    "text": "DATA: $8 BILLION in $BNB sits in BNB Chain's burn address, against $39 MILLION in $ETH in Ethereum's two burn addresses.",
+    "url": "https://x.com/BSCNews/status/2135382853487583363",
+    "images": [],
     "video": null
   }
 ]
