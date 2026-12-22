@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1797808324555-fkmfs5",
-    "source": "x",
-    "ts": "2026-12-20T23:12:04.555Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-20T23:10:00.000Z",
-    "reason": "Exploit could affect thousands of Bitcoin addresses.",
-    "text": "🚨 NOW: A @Ledger bug could expose the private keys of anyone who reused a Bitcoin Taproot address. Galaxy Research estimates about 1,211 $BTC across 52,000 addresses could be at risk. Ledger patched it in November, but devices don't update on their own.",
-    "url": "https://x.com/BSCNews/status/2134788435827118401",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797809568889-jwaowv",
-    "source": "x",
-    "ts": "2026-12-20T23:32:48.889Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-20T23:30:45.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 TODAY: Adam Back says he thinks Satoshi will move his coins one day, and calls the idea that he's dead or lost his keys pure speculation.",
-    "url": "https://x.com/Cointelegraph/status/2134793659098755210",
-    "images": [
-      "https://pbs.twimg.com/media/HaBPg_cXMAAchkZ.png",
-      "https://pbs.twimg.com/media/HaBPhL8WEAEAkpO.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797810125826-7j4ik2",
-    "source": "x",
-    "ts": "2026-12-20T23:42:05.826Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-20T23:35:00.000Z",
-    "reason": "Noise: Generic news with no specific crypto-related impact.",
-    "text": "🚨WAR: Russian Army to Grow to 2.5 MILLION Soldiers\n\nRussia's President Putin has signed a decree increasing the strength of Russia's armed forces to 2,443,830.\n\nThis is the 5th time he has decreed an increase in 2026.\n\nThe ongoing war in Ukraine has hit the Russia military HARD.",
-    "url": "https://x.com/BSCNews/status/2134794727547351471"
-  },
-  {
     "id": "x-1797811386018-ful61b",
     "source": "x",
     "ts": "2026-12-21T00:03:06.018Z",
@@ -7777,5 +7729,68 @@
     "url": "https://x.com/BSCNews/status/2135428906278686935",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797961917426-z0ky3y",
+    "source": "x",
+    "ts": "2026-12-22T17:51:57.426Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T17:50:00.000Z",
+    "reason": "Pi Network introduces a new task for users to earn PII tokens by recording videos.",
+    "text": "Pi Network Shows How to Record Videos for Its First DataLab Task\n\nThe task pays Pioneers in $PI for approved first-person videos of everyday activities, according to a new guide from Pi Network (@PiCoreTeam).\n\nThe footage helps train robots and other physical AI. In the example,",
+    "url": "https://x.com/BSCNews/status/2135432681286701529",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135198502468661251/vid/avc1/720x1280/dig7HBDhgvfTD7JA.mp4?tag=29",
+      "duration": 94,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135198502468661251/img/4xmgK5cGYwuPZk2G.jpg"
+    }
+  },
+  {
+    "id": "x-1797961922155-dw1md8",
+    "source": "x",
+    "ts": "2026-12-22T17:52:02.155Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coinbase 🛡️",
+    "ageMin": 21,
+    "originTimestamp": "2026-12-22T17:30:36.000Z",
+    "reason": "Involves partnerships and collaborations with major blockchain foundations and proposals.",
+    "text": "We're accelerating post-quantum security in Coinbase Wallet.\n\nTo prepare for network upgrades, our team is working with the Ethereum and Solana Foundations, taking part in Base's working group, and closely following Bitcoin proposals.\n\nRead more →",
+    "url": "https://x.com/coinbase/status/2135431914617983253",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135425461845102592/vid/avc1/1280x720/CbhdpipA5HI-cNnk.mp4?tag=29",
+      "duration": 47,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135425461845102592/img/ibM3mWGXVv7Oy0al.jpg"
+    }
+  },
+  {
+    "id": "x-1797961926791-vp5jcp",
+    "source": "x",
+    "ts": "2026-12-22T17:52:06.791Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Bitcoin Magazine",
+    "ageMin": 19,
+    "originTimestamp": "2026-12-22T17:32:47.000Z",
+    "reason": "Notable move in Bitcoin community's stance on quantum-vulnerable coins.",
+    "text": ".@nic_carter says he has moderated his expectation that Bitcoin will freeze quantum-vulnerable coins after seeing consensus form 👀\n\n\"I've seen so much unanimity in the Bitcoin community over biting the bullet and doing the hard thing, which is not freezing the coins.\"",
+    "url": "https://x.com/BitcoinMagazine/status/2135431794447073491",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135428077836455936/vid/avc1/1280x720/jt06a-jDkASAREFP.mp4?tag=29",
+      "duration": 147,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135428077836455936/img/vkAOVNzhMjhLluOY.jpg"
+    }
   }
 ]
