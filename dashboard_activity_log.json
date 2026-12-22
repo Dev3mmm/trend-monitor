@@ -1,70 +1,5 @@
 [
   {
-    "id": "x-1797724935117-x80wnr",
-    "source": "x",
-    "ts": "2026-12-20T00:02:15.117Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-20T00:00:22.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "You're locking in for 24 hours. Pick your setup.",
-    "url": "https://x.com/binance/status/2134438724351996166"
-  },
-  {
-    "id": "x-1797725546313-j5obtr",
-    "source": "x",
-    "ts": "2026-12-20T00:12:26.313Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-20T00:07:00.000Z",
-    "reason": "SEC approval of new crypto ETFs",
-    "text": "The SEC Just Approved More $BTC and $ETH ETFs.\n\nThis week saw the @SECGov approve two new crypto ETFs from @graniteshares.\n\n(1) 3x Long Bitcoin ETF\n(2) 3x Long Ether ETF\n\nNo official launch date has yet been announced, but the SEC has waived the standard 30-day waiting period.",
-    "url": "https://x.com/BSCNews/status/2134440392804212994",
-    "images": [
-      "https://pbs.twimg.com/media/HZ5Le3RXIAAQpaA.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797726770449-yev3uy",
-    "source": "x",
-    "ts": "2026-12-20T00:32:50.449Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-20T00:30:28.000Z",
-    "reason": "Notable price-to-earnings ratio for a crypto asset.",
-    "text": "📊 NEW: Grayscale says HYPE trades at just 10x to 23x its expected 2027 earnings, cheaper than listed exchanges at 26x.",
-    "url": "https://x.com/Cointelegraph/status/2134446298900177093",
-    "images": [
-      "https://pbs.twimg.com/media/HZ8Tl9XXwAAD6PV.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797726775292-g82edu",
-    "source": "x",
-    "ts": "2026-12-20T00:32:55.292Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-20T00:30:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "📉 NEW: The 20 biggest US crypto stocks are on track for a median drop of almost 45% this year, per Bloomberg.\n\nHacks, AI risk and the midterms are weighing on the sector.",
-    "url": "https://x.com/BSCNews/status/2134446182550397353",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797727971556-oqb6fh",
     "source": "x",
     "ts": "2026-12-20T00:52:51.557Z",
@@ -7733,6 +7668,66 @@
     "reason": "Notable statement from a high-ranking government official regarding crypto tax rules.",
     "text": "🇷🇺LATEST: Russian President Putin says he wants crypto tax rules in place by early 2027.",
     "url": "https://x.com/BSCNews/status/2135203420399403260",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797908589194-c7msr5",
+    "source": "x",
+    "ts": "2026-12-22T03:03:09.194Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-22T03:02:46.000Z",
+    "reason": "Regulatory scrutiny on cryptocurrency exchanges.",
+    "text": "🚨 LATEST: Binance made $3B in pre-tax profit through its Irish companies in 2025, double Coinbase's total, Reuters reports.",
+    "url": "https://x.com/Cointelegraph/status/2135209401090752699",
+    "images": [
+      "https://pbs.twimg.com/media/HaHJoioWIAAUFWG.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797908591988-ix8kmp",
+    "source": "x",
+    "ts": "2026-12-22T03:03:11.988Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T03:00:51.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "How do dividend stocks work? \n\nLearn how companies share profits with shareholders through dividends, and understand dividend yield and reinvestment plans.\n\nExplore the basics 👇",
+    "url": "https://x.com/binance/status/2135208920259997944"
+  },
+  {
+    "id": "x-1797908594908-mwuy0d",
+    "source": "x",
+    "ts": "2026-12-22T03:03:14.908Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-22T03:00:01.000Z",
+    "reason": "No notable crypto-related event or market movement mentioned.",
+    "text": "🔥 TODAY: Anthropic introduces Claude Opus 5.6 and Sonnet 5.6, a smarter pair of models for code, analysis, and design with tighter guardrails in high-risk areas.",
+    "url": "https://x.com/Cointelegraph/status/2135208712008831003"
+  },
+  {
+    "id": "x-1797908598413-neowvz",
+    "source": "x",
+    "ts": "2026-12-22T03:03:18.413Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-22T02:55:00.000Z",
+    "reason": "Market cap holding above $3 billion for three days is noteworthy.",
+    "text": "🚨UPDATE: Market cap of @Ripple's $RLUSD has held above $3 billion for three days. First time since launch.",
+    "url": "https://x.com/BSCNews/status/2135207446964781061",
     "images": [],
     "video": null
   }
