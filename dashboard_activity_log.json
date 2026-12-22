@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797783757525-2r6tl1",
-    "source": "x",
-    "ts": "2026-12-20T16:22:37.525Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 45,
-    "originTimestamp": "2026-12-20T15:37:01.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, rather than broadly learning from every user interaction.\n\nHe compares the approach to Tesla FSD training, where rare mistakes provide more valuable learning",
-    "url": "https://x.com/elonmusk/status/2134683397276516747"
-  },
-  {
     "id": "x-1797784352784-yp6be0",
     "source": "x",
     "ts": "2026-12-20T16:32:32.784Z",
@@ -7775,6 +7762,25 @@
     "images": [
       "https://pbs.twimg.com/media/HaIiEIIXIAAtjzb.jpg",
       "https://pbs.twimg.com/media/HaIiFFkW0AA9p37.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797949921385-gz5je6",
+    "source": "x",
+    "ts": "2026-12-22T14:32:01.385Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-22T14:24:54.000Z",
+    "reason": "Notable institutional collaboration in crypto security.",
+    "text": "⚡NEW: Tom Lee’s Bitmine ($BMNR) launches a nine-member institutional alliance to protect crypto networks against future quantum computing threats.\n\nThe Post-Quantum Institutional Alliance includes:\n\n- Bitmine\n- Coinbase\n- Kraken\n- BNY \n- Anchorage Digital\n- BitGo\n- Fireblocks\n-",
+    "url": "https://x.com/coinbureau/status/2135381068731842956",
+    "images": [
+      "https://pbs.twimg.com/media/HaJlsw4aAAEd2NO.png",
+      "https://pbs.twimg.com/media/HaJlv4qbIAALRue.jpg"
     ],
     "video": null
   }
