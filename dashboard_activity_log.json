@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797818219605-5914sc",
-    "source": "x",
-    "ts": "2026-12-21T01:56:59.605Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-21T01:49:00.000Z",
-    "reason": "Significant escrow news with potential impact on XRP supply and market.",
-    "text": "30.8 billion $XRP Left in Escrow\n\nAt time of writing, there is roughly 30.8 billion @XRP tokens left in @Ripple's escrow.\n\nThe tokens are spread across 97 active escrow contracts.\n\nThese tokens could all be unlocked as soon as mid-2029.",
-    "url": "https://x.com/BSCNews/status/2134828449625976950",
-    "images": [
-      "https://pbs.twimg.com/media/HZ-O_gYX0AAbx1o.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797818222684-7k4vcr",
-    "source": "x",
-    "ts": "2026-12-21T01:57:02.684Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coinbase 🛡️",
-    "ageMin": 24,
-    "originTimestamp": "2026-12-21T01:32:44.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Turn on notifications. \n\nTomorrow the Junk Shop opens. \nAnd junk is first come, first served.",
-    "url": "https://x.com/coinbase/status/2134824355074801869"
-  },
-  {
     "id": "x-1797818226331-r0x0wj",
     "source": "x",
     "ts": "2026-12-21T01:57:06.331Z",
@@ -7783,5 +7752,36 @@
     "reason": "No factual claim or concrete event.",
     "text": "Neuralink is many leagues ahead of any other brain interface technology. \n\nIt is designed to be invisible, flush with your skull and inductively charged, so that no one would know you had one, unless you told them.",
     "url": "https://x.com/elonmusk/status/2135450804199043284"
+  },
+  {
+    "id": "x-1797968086840-5b71e4",
+    "source": "x",
+    "ts": "2026-12-22T19:34:46.840Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-22T19:30:39.000Z",
+    "reason": "Noise: generic hype without real content.",
+    "text": "Starship entering the atmosphere",
+    "url": "https://x.com/elonmusk/status/2135458009702666748"
+  },
+  {
+    "id": "x-1797968092414-cppmxu",
+    "source": "x",
+    "ts": "2026-12-22T19:34:52.414Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-22T19:27:00.000Z",
+    "reason": "Notable institutional partnership with a large asset manager.",
+    "text": "Injective Lands $616 BILLION Partnership.\n\n@Injective has announced that $616B asset manager @followneuberger has launched HINC on the $INJ network.\n\nHINC is the firm's high income strategy product, investing mostly in bonds, and brought onchain through @Securitize's rails.",
+    "url": "https://x.com/BSCNews/status/2135457091775078688",
+    "images": [
+      "https://pbs.twimg.com/media/HaJRjpGWwAAXLJQ.jpg"
+    ],
+    "video": null
   }
 ]
