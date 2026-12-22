@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797822120100-f3d6iu",
-    "source": "x",
-    "ts": "2026-12-21T03:02:00.100Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-21T03:00:14.000Z",
-    "reason": "Notable executive comment on the future of crypto and financial systems.",
-    "text": "🔥 TODAY: Circle CEO Jeremy Allaire says crypto networks will become the financial system's strongest defense in the post-AI era, and the market has \"lost the plot.\"",
-    "url": "https://x.com/Cointelegraph/status/2134846375284150738",
-    "images": [
-      "https://pbs.twimg.com/media/HaB_dWKWsAA3U0R.png",
-      "https://pbs.twimg.com/media/HaB_drXWwAAZrJJ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797822123727-depce7",
-    "source": "x",
-    "ts": "2026-12-21T03:02:03.727Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-21T02:55:00.000Z",
-    "reason": "Cyberattack on a major Indian bank leads to a significant asset theft.",
-    "text": "Major Indian Bank HACKED for $10 Million.\n\nMajor Indian public bank, The Bank of Maharashtra, was breached in a cyberattack which saw hackers steal some ~$10M worth of assets.\n\nHackers effectively exploited the bank's one-time password (OTP) system.",
-    "url": "https://x.com/BSCNews/status/2134845059191206101",
-    "images": [
-      "https://pbs.twimg.com/media/HZ-QFkmW8AAfSqO.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797822127200-garaxr",
     "source": "x",
     "ts": "2026-12-21T03:02:07.200Z",
@@ -7775,6 +7738,42 @@
     "text": "🚨 WHALE ALERT: @BlackRock's Bitcoin fund just moved 2,378 $BTC ($108M) to Coinbase Prime. Bitcoin ETFs have shed $834M in a week.",
     "url": "https://x.com/BSCNews/status/2135466655060988099",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797971076954-j0ag0h",
+    "source": "x",
+    "ts": "2026-12-22T20:24:36.954Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-22T20:20:00.000Z",
+    "reason": "Notable credit downgrade affecting a major tech player.",
+    "text": "🚨 Nvidia's credit just got a downgrade, and that's bad for the US tech sector.\n\nS&amp;P Global cut Nvidia's ($NVDA) credit rating from AA to AA-, with a negative outlook. It comes down to trust: S&amp;P points to \"potential export-control violations,\" weak internal controls and gaps in",
+    "url": "https://x.com/BSCNews/status/2135470430538375422",
+    "images": [
+      "https://pbs.twimg.com/media/HaKzLbTWAAA72Fv.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797971080420-aci0ma",
+    "source": "x",
+    "ts": "2026-12-22T20:24:40.420Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-22T20:18:50.000Z",
+    "reason": "Notable development in Bitcoin technology and security.",
+    "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\"",
+    "url": "https://x.com/BitcoinMagazine/status/2135470137826586960",
+    "images": [
+      "https://pbs.twimg.com/media/HaK0bhSWAAA_72N.jpg"
+    ],
     "video": null
   }
 ]
