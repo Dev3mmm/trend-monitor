@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797824412726-otj8nh",
-    "source": "x",
-    "ts": "2026-12-21T03:40:12.726Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 5,
-    "author": "PeckShieldAlert",
-    "ageMin": 33,
-    "originTimestamp": "2026-12-21T03:06:12.000Z",
-    "reason": "Potential exploit reported for a cryptocurrency bridge.",
-    "text": "#PeckShieldAlert Specter has reported that the #TAC Bridge may have been exploited, with estimated losses of $4.97 million.\nThe attacker drained 4.3B $TAC, 439K $USDT, 5.55 \n$cbBTC, 107 $WETH, 156K ethereum:0x87c9053c819bb28e0d73d33059e1b3da80afb0cf, and 130K $Re7USDTv2. The",
-    "url": "https://x.com/PeckShieldAlert/status/2134847880515158230",
-    "images": [
-      "https://pbs.twimg.com/media/HaCAvP-aIAA9cSv.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797824418236-62uuc6",
-    "source": "x",
-    "ts": "2026-12-21T03:40:18.236Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 6,
-    "author": "BSCN",
-    "ageMin": 34,
-    "originTimestamp": "2026-12-21T03:05:00.000Z",
-    "reason": "Token price crash with significant value impact and lack of response from the team.",
-    "text": "🚨 NOW: @BitwayOfficial ($BTW) has crashed 64% in just 8 days, wiping out more than $2 billion in value.\n\nThe token fell 40% today alone, and the team hasn't said a word since December 8.",
-    "url": "https://x.com/BSCNews/status/2134847576616681920",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797607487177-5imxe1",
     "source": "x",
     "ts": "2026-12-18T15:24:47.177Z",
@@ -7745,6 +7711,42 @@
     "url": "https://x.com/BSCNews/status/2135473953044914562",
     "images": [
       "https://pbs.twimg.com/media/HaKHbLPXoAASbUa.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797972770932-jcub2a",
+    "source": "x",
+    "ts": "2026-12-22T20:52:50.932Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T20:50:00.000Z",
+    "reason": "Notable institutional action and research impact on a specific cryptocurrency token.",
+    "text": "🚨 BREAKING: $ZEC is up 20% in an hour after Anthropic (@AnthropicAI) published research notes, written by Claude, calling Zcash \"perhaps the most sophisticated cryptography ever deployed.\"",
+    "url": "https://x.com/BSCNews/status/2135477979455308059",
+    "images": [
+      "https://pbs.twimg.com/media/HaK9E8_XsAAfyH1.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797972777178-ads8vz",
+    "source": "x",
+    "ts": "2026-12-22T20:52:57.178Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 50,
+    "originTimestamp": "2026-12-22T20:02:41.000Z",
+    "reason": "No notable move in ETH price, price is within recent range.",
+    "text": "@jackmallers 🎟️ Holiday Sale brought to you by @hodlwithLedn! Meet them at Bitcoin 2027 in Nashville 🧡\n\nLedn helps you buy, sell, trade, and borrow against your bitcoin in one place! ✨ \n\nSale ends Jan 4 👉",
+    "url": "https://x.com/BitcoinMagazine/status/2135476025182020093",
+    "images": [
+      "https://pbs.twimg.com/media/HaKyzBHX0AAnFVU.jpg"
     ],
     "video": null
   }
