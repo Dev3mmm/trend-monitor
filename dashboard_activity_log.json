@@ -1,38 +1,5 @@
 [
   {
-    "id": "x-1797836572748-o7qqh0",
-    "source": "x",
-    "ts": "2026-12-21T07:02:52.748Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T07:00:00.000Z",
-    "reason": "No notable economic data or significant market movements are mentioned.",
-    "text": "WuBlockchain Weekly Outlook: U.S. GDP growth was revised up to 4.3%, yet core PCE inflation remains at 3.3%. Fresh data could reshape 2027 Fed rate bets. Anthropic joins the Nasdaq-100 as CoreWeave exits, while crypto options expire into Christmas-thinned markets. Strong growth,",
-    "url": "https://x.com/WuBlockchain/status/2134906716253007912"
-  },
-  {
-    "id": "x-1797840137086-kiw7db",
-    "source": "x",
-    "ts": "2026-12-21T08:02:17.086Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-21T08:00:38.000Z",
-    "reason": "Notable ETF flows and outflows for ETH and SOL.",
-    "text": "🇺🇸 ETF FLOWS: ETH and SOL spot ETFs saw net inflows last week, while BTC and XRP spot ETFs saw net outflows.\n\nBTC: -$902.33M\nETH: $47.83M\nSOL: $460.33K\nXRP: -$5M",
-    "url": "https://x.com/Cointelegraph/status/2134921974304412007",
-    "images": [
-      "https://pbs.twimg.com/media/HaDENUoXIAA1r2V.jpg",
-      "https://pbs.twimg.com/media/HaDENp2WcAEGHUl.jpg",
-      "https://pbs.twimg.com/media/HaDEOCkWoAABS3e.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797840141216-u5b0mk",
     "source": "x",
     "ts": "2026-12-21T08:02:21.216Z",
@@ -7734,5 +7701,36 @@
       "https://pbs.twimg.com/media/HaLUQkKWwAAFGvr.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797981637465-y1o31u",
+    "source": "x",
+    "ts": "2026-12-22T23:20:37.465Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T23:18:00.000Z",
+    "reason": "Notable security move by Robinhood to protect user assets from quantum attacks.",
+    "text": "🚨 QUANTUM: Robinhood (@RobinhoodApp) will move customers' $BTC and $ETH to addresses whose public keys have never been exposed by the end of Q1 2027, to guard against quantum attacks. It expects every asset on Robinhood to be quantum resistant by the end of 2027.",
+    "url": "https://x.com/BSCNews/status/2135515224836907453",
+    "images": [
+      "https://pbs.twimg.com/media/HaK01kdW0AESxRT.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797981638893-lvacjq",
+    "source": "x",
+    "ts": "2026-12-22T23:20:38.893Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 95,
+    "originTimestamp": "2026-12-22T21:45:25.000Z",
+    "reason": "No notable move or concrete information provided.",
+    "text": "✨To the Stars ✨",
+    "url": "https://x.com/elonmusk/status/2135514014935302604"
   }
 ]
