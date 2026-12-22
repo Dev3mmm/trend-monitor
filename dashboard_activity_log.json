@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797720186381-73xkp5",
-    "source": "x",
-    "ts": "2026-12-19T22:43:06.381Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-19T22:40:00.000Z",
-    "reason": "No notable crypto-related event.",
-    "text": "🇺🇦 UPDATE: Ukraine just moved closer to joining the EU, with every part of its membership talks now open.",
-    "url": "https://x.com/BSCNews/status/2134418498461766022"
-  },
-  {
-    "id": "x-1797720190691-hhx9nf",
-    "source": "x",
-    "ts": "2026-12-19T22:43:10.691Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-19T22:35:00.000Z",
-    "reason": "Japanese interest rate hike does not impact crypto directly, no crypto-specific news here.",
-    "text": "🚨 Japan is raising interest rates, but the yen keeps weakening.\n\nThe Bank of Japan just hiked rates to 1.50%, the highest since 1995 and its third increase this year. Yet the yen remains near 161 per dollar.\n\nHowever, Japanese real interest rates remain negative, while US rates",
-    "url": "https://x.com/coinbureau/status/2134417242976923993",
-    "images": [
-      "https://pbs.twimg.com/media/HZ75Fi2aoAE9a1R.jpg",
-      "https://pbs.twimg.com/media/HZ75GSEbQAADPqA.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797723117642-uo4vvg",
     "source": "x",
     "ts": "2026-12-19T23:31:57.642Z",
@@ -7719,6 +7687,35 @@
     "ageMin": 3,
     "originTimestamp": "2026-12-22T01:00:23.000Z",
     "reason": "No notable move or specific event is mentioned.",
+    "text": "🇺🇸 TODAY: Elon Musk and SpaceX start gifting company shares to American kids via Trump Accounts, a giveaway that could exceed $20B.",
+    "url": "https://x.com/Cointelegraph/status/2135178602266206710"
+  },
+  {
+    "id": "x-1797902037255-ui5n5r",
+    "source": "x",
+    "ts": "2026-12-22T01:13:57.255Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-22T01:05:00.000Z",
+    "reason": "Newsworthy data point on Solana's asset holder count.",
+    "text": "DATA: @solana (solana:So11111111111111111111111111111111111111112) now has more real-world asset holders than any other blockchain. 2.55 million, about 1 in 3 of all RWA holders, per @SolanaFloor.",
+    "url": "https://x.com/BSCNews/status/2135179765115920624",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797902041442-ckv863",
+    "source": "x",
+    "ts": "2026-12-22T01:14:01.442Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-22T01:00:23.000Z",
+    "reason": "No factual claim, just generic hype without any specific details.",
     "text": "🇺🇸 TODAY: Elon Musk and SpaceX start gifting company shares to American kids via Trump Accounts, a giveaway that could exceed $20B.",
     "url": "https://x.com/Cointelegraph/status/2135178602266206710"
   }
