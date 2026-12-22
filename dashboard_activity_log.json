@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797729119817-5i7v56",
-    "source": "x",
-    "ts": "2026-12-20T01:11:59.817Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-20T01:05:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "NEW: @elonmusk says a major @grok upgrade, Grok 4.8, drops next week.\n\nAnd users can help push it further: Musk says letting Grok train on your data is what makes it better.",
-    "url": "https://x.com/BSCNews/status/2134454989309587867"
-  },
-  {
-    "id": "x-1797729733146-bfzioi",
-    "source": "x",
-    "ts": "2026-12-20T01:22:13.146Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-20T01:16:49.000Z",
-    "reason": "Potential game-changing AI exploit in gambling.",
-    "text": "Can ChatGPT beat the casino? 🔥\n\nOpenAI’s GPT-6.3 Astra is fueling speculation that AI could give gamblers an unprecedented edge.\n\nOne viral video with over 1.5 MILLION views appears to show Astra correctly predicting a roulette result 4 seconds before the ball lands.\n\nAnother",
-    "url": "https://x.com/coinbureau/status/2134457964811677966",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2134456183666991104/vid/avc1/1748x720/jzvrcwB6Bw98E-m9.mp4?tag=29",
-      "duration": 14,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134456183666991104/img/r7tKMiD6wGDU6msb.jpg"
-    }
-  },
-  {
     "id": "x-1797729737717-duo58q",
     "source": "x",
     "ts": "2026-12-20T01:22:17.717Z",
@@ -7726,6 +7692,41 @@
     "ageMin": 7,
     "originTimestamp": "2026-12-22T03:12:00.000Z",
     "reason": "Price volatility is being amplified for XRP options.",
+    "text": "MARKETS: Traders are bracing for big ripple:native swings. XRP options are pricing in a week almost 2x wilder than normal, per Coinbase (@CoinbaseMarkets).",
+    "url": "https://x.com/BSCNews/status/2135211725192331334",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797910107471-jxmm3w",
+    "source": "x",
+    "ts": "2026-12-22T03:28:27.471Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-22T03:15:08.000Z",
+    "reason": "Coinbase CEO Brian Armstrong's statement about quantum migration indicates significant institutional activity in the crypto space.",
+    "text": "⚡️ NEW: Coinbase CEO Brian Armstrong says, “Post quantum migration is well underway.”",
+    "url": "https://x.com/Cointelegraph/status/2135212514547847545",
+    "images": [
+      "https://pbs.twimg.com/media/HaHMdpdXQAEDLQ8.png",
+      "https://pbs.twimg.com/media/HaHMd2EX0AAZUR9.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797910112522-plalbx",
+    "source": "x",
+    "ts": "2026-12-22T03:28:32.523Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 16,
+    "originTimestamp": "2026-12-22T03:12:00.000Z",
+    "reason": "XRP options volatility is unusually high, indicating market anticipation of significant movement.",
     "text": "MARKETS: Traders are bracing for big ripple:native swings. XRP options are pricing in a week almost 2x wilder than normal, per Coinbase (@CoinbaseMarkets).",
     "url": "https://x.com/BSCNews/status/2135211725192331334",
     "images": [],
