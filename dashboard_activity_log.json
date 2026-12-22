@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1797774142113-9v1vfo",
-    "source": "x",
-    "ts": "2026-12-20T13:42:22.113Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-20T13:35:00.000Z",
-    "reason": "Noteworthy whale activity and institutional involvement.",
-    "text": "🚨Whale Sends 9.43 MILLION $LINK Tokens to Coinbase.\n\nAcross two transactions on December 18, an unidentified @Chainlink whale sent a staggering 9,430,020 $LINK tokens to @Coinbase institutional.\n\nThe tokens were worth $72.7 MILLION at the time of the transfers.",
-    "url": "https://x.com/BSCNews/status/2134643732758884710",
-    "images": [
-      "https://pbs.twimg.com/media/HZ-RnzcWYAAjwhM.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797775356852-uj7ndh",
-    "source": "x",
-    "ts": "2026-12-20T14:02:36.852Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-20T14:00:19.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀  \n\n\"Stacking more.\" 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2134650103793135819",
-    "images": [
-      "https://pbs.twimg.com/media/HZ_M9OFW0AAaDFh.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797775361453-zfp8fj",
-    "source": "x",
-    "ts": "2026-12-20T14:02:41.453Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-20T13:57:00.000Z",
-    "reason": "No specific price movement mentioned, just a general statement without context.",
-    "text": "🚨MONEY: @Tether has made $509 MILLION from its $USDT stablecoin in the past month.",
-    "url": "https://x.com/BSCNews/status/2134649269277561031"
-  },
-  {
     "id": "x-1797776532552-5g07hx",
     "source": "x",
     "ts": "2026-12-20T14:22:12.552Z",
@@ -7754,5 +7705,55 @@
     "reason": "No notable move or specific event.",
     "text": "Anthropic Completes First 14-Day \"Speed Limit\" Pilot on AI Self-Improvement.\n\nAnthropic said a new internal frontier model could be used for safety and other work during the 14-day waiting period, but not for capabilities research or building more capable models.",
     "url": "https://x.com/DecryptMedia/status/2135344624231170361"
+  },
+  {
+    "id": "x-1797941504536-6qsgyw",
+    "source": "x",
+    "ts": "2026-12-22T12:11:44.536Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-22T12:06:00.000Z",
+    "reason": "New use of a token with enhanced security features on a mainnet.",
+    "text": "LATEST: Quantum-resistant signatures are live on the @Aptos $APT mainnet.",
+    "url": "https://x.com/BSCNews/status/2135346110780608801",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797941506587-ayohrz",
+    "source": "x",
+    "ts": "2026-12-22T12:11:46.587Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-22T12:03:20.000Z",
+    "reason": "Generic hype with no real content.",
+    "text": "🚨BREAKING: All 7 Anthropic co-founders made Forbes' top 10 billionaire gainers of 2026, each getting 730%+ richer, or about $27,000,000,000.",
+    "url": "https://x.com/coinbureau/status/2135345441462186412"
+  },
+  {
+    "id": "x-1797941509439-fvaraq",
+    "source": "x",
+    "ts": "2026-12-22T12:11:49.439Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-22T12:02:23.000Z",
+    "reason": "No notable move for Bitcoin, price is well within its recent range.",
+    "text": "Is Bitcoin’s quantum threat closer than we think?\n\nThe risk is real. The timeline is debatable, @9BlocksCap’s @henriarslanian tells @itsciaranlyons.\n\n#CHAINREACTION",
+    "url": "https://x.com/Cointelegraph/status/2135345202143404444",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135345155473367040/vid/avc1/1280x720/UQK8M2TxCjzQ8PJA.mp4?tag=16",
+      "duration": 63,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135345155473367040/img/5eiXjxiMYcOi9lJq.jpg"
+    }
   }
 ]
