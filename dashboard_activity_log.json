@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797777159838-3j9qze",
-    "source": "x",
-    "ts": "2026-12-20T14:32:39.838Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-20T14:30:46.000Z",
-    "reason": "No notable regulatory or industry event is explicitly mentioned.",
-    "text": "⚡ INSIGHT: Galaxy's Alex Thorn says Rule 611 never protected investors and pushed more trading into dark pools.\n\nWith the SEC repealing it, Thorn says onchain DeFi trading of stocks could be the real revolution.",
-    "url": "https://x.com/Cointelegraph/status/2134657767751217489"
-  },
-  {
-    "id": "x-1797778895001-xehthu",
-    "source": "x",
-    "ts": "2026-12-20T15:01:35.001Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-20T15:01:06.000Z",
-    "reason": "Generic, vague tweet with no specific claim or move.",
-    "text": "🔥 SAYLOR: An orange dot for Christmas. \n\nWhat do you want for the holidays?",
-    "url": "https://x.com/Cointelegraph/status/2134665400465887343"
-  },
-  {
-    "id": "x-1797778898641-mwkj8t",
-    "source": "x",
-    "ts": "2026-12-20T15:01:38.641Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-20T15:01:00.000Z",
-    "reason": "Specific institution's move in a significant blockchain technology area.",
-    "text": "🚨QUANTUM: @Algorand promises to introduce new types of quantum-safe signatures to the $ALGO blockchain.",
-    "url": "https://x.com/BSCNews/status/2134665376399032796",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797778904001-3p0twr",
     "source": "x",
     "ts": "2026-12-20T15:01:44.001Z",
@@ -7755,5 +7713,47 @@
     "url": "https://x.com/BSCNews/status/2135349885549604893",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797943059484-y7lrgc",
+    "source": "x",
+    "ts": "2026-12-22T12:37:39.484Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-22T12:36:00.000Z",
+    "reason": "Notable sale of Solana tokens to repay debt.",
+    "text": "🚨️LATEST: Solana treasury firm @solstrategies sold 70,000 $SOL for $4 MILLION to repay debt.",
+    "url": "https://x.com/BSCNews/status/2135353660443877387",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797943063042-w3akmg",
+    "source": "x",
+    "ts": "2026-12-22T12:37:43.042Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coinbase 🛡️",
+    "ageMin": 19,
+    "originTimestamp": "2026-12-22T12:18:36.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "I recently spoke to the entire Coinbase team about quantum and security.\n \n Here's my take!!!",
+    "url": "https://x.com/coinbase/status/2135352043015655738"
+  },
+  {
+    "id": "x-1797943067298-psh0hz",
+    "source": "x",
+    "ts": "2026-12-22T12:37:47.298Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-22T12:25:55.000Z",
+    "reason": "Tweet is in Chinese and contains vague, non-specific sentiment without any concrete news or action.",
+    "text": "很多事做了屁用没有，但如果不做就连屁都没有。",
+    "url": "https://x.com/PhyrexNi/status/2135351125784379867"
   }
 ]
