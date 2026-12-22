@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797723123296-7zl2cb",
-    "source": "x",
-    "ts": "2026-12-19T23:32:03.296Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-19T23:22:54.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "There is some chance Starship will fly tomorrow if weather trends positive",
-    "url": "https://x.com/elonmusk/status/2134429297074925976"
-  },
-  {
     "id": "x-1797723124687-glhepa",
     "source": "x",
     "ts": "2026-12-19T23:32:04.687Z",
@@ -7717,6 +7704,25 @@
     "text": "🚨LATEST: Portugal's largest bank, Caixa Geral de Depósitos, hit by cyberattack.",
     "url": "https://x.com/BSCNews/status/2135193857486983279",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797905559085-13st1n",
+    "source": "x",
+    "ts": "2026-12-22T02:12:39.085Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-22T02:03:52.000Z",
+    "reason": "Notable exploit or vulnerability in web applications",
+    "text": "🇨🇳 INTERESTING: China's DeepSeek V4.1 Flash can hack some web apps in under 5 minutes for less than $0.25, per The Information.",
+    "url": "https://x.com/Cointelegraph/status/2135194578864992624",
+    "images": [
+      "https://pbs.twimg.com/media/HaG8Jh2XUAAyFxi.png",
+      "https://pbs.twimg.com/media/HaG8JyYXoAAE1H8.png"
+    ],
     "video": null
   }
 ]
