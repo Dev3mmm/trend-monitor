@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797759130154-0pr419",
-    "source": "x",
-    "ts": "2026-12-20T09:32:10.154Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-20T09:30:47.000Z",
-    "reason": "Generic opinion without evidence or specific data.",
-    "text": "🔥 JUST IN: Tom Lee says being bearish on stocks makes no sense after December's 4-std drop.\n\nEveryone flipped bearish, and Lee is taking the other side.",
-    "url": "https://x.com/Cointelegraph/status/2134582275891171611"
-  },
-  {
-    "id": "x-1797759132907-wp8etc",
-    "source": "x",
-    "ts": "2026-12-20T09:32:12.907Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-20T09:27:00.000Z",
-    "reason": "New exchange listing for KAS token",
-    "text": "JUST: @kaspaunchained $KAS secures new exchange listing on @Xendris_com.",
-    "url": "https://x.com/BSCNews/status/2134581321162788943",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797760352911-1qdpy2",
     "source": "x",
     "ts": "2026-12-20T09:52:32.911Z",
@@ -7721,5 +7692,36 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Every year tells a story. This one is yours.\n\nThe moments, the lessons, and everything in between.\n\nDiscover your #BinanceYearInReview2026 👇",
     "url": "https://x.com/binance/status/2135300940852846763"
+  },
+  {
+    "id": "x-1797931949951-xe6mtb",
+    "source": "x",
+    "ts": "2026-12-22T09:32:29.951Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-22T09:29:00.000Z",
+    "reason": "Algorand token showing significant month-over-month price increase.",
+    "text": "🚨MARKETS: Price of @Algorand $ALGO now up +29.3% on the month.",
+    "url": "https://x.com/BSCNews/status/2135306600206197138",
+    "images": [
+      "https://pbs.twimg.com/media/HaIWKhoXAAAzBCS.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797931956949-ftbo1o",
+    "source": "x",
+    "ts": "2026-12-22T09:32:36.949Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-22T09:23:20.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "🚨JUST IN: US tech stocks are FALLING in premarket, led by chipmakers, after Congress voted to tighten AI chip exports to China.\n\n$MRVL: -5.3%\n$ARM: -4.6%\n$LRCX: -4.6%\n$AMD: -4.5%\n$AMAT: -4.2%\n$KLAC: -4.0%\n$NVDA: -3.9%\n$AMAT: -3.9%\n$AVGO: -3.3%\n$MU: -3.1%\n$INTC: -2.5%\n$QCOM:",
+    "url": "https://x.com/coinbureau/status/2135305175179182400"
   }
 ]
