@@ -1,66 +1,5 @@
 [
   {
-    "id": "x-1797787355601-dfsee4",
-    "source": "x",
-    "ts": "2026-12-20T17:22:35.601Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 117,
-    "originTimestamp": "2026-12-20T15:25:35.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "If you own any Bitcoin, or are considering buying some, this article is worth reading.",
-    "url": "https://x.com/saylor/status/2134699421967216849"
-  },
-  {
-    "id": "x-1797787360984-v9phvq",
-    "source": "x",
-    "ts": "2026-12-20T17:22:40.984Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-20T17:12:24.000Z",
-    "reason": "Notable technical development with potential security implications.",
-    "text": "Hyperliquid’s HyperCore Enables SLH-DSA Post-Quantum Signatures on Testnet\n\nHyperliquid Labs co-founder and CEO Jeff Yan said on Discord that HyperCore has enabled SLH-DSA-SHA2-128s post-quantum signatures on testnet only to gather feedback from users and developers. HyperEVM,",
-    "url": "https://x.com/WuBlockchain/status/2134698444099047667",
-    "images": [
-      "https://pbs.twimg.com/media/HZ_46K-aIAAzoJP.jpg",
-      "https://pbs.twimg.com/media/HZ_46mOaoAAXelF.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797787937321-hr5ce9",
-    "source": "x",
-    "ts": "2026-12-20T17:32:17.321Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-20T17:25:23.000Z",
-    "reason": "No notable move in Bitcoin price or significant news about quantum computing upgrades.",
-    "text": "How should Bitcoin prepare for quantum computing?\n \nMichael Saylor's take:\n\n- Optional post-quantum signatures\n- No forced coin transfers\n- No hard fork needed\n- Keep existing signatures valid\n\nTreat upgrades as insurance. Take the time to get them right.\n\n66-second recap👇",
-    "url": "https://x.com/saylor/status/2134702444684955931"
-  },
-  {
-    "id": "x-1797788499793-ei7tut",
-    "source": "x",
-    "ts": "2026-12-20T17:41:39.793Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-20T17:40:00.000Z",
-    "reason": "Notable institutional adoption and strategic partnerships in the DeFi space.",
-    "text": "NEW: @injective ($INJ) now hosts three institutional funds from Securitize, with strategies from $2.2T asset manager BNY, Hamilton Lane and Neuberger Berman.",
-    "url": "https://x.com/BSCNews/status/2134705388591428021",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797788501171-1w87wv",
     "source": "x",
     "ts": "2026-12-20T17:41:41.171Z",
@@ -7799,5 +7738,68 @@
     "url": "https://x.com/BSCNews/status/2135382853487583363",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797951771267-h6cwz9",
+    "source": "x",
+    "ts": "2026-12-22T15:02:51.267Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T15:01:03.000Z",
+    "reason": "Notable institutional move involving crypto and traditional finance.",
+    "text": "🔥 LATEST: VanEck launches tokenized money market fund offering stablecoin issuers daily yield on reserves.",
+    "url": "https://x.com/Cointelegraph/status/2135390166206320826",
+    "images": [
+      "https://pbs.twimg.com/media/HaJuChgWQAADVvf.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797951775366-iq23o9",
+    "source": "x",
+    "ts": "2026-12-22T15:02:55.366Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T15:00:22.000Z",
+    "reason": "Notable regulatory and technical advancement in the crypto space.",
+    "text": "Aptos Mainnet Enables Post-Quantum Signatures Without Requiring Asset or Address Migration\n\nAptos announced that post-quantum digital signatures are now live on its mainnet following the approval of AIP-137 with no opposing votes. Users can opt in to SLH-DSA, a hash-based",
+    "url": "https://x.com/WuBlockchain/status/2135389992235176144",
+    "images": [
+      "https://pbs.twimg.com/media/HaJtjWtaQAA9eQA.jpg",
+      "https://pbs.twimg.com/media/HaJtpFgagAAGPpV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797951778685-98c2qe",
+    "source": "x",
+    "ts": "2026-12-22T15:02:58.685Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T15:00:17.000Z",
+    "reason": "No notable move or specific event is clearly stated.",
+    "text": "OpenAI and ANT Drop New Models, 2 Hot New Trade Sectors, VAR Picks Arc &amp; Pump’s $250k Bonus",
+    "url": "https://x.com/DecryptMedia/status/2135389970693050590"
+  },
+  {
+    "id": "x-1797951781502-kdfyk6",
+    "source": "x",
+    "ts": "2026-12-22T15:03:01.502Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-22T14:57:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "LIVE: How Bitcoin Treasury Companies Are Navigating Quantum | BMTV Dec. 22, 2026",
+    "url": "https://x.com/BitcoinMagazine/status/2135389143500816798"
   }
 ]
