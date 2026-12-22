@@ -1,71 +1,5 @@
 [
   {
-    "id": "x-1797716054372-iwv8tw",
-    "source": "x",
-    "ts": "2026-12-19T21:34:14.372Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-19T21:30:01.000Z",
-    "reason": "EU sanctions list placement for a crypto exchange constitutes a notable regulatory move.",
-    "text": "NEW: The EU just put @kucoincom ($KCS) on its Russia sanctions list, banning EU transactions with the exchange.",
-    "url": "https://x.com/BSCNews/status/2134400885468037141",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797716058719-fhc2ms",
-    "source": "x",
-    "ts": "2026-12-19T21:34:18.719Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-19T21:25:00.000Z",
-    "reason": "No notable financial event or price movement is reported.",
-    "text": "JUST IN: Gold has crashed by a THIRD since its January record, but tokenized gold holders kept BUYING.\n\nThey now hold about 52% more ounces than at the start of 2026, per Birdeye.",
-    "url": "https://x.com/coinbureau/status/2134399624052154409"
-  },
-  {
-    "id": "x-1797717727412-qvuinv",
-    "source": "x",
-    "ts": "2026-12-19T22:02:07.412Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T22:00:01.000Z",
-    "reason": "Notable change in governance structure and on-chain voting mechanism.",
-    "text": "LayerZero to Move Governance Natively to Zero Blockchain After March 31, 2027 Hard Fork.\n\nLayerZero Core said the protocol's next fee switch vote will happen directly onchain with no quorum requirement, with further voting details to follow ahead of the vote.",
-    "url": "https://x.com/DecryptMedia/status/2134408435907043769",
-    "images": [
-      "https://pbs.twimg.com/media/HZ6FjXTXgAAeLB9.png",
-      "https://pbs.twimg.com/media/HZ6GNytXcAEoWlx.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797717731108-ywezxu",
-    "source": "x",
-    "ts": "2026-12-19T22:02:11.108Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-19T21:56:09.000Z",
-    "reason": "New crypto development proposal unveiled by Bitcoin developers.",
-    "text": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal 👀\n\nUnlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice.",
-    "url": "https://x.com/BitcoinMagazine/status/2134407466150478082",
-    "images": [
-      "https://pbs.twimg.com/media/HZ7wR4_XkAAjmfI.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797717734959-y1q3f2",
     "source": "x",
     "ts": "2026-12-19T22:02:14.959Z",
@@ -7715,6 +7649,79 @@
     "url": "https://x.com/BSCNews/status/2135161393402057153",
     "images": [
       "https://pbs.twimg.com/media/HaGEseTXoAEqUfn.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797898927747-3ftsjx",
+    "source": "x",
+    "ts": "2026-12-22T00:22:07.747Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T00:20:00.000Z",
+    "reason": "New on-chain transaction record set by Hedera.",
+    "text": "Hedera is Smashing Onchain Records.\n\n@Hedera has set a new weekly transaction record at nearly 9.7 MILLION, per Chainspect data.\n\nThe chain has averaged more than 10 txns per second for four days straight.\n\nhedera-hashgraph:native cooking.",
+    "url": "https://x.com/BSCNews/status/2135168439811731854",
+    "images": [
+      "https://pbs.twimg.com/media/HaEQls1W8AAlnht.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797898931128-fukdxh",
+    "source": "x",
+    "ts": "2026-12-22T00:22:11.128Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-22T00:15:17.000Z",
+    "reason": "Notable institution participation in AI safety forum.",
+    "text": "🔥 BIG: Nvidia and SpaceXSI join OpenAI, Anthropic, and Google in the Frontier Model Forum, the industry group focused on AI safety.",
+    "url": "https://x.com/Cointelegraph/status/2135167254933221703",
+    "images": [
+      "https://pbs.twimg.com/media/HaGjS-nXEAA42A_.png",
+      "https://pbs.twimg.com/media/HaGjTTrXQAAwiKV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797898935094-otrdej",
+    "source": "x",
+    "ts": "2026-12-22T00:22:15.094Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-22T00:15:00.000Z",
+    "reason": "Security flaw impacting multiple Apple devices could allow traffic interception.",
+    "text": "⚠️ If you own an iPhone, iPad or Mac, read this. \n\nApple just pushed 16 security updates to fix a flaw that could let attackers intercept your traffic.\n\nApple says an attacker in a privileged network position could exploit it.\n\nA second flaw may already have been used in an",
+    "url": "https://x.com/coinbureau/status/2135167182355288495",
+    "images": [
+      "https://pbs.twimg.com/media/HaGBQz1bsAAHZmc.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797898939026-spu5ss",
+    "source": "x",
+    "ts": "2026-12-22T00:22:19.026Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "BSCN",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-22T00:10:00.000Z",
+    "reason": "Notable regulatory action involving Tether and law enforcement cooperation",
+    "text": "🚨 NOW: @Tether_to ($USDT) says it has frozen more than $7.1 BILLION, working with 370+ law enforcement agencies in 73 countries. Days ago, it burned $474M tied to Iran's central bank.",
+    "url": "https://x.com/BSCNews/status/2135165923199979764",
+    "images": [
+      "https://pbs.twimg.com/media/HaGHA-MX0AAw1wr.jpg"
     ],
     "video": null
   }
