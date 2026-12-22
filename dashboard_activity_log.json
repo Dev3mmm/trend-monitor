@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1797835353731-3c3wsu",
-    "source": "x",
-    "ts": "2026-12-21T06:42:33.731Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "CryptoNewsLive",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-21T06:41:34.000Z",
-    "reason": "Notable on-chain data point with significant price movement.",
-    "text": "Resolv's ethereum:0x259338656198ec7a76c729514d3cb45dfbf768a1 ran 56% on Dec 20, from $0.00899 to $0.01404, then fell about 16% in the 24 hours to Dec 21. No source explains the run, and the market value is only $5.38M on CoinGecko.",
-    "url": "https://x.com/CryptoNwsOrg/status/2134902075884454374",
-    "images": [
-      "https://pbs.twimg.com/media/HaCyHjTXYAATINV.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797835357631-4i3wwe",
     "source": "x",
     "ts": "2026-12-21T06:42:37.631Z",
@@ -7729,6 +7711,24 @@
     "url": "https://x.com/BitcoinMagazine/status/2135501836165751106",
     "images": [
       "https://pbs.twimg.com/media/HaLThCiW8AATGog.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797979342484-5u5937",
+    "source": "x",
+    "ts": "2026-12-22T22:42:22.484Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Phyrex",
+    "ageMin": 61,
+    "originTimestamp": "2026-12-22T21:40:34.000Z",
+    "reason": "Notable institutional move with a major crypto development announcement.",
+    "text": "Bitcoin 凌晨上涨原因 — Anthropic 公开 $BTC 抗量子升级方案\n\nAnthropic 今天凌晨在 GitHub 上公开了 Claude 对 Bitcoin 抗量子升级方案的研究。\n\n最近除了利率和流动性以外，传统金融机构看空加密货币用得最多的理由之一就是量子计算。前几天花旗预计 2027年 加密货币 ETF 全年净流入为零，以及昨天",
+    "url": "https://x.com/PhyrexNi/status/2135503805735477460",
+    "images": [
+      "https://pbs.twimg.com/media/HaLKRQVbEAE_Zk4.jpg"
     ],
     "video": null
   }
