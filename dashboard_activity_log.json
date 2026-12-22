@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797829932609-u30alo",
-    "source": "x",
-    "ts": "2026-12-21T05:12:12.609Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-21T05:08:00.000Z",
-    "reason": "Largest token buyback by a significant crypto project.",
-    "text": "The largest $AERO token buyback in history was just carried out by @aeroxyz.\n\nHere's what it means:",
-    "url": "https://x.com/BSCNews/status/2134878529581904165",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797831104759-7wmu6y",
-    "source": "x",
-    "ts": "2026-12-21T05:31:44.759Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T05:30:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🚨 NOW: Another oil tanker has been hit in the Strait of Hormuz as attacks on Gulf energy pile up.",
-    "url": "https://x.com/BSCNews/status/2134884068139614472"
-  },
-  {
-    "id": "x-1797831777308-u89p4a",
-    "source": "x",
-    "ts": "2026-12-21T05:42:57.308Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-21T05:33:44.000Z",
-    "reason": "No notable crypto-related event or news.",
-    "text": "🇯🇵 JUST IN:  ¥23,550,000,000,000 added to the Japanese stock market as the Nikkei surges despite the BOJ hiking interest rates to a 31-year high.\n\nA massive reversal in Japanese equities.",
-    "url": "https://x.com/coinbureau/status/2134885004924854641"
-  },
-  {
     "id": "x-1797832333106-ky4iem",
     "source": "x",
     "ts": "2026-12-21T05:52:13.106Z",
@@ -7716,5 +7674,54 @@
     "reason": "No notable move, price is well within its recent range.",
     "text": "WOW: 6 years ago today, the SEC sued Ripple over $XRP. The case dragged on for more than four and a half years before ending in August 2025.",
     "url": "https://x.com/BSCNews/status/2135493078899126277"
+  },
+  {
+    "id": "x-1797976915035-c3uiq3",
+    "source": "x",
+    "ts": "2026-12-22T22:01:55.035Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-22T22:00:39.000Z",
+    "reason": "Price movement is significant enough to be news.",
+    "text": "🚨 LATEST: Bitcoin fell 25.2% over the past 30 days, underperforming every crypto sector tracked by Delphi Digital.",
+    "url": "https://x.com/Cointelegraph/status/2135495761617924371",
+    "images": [
+      "https://pbs.twimg.com/media/HaLOE6vWEAAoqap.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797976918049-hg5coi",
+    "source": "x",
+    "ts": "2026-12-22T22:01:58.049Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-22T21:41:46.000Z",
+    "reason": "No notable crypto-related content or move mentioned.",
+    "text": "Anyone who owns a Model Y knows what exactly why. This is simply a spectacular car. I just had it drive me from Malibu to the airport once again, and was thinking \"there's no other car, at any price, I'd rather be in with the family right now\". Just phenomenal.",
+    "url": "https://x.com/elonmusk/status/2135494597732376634"
+  },
+  {
+    "id": "x-1797976921040-39gixv",
+    "source": "x",
+    "ts": "2026-12-22T22:02:01.040Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-22T21:53:58.000Z",
+    "reason": "Bitcoin price well outside its recent range",
+    "text": "JUST IN: Bitcoin rips to $48,000 after Anthropic publishes Claude's research on Bitcoin's post-quantum upgrade proposal 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2135494078473138621",
+    "images": [
+      "https://pbs.twimg.com/media/HaLMhjZW4AAI7CN.jpg"
+    ],
+    "video": null
   }
 ]
