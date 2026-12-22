@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797730365589-hnhnxy",
-    "source": "x",
-    "ts": "2026-12-20T01:32:45.589Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-20T01:30:27.000Z",
-    "reason": "USDC reserve increase is notable but not breaking news without context.",
-    "text": "🔥 BIG: USDC added $1.1B over the past 30 days, per Token Terminal.",
-    "url": "https://x.com/Cointelegraph/status/2134461394200191050",
-    "images": [
-      "https://pbs.twimg.com/media/HZ8hUzyWIAAJayv.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797730941191-xkyzw6",
-    "source": "x",
-    "ts": "2026-12-20T01:42:21.192Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-20T01:40:00.000Z",
-    "reason": "Notable use of Ethereum for quantum-safe upgrades.",
-    "text": "NEW: @ethereum ($ETH) wallets are getting a way to go quantum-safe without moving funds.\n\nDevs scheduled two upgrades for the Hegótá fork that let upgraded wallets permanently switch off their old keys, and @Grayscale says the wallet upgrades start in Q1 2027.",
-    "url": "https://x.com/BSCNews/status/2134463796701774050",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797732137193-dvvqw2",
-    "source": "x",
-    "ts": "2026-12-20T02:02:17.193Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 53,
-    "originTimestamp": "2026-12-20T01:09:04.000Z",
-    "reason": "No notable move in crypto related to Ukraine budget.",
-    "text": "Japan is putting another massive $3.5 billion into Ukraine's state budget, Zelensky says 🇯🇵\n\nHow the money arrives, and when, is still unknown.\n\nFull breakdown below ⬇️",
-    "url": "https://x.com/BSCNews/status/2134466934368596445"
-  },
-  {
     "id": "x-1797733350178-l78x0y",
     "source": "x",
     "ts": "2026-12-20T02:22:30.178Z",
@@ -7734,6 +7687,56 @@
     "url": "https://x.com/BSCNews/status/2135216254973538759",
     "images": [
       "https://pbs.twimg.com/media/HaEQ0MQXMAAR_DM.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797911533984-hd1sj7",
+    "source": "x",
+    "ts": "2026-12-22T03:52:13.984Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T03:50:00.000Z",
+    "reason": "Specific, verifiable regulatory and institutional move in the crypto space.",
+    "text": "🇲🇦HUGE: Morocco ministers will consider the country's first crypto bill on December 24.",
+    "url": "https://x.com/BSCNews/status/2135221288314552509",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797911540957-jcrdja",
+    "source": "x",
+    "ts": "2026-12-22T03:52:20.957Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-22T03:42:00.000Z",
+    "reason": "Over 500,000 new tokens is significant, but not breaking news without more context.",
+    "text": "📊 DATA: Over 500,000 new tokens have launched on @solana (solana:So11111111111111111111111111111111111111112), more than every other blockchain combined, per @SolanaFloor.",
+    "url": "https://x.com/BSCNews/status/2135219274805346552",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797911546471-e4rllg",
+    "source": "x",
+    "ts": "2026-12-22T03:52:26.471Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-22T03:41:59.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨 This is INSANE.\n\nXerox $XRX just ripped +42% in a single session after the WSJ reported that companies are printing critical records to protect them from cyberattacks.\n\nThe market is suddenly viewing the company best known for paper photocopiers as a potential solution to the",
+    "url": "https://x.com/coinbureau/status/2135219271429128478",
+    "images": [
+      "https://pbs.twimg.com/media/HaHShwPboAABo5s.jpg"
     ],
     "video": null
   }
