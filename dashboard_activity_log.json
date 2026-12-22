@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1797818533642-av1kp0",
-    "source": "x",
-    "ts": "2026-12-21T02:02:13.642Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T02:00:16.000Z",
-    "reason": "Notable statement about Bitcoin's security and upgrade timeline.",
-    "text": "🚨 LATEST: Michael Saylor says Satoshi's 1.1M BTC have stayed uncracked for nearly 18 years, so Bitcoin doesn't need to rush into quantum-resistant upgrades.",
-    "url": "https://x.com/Cointelegraph/status/2134831286699127131",
-    "images": [
-      "https://pbs.twimg.com/media/HaBxvKgX0AAsWg8.jpg",
-      "https://pbs.twimg.com/media/HaBxvbyWgAAF-Mc.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797818536522-uc4sr1",
     "source": "x",
     "ts": "2026-12-21T02:02:16.522Z",
@@ -7772,6 +7753,24 @@
     "text": "🚨 JUST IN: A potential sale of CoinDesk by Bullish has been discussed internally, three years after its acquisition, sources told Cointelegraph.\n\nThe publisher has undergone multiple rounds of layoffs and is preparing to introduce paid subscriptions in 2027.",
     "url": "https://x.com/Cointelegraph/status/2135458970324132173",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797969188790-rvn8gj",
+    "source": "x",
+    "ts": "2026-12-22T19:53:08.790Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-22T19:47:00.000Z",
+    "reason": "Exploit involving a critical error in a crypto wallet.",
+    "text": "🚨 OUCH: Trader Mayne (@Tradermayne) just lost $20,000 in $USDC on Solana by leaving one letter off the end of a wallet address. Circle (@circle) told him USDC transactions are not reversible.",
+    "url": "https://x.com/BSCNews/status/2135462125086855608",
+    "images": [
+      "https://pbs.twimg.com/media/HaKrFyLWQAAc3DV.jpg"
+    ],
     "video": null
   }
 ]
