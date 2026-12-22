@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797733350178-l78x0y",
-    "source": "x",
-    "ts": "2026-12-20T02:22:30.178Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-20T02:21:00.000Z",
-    "reason": "Exploit involving millions of tokens withdrawn from exchange.",
-    "text": "Someone just withdraw BILLIONS of $PEPE tokens from the @Binance exchange.\n\nHere's what we know so far:",
-    "url": "https://x.com/BSCNews/status/2134474114966426092",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797733353717-ecearl",
-    "source": "x",
-    "ts": "2026-12-20T02:22:33.717Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-20T02:17:57.000Z",
-    "reason": "No notable move or newsworthy event described.",
-    "text": "🔥DATA: ZERO memecoins launched in 2026 have reached a $1 BILLION market cap, per DWF Labs.\n\nThat’s down from 4 in 2025 and 10 in 2024.\n\nMeanwhile, Solana launchpads are still minting roughly 1 MILLION tokens every month, yet 79% of Pump .fun tokens never trade again after launch",
-    "url": "https://x.com/coinbureau/status/2134473346976985497"
-  },
-  {
     "id": "x-1797733927204-qkvsmj",
     "source": "x",
     "ts": "2026-12-20T02:32:07.204Z",
@@ -7739,5 +7710,39 @@
       "https://pbs.twimg.com/media/HaHShwPboAABo5s.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1797912129841-ra0z5a",
+    "source": "x",
+    "ts": "2026-12-22T04:02:09.841Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-22T04:00:29.000Z",
+    "reason": "Notable use of tokens in everyday lives through institutional adoption.",
+    "text": "How does tokenization change everyday lives?\n\nFormer DTCC digital assets head @nchakar tells @itsciaranlyons how tokens could open US markets to investors worldwide.\n\n#CHAINREACTION",
+    "url": "https://x.com/Cointelegraph/status/2135223927790006619",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135223891928768512/vid/avc1/1280x720/hB2lYPd8Svd1F4Nd.mp4?tag=16",
+      "duration": 48,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135223891928768512/img/f-S_GS7Pdu8g5QA8.jpg"
+    }
+  },
+  {
+    "id": "x-1797912134343-431h67",
+    "source": "x",
+    "ts": "2026-12-22T04:02:14.343Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T04:00:01.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Arthur Hayes Turns Bullish for the Next Three Months After Cutting Positions in October\n\nIn a December 19, 2026 interview with Kyle Chasse Crypto @Kylechasse, Maelstrom Chief Investment Officer Arthur Hayes @CryptoHayes said he sold most of his directional positions in October",
+    "url": "https://x.com/WuBlockchain/status/2135223808063897695"
   }
 ]
