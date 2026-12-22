@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797818536522-uc4sr1",
-    "source": "x",
-    "ts": "2026-12-21T02:02:16.522Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-21T01:57:06.000Z",
-    "reason": "Coinbase CEO suggests most crypto is speculative.",
-    "text": "JUST IN: 🇺🇸 Coinbase CEO Brian Armstrong says \"most crypto tokens were noise and speculation\" and puts Bitcoin first on what actually works 👀\n\n\"That phase is over.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2134830488917254368",
-    "images": [
-      "https://pbs.twimg.com/media/HaBw0S7XIAEJo7u.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797819140386-k4mf05",
-    "source": "x",
-    "ts": "2026-12-21T02:12:20.386Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-21T02:05:00.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "NOW: Prices have outrun Americans' paychecks for 8 straight months as inflation stays high.\n\nUS inflation is running at 3.7% while wages are up just 3%. And for a single earner, 52 cents of every dollar gained since 2022 has gone straight to debt payments.",
-    "url": "https://x.com/BSCNews/status/2134832476233343426"
-  },
-  {
     "id": "x-1797820326978-3zji0c",
     "source": "x",
     "ts": "2026-12-21T02:32:06.978Z",
@@ -7770,6 +7739,38 @@
     "url": "https://x.com/BSCNews/status/2135462125086855608",
     "images": [
       "https://pbs.twimg.com/media/HaKrFyLWQAAc3DV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797969822979-bm7wd7",
+    "source": "x",
+    "ts": "2026-12-22T20:03:42.979Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-22T20:02:16.000Z",
+    "reason": "No notable move in crypto relevant to BTC/ETH/SOL.",
+    "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
+    "url": "https://x.com/elonmusk/status/2135465970013499459"
+  },
+  {
+    "id": "x-1797969827362-ws440k",
+    "source": "x",
+    "ts": "2026-12-22T20:03:47.362Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-22T20:00:42.000Z",
+    "reason": "New feature announcement on Ethereum private account management.",
+    "text": "⚡️ NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.",
+    "url": "https://x.com/Cointelegraph/status/2135465575593718213",
+    "images": [
+      "https://pbs.twimg.com/media/HaKynvnWwAAmhpn.jpg",
+      "https://pbs.twimg.com/media/HaKyn75WIAAgX6k.jpg"
     ],
     "video": null
   }
