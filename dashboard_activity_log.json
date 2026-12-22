@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797723124687-glhepa",
-    "source": "x",
-    "ts": "2026-12-19T23:32:04.687Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 36,
-    "originTimestamp": "2026-12-19T22:55:23.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Tesla’s contribution to Texas",
-    "url": "https://x.com/elonmusk/status/2134429057412694233"
-  },
-  {
-    "id": "x-1797724306706-3vtdw3",
-    "source": "x",
-    "ts": "2026-12-19T23:51:46.706Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-19T23:50:00.000Z",
-    "reason": "Société Générale's stablecoin experienced a significant market cap increase.",
-    "text": "💶 NEW: Société Générale's euro stablecoin from @SG_Forge ($EURCV) nearly quadrupled in a day, from $182M to $713M in market cap.\n\nReports say the bank is now using it to move cash between its own entities.",
-    "url": "https://x.com/BSCNews/status/2134436114429620263",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797724749218-t2w0a1",
     "source": "x",
     "ts": "2026-12-19T23:59:09.218Z",
@@ -7722,6 +7693,43 @@
     "images": [
       "https://pbs.twimg.com/media/HaG8Jh2XUAAyFxi.png",
       "https://pbs.twimg.com/media/HaG8JyYXoAAE1H8.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797906730764-mqstf2",
+    "source": "x",
+    "ts": "2026-12-22T02:32:10.764Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-22T02:28:03.000Z",
+    "reason": "OpenAI CEO's call for crypto experts highlights a significant intersection of tech and finance.",
+    "text": "🚨 JUST IN: OpenAI CEO Sam Altman calls on cryptographers to help build a safer internet with AI, as the company plans a trusted access pilot for researchers.",
+    "url": "https://x.com/Cointelegraph/status/2135200664116429132",
+    "images": [
+      "https://pbs.twimg.com/media/HaHBr0_WMAAuSRH.jpg",
+      "https://pbs.twimg.com/media/HaHBsENXgAIAPoV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797906735464-ca4s9w",
+    "source": "x",
+    "ts": "2026-12-22T02:32:15.464Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-22T02:27:00.000Z",
+    "reason": "Mention of potential regulatory gap in India's crypto adoption.",
+    "text": "🚨India is Falling Behind When it Comes to Crypto...\n\nWith no official crypto law, India's crypto playbook is thin. If the nation wants to se real adoption and to become a serious crypto jurisdiction, more may be required...",
+    "url": "https://x.com/BSCNews/status/2135200400349306957",
+    "images": [
+      "https://pbs.twimg.com/media/HaEP_ZOW4AAjji_.jpg"
     ],
     "video": null
   }
