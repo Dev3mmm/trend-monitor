@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1797608541741-e94u4h",
-    "source": "x",
-    "ts": "2026-12-18T15:42:21.741Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 31,
-    "originTimestamp": "2026-12-18T15:10:31.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Bitcoin developers gave themselves until the end of January for a post-quantum proposal.\n\nIt’s halfway through December and they’re already on version two.\n\nThe revised proposal, called Waystone, drops the controversial Tripwire that would have switched off P-521 spending after",
-    "url": "https://x.com/BitcoinMagazine/status/2133950251929108653",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2133940707282878464/vid/avc1/1280x720/HRnE4RmLIjK9QzYw.mp4?tag=29",
-      "duration": 123,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2133940707282878464/img/orEc33cpfz2mQJmx.jpg"
-    }
-  },
-  {
-    "id": "x-1797825106651-cm05ws",
-    "source": "x",
-    "ts": "2026-12-21T03:51:46.651Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-21T03:45:00.000Z",
-    "reason": "New borrowing feature for XRP without selling the coin",
-    "text": "NEW: $XRP holders on @UpholdInc can now borrow dollars without selling a single coin.\n\nUsers can borrow up to 55% of their XRP's value in Ripple's $RLUSD, with no credit check and no fixed repayment date. @FlareNetworks ($FLR) says minting of its XRP-backed FXRP has picked up",
-    "url": "https://x.com/BSCNews/status/2134857641981800690",
-    "images": [
-      "https://pbs.twimg.com/media/HaBtCYlW8AAl6Lw.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797825712151-6s8nyf",
-    "source": "x",
-    "ts": "2026-12-21T04:01:52.151Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-21T04:00:20.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "⚡️ NEW: Elon Musk says X will add an option to show engagement metrics again.",
-    "url": "https://x.com/Cointelegraph/status/2134861503857565768"
-  },
-  {
     "id": "x-1797825714306-ga0xsn",
     "source": "x",
     "ts": "2026-12-21T04:01:54.306Z",
@@ -7740,5 +7688,49 @@
     "reason": "No notable move or specific event is described.",
     "text": "Anthropic Publishes Cryptography Research Covering Bitcoin, Zcash and Post-Quantum Security\n\nAnthropic has published a cryptography research repository on GitHub containing more than 200 research notes and related materials. One note examines a proposed Bitcoin upgrade that",
     "url": "https://x.com/WuBlockchain/status/2135479597752070277"
+  },
+  {
+    "id": "x-1797973930927-pkzewx",
+    "source": "x",
+    "ts": "2026-12-22T21:12:10.927Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 75,
+    "originTimestamp": "2026-12-22T19:57:21.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "+1 humanity.  well done @elonmusk @spacex",
+    "url": "https://x.com/elonmusk/status/2135483144447168877"
+  },
+  {
+    "id": "x-1797973935390-ymco5e",
+    "source": "x",
+    "ts": "2026-12-22T21:12:15.390Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-22T21:10:00.000Z",
+    "reason": "CFTC sues California over state's ban on Kalshi's prediction markets.",
+    "text": "🇺🇸 BREAKING: The CFTC is suing California to stop the state from banning Kalshi's prediction markets.",
+    "url": "https://x.com/BSCNews/status/2135483012917944377",
+    "images": [
+      "https://pbs.twimg.com/media/HaKdvB8W8AAjwFF.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797973939210-5paskr",
+    "source": "x",
+    "ts": "2026-12-22T21:12:19.210Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 71,
+    "originTimestamp": "2026-12-22T20:00:58.000Z",
+    "reason": "The tweet is about a space event unrelated to cryptocurrencies.",
+    "text": "For the first time in human history, an orbital rocket was fully recovered.\n\nThe booster, and now the upper starship stage today, landed on the same tower that launched them yesterday.\n\nGo @ElonMusk, Go team SpaceX, go, go, go!",
+    "url": "https://x.com/elonmusk/status/2135482370329600205"
   }
 ]
