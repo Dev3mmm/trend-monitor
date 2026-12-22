@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797771769413-wpyta2",
-    "source": "x",
-    "ts": "2026-12-20T13:02:49.413Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-20T12:59:38.000Z",
-    "reason": "No notable move or specific factual claim.",
-    "text": "JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀    \n\n\"An orange dot for Christmas.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2134634833661792580"
-  },
-  {
-    "id": "x-1797771772550-naagmv",
-    "source": "x",
-    "ts": "2026-12-20T13:02:52.550Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-20T12:53:51.000Z",
-    "reason": "Noise: Generic irrelevant tweet.",
-    "text": "An orange dot for Christmas.",
-    "url": "https://x.com/saylor/status/2134633377563341103"
-  },
-  {
     "id": "x-1797772921729-f1rxjl",
     "source": "x",
     "ts": "2026-12-20T13:22:01.729Z",
@@ -7749,6 +7723,38 @@
     "text": "🚨️JUST IN: Nasdaq-listed @TRON_INC now holds over 730 MILLION $TRX worth ~$200 MILLION.",
     "url": "https://x.com/BSCNews/status/2135330760345485478",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797938591359-2ehw72",
+    "source": "x",
+    "ts": "2026-12-22T11:23:11.359Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-22T11:20:00.000Z",
+    "reason": "No notable crypto-related event mentioned.",
+    "text": "🇺🇸LATEST: The US House voted 331-0 to send an AI chip export bill aimed at China to President Trump.",
+    "url": "https://x.com/BSCNews/status/2135334534514401564"
+  },
+  {
+    "id": "x-1797938595612-pc6mxb",
+    "source": "x",
+    "ts": "2026-12-22T11:23:15.612Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-22T11:15:00.000Z",
+    "reason": "Coinbase's statement on quantum resistance and migration timeline is a notable regulatory and security development.",
+    "text": "Coinbase Says 92% of Bitcoin on Its Platform Is Now Resistant to Quantum Attacks.\n\nCSO Jeff Lunglhofer said Coinbase aims to finish remaining Bitcoin migrations by Jan. 19, 2027, in a post CEO Brian Armstrong quoted to say post-quantum migration is well underway.",
+    "url": "https://x.com/DecryptMedia/status/2135333276004819232",
+    "images": [
+      "https://pbs.twimg.com/media/HaIeQULXQAAuzke.png",
+      "https://pbs.twimg.com/media/HaIehHDXIAA64p-.jpg"
+    ],
     "video": null
   }
 ]
