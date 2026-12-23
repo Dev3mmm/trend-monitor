@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797859299499-tyrmsk",
-    "source": "x",
-    "ts": "2026-12-21T13:21:39.499Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T13:19:00.000Z",
-    "reason": "No notable move or specific factual claim.",
-    "text": "Did you know that @XRP implements a real token-burning system?\n\nHere's what you need to know about $XRP burns and how they work:",
-    "url": "https://x.com/BSCNews/status/2135002093819957609"
-  },
-  {
     "id": "x-1797859302637-p0sblg",
     "source": "x",
     "ts": "2026-12-21T13:21:42.637Z",
@@ -7732,6 +7719,25 @@
     "text": "🇪🇺 WARNING: The European Central Bank is telling Europeans to keep emergency cash at home, as cyberattacks on banks have doubled.",
     "url": "https://x.com/BSCNews/status/2135600033596920217",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798002719297-gxj2s2",
+    "source": "x",
+    "ts": "2026-12-23T05:11:59.297Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-23T05:03:58.000Z",
+    "reason": "Uniswap founder's statement about trading volume is a notable use of a token/DEX data point.",
+    "text": "Hayden Adams: Uniswap Processed $690B in 2026 Spot Trading Volume, Second Only to Binance\n\nUniswap founder Hayden Adams released his 2026 year-in-review, stating that Uniswap recorded over $690 billion in annual trading volume, expanding its share of DEX volume across EVM chains",
+    "url": "https://x.com/WuBlockchain/status/2135602291688517849",
+    "images": [
+      "https://pbs.twimg.com/media/HaMugfuagAATVfi.jpg",
+      "https://pbs.twimg.com/media/HaMuhmKaIAAyGm6.jpg"
+    ],
     "video": null
   }
 ]
