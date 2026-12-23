@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797867783839-19fnx1",
-    "source": "x",
-    "ts": "2026-12-21T15:43:03.839Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-21T15:33:00.000Z",
-    "reason": "On-chain data point showing stablecoin's market cap growth",
-    "text": "🚨️DATA: @UnitedStables' $U market cap has grown 12 days in a row for an 11% gain",
-    "url": "https://x.com/BSCNews/status/2135035816896512380",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797868317780-vx8qwv",
     "source": "x",
     "ts": "2026-12-21T15:51:57.780Z",
@@ -7703,5 +7687,18 @@
       "https://pbs.twimg.com/media/HaNmDVNa4AAir7T.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798017712890-jhgk3m",
+    "source": "x",
+    "ts": "2026-12-23T09:21:52.890Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-23T09:13:00.000Z",
+    "reason": "No notable move, price is well outside its recent range.",
+    "text": "🚨HUGE: $UNI saw more trading volume in 2026 than any exchange except @Binance.",
+    "url": "https://x.com/BSCNews/status/2135664961644806235"
   }
 ]
