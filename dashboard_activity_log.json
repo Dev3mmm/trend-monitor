@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797846754929-la4ttf",
-    "source": "x",
-    "ts": "2026-12-21T09:52:34.929Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-21T09:47:00.000Z",
-    "reason": "No notable move, new feature within normal range.",
-    "text": "Fetch Drops New Upgrade for ASI:One.\n\n@Fetch_ai $FET has added a \"Group Chats\" feature to its ASI:One AI platform.\n\nThe feature allows multiple persons (such as family members) to all contribute and be involved in AI-driven tasks and planning.",
-    "url": "https://x.com/BSCNews/status/2134948742310613312"
-  },
-  {
-    "id": "x-1797847325926-iqoo8p",
-    "source": "x",
-    "ts": "2026-12-21T10:02:05.926Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T10:00:11.000Z",
-    "reason": "Specific regulatory and expansion news for a major crypto exchange.",
-    "text": "🔥 JUST IN: Bitget secures a MiCA license in Austria, paving the way for expansion across the European Economic Area.",
-    "url": "https://x.com/Cointelegraph/status/2134952062169301193",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797847328659-dtzd22",
-    "source": "x",
-    "ts": "2026-12-21T10:02:08.659Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T10:00:02.000Z",
-    "reason": "Airdrop campaign with potential rewards and growth opportunities announced.",
-    "text": "RLUSD airdrop campaign renewed!\n\nHold RLUSD and earn up to 1.3x the base APR 🚀\n\n✅ Hold RLUSD → base APR\n📈 Grow your RLUSD → 1.2x\n🔄 Put your RLUSD in Earn → 1.1x\n✨ Grow + Earn → 1.3x\nStarts Dec 18. Don't miss!\n\nLearn more 👉",
-    "url": "https://x.com/binance/status/2134952023648858497",
-    "images": [
-      "https://pbs.twimg.com/media/HaCcHrKXgAAzu52.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797847330715-wfxmlq",
     "source": "x",
     "ts": "2026-12-21T10:02:10.715Z",
@@ -7713,5 +7666,63 @@
     "reason": "Generic opinion with no factual claim or verifiable data.",
     "text": "我个人的看法，最多就是反弹，仍然达不到反转的级别。\n\n目前的主线任务仍然是美国的货币政策。",
     "url": "https://x.com/PhyrexNi/status/2135521391026049113"
+  },
+  {
+    "id": "x-1797984138572-voc28h",
+    "source": "x",
+    "ts": "2026-12-23T00:02:18.572Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-23T00:00:34.000Z",
+    "reason": "Notable regulatory move affecting financial cryptography.",
+    "text": "🇺🇸 NOW: Bipartisan House Financial Services and Intelligence leaders urge financial firms to adopt post-quantum cryptography immediately, citing rapid AI advances.",
+    "url": "https://x.com/Cointelegraph/status/2135525938934714668",
+    "images": [
+      "https://pbs.twimg.com/media/HaLphhXXkAArwjp.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797984144471-c9ehfo",
+    "source": "x",
+    "ts": "2026-12-23T00:02:24.471Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-23T00:00:03.000Z",
+    "reason": "No notable move; the tweet is a vague opinion without factual claim.",
+    "text": "Adam Back: We May See Satoshi’s Bitcoin Move in Our Lifetime\n\nOn December 17, 2026, Blockstream CEO Adam Back @adam3us said in an interview with Natalie Brunell @natbrunell that a significant number of early Bitcoin holdings have recently been moved to newer address formats,",
+    "url": "https://x.com/WuBlockchain/status/2135525806550012182",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135288031779467264/vid/avc1/1280x720/xdfwiOI_MahtiiwV.mp4?tag=29",
+      "duration": 98,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135288031779467264/img/WeVL-gMXbauQbSSB.jpg"
+    }
+  },
+  {
+    "id": "x-1797984148988-juxfoe",
+    "source": "x",
+    "ts": "2026-12-23T00:02:28.988Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-22T23:56:07.000Z",
+    "reason": "Cryptocurrency security update impacting wallet access.",
+    "text": "NEW: Anthropic's Claude says cracking a Bitcoin wallet using the proposed post-quantum upgrade would be \"nearly as hard as brute force,\" even across 100 million keys 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2135524816883011732",
+    "images": [
+      "https://pbs.twimg.com/media/HaLof9gWgAAXDjJ.jpg",
+      "https://pbs.twimg.com/media/HaLof9kXIAAevN8.jpg"
+    ],
+    "video": null
   }
 ]
