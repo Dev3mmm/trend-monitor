@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797894136894-8y0ym8",
-    "source": "x",
-    "ts": "2026-12-21T23:02:16.894Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-21T22:58:56.000Z",
-    "reason": "No notable move in the crypto space.",
-    "text": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
-    "url": "https://x.com/elonmusk/status/2135148038163190229"
-  },
-  {
-    "id": "x-1797894138490-uzkdal",
-    "source": "x",
-    "ts": "2026-12-21T23:02:18.490Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 34,
-    "originTimestamp": "2026-12-21T22:28:14.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "SpaceX's Starlink V3 satellites being deployed into space today with live 4K views provided by Starlink (at 20x speed).",
-    "url": "https://x.com/elonmusk/status/2135147569298780358"
-  },
-  {
     "id": "x-1797894140025-slp0ys",
     "source": "x",
     "ts": "2026-12-21T23:02:20.025Z",
@@ -7726,6 +7700,35 @@
     "images": [
       "https://pbs.twimg.com/media/HaOEiQEXcAAzBLs.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798055520747-a3o0xd",
+    "source": "x",
+    "ts": "2026-12-23T19:52:00.747Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-23T19:47:25.000Z",
+    "reason": "No notable move or concrete action described.",
+    "text": "What would it cost to make Bitcoin quantum-resistant?\n\nAnthropic’s Claude estimates that Bitcoin could process 93.2% fewer payments per block if every transaction relied on one proposed quantum-resistant backup.",
+    "url": "https://x.com/BitcoinMagazine/status/2135824940842844454"
+  },
+  {
+    "id": "x-1798055523411-zwnc3e",
+    "source": "x",
+    "ts": "2026-12-23T19:52:03.411Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-23T19:45:00.000Z",
+    "reason": "Bitcoin whale transaction of significant size and impact.",
+    "text": "WHALE: Bitcoin miner Hut 8 (@Hut8Corp) has moved 1,623 $BTC ($73M) to trading firm FalconX (@falconxglobal).",
+    "url": "https://x.com/BSCNews/status/2135824009769992627",
+    "images": [],
     "video": null
   }
 ]
