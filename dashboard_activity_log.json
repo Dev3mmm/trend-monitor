@@ -1,62 +1,5 @@
 [
   {
-    "id": "x-1797888750424-uk2t6k",
-    "source": "x",
-    "ts": "2026-12-21T21:32:30.424Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 65,
-    "originTimestamp": "2026-12-21T20:27:03.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Starship launch livestream",
-    "url": "https://x.com/elonmusk/status/2135124498743464277"
-  },
-  {
-    "id": "x-1797888752761-gu3oq6",
-    "source": "x",
-    "ts": "2026-12-21T21:32:32.761Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-21T21:21:35.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "We caught the Booster!! 🚀🚀❤️❤️",
-    "url": "https://x.com/elonmusk/status/2135124215925707195"
-  },
-  {
-    "id": "x-1797888756822-ra3ugk",
-    "source": "x",
-    "ts": "2026-12-21T21:32:36.822Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-21T21:24:00.000Z",
-    "reason": "New use of a token with post-quantum cryptography support.",
-    "text": "Algorand Adds New Post-Quantum Signatures.\n\n@Algorand has announced that it will introduce ML-DSA accounts to its chain in early 2027, alongside support for Falcon-512.\n\nSince 2022, its PQ strategy has revolved around Falcon-1024 post-quantum signatures.\n\nalgorand:native is",
-    "url": "https://x.com/BSCNews/status/2135124147940610108",
-    "images": [
-      "https://pbs.twimg.com/media/HaEQE93W4AAhVig.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797889312243-ajtntf",
-    "source": "x",
-    "ts": "2026-12-21T21:41:52.243Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-21T21:21:35.000Z",
-    "reason": "No factual claim or notable move.",
-    "text": "Super Heavy has been caught by Mechazilla!",
-    "url": "https://x.com/elonmusk/status/2135128336015757705"
-  },
-  {
     "id": "x-1797889313908-ndkzo6",
     "source": "x",
     "ts": "2026-12-21T21:41:53.908Z",
@@ -7694,5 +7637,73 @@
     "reason": "No notable move, price is well within the recent range.",
     "text": "DID YOU KNOW: @StellarOrg has a fee pool of 11.3 MILLION $XLM that grows with every transaction, and nobody can spend it.",
     "url": "https://x.com/BSCNews/status/2135783995942064222"
+  },
+  {
+    "id": "x-1798046526530-fn6nrz",
+    "source": "x",
+    "ts": "2026-12-23T17:22:06.530Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "CryptoNewsLive",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-23T17:21:35.000Z",
+    "reason": "Notable on-chain price movement for an AI token.",
+    "text": "OpenGradient's base:0xfbc2051ae2265686a469421b2c5a2d5462fbf5eb fell 21.3% on Dec 23, from $0.1632 (05:00 UTC) to $0.1284 (14:00 UTC), while Bitcoin gained 3.3% and ETH 2.5%. AI tokens rose too: VIRTUAL +7.7%, RENDER +3.7%, TAO +1.4%.",
+    "url": "https://x.com/CryptoNwsOrg/status/2135787919361360339",
+    "images": [
+      "https://pbs.twimg.com/media/HaPXybtWwAA6qcl.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798046528634-3aeup2",
+    "source": "x",
+    "ts": "2026-12-23T17:22:08.634Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-23T17:21:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "DATA: @base and @solana ($SOL) are fighting for the number 2 spot in DeFi with $4 BILLION locked on each",
+    "url": "https://x.com/BSCNews/status/2135787770740433001",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798046531095-sw28fh",
+    "source": "x",
+    "ts": "2026-12-23T17:22:11.095Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Bitcoin Magazine",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-23T17:14:02.000Z",
+    "reason": "Notable bank's action on a stablecoin on Bitcoin mainnet.",
+    "text": "BREAKING: Tether-backed Utexo is doing the first mainnet issuance of USDT on Bitcoin today 👀\n\n“USDT is coming from Bitcoin testnet to Bitcoin mainnet exactly today.”",
+    "url": "https://x.com/BitcoinMagazine/status/2135786020561899526",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135785948029865984/vid/avc1/1280x720/V-JBrKJ_ggpamr4i.mp4?tag=29",
+      "duration": 127,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/media/HaPWIiMXgAAVjRJ.jpg"
+    }
+  },
+  {
+    "id": "x-1798046533721-xv3wfs",
+    "source": "x",
+    "ts": "2026-12-23T17:22:13.721Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 41,
+    "originTimestamp": "2026-12-23T16:40:43.000Z",
+    "reason": "Generic, vague statement with no specific factual claim or concrete price/move.",
+    "text": "@DarioCpx *** THIS IS NOT INVESTMENT ADVICE ***\n\nThe world has never seen a company like SpaceX. I think you're underestimating:\n\n1) how EBITDA profitable the company is (profits will be reinvested in these GPUs)\n\n2) how rapidly revenue will ramp in 2027\n\n3) how fast the paybacks on these",
+    "url": "https://x.com/elonmusk/status/2135785628608733406"
   }
 ]
