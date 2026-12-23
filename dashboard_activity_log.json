@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797901390439-8cyx86",
-    "source": "x",
-    "ts": "2026-12-22T01:03:10.439Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-22T01:00:23.000Z",
-    "reason": "No notable move or specific event is mentioned.",
-    "text": "🇺🇸 TODAY: Elon Musk and SpaceX start gifting company shares to American kids via Trump Accounts, a giveaway that could exceed $20B.",
-    "url": "https://x.com/Cointelegraph/status/2135178602266206710"
-  },
-  {
-    "id": "x-1797902037255-ui5n5r",
-    "source": "x",
-    "ts": "2026-12-22T01:13:57.255Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-22T01:05:00.000Z",
-    "reason": "Newsworthy data point on Solana's asset holder count.",
-    "text": "DATA: @solana (solana:So11111111111111111111111111111111111111112) now has more real-world asset holders than any other blockchain. 2.55 million, about 1 in 3 of all RWA holders, per @SolanaFloor.",
-    "url": "https://x.com/BSCNews/status/2135179765115920624",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797902041442-ckv863",
     "source": "x",
     "ts": "2026-12-22T01:14:01.442Z",
@@ -7725,6 +7696,37 @@
     "url": "https://x.com/BitcoinMagazine/status/2135852212505248011",
     "images": [
       "https://pbs.twimg.com/media/HaQRVIUXkAA1t6C.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798063350915-l2mcgl",
+    "source": "x",
+    "ts": "2026-12-23T22:02:30.915Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-23T22:02:02.000Z",
+    "reason": "No notable move, fear sentiment without concrete evidence or catalyst.",
+    "text": "Crypto fear is at its peak, with no bullish catalyst in sight to offset it.\n\nBut that could change quickly, @coinbase’s @lstrijers tells @itsciaranlyons on #CHAINREACTION.",
+    "url": "https://x.com/Cointelegraph/status/2135858496499278070"
+  },
+  {
+    "id": "x-1798063354105-h2e2je",
+    "source": "x",
+    "ts": "2026-12-23T22:02:34.105Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-23T21:52:00.000Z",
+    "reason": "Notable regulatory move affecting stablecoins.",
+    "text": "🚨 NEW: The US Treasury has finalized the GENIUS Act rules for states that want to regulate stablecoins.\n\nSome companies already approved by their state can keep operating for up to 12 months while states get the green light.",
+    "url": "https://x.com/BSCNews/status/2135855970177651052",
+    "images": [
+      "https://pbs.twimg.com/media/HaP9d1UWsAAum9X.jpg"
     ],
     "video": null
   }
