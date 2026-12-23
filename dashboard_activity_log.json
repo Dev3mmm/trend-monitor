@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797889313908-ndkzo6",
-    "source": "x",
-    "ts": "2026-12-21T21:41:53.908Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T21:39:26.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🚨JUST IN: Elon Musk's SpaceX $SPCX catches its Starship booster at the launch tower, and will now try to catch the upper stage for the first full rocket recovery in history.",
-    "url": "https://x.com/coinbureau/status/2135128034898477405"
-  },
-  {
-    "id": "x-1797889315476-ad4147",
-    "source": "x",
-    "ts": "2026-12-21T21:41:55.476Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-21T21:37:52.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Go for orbit! Starship will soon perform a short burn with a single Raptor engine to enter an ~275 km orbit of Earth",
-    "url": "https://x.com/elonmusk/status/2135127984743092350"
-  },
-  {
     "id": "x-1797889316795-71f8lx",
     "source": "x",
     "ts": "2026-12-21T21:41:56.795Z",
@@ -7705,5 +7679,40 @@
     "reason": "Generic, vague statement with no specific factual claim or concrete price/move.",
     "text": "@DarioCpx *** THIS IS NOT INVESTMENT ADVICE ***\n\nThe world has never seen a company like SpaceX. I think you're underestimating:\n\n1) how EBITDA profitable the company is (profits will be reinvested in these GPUs)\n\n2) how rapidly revenue will ramp in 2027\n\n3) how fast the paybacks on these",
     "url": "https://x.com/elonmusk/status/2135785628608733406"
+  },
+  {
+    "id": "x-1798047174277-b3owx2",
+    "source": "x",
+    "ts": "2026-12-23T17:32:54.277Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T17:30:00.000Z",
+    "reason": "High-profile figure's financial collapse in the crypto space.",
+    "text": "🚨 BREAKING: Sky co-founder Rune Christensen says he has been \"essentially wiped out\" financially after years of leverage and a series of bad decisions.\n\nAt its peak, his personal wealth was estimated at around $500 MILLION, largely driven by his MakerDAO token holdings. \n\nHe",
+    "url": "https://x.com/coinbureau/status/2135790038784844033",
+    "images": [
+      "https://pbs.twimg.com/media/HaPKawfa8AAXA82.png",
+      "https://pbs.twimg.com/media/HaPKjrwbcAAHwqo.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798047176722-lub8gw",
+    "source": "x",
+    "ts": "2026-12-23T17:32:56.722Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T17:30:00.000Z",
+    "reason": "Specific crypto institution launch值得关注，但需进一步验证其实际影响。",
+    "text": "⚡️LATEST: @Bitget launches Omnibus Custody, allowing eligible institutions and VIP traders to trade while keeping their assets off-exchange with Copper.",
+    "url": "https://x.com/Cointelegraph/status/2135790036079767571",
+    "images": [],
+    "video": null
   }
 ]
