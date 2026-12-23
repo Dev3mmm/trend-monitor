@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797883975210-iowc68",
-    "source": "x",
-    "ts": "2026-12-21T20:12:55.210Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-21T20:06:00.000Z",
-    "reason": "Bank attack affecting multiple countries is a notable cybersecurity event.",
-    "text": "🚨BANK ATTACK: At least 25 banks in Bangladesh have suspended or restricted online banking after hackers drained customer accounts, amid fears of AI-powered cyberattacks.",
-    "url": "https://x.com/BSCNews/status/2135104518660481268",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797884522776-80lrlm",
     "source": "x",
     "ts": "2026-12-21T20:22:02.776Z",
@@ -7693,5 +7677,23 @@
     "reason": "No notable move or specific event described.",
     "text": "We’re aware of an issue affecting some P2P functions and are actively working on a resolution. \n\nThank you for your patience - we’ll share updates as soon as possible.",
     "url": "https://x.com/binance/status/2135761110255165503"
+  },
+  {
+    "id": "x-1798041163146-mig6tt",
+    "source": "x",
+    "ts": "2026-12-23T15:52:43.146Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T15:49:00.000Z",
+    "reason": "New use of a token/stablecoin with AI benchmarking.",
+    "text": "Ethereum Foundation Puts AI to the Test With EthBench\n\nThe new benchmark from @ethereumfndn measures how well AI coding tools can build new Ethereum ($ETH) upgrades into the software that runs the network.\n\nGPT 6.3 Astra leads the first ranking with 68.5 out of 100, just ahead of",
+    "url": "https://x.com/BSCNews/status/2135764618442420454",
+    "images": [
+      "https://pbs.twimg.com/media/HaOw1PnXcAAD0mr.jpg"
+    ],
+    "video": null
   }
 ]
