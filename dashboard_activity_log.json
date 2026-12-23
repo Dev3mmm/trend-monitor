@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797894135236-tcq7vm",
-    "source": "x",
-    "ts": "2026-12-21T23:02:15.236Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 32,
-    "originTimestamp": "2026-12-21T22:30:00.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "Payload deploy complete. All 24 @Starlink V3 satellites are in orbit",
-    "url": "https://x.com/elonmusk/status/2135148134074589274"
-  },
-  {
     "id": "x-1797894136894-8y0ym8",
     "source": "x",
     "ts": "2026-12-21T23:02:16.894Z",
@@ -7721,6 +7708,24 @@
     "text": "🇸🇬 ALERT: Singapore has put its banks on heightened alert as cyberattacks rise around the world.",
     "url": "https://x.com/BSCNews/status/2135817718087688547",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798054364071-mnvhke",
+    "source": "x",
+    "ts": "2026-12-23T19:32:44.071Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-23T19:31:00.000Z",
+    "reason": "USDT0 stablecoin hits $1 billion in total volume on Stellar.",
+    "text": "🚨LATEST: USDT0 Hits $1 BILLION Total Volume on Stellar\n\nIn reflection of @StellarOrg's growing stablecoin narrative, @Tether's omni-chain $USDT0 stablecoin has hit $1 billion in total volume on the chain.\n\nThe milestone comes just three months after the asset, powered by",
+    "url": "https://x.com/BSCNews/status/2135820486470959358",
+    "images": [
+      "https://pbs.twimg.com/media/HaOEiQEXcAAzBLs.jpg"
+    ],
     "video": null
   }
 ]
