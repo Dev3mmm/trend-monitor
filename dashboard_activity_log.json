@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797855301763-yo61uo",
-    "source": "x",
-    "ts": "2026-12-21T12:15:01.763Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-21T12:00:04.000Z",
-    "reason": "No notable crypto-related news or move mentioned.",
-    "text": "OpenAI Publishes Paper Claiming Proof of Million-Dollar Birch and Swinnerton-Dyer Conjecture.\n\nSam Altman linked to OpenAI's paper on the Millennium Prize number theory problem, which comes weeks after Anthropic claimed a solution to the Riemann hypothesis.",
-    "url": "https://x.com/DecryptMedia/status/2134982229118112135"
-  },
-  {
-    "id": "x-1797855303593-xjth7c",
-    "source": "x",
-    "ts": "2026-12-21T12:15:03.593Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-21T11:57:45.000Z",
-    "reason": "No notable move in Bitcoin's supply.",
-    "text": "JUST IN: Bitcoin's quantum-exposed supply just dropped by a record 1.56 million BTC in a month 👀\n\n5.61 million BTC (27.9% of supply) remains exposed.",
-    "url": "https://x.com/BitcoinMagazine/status/2134981645816185193"
-  },
-  {
     "id": "x-1797855306283-w1luuu",
     "source": "x",
     "ts": "2026-12-21T12:15:06.283Z",
@@ -7731,5 +7705,34 @@
     "url": "https://x.com/BSCNews/status/2135568073138618790",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1797994966913-h48lok",
+    "source": "x",
+    "ts": "2026-12-23T03:02:46.913Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-23T03:01:00.000Z",
+    "reason": "On-chain data point showing significant loss for a significant protocol.",
+    "text": "🚨DATA: @0xPolygon has lost -$143.6M worth of RWAs in the past month (-39.2%).",
+    "url": "https://x.com/BSCNews/status/2135571345823985829",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797994968472-5qk4f6",
+    "source": "x",
+    "ts": "2026-12-23T03:02:48.472Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-23T03:00:58.000Z",
+    "reason": "No notable crypto related event mentioned.",
+    "text": "🇺🇸 BIG: The CIA is reportedly giving OpenAI, Anthropic and other top AI firms secret intel on China's AI programs, per Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2135571339394081062"
   }
 ]
