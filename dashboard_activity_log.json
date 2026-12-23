@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797873912594-ie6l7d",
-    "source": "x",
-    "ts": "2026-12-21T17:25:12.594Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-21T17:16:36.000Z",
-    "reason": "No notable move in the given context.",
-    "text": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
-    "url": "https://x.com/DecryptMedia/status/2135061890103402715"
-  },
-  {
     "id": "x-1797874551615-crp8w4",
     "source": "x",
     "ts": "2026-12-21T17:35:51.615Z",
@@ -7718,5 +7705,23 @@
     "reason": "No notable move or specific event.",
     "text": "DATA: 42% of all transactions ever made on the $AVAX C-Chain of Avalanche (@avax) happened in 2026",
     "url": "https://x.com/BSCNews/status/2135715293649605081"
+  },
+  {
+    "id": "x-1798030335443-cb0fx8",
+    "source": "x",
+    "ts": "2026-12-23T12:52:15.443Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-23T12:48:00.000Z",
+    "reason": "Notable security feature adoption by a major player (Amazon S3) prompting similar action by Filecoin.",
+    "text": "Filecoin's Fil One Turns On Post-Quantum Protection\n\nFil One, the cloud storage service built on @Filecoin ($FIL), now protects data on its way in and out of storage against quantum computers.\n\nAmazon S3 added the same kind of protection in November 2025.\n\nThe change went live on",
+    "url": "https://x.com/BSCNews/status/2135719068368056332",
+    "images": [
+      "https://pbs.twimg.com/media/HaOCHxrW0AAV_4f.jpg"
+    ],
+    "video": null
   }
 ]
