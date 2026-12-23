@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797869537433-wbwxgy",
-    "source": "x",
-    "ts": "2026-12-21T16:12:17.433Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-21T16:01:36.000Z",
-    "reason": "Coinbase highlights significant security improvement for Bitcoin and other assets.",
-    "text": "⚡️ UPDATE: Coinbase’s Jeff Lunglhofer says 92% of Bitcoin and 76% of all assets stored on the platform are now resistant to quantum and other known cryptographic attacks.",
-    "url": "https://x.com/Cointelegraph/status/2135043016427479466",
-    "images": [
-      "https://pbs.twimg.com/media/HaEyTu3XoAAL1L_.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797870129356-7r1zyd",
-    "source": "x",
-    "ts": "2026-12-21T16:22:09.357Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 49,
-    "originTimestamp": "2026-12-21T15:32:24.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "The quantum scare isn't the real threat right now, says @carl_dong.\n\nThe former Bitcoin Core developer and Obscura VPN CEO on what's actually worrying people 👇\n\n\"I will say that the threat right now is not really the quantum threat.\"\n\n\"We talk about a cryptographically relevant",
-    "url": "https://x.com/BitcoinMagazine/status/2135047736865005920"
-  },
-  {
     "id": "x-1797870133556-r5htgq",
     "source": "x",
     "ts": "2026-12-21T16:22:13.556Z",
@@ -7695,5 +7664,40 @@
     "reason": "No notable crypto-related news in the tweet.",
     "text": "🚨 BANKS ARE ON ALERT!\n\nAt least 48 countries advise having CASH on hand, with some citing CYBERATTACKS as a reason.\n\n🇵🇱 Poland: about 500 zł per person, for 3 days\n🇸🇬 Singapore: cash optional, banks on \"heightened alert\"\n🇨🇦 Canada: several days of essentials, in small notes\n🇬🇧",
     "url": "https://x.com/coinbureau/status/2135675119175639289"
+  },
+  {
+    "id": "x-1798021753109-trozur",
+    "source": "x",
+    "ts": "2026-12-23T10:29:13.109Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-23T10:15:00.000Z",
+    "reason": "High volume of failed transactions leading to a significant fee payment and a potential lock-in event for PI token holders.",
+    "text": "🚨️DATA: 499 failed transactions paid 1,380 $PI in fees in one @PiCoreTeam block on Tuesday racing for one 1,409 PI unlock",
+    "url": "https://x.com/BSCNews/status/2135680565424865444",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798021758352-ohmpv9",
+    "source": "x",
+    "ts": "2026-12-23T10:29:18.352Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 16,
+    "originTimestamp": "2026-12-23T10:13:11.000Z",
+    "reason": "Cybersecurity breach involving sensitive customer data.",
+    "text": "🚨BREAKING: Fidelity International, which holds over $1 TRILLION in client assets, confirms hackers STOLE customer data in the UK.\n\nNames, emails, dates of birth and postcodes were taken through a platform it uses to email customers, per the company, which serves 1.7M UK",
+    "url": "https://x.com/coinbureau/status/2135680106689343692",
+    "images": [
+      "https://pbs.twimg.com/media/HaN1t33acAAj27l.jpg",
+      "https://pbs.twimg.com/media/HaN1ozBa4AA8uk8.png"
+    ],
+    "video": null
   }
 ]
