@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1797886346897-kakswu",
-    "source": "x",
-    "ts": "2026-12-21T20:52:26.897Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-21T20:48:00.000Z",
-    "reason": "Specific on-chain data point with a notable trading volume.",
-    "text": "ON-CHAIN: Raydium (@Raydium) did $8.61 billion in trading volume over the past 30 days, more than any other DEX on $SOL.",
-    "url": "https://x.com/BSCNews/status/2135115088214548872",
-    "images": [
-      "https://pbs.twimg.com/media/HaFTTvzWwAA_5Zj.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797886976021-mgiw6n",
     "source": "x",
     "ts": "2026-12-21T21:02:56.021Z",
@@ -7702,5 +7684,18 @@
       "https://pbs.twimg.com/media/HaPHM4LbEAATpVw.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798043548215-3u9fgu",
+    "source": "x",
+    "ts": "2026-12-23T16:32:28.215Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 47,
+    "originTimestamp": "2026-12-23T15:45:11.000Z",
+    "reason": "Noise: Generic statement with no real content.",
+    "text": "Yup",
+    "url": "https://x.com/elonmusk/status/2135774321775960291"
   }
 ]
