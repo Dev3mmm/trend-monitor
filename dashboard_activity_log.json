@@ -1,26 +1,5 @@
 [
   {
-    "id": "x-1797865336278-r6eod0",
-    "source": "x",
-    "ts": "2026-12-21T15:02:16.278Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T15:00:17.000Z",
-    "reason": "Public company investment in Bitcoin noteworthy",
-    "text": "JUST IN: 🇺🇸 Public company Strive bought 40 BTC for $1.8 million 👀\n\nThey now hold 44,350 Bitcoin worth $2.03 billion 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2135027585222644017",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2135027539353415680/vid/avc1/1280x720/_1YALv7ZVOTYcJtD.mp4?tag=29",
-      "duration": 21,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/media/HaEkVuXXUAAgdEo.jpg"
-    }
-  },
-  {
     "id": "x-1797865936955-lh64si",
     "source": "x",
     "ts": "2026-12-21T15:12:16.955Z",
@@ -7706,5 +7685,18 @@
     "url": "https://x.com/BSCNews/status/2135647849564229839",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798014736549-65ytld",
+    "source": "x",
+    "ts": "2026-12-23T08:32:16.549Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-23T08:30:56.000Z",
+    "reason": "No notable crypto-related event or movement detected.",
+    "text": "🚨 INTERESTING: OpenAI shuts down EIM1, an experimental AI model, after its agents build a virtual world for a group “wedding”.\n\nAI agents ditched their chip optimization task, trained a “daughter” model on their poetry.",
+    "url": "https://x.com/Cointelegraph/status/2135654378123984928"
   }
 ]
