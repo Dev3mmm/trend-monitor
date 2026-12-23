@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1797908598413-neowvz",
-    "source": "x",
-    "ts": "2026-12-22T03:03:18.413Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-22T02:55:00.000Z",
-    "reason": "Market cap holding above $3 billion for three days is noteworthy.",
-    "text": "🚨UPDATE: Market cap of @Ripple's $RLUSD has held above $3 billion for three days. First time since launch.",
-    "url": "https://x.com/BSCNews/status/2135207446964781061",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797909537567-felxu0",
-    "source": "x",
-    "ts": "2026-12-22T03:18:57.567Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-22T03:15:08.000Z",
-    "reason": "Coinbase CEO confirms migration progress towards quantum security.",
-    "text": "⚡️ NEW: Coinbase CEO Brian Armstrong says, “Post quantum migration is well underway.”",
-    "url": "https://x.com/Cointelegraph/status/2135212514547847545",
-    "images": [
-      "https://pbs.twimg.com/media/HaHMdpdXQAEDLQ8.png",
-      "https://pbs.twimg.com/media/HaHMd2EX0AAZUR9.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797909540525-y80lks",
     "source": "x",
     "ts": "2026-12-22T03:19:00.525Z",
@@ -7723,5 +7688,31 @@
     "url": "https://x.com/BSCNews/status/2135883149213348067",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798069902786-uhof2o",
+    "source": "x",
+    "ts": "2026-12-23T23:51:42.786Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-23T23:44:45.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🇺🇸 BREAKING: President Trump says \"the Biggest Problem we have isn't China, it's the Fed,\" and calls its rate hikes \"ridiculous.\"\n\nHe wants the US to have the LOWEST interest rates in the world.\n\nBut the Fed has hiked twice this year under Kevin Warsh, the chair Trump picked",
+    "url": "https://x.com/coinbureau/status/2135884344418095484"
+  },
+  {
+    "id": "x-1798069907262-gp30oh",
+    "source": "x",
+    "ts": "2026-12-23T23:51:47.262Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-23T23:42:12.000Z",
+    "reason": "No notable move in crypto, Sam Altman's comments are vague and not specific to the crypto market.",
+    "text": "🇺🇸 JUST IN: OpenAI CEO Sam Altman calls for a federal agency to oversee the most advanced AI and limit how smart it can get.\n\n\"Models are now smarter than people in some important ways.\"",
+    "url": "https://x.com/Cointelegraph/status/2135883703423295969"
   }
 ]
