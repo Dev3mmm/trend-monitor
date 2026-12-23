@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1797850925728-vm3mzr",
-    "source": "x",
-    "ts": "2026-12-21T11:02:05.728Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T11:00:01.000Z",
-    "reason": "Notable regulatory and technical advancement in the Aptos blockchain.",
-    "text": "Aptos Governance Approves AIP-137 to Add Opt-In Post-Quantum Signatures on Mainnet.\n\nAptos said the upgrade takes effect after Proposal 208 executes, letting accounts opt in to SLH-DSA signatures while keeping their existing addresses and balances.",
-    "url": "https://x.com/DecryptMedia/status/2134967116533305795",
-    "images": [
-      "https://pbs.twimg.com/media/HaDoRrzWkAAMyjw.png",
-      "https://pbs.twimg.com/media/HaDo3g6XkAAZQUF.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797850927984-rkpift",
     "source": "x",
     "ts": "2026-12-21T11:02:07.984Z",
@@ -7717,6 +7698,24 @@
     "text": "STABLECOINS: Singapore, Malaysia and Thailand's central banks are building cross-border payments on regulated stablecoins, with Ripple ($XRP) and Visa (@Visa) among the companies involved.",
     "url": "https://x.com/BSCNews/status/2135539635774271902",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797988321961-742hv1",
+    "source": "x",
+    "ts": "2026-12-23T01:12:01.961Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-23T01:05:00.000Z",
+    "reason": "Notable regulatory move impacting financial security.",
+    "text": "🚨 QUANTUM WARNING: Top Republicans and Democrats on the House Financial Services and Intelligence Committees told US banks and financial firms to \"immediately transition\" to quantum-safe security, calling it \"a no-fail mission\" for the economy and national security.",
+    "url": "https://x.com/BSCNews/status/2135542152700510523",
+    "images": [
+      "https://pbs.twimg.com/media/HaLuSNPXYAAhNfa.jpg"
+    ],
     "video": null
   }
 ]
