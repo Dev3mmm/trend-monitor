@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797894128682-zc0zx1",
-    "source": "x",
-    "ts": "2026-12-21T23:02:08.682Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 43,
-    "originTimestamp": "2026-12-21T22:18:58.000Z",
-    "reason": "No factual claim or verifiable event.",
-    "text": "Starlink enabling real-time video streaming from orbit 🛰️🚀",
-    "url": "https://x.com/elonmusk/status/2135148378598396261"
-  },
-  {
-    "id": "x-1797894130025-w7cuar",
-    "source": "x",
-    "ts": "2026-12-21T23:02:10.025Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 24,
-    "originTimestamp": "2026-12-21T22:37:24.000Z",
-    "reason": "Noise: generic meaningless tweet.",
-    "text": "🇺🇸🇺🇸",
-    "url": "https://x.com/elonmusk/status/2135148326664495266"
-  },
-  {
-    "id": "x-1797894132063-liqzz9",
-    "source": "x",
-    "ts": "2026-12-21T23:02:12.063Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 30,
-    "originTimestamp": "2026-12-21T22:32:02.000Z",
-    "reason": "No factual claim or verified event described.",
-    "text": "Two shares of SpaceX stock from @elonmusk and @SpaceX have been deposited into more than 9 million Trump Accounts!\n\nWith this gift, $13 billion has been deposited into Trump Accounts since July 4, 2026.\n\nAccounts that have not yet been claimed are still eligible to receive this",
-    "url": "https://x.com/elonmusk/status/2135148246913647009"
-  },
-  {
     "id": "x-1797894133687-fgpfyu",
     "source": "x",
     "ts": "2026-12-21T23:02:13.687Z",
@@ -7708,5 +7669,55 @@
     "url": "https://x.com/BSCNews/status/2135811426597966149",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798053115779-ms0e1n",
+    "source": "x",
+    "ts": "2026-12-23T19:11:55.779Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-23T19:10:00.000Z",
+    "reason": "Federal police formally accuse ex-minister in crypto fraud case",
+    "text": "🇧🇷 Brazil's federal police have formally accused ex-economy minister Paulo Guedes in an alleged crypto fraud case.\n\nHis firm denies any wrongdoing.",
+    "url": "https://x.com/BSCNews/status/2135815201496915994",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798053118497-j2nkfm",
+    "source": "x",
+    "ts": "2026-12-23T19:11:58.497Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-23T19:03:42.000Z",
+    "reason": "Exploit of stolen funds using DeFi, highlighting a potential risk in the DeFi ecosystem.",
+    "text": "Can hackers still profit from frozen stablecoins?\n\n@krakenfx’s @davidlripley explains to @itsciaranlyons how one attacker used DeFi to borrow $ETH against stolen funds. #CHAINREACTION",
+    "url": "https://x.com/Cointelegraph/status/2135813615349305815",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135813583959207936/vid/avc1/1280x720/RBsvwn_k4Mshdv8x.mp4?tag=16",
+      "duration": 44,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135813583959207936/img/T1LGyy_H5_P52JV4.jpg"
+    }
+  },
+  {
+    "id": "x-1798053120528-mqie5a",
+    "source": "x",
+    "ts": "2026-12-23T19:12:00.528Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 118,
+    "originTimestamp": "2026-12-23T17:14:02.000Z",
+    "reason": "No notable move or event is described.",
+    "text": "Banks, the grid and defense systems can all be hacked. Bitcoin hasn't been.\n\n@hyperscaledata Executive Chairman @ToddAultIII on where the fear really belongs:\n\n\"You know what can be hacked? The banking system.\"\n\n\"You need to put that fear in the electric grid. You need to put",
+    "url": "https://x.com/BitcoinMagazine/status/2135813137303802339"
   }
 ]
