@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797855732122-f3miak",
-    "source": "x",
-    "ts": "2026-12-21T12:22:12.122Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-21T12:16:00.000Z",
-    "reason": "Notable institutional involvement with a relatively obscure cryptocurrency.",
-    "text": "DID YOU KNOW: 140,000 $XRP sit in a \"black hole\" account that @JoelKatz created on the @XRP Ledger in 2014",
-    "url": "https://x.com/BSCNews/status/2134986239774179369",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797856322804-u1uny6",
-    "source": "x",
-    "ts": "2026-12-21T12:32:02.804Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-21T12:31:00.000Z",
-    "reason": "Fake job interview leads to real-world hacking and financial loss.",
-    "text": "🇰🇵LATEST: @binance says a fake job interview with CITA Lab led to its $6.3 BILLION hack. The FBI calls the firm a North Korean front.",
-    "url": "https://x.com/BSCNews/status/2134990014497092008",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797856326642-p3i054",
     "source": "x",
     "ts": "2026-12-21T12:32:06.642Z",
@@ -7733,6 +7701,35 @@
     "images": [
       "https://pbs.twimg.com/media/HaMUhKia0AAU4z5.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1797996139391-185ayi",
+    "source": "x",
+    "ts": "2026-12-23T03:22:19.391Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-23T03:15:56.000Z",
+    "reason": "No notable move or specific event.",
+    "text": "⚡️ TODAY: Elon Musk says it \"doesn't sound like the humans are fully in control\" after METR evaluators couldn't confirm whether Anthropic's AI agent teams are aligned.",
+    "url": "https://x.com/Cointelegraph/status/2135575104683725045"
+  },
+  {
+    "id": "x-1797996143770-rezu4p",
+    "source": "x",
+    "ts": "2026-12-23T03:22:23.770Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-23T03:13:00.000Z",
+    "reason": "Specific institutional action in the crypto space.",
+    "text": "Post-quantum signing is now live on @CantonNetwork.\n\nThe @CantonFdn and the $CC ecosystem are taking the quantum threat seriously.\n\nCatch up now:",
+    "url": "https://x.com/BSCNews/status/2135574364720410685",
+    "images": [],
     "video": null
   }
 ]
