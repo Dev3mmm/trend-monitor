@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1797861800418-n369w2",
-    "source": "x",
-    "ts": "2026-12-21T14:03:20.418Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T14:01:00.000Z",
-    "reason": "Specific event with notable duration for a token lottery.",
-    "text": "🚨️JUST IN: @PancakeFi is retiring its $CAKE lottery after 6 years, with the final draw on December 23",
-    "url": "https://x.com/BSCNews/status/2135012664510136740",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797861803754-m2kgnw",
-    "source": "x",
-    "ts": "2026-12-21T14:03:23.754Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Coin Bureau",
-    "ageMin": 54,
-    "originTimestamp": "2026-12-21T13:08:31.000Z",
-    "reason": "Coinbase CEO suggests end of speculative phase for crypto",
-    "text": "🚨HOT TAKE: Coinbase CEO Brian Armstrong says crypto’s speculative token era is OVER.\n\n“Most crypto tokens were noise and speculation. That phase is over.”\n\nArmstrong says Bitcoin, stablecoins, 24/7 tokenized stocks, instant DeFi lending and AI-powered money management are what",
-    "url": "https://x.com/coinbureau/status/2135012430933541026",
-    "images": [
-      "https://pbs.twimg.com/media/HaEOLmRbsAE6asN.png",
-      "https://pbs.twimg.com/media/HaEON0VbkAA4Tr_.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797861806903-hk0nhp",
     "source": "x",
     "ts": "2026-12-21T14:03:26.903Z",
@@ -7721,5 +7686,34 @@
     "reason": "No notable crypto-related news provided.",
     "text": "🚨 BREAKING: India is facing its worst banking cash crunch in nearly 17 YEARS.\n\nAccording to Bloomberg, India's banking system is facing a US$36.7 BILLION liquidity shortfall, the largest since March 2010.\n\nThe squeeze is being driven by quarterly corporate tax payments and GST",
     "url": "https://x.com/coinbureau/status/2135628974466146484"
+  },
+  {
+    "id": "x-1798009333628-xk7o7x",
+    "source": "x",
+    "ts": "2026-12-23T07:02:13.628Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-23T07:01:09.000Z",
+    "reason": "No notable move, price is well within its recent range.",
+    "text": "🚨 NOW: Anthropic has too many AI agents at work for humans to fully monitor, independent evaluator METR warns, per Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2135631780304589198"
+  },
+  {
+    "id": "x-1798009338251-yj163t",
+    "source": "x",
+    "ts": "2026-12-23T07:02:18.251Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-23T06:53:00.000Z",
+    "reason": "Specific institutional information about XRP's market position.",
+    "text": "LATEST: @Ripple's $XRP Ledger is now the 5th largest blockchain by total RWAs.",
+    "url": "https://x.com/BSCNews/status/2135629729302462938",
+    "images": [],
+    "video": null
   }
 ]
