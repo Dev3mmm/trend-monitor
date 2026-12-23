@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797871336117-500ong",
-    "source": "x",
-    "ts": "2026-12-21T16:42:16.117Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-21T16:29:09.000Z",
-    "reason": "Generic giveaway without any crypto or significant economic impact.",
-    "text": "All four of my kids received 2 SpaceX shares. \n\nThank you @elonmusk",
-    "url": "https://x.com/elonmusk/status/2135050806344790225"
-  },
-  {
-    "id": "x-1797871339169-8yh2ch",
-    "source": "x",
-    "ts": "2026-12-21T16:42:19.169Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-21T16:32:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "So who is actually using the @Algorand blockchain?\n\nWe ran a thorough examination of $ALGO's institutional adoption. Here's what we found:",
-    "url": "https://x.com/BSCNews/status/2135050664036508079",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797871907222-8vilb2",
     "source": "x",
     "ts": "2026-12-21T16:51:47.222Z",
@@ -7715,6 +7686,41 @@
     "text": "JUST IN: @injective says quantum-proof security for $INJ is \"on the near horizon\"",
     "url": "https://x.com/BSCNews/status/2135692393005609390",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798025664940-xvl91u",
+    "source": "x",
+    "ts": "2026-12-23T11:34:24.940Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T11:31:17.000Z",
+    "reason": "Potential exploit or security issue related to Pi token wallets.",
+    "text": "🚨WARNING: $PI wallets on @PiCoreTeam are getting tiny payments with a website link in the memo.\nDo not open the link!",
+    "url": "https://x.com/BSCNews/status/2135699761303085490",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798025667626-hiscos",
+    "source": "x",
+    "ts": "2026-12-23T11:34:27.626Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T11:30:58.000Z",
+    "reason": "Notable institutional action and potential regulatory interest.",
+    "text": "🇺🇸 JUST IN: UAE-backed investors donate their 49% stake in Trump-backed WLFI to a US trust as Democratic probes loom.",
+    "url": "https://x.com/Cointelegraph/status/2135699683339059244",
+    "images": [
+      "https://pbs.twimg.com/media/HaOHiOeXoAAogPC.jpg",
+      "https://pbs.twimg.com/media/HaOHiw6WcAEIVPH.png"
+    ],
     "video": null
   }
 ]
