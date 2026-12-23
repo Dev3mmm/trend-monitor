@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797865942716-a79v00",
-    "source": "x",
-    "ts": "2026-12-21T15:12:22.716Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-21T15:03:40.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Adam Back Spooks Bitcoiners, ANT Dumps, ETH’s Big Close and What The Charts Say with UB",
-    "url": "https://x.com/DecryptMedia/status/2135028435294560571"
-  },
-  {
-    "id": "x-1797865945908-ww9v1m",
-    "source": "x",
-    "ts": "2026-12-21T15:12:25.908Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-21T15:02:00.000Z",
-    "reason": "Notable institutional adoption of blockchain technology by Swift community.",
-    "text": "🚨️LATEST: @swiftcommunity says its blockchain ledger is \"now ready for initial use\"",
-    "url": "https://x.com/BSCNews/status/2135028015746662743",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797866546217-c57u0c",
     "source": "x",
     "ts": "2026-12-21T15:22:26.217Z",
@@ -7700,5 +7671,34 @@
       "https://pbs.twimg.com/media/HaNfN4GWkAEGYa2.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798015940334-s2e6gt",
+    "source": "x",
+    "ts": "2026-12-23T08:52:20.334Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-23T08:51:00.000Z",
+    "reason": "Unusually large withdrawal amount for BTC.",
+    "text": "🚨BREAKING: 6,666 $BTC worth $317 MILLION withdrawn from @Gemini exchange.",
+    "url": "https://x.com/BSCNews/status/2135659425067069523",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798015943081-vwqw9u",
+    "source": "x",
+    "ts": "2026-12-23T08:52:23.081Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T08:49:15.000Z",
+    "reason": "Vague opinion with no factual claim",
+    "text": "AI is moving faster than anyone can keep up with.\n\nWe asked the people building it, funding it, and betting on it: what happens next?\n\nAI State. Coming 2027.",
+    "url": "https://x.com/Cointelegraph/status/2135658987077165212"
   }
 ]
