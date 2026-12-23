@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797876811567-82npmb",
-    "source": "x",
-    "ts": "2026-12-21T18:13:31.567Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-21T18:04:47.000Z",
-    "reason": "Notable panel of financial executives and influencers discussed the future of finance.",
-    "text": "🇦🇪 Where is finance heading next? We put the people building it on one stage.\n\n• Tony Ashraf, @BlackRock\n• @MatthewRoszak, @bloqinc\n• @Krista_Lynch_, @Grayscale\n• Jaya Bhatia, @UBS\n• Peter Hughes, @ApexGlobalGroup\n• @seanbybit, @Bybit_Official\n• @arno39, @Dune\n• @azeemk,",
-    "url": "https://x.com/Cointelegraph/status/2135074014380929463",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2135073878661550080/vid/avc1/1280x720/HNykk_bnY1cS4cjf.mp4?tag=16",
-      "duration": 70,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135073878661550080/img/5NigFOVKvNOcVmja.jpg"
-    }
-  },
-  {
-    "id": "x-1797877324111-5s6cin",
-    "source": "x",
-    "ts": "2026-12-21T18:22:04.111Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T18:19:30.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "⚠️ ALERT: iPhone users are being targeted by sophisticated zero-click cyberattacks, according to Kaspersky.\n\nThe campaign puts crypto wallets at risk by exploiting two iOS attack kits, allowing hackers to compromise vulnerable iPhones simply by loading malicious web content, even",
-    "url": "https://x.com/coinbureau/status/2135077717288906770"
-  },
-  {
-    "id": "x-1797878578991-9px7fl",
-    "source": "x",
-    "ts": "2026-12-21T18:42:58.991Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T18:40:49.000Z",
-    "reason": "Generic opinion with no factual claim or basis.",
-    "text": "Has Bitcoin finally bottomed, or could a historic stock market crash send it even lower?\n\nMark Yusko reveals why he’s accelerating his Bitcoin purchases, why the AI bubble may have further to burst, and what he expects from the markets in 2027.\n\nWatch the full interview:",
-    "url": "https://x.com/Cointelegraph/status/2135083081212039405"
-  },
-  {
     "id": "x-1797878581268-x52ku1",
     "source": "x",
     "ts": "2026-12-21T18:43:01.268Z",
@@ -7723,5 +7676,50 @@
     "reason": "No notable move or specific event is described.",
     "text": "DID YOU KNOW: One wallet on @PiCoreTeam has left 3,673 $PI unclaimed for over 4 years now...",
     "url": "https://x.com/BSCNews/status/2135730644986503182"
+  },
+  {
+    "id": "x-1798033955417-st46le",
+    "source": "x",
+    "ts": "2026-12-23T13:52:35.417Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T13:49:00.000Z",
+    "reason": "No notable move in Starknet or Claude's Notes research.",
+    "text": "Starknet Paper Named \"Closest Construction\" in Claude's Notes\n\nAnthropic published 222 cryptography research notes written by its AI model Claude on Tuesday.\n\nOne note explores private payments built to resist quantum computers. For the step where a wallet finds its incoming",
+    "url": "https://x.com/BSCNews/status/2135734419352932569"
+  },
+  {
+    "id": "x-1798033959861-y0wco9",
+    "source": "x",
+    "ts": "2026-12-23T13:52:39.861Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-23T13:48:05.000Z",
+    "reason": "Inflation moving in the wrong direction for the Fed.",
+    "text": "🚨JUST OUT: US core PCE inflation jumps to 3.4%, the HIGHEST since November 2023.\n\nCore PCE: 3.4% vs 3.3% previously\nHeadline PCE: 3.8% vs 3.7% expected\n\nThe Fed’s favorite inflation gauge is moving in the WRONG direction.\n\nAnd here's the problem.\n\nAmericans are still spending,",
+    "url": "https://x.com/coinbureau/status/2135734189995737344",
+    "images": [
+      "https://pbs.twimg.com/media/HaOmRV7bsAAa4XK.jpg",
+      "https://pbs.twimg.com/media/HaOmSzVaAAEM7e3.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798033963266-1arfzs",
+    "source": "x",
+    "ts": "2026-12-23T13:52:43.266Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-23T13:47:42.000Z",
+    "reason": "No notable move in the crypto market referenced.",
+    "text": "U.S. Core PCE Inflation Hits Three-Year High of 3.4% in November\n\nThe U.S. core PCE price index rose 3.4% year-on-year in November, a three-year high, in line with market expectations. On a monthly basis, it rose 0.2%, the lowest since July, also in line with expectations. The",
+    "url": "https://x.com/WuBlockchain/status/2135734094462087300"
   }
 ]
