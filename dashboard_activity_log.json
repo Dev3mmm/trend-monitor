@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797853392854-yiky4m",
-    "source": "x",
-    "ts": "2026-12-21T11:43:12.854Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-21T11:33:00.000Z",
-    "reason": "No direct crypto-related information provided.",
-    "text": "🇺🇸LATEST: President Trump points data center builders to Alabama, Louisiana and West Virginia",
-    "url": "https://x.com/BSCNews/status/2134975418314764749"
-  },
-  {
-    "id": "x-1797855294914-iy7ped",
-    "source": "x",
-    "ts": "2026-12-21T12:14:54.914Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-21T12:04:18.000Z",
-    "reason": "Generic promotion without a significant price or event.",
-    "text": "USDT sitting idle? Here's a better option 👀\n\nConvert USDT → USDC at up to 1:1 and earn 4% APR for 120 days\n\n🔸 Binance absorbs up to 15 bps conversion cost\n🔸 $1B total program quota\n🔸 4 weekly enrollment batches starting Dec 21\n\nLimited spots. \n\nFirst come, first served check",
-    "url": "https://x.com/binance/status/2134983296887013426"
-  },
-  {
-    "id": "x-1797855297544-ps1nk3",
-    "source": "x",
-    "ts": "2026-12-21T12:14:57.544Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-21T12:02:44.000Z",
-    "reason": "Quantum computing threat to Bitcoin highlighted by blockchain expert.",
-    "text": "Could quantum computers put Satoshi’s Bitcoin up for grabs?\n\n@henriarslanian of @9BlocksCap tells @itsciaranlyons he doesn’t expect Bitcoin to fail, but warns that early BTC holdings could be at risk. #CHAINREACTION",
-    "url": "https://x.com/Cointelegraph/status/2134982902278426831",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2134982870133309440/vid/avc1/1280x720/HGFUriu0cplp1kvh.mp4?tag=16",
-      "duration": 32,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2134982870133309440/img/vqGvlJEgd7tN-kUz.jpg"
-    }
-  },
-  {
     "id": "x-1797855299693-lk9ltm",
     "source": "x",
     "ts": "2026-12-21T12:14:59.693Z",
@@ -7727,6 +7680,55 @@
     "images": [
       "https://pbs.twimg.com/media/HaMIgSJWQAAzGay.jpg",
       "https://pbs.twimg.com/media/HaMIgcxXQAAxTD3.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797993744139-42c5zv",
+    "source": "x",
+    "ts": "2026-12-23T02:42:24.139Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 58,
+    "originTimestamp": "2026-12-23T01:43:32.000Z",
+    "reason": "No concrete price or significant event mentioned.",
+    "text": "Musk makes American History: Reusable spaceships, 20 billion to American kids through SpaceX shares, Blindsight for the blind. 👏🏼",
+    "url": "https://x.com/elonmusk/status/2135565993967546422"
+  },
+  {
+    "id": "x-1797993749413-jrg84f",
+    "source": "x",
+    "ts": "2026-12-23T02:42:29.413Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Binance",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-23T02:37:24.000Z",
+    "reason": "Notable institution collaboration in financial innovation and tokenization.",
+    "text": "Bridging traditional finance and digital assets takes collaboration.\n\nBinance, KGI Financial and BNB Chain have signed an MOU to explore RWA tokenization and digital asset solutions, with the goal of expanding access and advancing financial innovation.\n\nTogether, we’re exploring",
+    "url": "https://x.com/binance/status/2135565405104296027",
+    "images": [
+      "https://pbs.twimg.com/media/HaMMfJvbEAAJLAJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1797993755458-60bhjn",
+    "source": "x",
+    "ts": "2026-12-23T02:42:35.458Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-23T02:33:00.000Z",
+    "reason": "Litecoin announces a post-quantum plan for enhanced security.",
+    "text": "Litecoin Drops Clear Post-Quantum Plan.\n\nOn December 21, @Litecoin shared a \"Post-Quantum Plan for Litecoin\", authored by @DavidBurkett38.\n\nFor normal txns, $LTC will adopt whatever quantum-resistant fix $BTC agrees on.\n\nFor MWEB-facilitated private txns, there would be a",
+    "url": "https://x.com/BSCNews/status/2135564298621767910",
+    "images": [
+      "https://pbs.twimg.com/media/HaJSHK7WYAAV97E.jpg"
     ],
     "video": null
   }
