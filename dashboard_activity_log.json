@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797868933803-g1aav0",
-    "source": "x",
-    "ts": "2026-12-21T16:02:13.803Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T16:00:01.000Z",
-    "reason": "No notable crypto-related news or movement mentioned.",
-    "text": "European Commission to Assess Nvidia's Proposed Acquisition of Hugging Face.\n\nThe proposed acquisition does not reach the notification thresholds under the EU Merger Regulation, and Nvidia cannot implement the transaction before obtaining clearance from the Commission.",
-    "url": "https://x.com/DecryptMedia/status/2135042615250960654"
-  },
-  {
-    "id": "x-1797868938495-on33i7",
-    "source": "x",
-    "ts": "2026-12-21T16:02:18.495Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T16:00:00.000Z",
-    "reason": "Notable financial institution shutting down services due to cyberattacks.",
-    "text": "🚨BREAKING: Portugal’s largest bank, Caixa Geral de Depósitos, SHUTS DOWN online banking services following cyberattacks.\n\nThe state-owned bank, with €109.1 BILLION in assets, has temporarily suspended access after days of disruptions.\n\nThe bank says it has found no evidence of",
-    "url": "https://x.com/coinbureau/status/2135042613547769962",
-    "images": [
-      "https://pbs.twimg.com/media/HaEomPVaQAEfBj6.png",
-      "https://pbs.twimg.com/media/HaEouFracAAr58f.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797869522693-sx2kif",
     "source": "x",
     "ts": "2026-12-21T16:12:02.693Z",
@@ -7694,6 +7662,35 @@
     "ageMin": 4,
     "originTimestamp": "2026-12-23T09:44:00.000Z",
     "reason": "ETF outflows indicating weak demand for Litecoin.",
+    "text": "🚨MONEY: Spot $LTC ETF sees first outflows since November 27, losing -$206.18K.",
+    "url": "https://x.com/BSCNews/status/2135672762857615409",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798019881210-4j0qu1",
+    "source": "x",
+    "ts": "2026-12-23T09:58:01.210Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-23T09:53:21.000Z",
+    "reason": "No notable crypto-related news or move.",
+    "text": "🚨 BANKS ARE ON ALERT!\n\nAt least 48 countries advise having CASH on hand, with some citing CYBERATTACKS as a reason.\n\n🇵🇱 Poland: about 500 zł per person, for 3 days\n🇸🇬 Singapore: cash optional, banks on \"heightened alert\"\n🇨🇦 Canada: several days of essentials, in small notes\n🇬🇧",
+    "url": "https://x.com/coinbureau/status/2135675119175639289"
+  },
+  {
+    "id": "x-1798019885801-gt3ksh",
+    "source": "x",
+    "ts": "2026-12-23T09:58:05.801Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-23T09:44:00.000Z",
+    "reason": "The outflow is significant given recent trading volumes.",
     "text": "🚨MONEY: Spot $LTC ETF sees first outflows since November 27, losing -$206.18K.",
     "url": "https://x.com/BSCNews/status/2135672762857615409",
     "images": [],
