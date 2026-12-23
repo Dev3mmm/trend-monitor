@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797856326642-p3i054",
-    "source": "x",
-    "ts": "2026-12-21T12:32:06.642Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-21T12:30:02.000Z",
-    "reason": "No notable move in crypto related to AI and cryptography.",
-    "text": "Microsoft Pulls Post-Quantum Cryptography Target Forward to End of 2027, Citing AI Risks.\n\nAzure CTO Mark Russinovich said AI may find a critical weakness in classical encryption, accelerating Microsoft's hybrid cryptography transition for critical products from 2029.",
-    "url": "https://x.com/DecryptMedia/status/2134989771189674353"
-  },
-  {
     "id": "x-1797856329733-uzaplw",
     "source": "x",
     "ts": "2026-12-21T12:32:09.733Z",
@@ -7730,6 +7717,24 @@
     "text": "Post-quantum signing is now live on @CantonNetwork.\n\nThe @CantonFdn and the $CC ecosystem are taking the quantum threat seriously.\n\nCatch up now:",
     "url": "https://x.com/BSCNews/status/2135574364720410685",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1797996491065-vescc9",
+    "source": "x",
+    "ts": "2026-12-23T03:28:11.065Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T03:25:00.000Z",
+    "reason": "Sui Network achieved a new block time record of 62 milliseconds.",
+    "text": "⚡️SPEED: Sui Network Sets New Block Time Record\n\n@SuiNetwork reached a block time of jut 62 milliseconds at the weekend - The fastest ever per @chainspect_app data.\n\nBeyond this, $SUI has maintained a block time of under 100ms for 205 days straight...",
+    "url": "https://x.com/BSCNews/status/2135577384703373432",
+    "images": [
+      "https://pbs.twimg.com/media/HaJSK1NXAAAgC_i.jpg"
+    ],
     "video": null
   }
 ]
