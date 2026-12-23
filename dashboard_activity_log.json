@@ -1,43 +1,5 @@
 [
   {
-    "id": "x-1797905559085-13st1n",
-    "source": "x",
-    "ts": "2026-12-22T02:12:39.085Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-22T02:03:52.000Z",
-    "reason": "Notable exploit or vulnerability in web applications",
-    "text": "🇨🇳 INTERESTING: China's DeepSeek V4.1 Flash can hack some web apps in under 5 minutes for less than $0.25, per The Information.",
-    "url": "https://x.com/Cointelegraph/status/2135194578864992624",
-    "images": [
-      "https://pbs.twimg.com/media/HaG8Jh2XUAAyFxi.png",
-      "https://pbs.twimg.com/media/HaG8JyYXoAAE1H8.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797906730764-mqstf2",
-    "source": "x",
-    "ts": "2026-12-22T02:32:10.764Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-22T02:28:03.000Z",
-    "reason": "OpenAI CEO's call for crypto experts highlights a significant intersection of tech and finance.",
-    "text": "🚨 JUST IN: OpenAI CEO Sam Altman calls on cryptographers to help build a safer internet with AI, as the company plans a trusted access pilot for researchers.",
-    "url": "https://x.com/Cointelegraph/status/2135200664116429132",
-    "images": [
-      "https://pbs.twimg.com/media/HaHBr0_WMAAuSRH.jpg",
-      "https://pbs.twimg.com/media/HaHBsENXgAIAPoV.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797906735464-ca4s9w",
     "source": "x",
     "ts": "2026-12-22T02:32:15.464Z",
@@ -7725,6 +7687,43 @@
     "images": [
       "https://pbs.twimg.com/media/HaOEtC6XsAAWzeP.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798066338165-l61pba",
+    "source": "x",
+    "ts": "2026-12-23T22:52:18.165Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-23T22:50:31.000Z",
+    "reason": "Multiple U.S. states declare emergency over cyber attacks on critical infrastructure.",
+    "text": "🚨 BREAKING: Multiple U.S. states, including Kansas and Missouri, have declared a state of emergency over cyber attacks on critical infrastructure.",
+    "url": "https://x.com/BSCNews/status/2135870695804371437",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135809770103689216/vid/avc1/1280x720/yRfhwtTGV264l1ZE.mp4?tag=29",
+      "duration": 124,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135809770103689216/img/xLkapHj8ey69klzN.jpg"
+    }
+  },
+  {
+    "id": "x-1798066341203-8e6puq",
+    "source": "x",
+    "ts": "2026-12-23T22:52:21.203Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-23T22:50:00.000Z",
+    "reason": "Coinbase stopping trading multiple high-risk tokens.",
+    "text": "JUST IN: Coinbase (@coinbase) will stop trading $BLUR, Peanut the Squirrel, Dolomite, Ancient 8 and Highstreet on January 22.",
+    "url": "https://x.com/BSCNews/status/2135870566322114693",
+    "images": [],
     "video": null
   }
 ]
