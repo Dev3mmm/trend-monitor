@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1797884527474-7ncvn1",
-    "source": "x",
-    "ts": "2026-12-21T20:22:07.474Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-21T20:14:29.000Z",
-    "reason": "Significant custodial security measure announcement.",
-    "text": "JUST IN: More than 87% of Bitcoin in BitGo custodial wallets sit in addresses whose public keys remain unexposed on-chain, aiming for 100% in Q1 2027. \n\nCEO Mike Belshe says “BitGo already has implementations of both lattice-based and hash-based post-quantum signature schemes\" 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2135106655776104525",
-    "images": [
-      "https://pbs.twimg.com/media/HaFrGjrWkAAT8nl.jpg",
-      "https://pbs.twimg.com/media/HaFrFgwWkAAOHKL.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797885133403-iv4uj9",
-    "source": "x",
-    "ts": "2026-12-21T20:32:13.403Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-21T20:31:00.000Z",
-    "reason": "Notable regulatory push for tokenized securities adoption.",
-    "text": "Injective Just Sent its THIRD Letter to The SEC.\n\n@injective has sent a third policy letter to the @SECGov to push for regulatory changes to accelerate the adoption of tokenized equities and RWAs in the US.\n\nThe letter is 22 pages long...",
-    "url": "https://x.com/BSCNews/status/2135110810280054868",
-    "images": [
-      "https://pbs.twimg.com/media/HaEP7pEWoAEppq9.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797885137427-99kwms",
     "source": "x",
     "ts": "2026-12-21T20:32:17.427Z",
@@ -7696,5 +7659,34 @@
     "reason": "No notable financial event or regulatory move is mentioned.",
     "text": "When \"SANTA RALLY\"?\n\nThe Santa Rally window opens TOMORROW, with the S&amp;P 500 at risk of recording its first-ever FOUR consecutive Santa Rally losses since 1950.\n\nThe term “Santa Claus Rally” was coined in 1972 by Yale Hirsch, founder of the Stock Trader’s Almanac, and first",
     "url": "https://x.com/coinbureau/status/2135767397055262857"
+  },
+  {
+    "id": "x-1798042388943-krud6j",
+    "source": "x",
+    "ts": "2026-12-23T16:13:08.943Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-23T16:00:04.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "Truth is the first casualty in war",
+    "url": "https://x.com/elonmusk/status/2135769855626531288"
+  },
+  {
+    "id": "x-1798042393062-6vlt4u",
+    "source": "x",
+    "ts": "2026-12-23T16:13:13.062Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-23T16:05:00.000Z",
+    "reason": "Specific institutional partnership between major crypto platforms and a financial institution.",
+    "text": "🇹🇼LATEST: @binance and @BNBCHAIN ($BNB) sign an MOU with Taiwan's KGI Financial to explore tokenization",
+    "url": "https://x.com/BSCNews/status/2135768645313954204",
+    "images": [],
+    "video": null
   }
 ]
