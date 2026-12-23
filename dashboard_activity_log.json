@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797889320220-hc97eo",
-    "source": "x",
-    "ts": "2026-12-21T21:42:00.220Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-21T21:22:35.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Just incredible",
-    "url": "https://x.com/elonmusk/status/2135126732151636086"
-  },
-  {
-    "id": "x-1797889321629-ddkrq9",
-    "source": "x",
-    "ts": "2026-12-21T21:42:01.629Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 37,
-    "originTimestamp": "2026-12-21T21:04:10.000Z",
-    "reason": "No notable move or specific information provided.",
-    "text": "K3 or bust!",
-    "url": "https://x.com/elonmusk/status/2135126646072168483"
-  },
-  {
     "id": "x-1797889323287-52p394",
     "source": "x",
     "ts": "2026-12-21T21:42:03.287Z",
@@ -7723,5 +7697,34 @@
     "url": "https://x.com/Cointelegraph/status/2135790036079767571",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798047720943-1ryl10",
+    "source": "x",
+    "ts": "2026-12-23T17:42:00.943Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-23T17:36:00.000Z",
+    "reason": "On-chain data point with specific transaction details.",
+    "text": "🚨️DATA: @chainspect_app data shows $1 paid for 24,570 transactions on Internet Computer (@dfinity) $ICP on Monday, at an average fee of $0.0000407",
+    "url": "https://x.com/BSCNews/status/2135791545559179295",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798047723215-ncazde",
+    "source": "x",
+    "ts": "2026-12-23T17:42:03.215Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 67,
+    "originTimestamp": "2026-12-23T16:35:00.000Z",
+    "reason": "No notable move in the context of the recent price range.",
+    "text": ".@utexocom CEO @VIhnatiuk on why USDT belongs on Bitcoin:\n\n\"Bitcoin is the biggest chain and the most resilient chain.\"\n\n\"When you issue a coin on top of Bitcoin, it's kind of like you bring the gold coins.\"\n\n\"The biggest stable coin need to come back home to Bitcoin, where it",
+    "url": "https://x.com/BitcoinMagazine/status/2135791496464920754"
   }
 ]
