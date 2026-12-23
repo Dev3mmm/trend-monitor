@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1797898939026-spu5ss",
-    "source": "x",
-    "ts": "2026-12-22T00:22:19.026Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-22T00:10:00.000Z",
-    "reason": "Notable regulatory action involving Tether and law enforcement cooperation",
-    "text": "🚨 NOW: @Tether_to ($USDT) says it has frozen more than $7.1 BILLION, working with 370+ law enforcement agencies in 73 countries. Days ago, it burned $474M tied to Iran's central bank.",
-    "url": "https://x.com/BSCNews/status/2135165923199979764",
-    "images": [
-      "https://pbs.twimg.com/media/HaGHA-MX0AAw1wr.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797899526478-8uckfb",
-    "source": "x",
-    "ts": "2026-12-22T00:32:06.478Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T00:30:20.000Z",
-    "reason": "No factual claim or specific event mentioned.",
-    "text": "⚡️ TODAY: Jim Cramer says, “Anthropic is coming right back…”\n\nBuy or dump signal? 👀",
-    "url": "https://x.com/Cointelegraph/status/2135171041206968582"
-  },
-  {
-    "id": "x-1797900150204-kjg8h1",
-    "source": "x",
-    "ts": "2026-12-22T00:42:30.204Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-22T00:40:00.000Z",
-    "reason": "Coinbase confirms a data breach exposing customer information.",
-    "text": "⚠️ UPDATE: Coinbase ($COIN) says hackers breached its ID-check vendor AU10TIX, exposing some customers' names, birth dates, ID numbers and links to their ID photos and selfies.",
-    "url": "https://x.com/BSCNews/status/2135173473005719919",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797900771663-4xqp0r",
     "source": "x",
     "ts": "2026-12-22T00:52:51.663Z",
@@ -7725,5 +7678,49 @@
     "reason": "No notable move, price is well within the recent range.",
     "text": "The Bear Market Holiday Sale is on! 🎁\n\nBitcoin 2027 passes start at $199 during the Holiday Sale 🎄\n\nPromotion gifted by @hodlwithLedn —Ledn helps you buy, sell, trade, and borrow against your bitcoin in one place ✨ \n\nSale ends January 4! 📣 👉",
     "url": "https://x.com/BitcoinMagazine/status/2135843299407634486"
+  },
+  {
+    "id": "x-1798060972360-lrs6u9",
+    "source": "x",
+    "ts": "2026-12-23T21:22:52.360Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-23T21:22:00.000Z",
+    "reason": "Starknet changing to a proof-of-work consensus could disrupt the current Proof-of-Stake dominated space.",
+    "text": "🚨HUGE: Starknet's New L1 to Use Proof-of-Work?!\n\nA new article from @Starknet says that its upcoming L1 chain will be secured by \"proof-of-work merged mining\".\n\nThe decision means that miners can use the same mining power they use for $BTC to mine $STRK blocks.",
+    "url": "https://x.com/BSCNews/status/2135848420334289080",
+    "images": [
+      "https://pbs.twimg.com/media/HaOEpsNXsAAOz5X.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798060975449-lmja2l",
+    "source": "x",
+    "ts": "2026-12-23T21:22:55.449Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-23T21:20:21.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "🚨BREAKING: OpenAI CEO Sam Altman is calling on the US GOVERNMENT to limit how smart AI can get.\n\nHe warns models are already smarter than people \"in some important ways,\" and calls it an urgent moment for AI.\n\nAltman is proposing a new federal agency to oversee the handful of",
+    "url": "https://x.com/coinbureau/status/2135848007761621047"
+  },
+  {
+    "id": "x-1798060979219-jfmqkt",
+    "source": "x",
+    "ts": "2026-12-23T21:22:59.219Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 73,
+    "originTimestamp": "2026-12-23T20:09:56.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "46,700 美元的堆积量已经达到 115 万枚 Bitcoin 了，之前就说过，当单一价格超过 100 万的时候就非常容易引发价格的选择，上一次也是这个价格，就迅速跌到了 44,000 美元左右，但从历史数据来看，多数时候当单一价格超过 100 万时候上涨都是比较多的。",
+    "url": "https://x.com/PhyrexNi/status/2135846568247120226"
   }
 ]
