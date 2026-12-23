@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797890586664-qhtoge",
-    "source": "x",
-    "ts": "2026-12-21T22:03:06.664Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 21,
-    "originTimestamp": "2026-12-21T21:41:17.000Z",
-    "reason": "No relevant crypto news or market movement mentioned.",
-    "text": "Starship now in orbit",
-    "url": "https://x.com/elonmusk/status/2135128828116611551"
-  },
-  {
-    "id": "x-1797892407316-v6we9o",
-    "source": "x",
-    "ts": "2026-12-21T22:33:27.316Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-21T22:30:18.000Z",
-    "reason": "Specific crypto development news affecting the future of Bitcoin.",
-    "text": "🚨 LATEST: Bitcoin developers aim to publish draft proposals for post-quantum migration by the end of January 2027, according to Grayscale.",
-    "url": "https://x.com/Cointelegraph/status/2135140834693525991",
-    "images": [
-      "https://pbs.twimg.com/media/HaGLRWqXcAAxKtT.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797892411289-4n8huh",
     "source": "x",
     "ts": "2026-12-21T22:33:31.289Z",
@@ -7730,5 +7699,36 @@
     "reason": "No notable move, just a personal endorsement.",
     "text": "Congratulations @elonmusk on creating the world’s first rapid reusable launch vehicle. BTW best boss ever!",
     "url": "https://x.com/elonmusk/status/2135799415663382711"
+  },
+  {
+    "id": "x-1798050734857-b747zn",
+    "source": "x",
+    "ts": "2026-12-23T18:32:14.857Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 89,
+    "originTimestamp": "2026-12-23T17:02:22.000Z",
+    "reason": "No notable move in ETH price within the 30-day range.",
+    "text": "Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon",
+    "url": "https://x.com/elonmusk/status/2135805341401329983"
+  },
+  {
+    "id": "x-1798050739708-8ka8i4",
+    "source": "x",
+    "ts": "2026-12-23T18:32:19.708Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-23T18:25:00.000Z",
+    "reason": "Exploit involving a fake Dogecoin instance and substantial funds",
+    "text": "🚨 HACK: A hacker created about a SEPTILLION fake $DOGE through the third-party bridge DOGE(.)GAY and got away with nearly $5 MILLION. \n\nThe real @dogecoin network was not hacked.",
+    "url": "https://x.com/BSCNews/status/2135803876804608371",
+    "images": [
+      "https://pbs.twimg.com/media/HaPlCudWkAA86n_.jpg"
+    ],
+    "video": null
   }
 ]
