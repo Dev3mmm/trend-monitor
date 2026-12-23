@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797907353289-j4kxej",
-    "source": "x",
-    "ts": "2026-12-22T02:42:33.289Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-22T02:39:00.000Z",
-    "reason": "Notable statement from a high-ranking government official regarding crypto tax rules.",
-    "text": "🇷🇺LATEST: Russian President Putin says he wants crypto tax rules in place by early 2027.",
-    "url": "https://x.com/BSCNews/status/2135203420399403260",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797908589194-c7msr5",
-    "source": "x",
-    "ts": "2026-12-22T03:03:09.194Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-22T03:02:46.000Z",
-    "reason": "Regulatory scrutiny on cryptocurrency exchanges.",
-    "text": "🚨 LATEST: Binance made $3B in pre-tax profit through its Irish companies in 2025, double Coinbase's total, Reuters reports.",
-    "url": "https://x.com/Cointelegraph/status/2135209401090752699",
-    "images": [
-      "https://pbs.twimg.com/media/HaHJoioWIAAUFWG.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797908591988-ix8kmp",
     "source": "x",
     "ts": "2026-12-22T03:03:11.988Z",
@@ -7725,5 +7691,34 @@
       "https://pbs.twimg.com/media/HaQlRRtWIAAfrhl.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798067592026-9mi2iw",
+    "source": "x",
+    "ts": "2026-12-23T23:13:12.026Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-23T23:05:00.000Z",
+    "reason": "Aave users gain bank transfer capabilities.",
+    "text": "HUGE: Aave (@aave) app users in the US can now send and receive bank transfers, with an account and routing number in their own name.",
+    "url": "https://x.com/BSCNews/status/2135874341774541292",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798067595458-33bb6v",
+    "source": "x",
+    "ts": "2026-12-23T23:13:15.458Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 99,
+    "originTimestamp": "2026-12-23T21:33:50.000Z",
+    "reason": "No notable crypto-related news or move in the tweet.",
+    "text": "We’re excited to share that the first participant of the LINK Pivotal Study has received their Neuralink implant. \nWe look forward to working with more participants with ALS to explore how telepathic computer control can help restore independence in their daily lives.",
+    "url": "https://x.com/elonmusk/status/2135873835257995269"
   }
 ]
