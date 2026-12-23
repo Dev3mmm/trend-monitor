@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1797887512121-icy4bv",
-    "source": "x",
-    "ts": "2026-12-21T21:11:52.121Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-21T21:08:18.000Z",
-    "reason": "Noise: meme without context or price/price move.",
-    "text": "Starship T-0 in 2 minutes",
-    "url": "https://x.com/elonmusk/status/2135120199313657889"
-  },
-  {
-    "id": "x-1797887513734-a6pvjt",
-    "source": "x",
-    "ts": "2026-12-21T21:11:53.734Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-21T21:04:54.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Today’s flight will deploy 24 @Starlink V3 satellites, furthering our goal of Starlink becoming 51% of the internet",
-    "url": "https://x.com/elonmusk/status/2135120024314446208"
-  },
-  {
-    "id": "x-1797887516404-4d3fzx",
-    "source": "x",
-    "ts": "2026-12-21T21:11:56.404Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-21T21:05:00.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🇨🇳 JUST IN: An AI that anyone can download can break into some web apps and steal data in under 5 minutes for under 25 CENTS, per The Information.\n\nThe model is China's DeepSeek V4.1 Flash, which is open-weight.\n\nThe result comes from CyberWarBench, a new test by cybersecurity",
-    "url": "https://x.com/coinbureau/status/2135119367356424428",
-    "images": [
-      "https://pbs.twimg.com/media/HaF1VAEb0AAQmEx.png",
-      "https://pbs.twimg.com/media/HaF1a8hbEAAGEer.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797887518445-tpmq0h",
     "source": "x",
     "ts": "2026-12-21T21:11:58.445Z",
@@ -7692,5 +7647,49 @@
     "url": "https://x.com/BSCNews/status/2135775943163605275",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798044748722-hrdzp0",
+    "source": "x",
+    "ts": "2026-12-23T16:52:28.722Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-23T16:49:00.000Z",
+    "reason": "Notable tax on crypto profits regulatory move.",
+    "text": "Ukraine Signs Crypto Into Law With a 23% Tax on Profits\n\nUkrainian President Volodymyr Zelenskyy approved the bill today. It sets rules for the country's crypto market and takes effect on July 1, 2027.\n\nThe rate is made up of 18% income tax and a 5% military levy, charged on net",
+    "url": "https://x.com/BSCNews/status/2135779717844516968",
+    "images": [
+      "https://pbs.twimg.com/media/HaO5NunXcAA1b9x.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798044753474-2qektv",
+    "source": "x",
+    "ts": "2026-12-23T16:52:33.474Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-23T16:43:04.000Z",
+    "reason": "No notable move in crypto prices or events mentioned.",
+    "text": "Amazing. For decades at the various vision &amp; regeneration conferences people would debate if molecular or engineered devices would be first to restore sight to the blind. It is awesome that @neuralink is poised to make restoration of visual perception in humans, a reality.",
+    "url": "https://x.com/elonmusk/status/2135779173285454338"
+  },
+  {
+    "id": "x-1798044759210-ulqkze",
+    "source": "x",
+    "ts": "2026-12-23T16:52:39.210Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-23T16:45:00.000Z",
+    "reason": "No notable move, price is well within the recent trading range.",
+    "text": "🚨 BREAKING: SpaceX is set to buy $250 BILLION worth of Nvidia chips in 2027, per NYT.\n\nThat's nearly 36% of $NVDA's projected $700 BILLION in sales next year, from a single customer.\n\nSpaceX has reportedly become Nvidia's largest customer, already deploying around 2 million",
+    "url": "https://x.com/coinbureau/status/2135778712343781457"
   }
 ]
