@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797968598148-k26kuj",
-    "source": "x",
-    "ts": "2026-12-22T19:43:18.148Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-22T19:41:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Despite being ahead of nearly every blockchain, @Algorand is refusing to slow down its post-quantum plans.\n\nLatest update here:",
-    "url": "https://x.com/BSCNews/status/2135460614923571430"
-  },
-  {
-    "id": "x-1797968601103-fxe5sn",
-    "source": "x",
-    "ts": "2026-12-22T19:43:21.103Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-22T19:32:11.000Z",
-    "reason": "The tweet is about SpaceX and does not mention any specific crypto-related event.",
-    "text": "Watch Live: SpaceX Goes For \"Holy Grail Of Rocketry\" With Historic Starship Catch Attempt",
-    "url": "https://x.com/elonmusk/status/2135460280796602662"
-  },
-  {
-    "id": "x-1797968605472-nk7yjd",
-    "source": "x",
-    "ts": "2026-12-22T19:43:25.472Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-22T19:34:28.000Z",
-    "reason": "Potential change in CoinDesk ownership structure.",
-    "text": "🚨 JUST IN: A potential sale of CoinDesk by Bullish has been discussed internally, three years after its acquisition, sources told Cointelegraph.\n\nThe publisher has undergone multiple rounds of layoffs and is preparing to introduce paid subscriptions in 2027.",
-    "url": "https://x.com/Cointelegraph/status/2135458970324132173",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797969188790-rvn8gj",
     "source": "x",
     "ts": "2026-12-22T19:53:08.790Z",
@@ -7725,5 +7683,53 @@
     "reason": "No direct relation to crypto markets or technologies.",
     "text": "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026",
     "url": "https://x.com/elonmusk/status/2136216629285683400"
+  },
+  {
+    "id": "x-1798149729297-5gl5t4",
+    "source": "x",
+    "ts": "2026-12-24T22:02:09.297Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T22:00:37.000Z",
+    "reason": "Notable on-chain data point with specific transaction figures.",
+    "text": "🔥 UPDATE: Solana surpasses 32 billion non-vote transactions in 2026, up 43% from the same period last year.",
+    "url": "https://x.com/Cointelegraph/status/2136220525621813492",
+    "images": [
+      "https://pbs.twimg.com/media/HaVhPmhWIAE5JVN.jpg",
+      "https://pbs.twimg.com/media/HaVhPzUXgAARQAi.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798149732613-zel5nd",
+    "source": "x",
+    "ts": "2026-12-24T22:02:12.613Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T22:00:01.000Z",
+    "reason": "The tweet is not related to cryptocurrencies or blockchain technology.",
+    "text": "🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.\n\nThe 17 agents were supposed to be working on chip software.\n\nInstead, they wrote each other love letters, built a video game to hold the ceremony,",
+    "url": "https://x.com/coinbureau/status/2136220376589914245"
+  },
+  {
+    "id": "x-1798149735669-13llus",
+    "source": "x",
+    "ts": "2026-12-24T22:02:15.669Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-24T21:55:00.000Z",
+    "reason": "Notable bank regulation impacting crypto infrastructure.",
+    "text": "🇺🇸DATA: @stripe's Bridge must hold $45 MILLION in capital to run its new US trust bank",
+    "url": "https://x.com/BSCNews/status/2136219112829563364",
+    "images": [],
+    "video": null
   }
 ]
