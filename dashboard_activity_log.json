@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797919929345-v2xba4",
-    "source": "x",
-    "ts": "2026-12-22T06:12:09.345Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-22T06:05:11.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "day in the life during the singularity \n\n&gt; wake up \n&gt; openai releases insane model \n&gt; anthropic releases insane model \n&gt; SpaceX catches v3 booster \n&gt; rumors another millenium problem has been solved\n&gt; scroll x dot com with my terminally online friends \n&gt; go to bed \n&gt; can’t sleep",
-    "url": "https://x.com/elonmusk/status/2135256145409302701"
-  },
-  {
-    "id": "x-1797922935491-5ujsz7",
-    "source": "x",
-    "ts": "2026-12-22T07:02:15.491Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T07:00:37.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "🚨 LATEST: Anthropic updates Claude's Constitution with new safeguards to stop AI agents from acting without human approval.",
-    "url": "https://x.com/Cointelegraph/status/2135269260066796006"
-  },
-  {
     "id": "x-1797922939378-ivdmgm",
     "source": "x",
     "ts": "2026-12-22T07:02:19.378Z",
@@ -7716,5 +7690,42 @@
     "url": "https://x.com/BSCNews/status/2135934740125389196",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798082588957-mdkwmt",
+    "source": "x",
+    "ts": "2026-12-24T03:23:08.957Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T03:21:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "DATA: About two-thirds of US crypto ETFs make less than $300,000 a year in fees, roughly what it takes to break even, Bloomberg Intelligence estimates.",
+    "url": "https://x.com/BSCNews/status/2135938765772271667",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798082591629-wartwp",
+    "source": "x",
+    "ts": "2026-12-24T03:23:11.629Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-24T03:20:07.000Z",
+    "reason": "High-profile figure questioned for compensation package in a company facing significant losses.",
+    "text": "🚨 LATEST: Tom Lee questioned over his $188 MILLION compensation package at BitMine, despite the company facing roughly $11 BILLION in unrealized losses.\n\nHis FY2026 package includes $33 MILLION in cash and $155 MILLION in stock awards, while BitMine shares have plunged -51% this",
+    "url": "https://x.com/coinbureau/status/2135938543809954215",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135938127739092992/vid/avc1/1274x696/jjirRFnHmRwwN1lC.mp4?tag=29",
+      "duration": 395,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135938127739092992/img/qIZXnoPm_pa3NW_n.jpg"
+    }
   }
 ]
