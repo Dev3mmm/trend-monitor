@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797972137058-rlazid",
-    "source": "x",
-    "ts": "2026-12-22T20:42:17.058Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-22T20:39:25.000Z",
-    "reason": "Notable price movement and newsworthy development in the Zcash token.",
-    "text": "🚨 BREAKING: Zcash jumps nearly 19% to over $700 after Anthropic's Claude says it runs \"perhaps the most sophisticated cryptography ever deployed.\"",
-    "url": "https://x.com/coinbureau/status/2135475315313160345",
-    "images": [
-      "https://pbs.twimg.com/media/HaK66ZNbsAAS0gn.png",
-      "https://pbs.twimg.com/media/HaK7YUsaYAA-Vhs.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797972138698-rnwqy8",
-    "source": "x",
-    "ts": "2026-12-22T20:42:18.698Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 44,
-    "originTimestamp": "2026-12-22T19:57:59.000Z",
-    "reason": "No crypto-related content mentioned.",
-    "text": "Liftoff, booster catch, Starship catch, all in one incredible flight. 🔥",
-    "url": "https://x.com/elonmusk/status/2135475266306691300"
-  },
-  {
     "id": "x-1797972140689-jcyj2l",
     "source": "x",
     "ts": "2026-12-22T20:42:20.689Z",
@@ -7716,5 +7684,42 @@
     "reason": "No notable crypto-related news in the tweet.",
     "text": "🇺🇸 🇨🇳 MAJOR MARKET UPDATE: Trump says the bill blocking China from top US AI chips just reached him, and he plans to sign it tonight.\n\nChina has threatened to retaliate.",
     "url": "https://x.com/BSCNews/status/2136241120203931806"
+  },
+  {
+    "id": "x-1798156357679-u47yap",
+    "source": "x",
+    "ts": "2026-12-24T23:52:37.679Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-24T23:45:00.000Z",
+    "reason": "China proposes banning Bitcoin mining machines and companies in China.",
+    "text": "🇨🇳 China wants to BAN making Bitcoin mining machines, and companies founded in China build over 90% of the world's supply.\n\nThe proposal also covers selling, importing, storing and even REPAIRING them.\n\nIt has no clear exception for machines made for other countries.\n\nChina",
+    "url": "https://x.com/coinbureau/status/2136246796766618036",
+    "images": [
+      "https://pbs.twimg.com/media/HaVJ8odaEAA_Hw2.png",
+      "https://pbs.twimg.com/media/HaVKDG4aAAAOg7_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798156363423-lru93y",
+    "source": "x",
+    "ts": "2026-12-24T23:52:43.423Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-24T23:42:00.000Z",
+    "reason": "Notable institutional move with potential impact on tokenized stock market.",
+    "text": "UPDATE: Binance (@binance) now lets VIP users borrow against tokenized stocks.\n\nIts bStocks hold 31.9% of a market that grew 6x this year to $3.53B, per CoinGecko (@coingecko).",
+    "url": "https://x.com/BSCNews/status/2136246040353538266",
+    "images": [
+      "https://pbs.twimg.com/media/HaVX3rvWkAAN2ml.jpg"
+    ],
+    "video": null
   }
 ]
