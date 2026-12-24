@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797952995239-c4lrlj",
-    "source": "x",
-    "ts": "2026-12-22T15:23:15.239Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-22T15:19:30.000Z",
-    "reason": "Price outside recent range suggests a significant move.",
-    "text": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-    "url": "https://x.com/DecryptMedia/status/2135394806763246000",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797952999377-p99nf0",
-    "source": "x",
-    "ts": "2026-12-22T15:23:19.377Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-22T15:19:00.000Z",
-    "reason": "Specific institutional investment in a crypto platform.",
-    "text": "JUST IN: @circle commits $300 MILLION to bring Variational's (@variational_io) $USDC trading platform to its @arc blockchain.",
-    "url": "https://x.com/BSCNews/status/2135394680628220381",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797953545127-gezbus",
     "source": "x",
     "ts": "2026-12-22T15:32:25.127Z",
@@ -7686,5 +7654,36 @@
     "url": "https://x.com/BSCNews/status/2136107880420081809",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798123943257-j6hb56",
+    "source": "x",
+    "ts": "2026-12-24T14:52:23.257Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-24T14:48:00.000Z",
+    "reason": "New use of a token for real estate assets on Solana network.",
+    "text": "🚨LIVE: Solana Now Has Tokenized US Real Estate.\n\nDubai-based property platform Stake (@GetStake) has opened its first asset on the $SOL network, @solana announced today.\n\nIt bundles four US healthcare properties on long leases to hospital systems, with a minimum of $500.\n\nStake",
+    "url": "https://x.com/BSCNews/status/2136111655046267383",
+    "images": [
+      "https://pbs.twimg.com/media/HaTSXjmXUAA_H1u.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798123948142-uavfi9",
+    "source": "x",
+    "ts": "2026-12-24T14:52:28.142Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-24T14:45:00.000Z",
+    "reason": "No notable move in the tweet provided.",
+    "text": "🚨NEW: Michael Burry has picked his AI winner, and it isn't Nvidia.\n\nThe \"Big Short\" investor has bought Broadcom $AVGO shares and long-dated call options, which pay off if the stock rises.\n\n\"Broadcom is a natural winner as Nvidia's reign fades,\" he wrote.\n\nHe expects AI to shift",
+    "url": "https://x.com/coinbureau/status/2136110900134506635"
   }
 ]
