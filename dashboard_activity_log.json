@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797965035869-tqe0e6",
-    "source": "x",
-    "ts": "2026-12-22T18:43:55.869Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 35,
-    "originTimestamp": "2026-12-22T18:07:48.000Z",
-    "reason": "Noise: generic hype without real content.",
-    "text": "Text your @Bot!",
-    "url": "https://x.com/elonmusk/status/2135443345250148566"
-  },
-  {
     "id": "x-1797965513979-ubr4yt",
     "source": "x",
     "ts": "2026-12-22T18:51:53.979Z",
@@ -7719,5 +7706,21 @@
     "reason": "No notable move or specific event is mentioned.",
     "text": "Is Hyperliquid the coin of the year?\n\n\"Hyperliquid is the home of all finance,\" says @farokh, who picks HYPE as his coin of 2026 and says he's most bullish on it for 2027.",
     "url": "https://x.com/DecryptMedia/status/2136205275531198831"
+  },
+  {
+    "id": "x-1798146720806-r0g7oc",
+    "source": "x",
+    "ts": "2026-12-24T21:12:00.806Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T21:10:00.000Z",
+    "reason": "Cryptographic data suggests no significant news related to crypto in this tweet.",
+    "text": "🇸🇬 ALERT: Hackers may have accessed the data of 1.1 MILLION people at a Singapore public healthcare group.\n\nOfficials suspect AI tools were used in the attack.",
+    "url": "https://x.com/BSCNews/status/2136207788498206893",
+    "images": [],
+    "video": null
   }
 ]
