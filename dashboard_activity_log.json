@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1797970389134-7ir8uu",
-    "source": "x",
-    "ts": "2026-12-22T20:13:09.134Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-22T20:05:00.000Z",
-    "reason": "Notable institutional move with a substantial value transfer.",
-    "text": "🚨 WHALE ALERT: @BlackRock's Bitcoin fund just moved 2,378 $BTC ($108M) to Coinbase Prime. Bitcoin ETFs have shed $834M in a week.",
-    "url": "https://x.com/BSCNews/status/2135466655060988099",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797971076954-j0ag0h",
-    "source": "x",
-    "ts": "2026-12-22T20:24:36.954Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-22T20:20:00.000Z",
-    "reason": "Notable credit downgrade affecting a major tech player.",
-    "text": "🚨 Nvidia's credit just got a downgrade, and that's bad for the US tech sector.\n\nS&amp;P Global cut Nvidia's ($NVDA) credit rating from AA to AA-, with a negative outlook. It comes down to trust: S&amp;P points to \"potential export-control violations,\" weak internal controls and gaps in",
-    "url": "https://x.com/BSCNews/status/2135470430538375422",
-    "images": [
-      "https://pbs.twimg.com/media/HaKzLbTWAAA72Fv.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797971080420-aci0ma",
     "source": "x",
     "ts": "2026-12-22T20:24:40.420Z",
@@ -7717,5 +7683,37 @@
     "reason": "No direct crypto-related information provided.",
     "text": "🇺🇸 NOW: Treasury Secretary Scott Bessent says Iran is lying about tankers hitting mines in the Strait of Hormuz.",
     "url": "https://x.com/BSCNews/status/2136228676433846780"
+  },
+  {
+    "id": "x-1798152726668-ixhsjo",
+    "source": "x",
+    "ts": "2026-12-24T22:52:06.668Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-24T22:45:00.000Z",
+    "reason": "The tweet mentions a significant cybersecurity incident and potential money laundering, indicating a notable move in the crypto world.",
+    "text": "🇰🇭 BREAKING: Cambodia limits bank transfers to $500 after MULTIPLE banks got HACKED and customers' money was STOLEN.\n\nHackers took over people's accounts, sent the money to accomplices and withdrew it in CASH.\n\nThe limit covers transfers between different banks, starting today",
+    "url": "https://x.com/coinbureau/status/2136231696508801386",
+    "images": [
+      "https://pbs.twimg.com/media/HaVmslLa4AA_S_P.png",
+      "https://pbs.twimg.com/media/HaVmuX9aoAAabDS.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798152730746-gtvxtj",
+    "source": "x",
+    "ts": "2026-12-24T22:52:10.746Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-24T22:45:00.000Z",
+    "reason": "No notable move in a price range.",
+    "text": "DATA: @openstandard's Open USD ($OUSD) has grown from $454 MILLION to $1.5 BILLION in supply in 12 weeks",
+    "url": "https://x.com/BSCNews/status/2136231695967752699"
   }
 ]
