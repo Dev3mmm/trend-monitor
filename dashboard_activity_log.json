@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797965029703-6ar9y2",
-    "source": "x",
-    "ts": "2026-12-22T18:43:49.703Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 31,
-    "originTimestamp": "2026-12-22T18:12:07.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Christmas is the perfect time to share Grok @Bot with your family. \n\nNo download required, just add Bot to any group chat",
-    "url": "https://x.com/elonmusk/status/2135444358967218394"
-  },
-  {
-    "id": "x-1797965032753-4af3ro",
-    "source": "x",
-    "ts": "2026-12-22T18:43:52.753Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 31,
-    "originTimestamp": "2026-12-22T18:12:07.000Z",
-    "reason": "Noise: Generic hype with no real content.",
-    "text": "Super easy",
-    "url": "https://x.com/elonmusk/status/2135444348007301356"
-  },
-  {
     "id": "x-1797965035869-tqe0e6",
     "source": "x",
     "ts": "2026-12-22T18:43:55.869Z",
@@ -7714,5 +7688,36 @@
     "url": "https://x.com/BSCNews/status/2136202755081642152",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798146129333-zbos9d",
+    "source": "x",
+    "ts": "2026-12-24T21:02:09.333Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T21:00:34.000Z",
+    "reason": "Data breach exposing user personal information",
+    "text": "🚨 ALERT: WalletConnect confirms a data breach exposing some users’ personal information.\n\nNo evidence of compromised wallet connections or transactions.",
+    "url": "https://x.com/Cointelegraph/status/2136205416396664970",
+    "images": [
+      "https://pbs.twimg.com/media/HaVTgAIXAAA-9aT.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798146133785-0qtnsa",
+    "source": "x",
+    "ts": "2026-12-24T21:02:13.785Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T21:00:01.000Z",
+    "reason": "No notable move or specific event is mentioned.",
+    "text": "Is Hyperliquid the coin of the year?\n\n\"Hyperliquid is the home of all finance,\" says @farokh, who picks HYPE as his coin of 2026 and says he's most bullish on it for 2027.",
+    "url": "https://x.com/DecryptMedia/status/2136205275531198831"
   }
 ]
