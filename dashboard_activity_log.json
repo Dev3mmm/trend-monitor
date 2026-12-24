@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797943690137-mjr8y0",
-    "source": "x",
-    "ts": "2026-12-22T12:48:10.137Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 22,
-    "originTimestamp": "2026-12-22T12:25:55.000Z",
-    "reason": "Tweet contains no verifiable crypto-related information.",
-    "text": "很多事做了屁用没有，但如果不做就连屁都没有。",
-    "url": "https://x.com/PhyrexNi/status/2135351125784379867"
-  },
-  {
-    "id": "x-1797778915665-nsyq3j",
-    "source": "x",
-    "ts": "2026-12-20T15:01:55.665Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-20T14:42:00.000Z",
-    "reason": "New public launch of Telcoin Mainnet",
-    "text": "Telcoin Mainnet Is Now Officially Open For Business.\n\nFollowing a restricted mainnet launch on December 2, @Telcoin opened its network for public access on December 17.\n\nAnyone with a wallet can now connect to the blockchain, bridge $TEL tokens onto it, and interact with or build",
-    "url": "https://x.com/BSCNews/status/2134660594150076913",
-    "images": [
-      "https://pbs.twimg.com/media/HZ-EUegXwAEL8UF.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797779094976-pf96zn",
     "source": "x",
     "ts": "2026-12-20T15:04:54.976Z",
@@ -7676,5 +7645,37 @@
       "https://pbs.twimg.com/media/HaTByheXYAAMTU_.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798110133786-ikrc4m",
+    "source": "x",
+    "ts": "2026-12-24T11:02:13.786Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T11:00:30.000Z",
+    "reason": "Notable institutional crypto holding update.",
+    "text": "🔥 UPDATE: The Smarter Web Company adds 11.41 $BTC, bringing its total Bitcoin holdings to 2,120.72 $BTC, per BTCtreasuries.",
+    "url": "https://x.com/Cointelegraph/status/2136054403710730687",
+    "images": [
+      "https://pbs.twimg.com/media/HaTKJ9AXQAE7SBZ.jpg",
+      "https://pbs.twimg.com/media/HaTKKM2X0AAdeZe.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798110136826-v39oh5",
+    "source": "x",
+    "ts": "2026-12-24T11:02:16.826Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T11:00:03.000Z",
+    "reason": "No notable move in price is described.",
+    "text": "🔥 Algorand's algorand:native Token is On Fire!\n\n@ElanInsights's professional backtesting tool allowed us to compared the recent performance of @Algorand against the wider crypto market. \n\nTry now: \n\nWe used a basket of crypto's top-25 tokens, which",
+    "url": "https://x.com/BSCNews/status/2136054288942264432"
   }
 ]
