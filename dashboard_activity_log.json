@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797969188790-rvn8gj",
-    "source": "x",
-    "ts": "2026-12-22T19:53:08.790Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-22T19:47:00.000Z",
-    "reason": "Exploit involving a critical error in a crypto wallet.",
-    "text": "🚨 OUCH: Trader Mayne (@Tradermayne) just lost $20,000 in $USDC on Solana by leaving one letter off the end of a wallet address. Circle (@circle) told him USDC transactions are not reversible.",
-    "url": "https://x.com/BSCNews/status/2135462125086855608",
-    "images": [
-      "https://pbs.twimg.com/media/HaKrFyLWQAAc3DV.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797969822979-bm7wd7",
-    "source": "x",
-    "ts": "2026-12-22T20:03:42.979Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T20:02:16.000Z",
-    "reason": "No notable move in crypto relevant to BTC/ETH/SOL.",
-    "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
-    "url": "https://x.com/elonmusk/status/2135465970013499459"
-  },
-  {
-    "id": "x-1797969827362-ws440k",
-    "source": "x",
-    "ts": "2026-12-22T20:03:47.362Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-22T20:00:42.000Z",
-    "reason": "New feature announcement on Ethereum private account management.",
-    "text": "⚡️ NEW: Vitalik Buterin says EIP-8288 will enable private account abstraction on Ethereum, allowing users to manage multiple accounts and assets without publicly linking them.",
-    "url": "https://x.com/Cointelegraph/status/2135465575593718213",
-    "images": [
-      "https://pbs.twimg.com/media/HaKynvnWwAAmhpn.jpg",
-      "https://pbs.twimg.com/media/HaKyn75WIAAgX6k.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797970382048-g7bdrb",
     "source": "x",
     "ts": "2026-12-22T20:13:02.048Z",
@@ -7729,6 +7679,48 @@
     "reason": "Notable bank regulation impacting crypto infrastructure.",
     "text": "🇺🇸DATA: @stripe's Bridge must hold $45 MILLION in capital to run its new US trust bank",
     "url": "https://x.com/BSCNews/status/2136219112829563364",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798150345053-dtj6fo",
+    "source": "x",
+    "ts": "2026-12-24T22:12:25.053Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 32,
+    "originTimestamp": "2026-12-24T21:39:37.000Z",
+    "reason": "No notable move or newsworthy information provided.",
+    "text": "@elonmusk on why you should reason from first principles rather than by analogy.\n\n\"I think it's also important to reason from first principles rather than by analogy. It's kind of mentally easier to reason by analogy rather than from first principles, but first principles is kind",
+    "url": "https://x.com/elonmusk/status/2136222665996431847"
+  },
+  {
+    "id": "x-1798150350169-rvofhd",
+    "source": "x",
+    "ts": "2026-12-24T22:12:30.169Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-24T22:08:59.000Z",
+    "reason": "No notable crypto-related move or news.",
+    "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique",
+    "url": "https://x.com/elonmusk/status/2136222634945790377"
+  },
+  {
+    "id": "x-1798150355351-v054zp",
+    "source": "x",
+    "ts": "2026-12-24T22:12:35.351Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-24T22:08:00.000Z",
+    "reason": "UK crypto users could face trading delays due to tax details not being provided.",
+    "text": "🇬🇧 WARNING: UK crypto users could face trading delays after December 31 if they haven't given their exchange their tax details.",
+    "url": "https://x.com/BSCNews/status/2136222384671867194",
     "images": [],
     "video": null
   }
