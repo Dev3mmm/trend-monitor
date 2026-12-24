@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797954801183-snr20g",
-    "source": "x",
-    "ts": "2026-12-22T15:53:21.184Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-22T15:43:18.000Z",
-    "reason": "Notable institutional debate on crypto regulation.",
-    "text": "TODAY AT 11:35 AM ET: Lyn Alden and Nic Carter go head-to-head in a formal debate on freezing Satoshi's coins 📣\n\nNic Carter argues FOR freezing vulnerable legacy addresses. Lyn Alden argues AGAINST.\n\nTune in live:",
-    "url": "https://x.com/BitcoinMagazine/status/2135400981492072507",
-    "images": [
-      "https://pbs.twimg.com/media/HaJ3mquWAAAeJza.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797954803774-u0w7qs",
-    "source": "x",
-    "ts": "2026-12-22T15:53:23.774Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 82,
-    "originTimestamp": "2026-12-22T14:30:35.000Z",
-    "reason": "Generic, vague opinion without factual claim.",
-    "text": "Bitcoin is immortal. $BTC",
-    "url": "https://x.com/saylor/status/2135400551831458214"
-  },
-  {
     "id": "x-1797955658143-ouauin",
     "source": "x",
     "ts": "2026-12-22T16:07:38.143Z",
@@ -7683,5 +7652,34 @@
     "reason": "No notable crypto-related event.",
     "text": "🚨ALERT: Major Yahoo Mail outage leaves thousands LOCKED OUT of their inboxes on Christmas Eve.\n\nDowndetector recorded over 7,000 reports, with users unable to send, receive or access emails.\n\nYahoo confirmed a power outage at a third-party data center in Dublin disrupted",
     "url": "https://x.com/coinbureau/status/2136118451991089420"
+  },
+  {
+    "id": "x-1798126957626-dzll9s",
+    "source": "x",
+    "ts": "2026-12-24T15:42:37.626Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-24T15:29:33.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "数据的变化太快了，这才 1 分钟不到，49,000 美元到 49,500 美元的买入和抛售挂单就变化了三次，目前我已经开发出来了六个主流交易所综合挂单 5 秒钟的快照。\n\n也就是每 5 秒能给出一次包括 Binance OKX Coinbase Kraken 和 Upbit",
+    "url": "https://x.com/PhyrexNi/status/2136124875052048529"
+  },
+  {
+    "id": "x-1798126961517-60gjhc",
+    "source": "x",
+    "ts": "2026-12-24T15:42:41.517Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-24T15:34:00.000Z",
+    "reason": "Blockchain or digital asset theft news is noteworthy.",
+    "text": "🇰🇭 BREAKING: Hackers broke into several Cambodian banks and stole money from customers' accounts, the country's central bank governor says.\n\nStarting tomorrow, transfers between banks are capped at $500 each for two weeks.",
+    "url": "https://x.com/BSCNews/status/2136123231945818114",
+    "images": [],
+    "video": null
   }
 ]
