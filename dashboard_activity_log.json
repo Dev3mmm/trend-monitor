@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797950638799-5gkbkx",
-    "source": "x",
-    "ts": "2026-12-22T14:43:58.799Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-22T14:32:00.000Z",
-    "reason": "Huge amount of BNB being burned, potentially signaling supply dynamics.",
-    "text": "DATA: $8 BILLION in $BNB sits in BNB Chain's burn address, against $39 MILLION in $ETH in Ethereum's two burn addresses.",
-    "url": "https://x.com/BSCNews/status/2135382853487583363",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797951185796-o8oeph",
     "source": "x",
     "ts": "2026-12-22T14:53:05.796Z",
@@ -7689,6 +7673,24 @@
     "text": "🚨️DATA: $RLUSD supply is up 144% in 2026 while $PYUSD is down 32% and $USD1 is down 41%",
     "url": "https://x.com/BSCNews/status/2136088754414584229",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798120339773-dlxvwd",
+    "source": "x",
+    "ts": "2026-12-24T13:52:19.773Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-24T13:47:00.000Z",
+    "reason": "New token issuance agreement with a major Japanese asset manager.",
+    "text": "Ondo Signs MOU With $500 BILLION Japanese Asset Manager\n\n@Ondo and Asset Management One agreed on Wednesday to explore issuing tokens on public blockchains that track the firm's ETFs and other funds.\n\nAsset Management One is owned by Mizuho and Daiichi Life.\n\nThe tokens would use",
+    "url": "https://x.com/BSCNews/status/2136096304099160317",
+    "images": [
+      "https://pbs.twimg.com/media/HaTXirPWoAAPomx.jpg"
+    ],
     "video": null
   }
 ]
