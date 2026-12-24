@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797965513979-ubr4yt",
-    "source": "x",
-    "ts": "2026-12-22T18:51:53.979Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-22T18:44:09.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "After being in orbit for ~21 hours, Starship is preparing for its deorbit burn and reentry for a return to launch site catch at Starbase",
-    "url": "https://x.com/elonmusk/status/2135446597085352292"
-  },
-  {
-    "id": "x-1797965516045-pkw5qa",
-    "source": "x",
-    "ts": "2026-12-22T18:51:56.045Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-22T18:44:10.000Z",
-    "reason": "No notable crypto-related news or move mentioned.",
-    "text": "⚡UPDATE: OpenAI and Anthropic launch new AI models with \"stronger offensive cybersecurity\" capabilities, just days after Google's Gemini Titanium.\n\nOpenAI’s GPT-6.2 Cyber successfully exploited known Chrome vulnerabilities in 82.7% of benchmark tests, outperforming its rivals,",
-    "url": "https://x.com/coinbureau/status/2135446312518902118"
-  },
-  {
     "id": "x-1797966120868-2okwj3",
     "source": "x",
     "ts": "2026-12-22T19:02:00.868Z",
@@ -7722,5 +7696,36 @@
     "url": "https://x.com/BSCNews/status/2136207788498206893",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798147334300-hc11xm",
+    "source": "x",
+    "ts": "2026-12-24T21:22:14.300Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T21:20:00.000Z",
+    "reason": "Wallet hack exposing user details, potential security risk.",
+    "text": "🚨 ALERT: WalletConnect (@WalletConnect) says hackers broke into its systems and exposed some users' personal details.\n\nNo wallet connections or transactions were hit. Watch out for phishing messages.",
+    "url": "https://x.com/BSCNews/status/2136210304866599394",
+    "images": [
+      "https://pbs.twimg.com/media/HaVVv2aWkAA46D2.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798147338930-u7ywsz",
+    "source": "x",
+    "ts": "2026-12-24T21:22:18.930Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-24T21:15:00.000Z",
+    "reason": "No notable move or regulatory event is mentioned.",
+    "text": "🇸🇬 JUST IN: Singapore is about to CRIMINALLY charge Megaspeed, the company Nvidia CEO Jensen Huang defended under oath three weeks ago.\n\nIt spent almost two years investigating the company, over suspicions that Nvidia's AI chips were being diverted to China.\n\nBut when US senators",
+    "url": "https://x.com/coinbureau/status/2136209046701260884"
   }
 ]
