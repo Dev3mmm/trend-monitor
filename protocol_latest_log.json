@@ -7558,5 +7558,19 @@
     "fetchedAt": "2026-12-24T14:32:44.769Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-e9c8e498d347cfdc",
+    "title": "A question about MRST-08 and Reverting Changes in version 11",
+    "url": "https://forum.cardano.org/t/a-question-about-mrst-08-and-reverting-changes-in-version-11/159154",
+    "description": "MRST-08 says maxRefScriptSizePerTx must not be decreased, with no exceptional-circumstances route. So if an increase caused problems, it couldn’t be reverted. I understand why: funds locked by large scripts need to stay spendable. This isn’t a claim that the text contradicts itself. Earlier comments describe the per-block limit as the lever to use in an incident. MRSB-04 sets its floor at 409,600 ",
+    "publishedAt": "2026-12-24T18:52:42.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": false,
+    "fetchedAt": "2026-12-24T19:02:52.203Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
