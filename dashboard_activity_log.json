@@ -1,60 +1,5 @@
 [
   {
-    "id": "x-1797957780339-wr91ne",
-    "source": "x",
-    "ts": "2026-12-22T16:43:00.339Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 81,
-    "originTimestamp": "2026-12-22T15:21:32.000Z",
-    "reason": "The tweet is unrelated to crypto and does not contain any specific crypto-related information.",
-    "text": "Model Y is the best-selling car in the world, despite costing more than the cars in second and third place",
-    "url": "https://x.com/elonmusk/status/2135414355638563304"
-  },
-  {
-    "id": "x-1797957784532-2gwg7x",
-    "source": "x",
-    "ts": "2026-12-22T16:43:04.532Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 48,
-    "originTimestamp": "2026-12-22T15:54:12.000Z",
-    "reason": "No direct relation to crypto or token prices.",
-    "text": "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month",
-    "url": "https://x.com/elonmusk/status/2135413992436748494"
-  },
-  {
-    "id": "x-1797957789513-kwlmds",
-    "source": "x",
-    "ts": "2026-12-22T16:43:09.513Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-22T16:31:30.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "The Industrial Revolution hit working-class jobs. AI is hitting white-collar jobs, academia, and the people holding the capital 👀\n\n@AllenHODL says we're entering a new Renaissance that's forcing a \"mass repricing of every industry,\" including Bitcoin:",
-    "url": "https://x.com/BitcoinMagazine/status/2135413949625520405"
-  },
-  {
-    "id": "x-1797957794267-a2vtl8",
-    "source": "x",
-    "ts": "2026-12-22T16:43:14.267Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-22T16:35:00.000Z",
-    "reason": "Notable regulatory move affecting crypto market supervision.",
-    "text": "🇱🇻LATEST: Latvia went from 2 to 14 licensed crypto firms under MiCA this year and now plans four on-site inspections for 2027.",
-    "url": "https://x.com/BSCNews/status/2135413806864216112",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797957799708-2h36dh",
     "source": "x",
     "ts": "2026-12-22T16:43:19.708Z",
@@ -7684,6 +7629,81 @@
     "url": "https://x.com/BSCNews/status/2136142609118584908",
     "images": [
       "https://pbs.twimg.com/media/HaTnFNuWEAAiZnL.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798131728423-n54s96",
+    "source": "x",
+    "ts": "2026-12-24T17:02:08.423Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "CryptoNewsLive",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-24T17:01:18.000Z",
+    "reason": "Deribit BTC options expiration near significant price levels.",
+    "text": "Deribit's $BTC options expire at 08:00 UTC on Dec 25: 195,377 BTC of open interest, about $9.73B at a $49,786 underlying. Only $549M of that, 5.6%, is in the money. Max pain is 60,000.",
+    "url": "https://x.com/CryptoNwsOrg/status/2136145203048370338",
+    "images": [
+      "https://pbs.twimg.com/media/HaUcvFLWQAAiue3.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798131731848-hpartq",
+    "source": "x",
+    "ts": "2026-12-24T17:02:11.848Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T17:00:42.000Z",
+    "reason": "Sberbank's entry into crypto trading for all customers is a significant institutional move.",
+    "text": "🇷🇺 NEW: Russia’s largest bank, Sberbank, launches Bitcoin and Ethereum trading for all customers, with over 40,000 crypto wallet applications already received.",
+    "url": "https://x.com/Cointelegraph/status/2136145050077692225",
+    "images": [
+      "https://pbs.twimg.com/media/HaUcmTUXkAAKKyq.png",
+      "https://pbs.twimg.com/media/HaUcme6WIAAZeJK.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798131735068-mfvqk4",
+    "source": "x",
+    "ts": "2026-12-24T17:02:15.068Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T17:00:40.000Z",
+    "reason": "Notable regulatory change affecting crypto industry data sharing.",
+    "text": "🇦🇪 UPDATE: UAE crypto firms begin OECD-mandated tax and transaction data collection from Jan. 1, 2027.\n\nInternational data sharing begins Sept. 1, 2028.",
+    "url": "https://x.com/Cointelegraph/status/2136145043949773214",
+    "images": [
+      "https://pbs.twimg.com/media/HaUcl-gXEAAORni.png",
+      "https://pbs.twimg.com/media/HaUcmL9W0AAmCuJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798131738147-rwgkh5",
+    "source": "x",
+    "ts": "2026-12-24T17:02:18.147Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "Bitcoin Magazine",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-24T16:53:02.000Z",
+    "reason": "Potential security exploit involving a major crypto exchange.",
+    "text": "JUST IN: World's largest crypto exchange Binance moved 506,428 Bitcoin to new addresses with hidden public keys, per CryptoQuant 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2136143123189264814",
+    "images": [
+      "https://pbs.twimg.com/media/HaUa2VMWgAAX7Ji.jpg",
+      "https://pbs.twimg.com/media/HaUa2VOWsAAW5sS.jpg"
     ],
     "video": null
   }
