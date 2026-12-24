@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797958947552-afqwhe",
-    "source": "x",
-    "ts": "2026-12-22T17:02:27.552Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T17:01:08.000Z",
-    "reason": "Notable institutional move in the Ethereum migration strategy.",
-    "text": "🔥 JUST IN: Bitmine forms Post-Quantum Institutional Alliance with major crypto firms to coordinate Ethereum’s quantum-resistant migration.",
-    "url": "https://x.com/Cointelegraph/status/2135420383872335939",
-    "images": [
-      "https://pbs.twimg.com/media/HaKJhOqWAAkTSD8.jpg",
-      "https://pbs.twimg.com/media/HaKJhb-XQAA5KzO.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797958949683-yx95lx",
-    "source": "x",
-    "ts": "2026-12-22T17:02:29.683Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-22T16:57:38.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "going live with Lyn now",
-    "url": "https://x.com/BitcoinMagazine/status/2135420118964256802"
-  },
-  {
-    "id": "x-1797958953456-wv7d71",
-    "source": "x",
-    "ts": "2026-12-22T17:02:33.456Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-22T16:50:00.000Z",
-    "reason": "Notable move in Ethereum smart contract security and user experience.",
-    "text": "Vitalik Buterin Proposes Private Account Abstraction for Ethereum\n\nUnder @VitalikButerin's plan, one security policy, such as a multisig, could control all of a user's $ETH accounts and balances held in privacy tools.\n\nUsers could change the keys for every account in one step,",
-    "url": "https://x.com/BSCNews/status/2135417583322927477",
-    "images": [
-      "https://pbs.twimg.com/media/HaJvlvmWAAAN2CG.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797959595476-merhig",
     "source": "x",
     "ts": "2026-12-22T17:13:15.476Z",
@@ -7718,5 +7668,52 @@
       "https://pbs.twimg.com/media/HaTvQ1CWsAAZ_FC.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798135345359-jjb32q",
+    "source": "x",
+    "ts": "2026-12-24T18:02:25.360Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T18:00:47.000Z",
+    "reason": "No notable move in ETH price within the recent range.",
+    "text": "🔥 UPDATE: Vitalik Buterin recalls when zero-knowledge proofs were considered “moon math” in 2013.",
+    "url": "https://x.com/Cointelegraph/status/2136160172800086353"
+  },
+  {
+    "id": "x-1798135347670-ac35eh",
+    "source": "x",
+    "ts": "2026-12-24T18:02:27.670Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T18:00:20.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Ending the year in Binance style. 💛",
+    "url": "https://x.com/binance/status/2136160059482587423"
+  },
+  {
+    "id": "x-1798135351917-qconm3",
+    "source": "x",
+    "ts": "2026-12-24T18:02:31.917Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T18:00:03.000Z",
+    "reason": "Notable regulatory scrutiny and price impact on a major crypto company.",
+    "text": "Tom Lee Grilled on CNBC Over $188 Million Pay Package as Bitmine Shares Halve\n\nOn December 23, a CNBC host @CNBC pressed Bitmine Chairman Tom Lee @fundstrat on his $188 million pay package, pointing to a more than 50% drop in Bitmine shares this year and roughly $11 billion in",
+    "url": "https://x.com/WuBlockchain/status/2136159988410356176",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135989919474696192/vid/avc1/1278x720/TZmlZ-BnGU1_R-Vb.mp4?tag=29",
+      "duration": 141,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135989919474696192/img/Hnhlb6URKxBaFJj5.jpg"
+    }
   }
 ]
