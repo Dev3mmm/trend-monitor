@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797911540957-jcrdja",
-    "source": "x",
-    "ts": "2026-12-22T03:52:20.957Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-22T03:42:00.000Z",
-    "reason": "Over 500,000 new tokens is significant, but not breaking news without more context.",
-    "text": "📊 DATA: Over 500,000 new tokens have launched on @solana (solana:So11111111111111111111111111111111111111112), more than every other blockchain combined, per @SolanaFloor.",
-    "url": "https://x.com/BSCNews/status/2135219274805346552",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797911546471-e4rllg",
     "source": "x",
     "ts": "2026-12-22T03:52:26.471Z",
@@ -7701,6 +7685,22 @@
     "images": [
       "https://pbs.twimg.com/media/HaOE0-HXQAAhOaB.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798073662611-aijg3a",
+    "source": "x",
+    "ts": "2026-12-24T00:54:22.611Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-24T00:45:00.000Z",
+    "reason": "Central bank action on stolen funds from customers' accounts.",
+    "text": "🇧🇩 UPDATE: Bangladesh's central bank says it has frozen the money hackers stole from customers' bank accounts, before it could leave the country.",
+    "url": "https://x.com/BSCNews/status/2135899506839543881",
+    "images": [],
     "video": null
   }
 ]
