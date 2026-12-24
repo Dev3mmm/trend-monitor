@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1797918734409-0e0rzs",
-    "source": "x",
-    "ts": "2026-12-22T05:52:14.410Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 72,
-    "originTimestamp": "2026-12-22T04:39:30.000Z",
-    "reason": "Noise: Generic statement without content.",
-    "text": "Yeah",
-    "url": "https://x.com/elonmusk/status/2135251831257223350"
-  },
-  {
-    "id": "x-1797919333678-1blcyt",
-    "source": "x",
-    "ts": "2026-12-22T06:02:13.678Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T06:01:00.000Z",
-    "reason": "Possible significant on-chain activity for a meme token.",
-    "text": "ICYMI: It looks like someone is seriously bullish on @pepecoineth, with a MASSIVE $PEPE withdrawal from @Binance.\n\nCatch up now:",
-    "url": "https://x.com/BSCNews/status/2135254255715922391",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797919338275-gdiveb",
-    "source": "x",
-    "ts": "2026-12-22T06:02:18.275Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T06:00:37.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Bitcoin already faces price pressure and weak sentiment. Is quantum fear making things worse?\n\n@9BlocksCap’s @henriarslanian joins @itsciaranlyons on #CHAINREACTION to discuss why investors could be scared off.",
-    "url": "https://x.com/Cointelegraph/status/2135254159049797868"
-  },
-  {
     "id": "x-1797919342067-597qne",
     "source": "x",
     "ts": "2026-12-22T06:02:22.067Z",
@@ -7705,6 +7663,54 @@
     "ageMin": 9,
     "originTimestamp": "2026-12-24T02:26:00.000Z",
     "reason": "No notable move or specific event related to crypto.",
+    "text": "🚨 BREAKING: Sam Altman (@sama) says AI is now smarter than people in some important ways, and wants a new US agency to oversee it.\n\nOpenAI's plan would let the agency inspect top AI companies and limit how powerful their systems can get.",
+    "url": "https://x.com/BSCNews/status/2135924924451881221"
+  },
+  {
+    "id": "x-1798080306251-o61f8x",
+    "source": "x",
+    "ts": "2026-12-24T02:45:06.251Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T02:44:00.000Z",
+    "reason": "Notable increase in supply for a major stablecoin.",
+    "text": "TODAY: @ethena's $USDe stablecoin supply rises back above $5B. Now the world's third largest stablecoin.",
+    "url": "https://x.com/BSCNews/status/2135929454270849087",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798080311950-s5bsc1",
+    "source": "x",
+    "ts": "2026-12-24T02:45:11.950Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 15,
+    "originTimestamp": "2026-12-24T02:30:03.000Z",
+    "reason": "Notable statement from a key figure in the stablecoin industry regarding post-quantum cryptography solutions.",
+    "text": "⚡️ NOW: Tether CEO Paolo Ardoino says, “I am confident we will have solid post quantum solutions early in the new year.”",
+    "url": "https://x.com/Cointelegraph/status/2135925946750239098",
+    "images": [
+      "https://pbs.twimg.com/media/HaRVUwpWUAAGDsR.jpg",
+      "https://pbs.twimg.com/media/HaRVVCbWcAA2riI.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798080316399-l5dp4f",
+    "source": "x",
+    "ts": "2026-12-24T02:45:16.399Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 19,
+    "originTimestamp": "2026-12-24T02:26:00.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
     "text": "🚨 BREAKING: Sam Altman (@sama) says AI is now smarter than people in some important ways, and wants a new US agency to oversee it.\n\nOpenAI's plan would let the agency inspect top AI companies and limit how powerful their systems can get.",
     "url": "https://x.com/BSCNews/status/2135924924451881221"
   }
