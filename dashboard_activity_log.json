@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1797971080420-aci0ma",
-    "source": "x",
-    "ts": "2026-12-22T20:24:40.420Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-22T20:18:50.000Z",
-    "reason": "Notable development in Bitcoin technology and security.",
-    "text": "JUST IN: Bitcoin developer Alloc Init releases \"EPOQUE\", a witness encryption scheme with a path to post-quantum security. 👀\n\nIt \"paves the way for post-quantum Shielded Bitcoin private transfers and custody with no trusted third parties, bridge operators, L2s, or soft forks.\"",
-    "url": "https://x.com/BitcoinMagazine/status/2135470137826586960",
-    "images": [
-      "https://pbs.twimg.com/media/HaK0bhSWAAA_72N.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797971531264-qcy5ho",
     "source": "x",
     "ts": "2026-12-22T20:32:11.264Z",
@@ -7715,5 +7697,24 @@
     "reason": "No notable move in a price range.",
     "text": "DATA: @openstandard's Open USD ($OUSD) has grown from $454 MILLION to $1.5 BILLION in supply in 12 weeks",
     "url": "https://x.com/BSCNews/status/2136231695967752699"
+  },
+  {
+    "id": "x-1798153317664-d0y9qq",
+    "source": "x",
+    "ts": "2026-12-24T23:01:57.665Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T23:00:54.000Z",
+    "reason": "Potential regulatory impact on crypto partnerships.",
+    "text": "🚨 UPDATE: Former Nvidia partner Megaspeed faces criminal charges in Singapore.",
+    "url": "https://x.com/Cointelegraph/status/2136235700185882898",
+    "images": [
+      "https://pbs.twimg.com/media/HaVvC6KW4AAq7Nd.png",
+      "https://pbs.twimg.com/media/HaVvDFBXUAACEso.png"
+    ],
+    "video": null
   }
 ]
