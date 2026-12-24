@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797945123282-y7j31h",
-    "source": "x",
-    "ts": "2026-12-22T13:12:03.282Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-22T13:08:03.000Z",
-    "reason": "No notable move, price is well within the recent range.",
-    "text": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-    "url": "https://x.com/DecryptMedia/status/2135361726186987775"
-  },
-  {
-    "id": "x-1797945127030-bpf141",
-    "source": "x",
-    "ts": "2026-12-22T13:12:07.030Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-22T13:06:00.000Z",
-    "reason": "Notable institutional adoption of tokens by a large asset manager.",
-    "text": "🇱🇺LATEST: €1.2 TRILLION asset manager DWS won Luxembourg approval for a tokenized fund on @CantonNetwork $CC and @StellarOrg $XLM.",
-    "url": "https://x.com/BSCNews/status/2135361210170368025",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797945130196-fl5mf3",
     "source": "x",
     "ts": "2026-12-22T13:12:10.196Z",
@@ -7674,5 +7645,34 @@
       "https://pbs.twimg.com/media/HaTN-JGa0AADPRF.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798112532411-hp4c6u",
+    "source": "x",
+    "ts": "2026-12-24T11:42:12.411Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-24T11:34:00.000Z",
+    "reason": "Unstaking ETH details and estimated queue size",
+    "text": "DATA: Unstaking $ETH now means a 24 day wait with 1.3 MILLION ETH in the exit queue",
+    "url": "https://x.com/BSCNews/status/2136062833531994252",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798112535878-p71wuk",
+    "source": "x",
+    "ts": "2026-12-24T11:42:15.878Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-24T11:32:23.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Binance is open, all season long. 💛",
+    "url": "https://x.com/binance/status/2136062427129160040"
   }
 ]
