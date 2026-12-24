@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797957192875-a5emdv",
-    "source": "x",
-    "ts": "2026-12-22T16:33:12.875Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coinbase 🛡️",
-    "ageMin": 28,
-    "originTimestamp": "2026-12-22T16:04:59.000Z",
-    "reason": "Notable institutional collaboration for Ethereum's future security.",
-    "text": "We're joining the Post-Quantum Institutional Alliance, led by @BitMNR, alongside @ethereuminsti and other key members, to help secure Ethereum's post-quantum future.\n \nThe Alliance is working to get institutional ETH custody and staking platforms ready - launching new validators",
-    "url": "https://x.com/coinbase/status/2135412531602862402",
-    "images": [
-      "https://pbs.twimg.com/media/HaJ8q8pWYAABZEZ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797957196254-zbghvz",
-    "source": "x",
-    "ts": "2026-12-22T16:33:16.254Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-22T16:19:33.000Z",
-    "reason": "Noise: Generic hype with no real content.",
-    "text": "Please inform friends &amp; family about this",
-    "url": "https://x.com/elonmusk/status/2135411044046835886"
-  },
-  {
     "id": "x-1797957780339-wr91ne",
     "source": "x",
     "ts": "2026-12-22T16:43:00.339Z",
@@ -7685,6 +7654,37 @@
     "text": "🇮🇳 BREAKING: Bank of India has suspended online money transfers after an attempted cyberattack.\n\nThe bank suspects some customers' login details were compromised.",
     "url": "https://x.com/BSCNews/status/2136138582553419961",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798131136172-fcl8ix",
+    "source": "x",
+    "ts": "2026-12-24T16:52:16.172Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 82,
+    "originTimestamp": "2026-12-24T15:29:33.000Z",
+    "reason": "Tweet appears to be in Chinese without a clear actionable news item.",
+    "text": "有 AI 了就是方便，回看过去 10年 Bitcoin 的圣诞行情。",
+    "url": "https://x.com/PhyrexNi/status/2136142747442794722"
+  },
+  {
+    "id": "x-1798131140905-0snndo",
+    "source": "x",
+    "ts": "2026-12-24T16:52:20.905Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-24T16:51:00.000Z",
+    "reason": "A notable review of XRP Ledger governance and token control by CertiK.",
+    "text": "Can Anyone Freeze XRP? A CertiK Review Says No\n\n@CertiK reviewed how the XRP Ledger Foundation (@XRPLF) documents who controls what on the $XRP Ledger.\n\nThe finding covers the Foundation and the validators as well. Tokens issued on the ledger are different, since their issuers",
+    "url": "https://x.com/BSCNews/status/2136142609118584908",
+    "images": [
+      "https://pbs.twimg.com/media/HaTnFNuWEAAiZnL.jpg"
+    ],
     "video": null
   }
 ]
