@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797930186942-4vk8gz",
-    "source": "x",
-    "ts": "2026-12-22T09:03:06.942Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-22T08:59:00.000Z",
-    "reason": "No factual claim or specific event is provided.",
-    "text": "🚨MONEY: @Binance made $3 BILLION in pre-tax profit in 2025. Twice that of @Coinbase.",
-    "url": "https://x.com/BSCNews/status/2135299050396336322"
-  },
-  {
     "id": "x-1797930192152-21y48m",
     "source": "x",
     "ts": "2026-12-22T09:03:12.152Z",
@@ -7702,5 +7689,21 @@
     "reason": "No notable move or specific event described.",
     "text": "⚡️ TODAY: Silicon Valley VC Naval Ravikant says, “AI is the death of IP.”",
     "url": "https://x.com/Cointelegraph/status/2135963693594656931"
+  },
+  {
+    "id": "x-1798089131994-cnybdm",
+    "source": "x",
+    "ts": "2026-12-24T05:12:11.994Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T05:10:00.000Z",
+    "reason": "Specific price mention outside recent ETH range indicates a notable move.",
+    "text": "Despite insane fundamentals, @chainlink $LINK ETFs are on for their worst month in history:",
+    "url": "https://x.com/BSCNews/status/2135966196411379727",
+    "images": [],
+    "video": null
   }
 ]
