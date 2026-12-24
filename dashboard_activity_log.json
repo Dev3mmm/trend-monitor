@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797912735729-ms9fze",
-    "source": "x",
-    "ts": "2026-12-22T04:12:15.729Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-22T04:06:00.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Despite a HUGE community, @quantnetwork's focus remains heavily institutional.\n\nWe analyse $QNT's long-term strategy:",
-    "url": "https://x.com/BSCNews/status/2135225314628215241"
-  },
-  {
-    "id": "x-1797913917892-6v815b",
-    "source": "x",
-    "ts": "2026-12-22T04:31:57.892Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-22T04:14:25.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "March of the terabits!",
-    "url": "https://x.com/elonmusk/status/2135231660027236721"
-  },
-  {
     "id": "x-1797913921382-o47zht",
     "source": "x",
     "ts": "2026-12-22T04:32:01.382Z",
@@ -7689,5 +7663,42 @@
     "reason": "No notable regulatory move mentioned.",
     "text": "RECORD: The US, UK and EU issued 73 crypto-linked sanctions in 2026, up 70% from last year.",
     "url": "https://x.com/BSCNews/status/2135905798358225262"
+  },
+  {
+    "id": "x-1798075924996-b4bsnt",
+    "source": "x",
+    "ts": "2026-12-24T01:32:04.996Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T01:30:03.000Z",
+    "reason": "Notable legal and regulatory move involving a high-profile figure and crypto.",
+    "text": "🇧🇷 NEW: Brazil's federal police accuse ex-Economy Minister Paulo Guedes of financial crimes tied to an alleged crypto fraud scheme, which his lawyers call \"baseless,\" per Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2135910843418026240",
+    "images": [
+      "https://pbs.twimg.com/media/HaRHlokWkAAxXSt.jpg",
+      "https://pbs.twimg.com/media/HaRHl75WEAAwXS-.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798075929012-35poyl",
+    "source": "x",
+    "ts": "2026-12-24T01:32:09.012Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-24T01:25:00.000Z",
+    "reason": "ETF showing zero activity for over a month with negative inflows.",
+    "text": "Spot HBAR ETF Sees Zero Activity For 14 Days.\n\nThe one spot @Hedera ETF has not seen any investor activity since December 1, when it lost -$69.71K in net outflows.\n\nWhat's more, at time of writing, December is set to be the first month in history that the ETF has seen negative",
+    "url": "https://x.com/BSCNews/status/2135909573567336620",
+    "images": [
+      "https://pbs.twimg.com/media/HaOE58-WkAEOPRe.jpg"
+    ],
+    "video": null
   }
 ]
