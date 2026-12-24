@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1797922939378-ivdmgm",
-    "source": "x",
-    "ts": "2026-12-22T07:02:19.378Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-22T06:55:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: The @dogecoin $DOGE L1 blockchain has now processed over 421 MILLION transactions.",
-    "url": "https://x.com/BSCNews/status/2135267844824965594",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797924757418-hfjsma",
-    "source": "x",
-    "ts": "2026-12-22T07:32:37.419Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-22T07:26:06.000Z",
-    "reason": "No notable move as the price is within the recent range.",
-    "text": "🚨JUST IN: Tom Lee says Bitmine has officially STOPPED buying $ETH.\n\nThe largest corporate buyer of Ethereum made its LAST purchase last week after hitting its 5% supply target, per CoinDesk.\n\nBitmine now holds 6.12 million ETH, or 1 in every 20 ETH in existence, after 76",
-    "url": "https://x.com/coinbureau/status/2135275671316562096",
-    "images": [
-      "https://pbs.twimg.com/media/HaIFUD2aIAEUeKW.jpg",
-      "https://pbs.twimg.com/media/HaIF3xeaYAAV-A2.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797924762568-85i9nt",
     "source": "x",
     "ts": "2026-12-22T07:32:42.568Z",
@@ -7727,5 +7692,34 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135938127739092992/img/qIZXnoPm_pa3NW_n.jpg"
     }
+  },
+  {
+    "id": "x-1798083729916-pe6ng7",
+    "source": "x",
+    "ts": "2026-12-24T03:42:09.916Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-24T03:37:00.000Z",
+    "reason": "No notable crypto-specific news provided.",
+    "text": "⚠️WARNING: Governments Shut Down Online Services Through Holidays.\n\nGovernment bodies from Australia and Japan, through to France and Switzerland, are suspended online services for various financial apps over the next few days.\n\nThe decisions are driven by a fear that",
+    "url": "https://x.com/BSCNews/status/2135942792388215078"
+  },
+  {
+    "id": "x-1798083734695-on8faz",
+    "source": "x",
+    "ts": "2026-12-24T03:42:14.695Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 23,
+    "originTimestamp": "2026-12-24T03:18:22.000Z",
+    "reason": "Notable security update impacting financial institutions in Singapore.",
+    "text": "Singapore's banks have been put on heightened cyber alert, with reported incidents in the country running at about three times their earlier pace 🚨\n\nThe full story is in the article below.",
+    "url": "https://x.com/BSCNews/status/2135942198785155241",
+    "images": [],
+    "video": null
   }
 ]
