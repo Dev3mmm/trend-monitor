@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1797941506587-ayohrz",
-    "source": "x",
-    "ts": "2026-12-22T12:11:46.587Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-22T12:03:20.000Z",
-    "reason": "Generic hype with no real content.",
-    "text": "🚨BREAKING: All 7 Anthropic co-founders made Forbes' top 10 billionaire gainers of 2026, each getting 730%+ richer, or about $27,000,000,000.",
-    "url": "https://x.com/coinbureau/status/2135345441462186412"
-  },
-  {
-    "id": "x-1797941509439-fvaraq",
-    "source": "x",
-    "ts": "2026-12-22T12:11:49.439Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-22T12:02:23.000Z",
-    "reason": "No notable move for Bitcoin, price is well within its recent range.",
-    "text": "Is Bitcoin’s quantum threat closer than we think?\n\nThe risk is real. The timeline is debatable, @9BlocksCap’s @henriarslanian tells @itsciaranlyons.\n\n#CHAINREACTION",
-    "url": "https://x.com/Cointelegraph/status/2135345202143404444",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2135345155473367040/vid/avc1/1280x720/UQK8M2TxCjzQ8PJA.mp4?tag=16",
-      "duration": 63,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135345155473367040/img/5eiXjxiMYcOi9lJq.jpg"
-    }
-  },
-  {
-    "id": "x-1797942162250-sjuwqt",
-    "source": "x",
-    "ts": "2026-12-22T12:22:42.250Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T12:21:00.000Z",
-    "reason": "This is a significant institutional deal involving a major tech company and a major semiconductor chip company.",
-    "text": "🇨🇳LATEST: Reuters reports Chinese tech firms committed to buying $16-$22 BILLION worth of Intel ($INTC) AI chips.",
-    "url": "https://x.com/BSCNews/status/2135349885549604893",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797943059484-y7lrgc",
     "source": "x",
     "ts": "2026-12-22T12:37:39.484Z",
@@ -7661,5 +7611,57 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "🌍BULLISH: Global stablecoin and banking rules are shifting from policy drafts into active supervision across major markets.",
     "url": "https://x.com/BSCNews/status/2136029866038526123"
+  },
+  {
+    "id": "x-1798105318096-6gi6m6",
+    "source": "x",
+    "ts": "2026-12-24T09:41:58.096Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-24T09:40:00.000Z",
+    "reason": "Notable price move and significant percentage gain for a stablecoin.",
+    "text": "STRK Rips +43% in One Week.\n\n@Starknet's $STRK token is miles ahead of the wider market, now up +43% in the past 7-days.\n\nThe price action is likely driven by the chain's quantum readiness status and announcements surrounding its new L1 chain.",
+    "url": "https://x.com/BSCNews/status/2136034144270553433",
+    "images": [
+      "https://pbs.twimg.com/media/HaSomQYWMAAAPjs.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798105320438-1w6817",
+    "source": "x",
+    "ts": "2026-12-24T09:42:00.438Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-24T09:31:14.000Z",
+    "reason": "Billion-dollar Bitcoin options expiry on Christmas Day.",
+    "text": "This is not a normal Christmas.\n\n$12 BILLION in Bitcoin options EXPIRE on Christmas Day.\n\n63% are CALLS, which gain value when BTC rises.\n37% are PUTS, which gain when BTC falls.\n\nThe \"max pain\" price is now $60K, the price where option buyers get paid the LEAST.\n\n$BTC is trading",
+    "url": "https://x.com/coinbureau/status/2136031938486136963",
+    "images": [
+      "https://pbs.twimg.com/media/HaS1rm2bkAAmxw7.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798105322451-dez29y",
+    "source": "x",
+    "ts": "2026-12-24T09:42:02.451Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 19,
+    "originTimestamp": "2026-12-24T09:23:00.000Z",
+    "reason": "Specific institutional move in banking and stablecoin rules.",
+    "text": "🌍BULLISH: Global stablecoin and banking rules are shifting from policy drafts into active supervision across major markets.",
+    "url": "https://x.com/BSCNews/status/2136029866038526123",
+    "images": [],
+    "video": null
   }
 ]
