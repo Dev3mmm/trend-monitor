@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1797951775366-iq23o9",
-    "source": "x",
-    "ts": "2026-12-22T15:02:55.366Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-22T15:00:22.000Z",
-    "reason": "Notable regulatory and technical advancement in the crypto space.",
-    "text": "Aptos Mainnet Enables Post-Quantum Signatures Without Requiring Asset or Address Migration\n\nAptos announced that post-quantum digital signatures are now live on its mainnet following the approval of AIP-137 with no opposing votes. Users can opt in to SLH-DSA, a hash-based",
-    "url": "https://x.com/WuBlockchain/status/2135389992235176144",
-    "images": [
-      "https://pbs.twimg.com/media/HaJtjWtaQAA9eQA.jpg",
-      "https://pbs.twimg.com/media/HaJtpFgagAAGPpV.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797951778685-98c2qe",
-    "source": "x",
-    "ts": "2026-12-22T15:02:58.685Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-22T15:00:17.000Z",
-    "reason": "No notable move or specific event is clearly stated.",
-    "text": "OpenAI and ANT Drop New Models, 2 Hot New Trade Sectors, VAR Picks Arc &amp; Pump’s $250k Bonus",
-    "url": "https://x.com/DecryptMedia/status/2135389970693050590"
-  },
-  {
     "id": "x-1797951781502-kdfyk6",
     "source": "x",
     "ts": "2026-12-22T15:03:01.502Z",
@@ -7686,5 +7654,34 @@
     "url": "https://x.com/BSCNews/status/2136100330844930339",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798122149714-9aoiib",
+    "source": "x",
+    "ts": "2026-12-24T14:22:29.714Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-24T14:18:00.000Z",
+    "reason": "On-chain data highlighting TRX's significant network fees.",
+    "text": "🚨️DATA: @trondao ($TRX) took $739,000 in network fees on Wednesday against $639,000 for Ethereum, Solana, and Bitcoin combined",
+    "url": "https://x.com/BSCNews/status/2136104105420685495",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798122153075-o8xrqt",
+    "source": "x",
+    "ts": "2026-12-24T14:22:33.075Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-24T14:17:55.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "🚨LATEST: Anthropic ($ANT) has recently updated Claude’s seven commandments, including its own version of “Thou shalt not kill.”\n\nThe December 21 update revises several of the seven non-negotiable “hard constraints” first published in January.\n\nClaude must never attempt or help",
+    "url": "https://x.com/coinbureau/status/2136104084847600034"
   }
 ]
