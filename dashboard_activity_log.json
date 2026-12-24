@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797958444691-uc3tp1",
-    "source": "x",
-    "ts": "2026-12-22T16:54:04.691Z",
-    "userStatus": null,
-    "status": "stale_newsworthy",
-    "author": "Avalanche ",
-    "ageMin": 1381,
-    "originTimestamp": "2026-12-21T17:53:24.000Z",
-    "reason": "Notable institutional adoption and partnership announcement on a leading blockchain ecosystem.",
-    "text": "On Avalanche, institutions can build around their compliance and regulatory needs while connecting to the broader ecosystem and its liquidity.\n\nChief Business Officer, \n@JohnNahas84\n joined \n@Kylechasse\n to explain why institutions continue to choose Avalanche.",
-    "url": "https://x.com/avax/status/2135071148618686569"
-  },
-  {
     "id": "x-1797958947552-afqwhe",
     "source": "x",
     "ts": "2026-12-22T17:02:27.552Z",
@@ -7712,6 +7699,24 @@
     "text": "DATA: @NEARProtocol ($NEAR) passed @arbitrum in DEX volume over the last 30 days with $5.1 BILLION against $4.8 BILLION",
     "url": "https://x.com/BSCNews/status/2136152927165387035",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798134750986-c4nr00",
+    "source": "x",
+    "ts": "2026-12-24T17:52:30.986Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-24T17:47:00.000Z",
+    "reason": "Algorand is expanding its transaction signing methods, including a new standard from NIST.",
+    "text": "Algorand Plans More Quantum-Resistant Signatures for January\n\n@Algorand's preview network now supports nine ways to sign a transaction, up from two on mainnet.\n\nThe additions include ML-DSA, a finalized standard from US agency NIST, and Falcon-512. Head of Engineering @d13_co",
+    "url": "https://x.com/BSCNews/status/2136156701942247488",
+    "images": [
+      "https://pbs.twimg.com/media/HaTvQ1CWsAAZ_FC.jpg"
+    ],
     "video": null
   }
 ]
