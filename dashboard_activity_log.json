@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797972134687-0dcik4",
-    "source": "x",
-    "ts": "2026-12-22T20:42:14.687Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T20:41:28.000Z",
-    "reason": "Notable price movement and event-driven price movement.",
-    "text": "🚨 TODAY: Zcash ($ZEC) jumped over 15% past $710 after Anthropic’s GitHub research note, written by Claude, called Zcash “perhaps the most sophisticated cryptography ever deployed.”",
-    "url": "https://x.com/Cointelegraph/status/2135475831828877741",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797972137058-rlazid",
     "source": "x",
     "ts": "2026-12-22T20:42:17.058Z",
@@ -7719,5 +7703,18 @@
     "url": "https://x.com/BSCNews/status/2136236980833009687",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798155155228-rbv2yp",
+    "source": "x",
+    "ts": "2026-12-24T23:32:35.228Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-24T23:22:27.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "🇺🇸 🇨🇳 MAJOR MARKET UPDATE: Trump says the bill blocking China from top US AI chips just reached him, and he plans to sign it tonight.\n\nChina has threatened to retaliate.",
+    "url": "https://x.com/BSCNews/status/2136241120203931806"
   }
 ]
