@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1798017712890-jhgk3m",
-    "source": "x",
-    "ts": "2026-12-23T09:21:52.890Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-23T09:13:00.000Z",
-    "reason": "No notable move, price is well outside its recent range.",
-    "text": "🚨HUGE: $UNI saw more trading volume in 2026 than any exchange except @Binance.",
-    "url": "https://x.com/BSCNews/status/2135664961644806235"
-  },
-  {
-    "id": "x-1798018341928-9avxs8",
-    "source": "x",
-    "ts": "2026-12-23T09:32:21.928Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T09:30:58.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🚨 ALERT: Dogecoin warns of a hacked third-party bridge DOGE(.)GAY, urging users not to send funds to unofficial services.\n\nDogecoin says it has no official Ethereum bridge.",
-    "url": "https://x.com/Cointelegraph/status/2135669483721089117",
-    "images": [
-      "https://pbs.twimg.com/media/HaNsEpEWEAAHoi4.jpg",
-      "https://pbs.twimg.com/media/HaNsE5eXYAATcA6.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798018348072-v9jp6d",
-    "source": "x",
-    "ts": "2026-12-23T09:32:28.072Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-23T09:28:00.000Z",
-    "reason": "Notable institutional support for a stablecoin project.",
-    "text": "Kaspa's First Stablecoin Now Over 60% Funded!\n\n@KaspaDollar has now raised 62.3% of its target 5,000,000 $KAS raise.\n\nThe 3,119,23 $KAS tokens are pledged toward funding the very first USD stablecoin native to the @kaspaunchained L1.",
-    "url": "https://x.com/BSCNews/status/2135668736468160702",
-    "images": [
-      "https://pbs.twimg.com/media/HaNhK7uXIAA-8J8.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798019309395-pocqkj",
     "source": "x",
     "ts": "2026-12-23T09:48:29.395Z",
@@ -7746,6 +7696,51 @@
     "reason": "Regulators and tech firms need to address systemic issues preventing Americans from accessing basic online services.",
     "text": "🚨 A cyberattack took down a US payment company, and some Americans STILL can't pay their water bills online after more than a week.",
     "url": "https://x.com/BSCNews/status/2136495182216585479",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798216315049-9ii82l",
+    "source": "x",
+    "ts": "2026-12-25T16:31:55.049Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-25T16:30:00.000Z",
+    "reason": "No concrete price information provided.",
+    "text": "Bitcoin Christmas in El Salvador (2024) 🇸🇻",
+    "url": "https://x.com/BitcoinMagazine/status/2136499713025446117"
+  },
+  {
+    "id": "x-1798216319141-jpqohh",
+    "source": "x",
+    "ts": "2026-12-25T16:31:59.141Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-25T16:27:00.000Z",
+    "reason": "Notable and significant transaction involving old Ethereum tokens.",
+    "text": "🚨 WHALE: An investor from Ethereum's 2015 ICO bought 18,367 $ETH for $30 MILLION this morning.",
+    "url": "https://x.com/BSCNews/status/2136498957111202259",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798216323762-ncvy14",
+    "source": "x",
+    "ts": "2026-12-25T16:32:03.762Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 52,
+    "originTimestamp": "2026-12-25T15:39:51.000Z",
+    "reason": "Coinbase lost significant funds due to a platform bug.",
+    "text": "NEW: Today's BSCN Debrief: Coinbase (@coinbase) lost more than $86M of its own cash to a platform bug on Christmas Day.\n\nAlso inside: a US trust bank for Stripe's (@stripe) stablecoin arm, $ZEC ETF inflows at a two-month high.\n\nRead the full story:",
+    "url": "https://x.com/BSCNews/status/2136498715107995994",
     "images": [],
     "video": null
   }
