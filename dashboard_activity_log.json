@@ -1,61 +1,5 @@
 [
   {
-    "id": "x-1798000925647-gqrozt",
-    "source": "x",
-    "ts": "2026-12-23T04:42:05.647Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-23T04:37:49.000Z",
-    "reason": "Massive cyber heist loss involving a French bank.",
-    "text": "🇫🇷  JUST IN: French bank Crédit Mutuel Arkéa faces an estimated $235,000,0000 loss following a massive cyber heist.\n\nHackers reportedly breached the bank through an external IT provider, with Paris prosecutors estimating the stolen amount at $235 million.\n\nThe figure is more than",
-    "url": "https://x.com/coinbureau/status/2135595711156920508",
-    "images": [
-      "https://pbs.twimg.com/media/HaMo8Neb0AAaDB9.jpg",
-      "https://pbs.twimg.com/media/HaMo8rubQAEtSUv.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798001569166-fobzee",
-    "source": "x",
-    "ts": "2026-12-23T04:52:49.166Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-23T04:44:00.000Z",
-    "reason": "Specific crypto trading pair delisting event.",
-    "text": "🚨LATEST: @BingXOfficial delists 34 trading pairs including $MANA, $ZORA, and $MASK.",
-    "url": "https://x.com/BSCNews/status/2135597265364586524",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798002125402-a2han7",
-    "source": "x",
-    "ts": "2026-12-23T05:02:05.402Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T05:01:13.000Z",
-    "reason": "Notable discussion of blockchain and digital assets in finance.",
-    "text": "What happens when trillions of dollars move onchain?\n\nFormer DTCC digital assets head @nchakar walks @itsciaranlyons through the transition to “Wall Street 2.0.” #CHAINREACTION",
-    "url": "https://x.com/Cointelegraph/status/2135601601188413617",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2135601566111375360/vid/avc1/1280x720/qyhiEtAqpOdmUrFb.mp4?tag=16",
-      "duration": 48,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135601566111375360/img/SqLQepXRdme3gbWm.jpg"
-    }
-  },
-  {
     "id": "x-1798002127616-k8ctdr",
     "source": "x",
     "ts": "2026-12-23T05:02:07.616Z",
@@ -7754,6 +7698,53 @@
       "https://pbs.twimg.com/media/HaYq61UbIAAmOso.jpg",
       "https://pbs.twimg.com/media/HaYq7EBa8AAUMmt.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798203713184-bquuw9",
+    "source": "x",
+    "ts": "2026-12-25T13:01:53.184Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-25T12:59:57.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Historical #Bitcoin prices on Christmas 🎅   \n\n2013 - $682\n2014 - $319\n2015 - $456\n2016 - $896\n2017 - $14,027\n2018 - $3,815\n2019 - $7,275\n2020 - $24,665\n2021 - $50,430\n2022 - $16,831\n2023 - $43,790\n2024 - $98,150\n2025 - $87,800\n2026 - $50,240",
+    "url": "https://x.com/BitcoinMagazine/status/2136446851373273300"
+  },
+  {
+    "id": "x-1798203717515-9rzix4",
+    "source": "x",
+    "ts": "2026-12-25T13:01:57.515Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-25T12:58:07.000Z",
+    "reason": "Platform exploit leading to corporate funds theft.",
+    "text": "🚨 JUST IN: Coinbase confirms a platform exploit led to the theft of corporate funds on Christmas Day.\n\nThe bug is patched, and customer funds are unaffected.",
+    "url": "https://x.com/Cointelegraph/status/2136446390372913542",
+    "images": [
+      "https://pbs.twimg.com/media/HaYuq3SWMAA3iMj.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798203722404-1ydiow",
+    "source": "x",
+    "ts": "2026-12-25T13:02:02.404Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-25T12:54:00.000Z",
+    "reason": "Price movement outside recent range for XRP.",
+    "text": "🚨 NOW: $XRP climbs 5% in 24 hours to $0.83, beating Bitcoin, Ethereum and Solana.\n\nIt's up 16% from its December 16 low.",
+    "url": "https://x.com/BSCNews/status/2136445353767383400",
+    "images": [],
     "video": null
   }
 ]
