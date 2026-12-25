@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797973459282-12urnz",
-    "source": "x",
-    "ts": "2026-12-22T21:04:19.282Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-22T20:58:37.000Z",
-    "reason": "No notable move in ETH, price is within its recent range.",
-    "text": "JUST IN: Anthropic's Claude just published a 17-chapter technical review of Bitcoin developers' post-quantum upgrade proposal 👀\n\nIt includes formal security proofs, 156 test vectors, and edge-case fixes for wallets and payment channels.",
-    "url": "https://x.com/BitcoinMagazine/status/2135480147679772990"
-  },
-  {
-    "id": "x-1797973462241-n9gue5",
-    "source": "x",
-    "ts": "2026-12-22T21:04:22.241Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-22T20:56:26.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Anthropic Publishes Cryptography Research Covering Bitcoin, Zcash and Post-Quantum Security\n\nAnthropic has published a cryptography research repository on GitHub containing more than 200 research notes and related materials. One note examines a proposed Bitcoin upgrade that",
-    "url": "https://x.com/WuBlockchain/status/2135479597752070277"
-  },
-  {
     "id": "x-1797973930927-pkzewx",
     "source": "x",
     "ts": "2026-12-22T21:12:10.927Z",
@@ -7722,6 +7696,35 @@
     "reason": "Newswire about cyberattacks as a significant risk factor.",
     "text": "🚨JUST IN: New Deutsche Bank survey ranks cyberattacks as the #1 market risk for 2027. More dangerous than inflation.",
     "url": "https://x.com/BSCNews/status/2136264159797162292",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798161809802-7pjrmy",
+    "source": "x",
+    "ts": "2026-12-25T01:23:29.803Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-25T01:15:00.000Z",
+    "reason": "No notable crypto news or significant market movement referenced.",
+    "text": "🚨 The 7 best performing ETFs of 2026 are ALL cybersecurity funds, beating even AI chips, per Bespoke Investment Group.\n\nThey gained between 66% and 106% this year, while the biggest chip fund on the list gained 47%.\n\nBut chips got MORE money.\n\nInvestors put $16.8 BILLION into",
+    "url": "https://x.com/coinbureau/status/2136269445773341094"
+  },
+  {
+    "id": "x-1798161813261-cargf2",
+    "source": "x",
+    "ts": "2026-12-25T01:23:33.261Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-25T01:14:00.000Z",
+    "reason": "A significant amount of BTC moving between wallets, potential whale activity.",
+    "text": "🚨WHALE: 3,229 $BTC worth about $156 MILLION just moved between two unknown wallets.",
+    "url": "https://x.com/BSCNews/status/2136269192865448395",
     "images": [],
     "video": null
   }
