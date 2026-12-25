@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1797975144149-1fvl4e",
-    "source": "x",
-    "ts": "2026-12-22T21:32:24.149Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 104,
-    "originTimestamp": "2026-12-22T19:47:38.000Z",
-    "reason": "No concrete or specific event or news item.",
-    "text": "Yes",
-    "url": "https://x.com/elonmusk/status/2135486753809310146"
-  },
-  {
-    "id": "x-1797975742443-z3tiux",
-    "source": "x",
-    "ts": "2026-12-22T21:42:22.443Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-22T21:37:36.000Z",
-    "reason": "No notable move in Bitcoin's price.",
-    "text": "🚨 BREAKING: Anthropic just published Claude's notes on how to PROTECT BITCOIN from quantum computers.\n\nClaude went through the upgrade that 10 Bitcoin developers proposed this month:\n\n1. Bitcoin's proposed new signature would be almost IMPOSSIBLE to fake, even for a hacker",
-    "url": "https://x.com/coinbureau/status/2135489960337887282"
-  },
-  {
-    "id": "x-1797976332770-ewy8lr",
-    "source": "x",
-    "ts": "2026-12-22T21:52:12.770Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-22T21:50:00.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "WOW: 6 years ago today, the SEC sued Ripple over $XRP. The case dragged on for more than four and a half years before ending in August 2025.",
-    "url": "https://x.com/BSCNews/status/2135493078899126277"
-  },
-  {
     "id": "x-1797976915035-c3uiq3",
     "source": "x",
     "ts": "2026-12-22T22:01:55.035Z",
@@ -7746,6 +7707,54 @@
     "images": [
       "https://pbs.twimg.com/media/HaSojDIWkAA0Vcp.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798167729232-r9xnom",
+    "source": "x",
+    "ts": "2026-12-25T03:02:09.232Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-25T03:00:51.000Z",
+    "reason": "Notable institutional move in the crypto space with potential geopolitical implications.",
+    "text": "🇦🇪 TODAY: UAE investors backed by \"Spy Sheikh\" Tahnoon have exited their 49% stake in the Trump family's planned crypto bank, per CNBC.",
+    "url": "https://x.com/Cointelegraph/status/2136296084641132883",
+    "images": [
+      "https://pbs.twimg.com/media/HaWl9kbW8AAZ9lQ.jpg",
+      "https://pbs.twimg.com/media/HaWl97BWoAAa9ku.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798167731468-hvlg8b",
+    "source": "x",
+    "ts": "2026-12-25T03:02:11.468Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-25T03:00:05.000Z",
+    "reason": "Generic promotional tweet without a notable price move or specific event.",
+    "text": "Another round of U airdrop campaign🚀\n\nHold U on Binance and earn up to 2.0x the base APR.\n\n🔸 Hold U → Earn the base APR\n🔸 Grow your U holdings → Get 1.5x\n🔸 Trade U pairs → Get 1.5x\n🔸 Grow + Trade → Get 2.0x\n\nLearn more 👉",
+    "url": "https://x.com/binance/status/2136295890415652926"
+  },
+  {
+    "id": "x-1798167733828-3uykg9",
+    "source": "x",
+    "ts": "2026-12-25T03:02:13.828Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-25T02:54:00.000Z",
+    "reason": "Notable move in a stablecoin's revenue generation.",
+    "text": "🚨STABLES: @Ripple has now generated over $79M in fees/yield from its $RLUSD stablecoin.",
+    "url": "https://x.com/BSCNews/status/2136294358693605702",
+    "images": [],
     "video": null
   }
 ]
