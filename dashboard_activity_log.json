@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798032127990-qxswev",
-    "source": "x",
-    "ts": "2026-12-23T13:22:07.991Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-23T13:17:45.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
-    "url": "https://x.com/DecryptMedia/status/2135726554885816797"
-  },
-  {
-    "id": "x-1798033327404-pt8om2",
-    "source": "x",
-    "ts": "2026-12-23T13:42:07.404Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-23T13:31:58.000Z",
-    "reason": "No notable move, probability statement without a specific price or action.",
-    "text": "1月加息25的概率之前是 82.7% ，现在提升到 85% 。",
-    "url": "https://x.com/PhyrexNi/status/2135730655581605922"
-  },
-  {
     "id": "x-1798033329922-xjt8jt",
     "source": "x",
     "ts": "2026-12-23T13:42:09.922Z",
@@ -7688,5 +7662,34 @@
     "reason": "No notable move or specific event described.",
     "text": "True :)",
     "url": "https://x.com/elonmusk/status/2136573696277975253"
+  },
+  {
+    "id": "x-1798234918671-o4iy83",
+    "source": "x",
+    "ts": "2026-12-25T21:41:58.671Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-25T21:39:52.000Z",
+    "reason": "No notable move, price is well within its recent range.",
+    "text": "I’ll hold Bitcoin with you, Claudia. 🧡",
+    "url": "https://x.com/saylor/status/2136577695211303376"
+  },
+  {
+    "id": "x-1798234923225-l501qn",
+    "source": "x",
+    "ts": "2026-12-25T21:42:03.225Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-25T21:33:00.000Z",
+    "reason": "Notable geopolitical tension between China and the US regarding chip laws.",
+    "text": "🇨🇳 WARNING: China says the new US chip law would cause \"massive disruption and chaos\" in global supply chains.",
+    "url": "https://x.com/BSCNews/status/2136575964431704099",
+    "images": [],
+    "video": null
   }
 ]
