@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798024351199-yo59r6",
-    "source": "x",
-    "ts": "2026-12-23T11:12:31.199Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-23T11:02:00.000Z",
-    "reason": "Mention of a significant security feature for a popular token.",
-    "text": "JUST IN: @injective says quantum-proof security for $INJ is \"on the near horizon\"",
-    "url": "https://x.com/BSCNews/status/2135692393005609390",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798025664940-xvl91u",
     "source": "x",
     "ts": "2026-12-23T11:34:24.940Z",
@@ -7729,5 +7713,18 @@
     "url": "https://x.com/BSCNews/status/2136522371682992316",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798223518868-st8qw5",
+    "source": "x",
+    "ts": "2026-12-25T18:31:58.868Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-25T18:19:02.000Z",
+    "reason": "No notable move in the price or event described.",
+    "text": "@ValentinMoshuk I read this first as “merkin” 🤭",
+    "url": "https://x.com/elonmusk/status/2136528437107929531"
   }
 ]
