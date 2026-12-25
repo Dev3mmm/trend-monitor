@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1797994966913-h48lok",
-    "source": "x",
-    "ts": "2026-12-23T03:02:46.913Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-23T03:01:00.000Z",
-    "reason": "On-chain data point showing significant loss for a significant protocol.",
-    "text": "🚨DATA: @0xPolygon has lost -$143.6M worth of RWAs in the past month (-39.2%).",
-    "url": "https://x.com/BSCNews/status/2135571345823985829",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1797994968472-5qk4f6",
     "source": "x",
     "ts": "2026-12-23T03:02:48.472Z",
@@ -7749,5 +7733,18 @@
     "url": "https://x.com/BSCNews/status/2136415658007044193",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798197714535-3rtr4l",
+    "source": "x",
+    "ts": "2026-12-25T11:21:54.535Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-25T11:15:00.000Z",
+    "reason": "No notable move, price and product announcements are expected.",
+    "text": "🚨Some HUGE Products Coming to The Pi Network Ecosystem.\n\nAnnounced by the @PiCoreTeam during its recent ecosystem summit, the $PI community is expecting to receive both DEXs/AMMs and token launchpads in 2027.\n\nNo firm launch date has been announced, but when live the platforms",
+    "url": "https://x.com/BSCNews/status/2136420441946493182"
   }
 ]
