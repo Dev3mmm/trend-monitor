@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797998557314-xryn4y",
-    "source": "x",
-    "ts": "2026-12-23T04:02:37.314Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T04:01:00.000Z",
-    "reason": "New use of a token/stablecoin from a notable institution.",
-    "text": "🚨TODAY: Vietnamese investment giant, Sovico Group, is exploring tokenisation on @Solana $SOL.",
-    "url": "https://x.com/BSCNews/status/2135586444576006428",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797998561234-iue7bc",
-    "source": "x",
-    "ts": "2026-12-23T04:02:41.234Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T04:00:59.000Z",
-    "reason": "No notable move or specific event.",
-    "text": "🔥 LATEST: Elon Musk says Neuralink's sight-restoring Blindsight implant is ready for its first human patient, pending FDA approval.",
-    "url": "https://x.com/Cointelegraph/status/2135586440767513052"
-  },
-  {
     "id": "x-1797998564413-df24qe",
     "source": "x",
     "ts": "2026-12-23T04:02:44.413Z",
@@ -7745,5 +7716,40 @@
     "reason": "No notable crypto-related event or use of crypto technology.",
     "text": "🚨 BREAKING: Finland says it shot down what was very likely a Russian cruise missile.\n\nIt was carrying explosives. The president says there's no sign it was aimed at Finland.",
     "url": "https://x.com/BSCNews/status/2136433619585429679"
+  },
+  {
+    "id": "x-1798201317845-dx8t1u",
+    "source": "x",
+    "ts": "2026-12-25T12:21:57.845Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-25T12:21:02.000Z",
+    "reason": "An alarming withdrawal suggests potential cyber attack or insider manipulation.",
+    "text": "🚨ALERT: An $80 MILLION withdrawal from Coinbase raises suspicions of ANOTHER potential bank or corporate hack.\n\nPer on-chain analyst MLM Onchain, a single wallet withdrew mostly USDC and some cbBTC before swapping the funds for:\n\n- 38,000 ETH worth $61M\n- 18.7 million DAI",
+    "url": "https://x.com/coinbureau/status/2136437059263025552",
+    "images": [
+      "https://pbs.twimg.com/media/HaYl8yXawAA7dH6.jpg",
+      "https://pbs.twimg.com/media/HaYl-CAbAAApMvF.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798201322476-y5hhvd",
+    "source": "x",
+    "ts": "2026-12-25T12:22:02.476Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-25T12:21:00.000Z",
+    "reason": "No additional information provided to verify a significant move or event.",
+    "text": "🔥 $ASTER token burns could be about to go parabolic through @Aster_DEX's new proposal.\n\nHere's what we know:",
+    "url": "https://x.com/BSCNews/status/2136437049104162888",
+    "images": [],
+    "video": null
   }
 ]
