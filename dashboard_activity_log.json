@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798009333628-xk7o7x",
-    "source": "x",
-    "ts": "2026-12-23T07:02:13.628Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T07:01:09.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "🚨 NOW: Anthropic has too many AI agents at work for humans to fully monitor, independent evaluator METR warns, per Bloomberg.",
-    "url": "https://x.com/Cointelegraph/status/2135631780304589198"
-  },
-  {
-    "id": "x-1798009338251-yj163t",
-    "source": "x",
-    "ts": "2026-12-23T07:02:18.251Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-23T06:53:00.000Z",
-    "reason": "Specific institutional information about XRP's market position.",
-    "text": "LATEST: @Ripple's $XRP Ledger is now the 5th largest blockchain by total RWAs.",
-    "url": "https://x.com/BSCNews/status/2135629729302462938",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798009936635-z95kjj",
     "source": "x",
     "ts": "2026-12-23T07:12:16.635Z",
@@ -7752,5 +7723,42 @@
     "reason": "Generic holiday message without specific content.",
     "text": "Merry Christmas from Strategy",
     "url": "https://x.com/saylor/status/2136465197770367317"
+  },
+  {
+    "id": "x-1798209163987-9z8ymv",
+    "source": "x",
+    "ts": "2026-12-25T14:32:43.987Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-25T14:31:00.000Z",
+    "reason": "Specific institutional action on monitored tokens.",
+    "text": "BEARISH: Binance Now Monitoring These Tokens...\n\n@Binance has announced the extension of its monitoring tag to cover several tokens:\n\n- @bouncebit $BB \n- @LFJ_gg $JOE \n- @MANTRA_Chain \n- @Ravencoin \n- SAGA\n- @XertraPlatform $STRAX \n- @tensor_hq \n- @WAX_io $WAXP",
+    "url": "https://x.com/BSCNews/status/2136469765094797612",
+    "images": [
+      "https://pbs.twimg.com/media/HaS8Jh0WQAE2_An.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798209168200-y4ekho",
+    "source": "x",
+    "ts": "2026-12-25T14:32:48.200Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-25T14:23:20.000Z",
+    "reason": "China's response to US chip export control bill indicates geopolitical tensions in tech sector.",
+    "text": "🚨JUST IN: China vows “resolute countermeasures” if a new US chip export control bill becomes law, warning of massive disruption to global supply chains.\n\nBeijing has urged Trump NOT to sign the bill, just a day after he said he would.\n\nThe legislation would further restrict",
+    "url": "https://x.com/coinbureau/status/2136467834700218869",
+    "images": [
+      "https://pbs.twimg.com/media/HaZAO4laQAA6Ipr.jpg",
+      "https://pbs.twimg.com/media/HaZAlqdbcAAP0dE.png"
+    ],
+    "video": null
   }
 ]
