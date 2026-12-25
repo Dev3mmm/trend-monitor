@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798014195650-65ssds",
-    "source": "x",
-    "ts": "2026-12-23T08:23:15.650Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-23T08:05:00.000Z",
-    "reason": "Notified users of a significant IRS regulation change affecting crypto sales.",
-    "text": "🚨 BIG IMPACT: From January 1, US crypto users without a verified W-9 can have 24% of their sale proceeds withheld for the IRS, even if they sell at a loss.",
-    "url": "https://x.com/BSCNews/status/2135647849564229839",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798014736549-65ytld",
     "source": "x",
     "ts": "2026-12-23T08:32:16.549Z",
@@ -7754,5 +7738,23 @@
     "reason": "No notable move, price is not outside its recent range.",
     "text": "🚨 $PI is up 30% from its record low on December 4.",
     "url": "https://x.com/BSCNews/status/2136483102482702462"
+  },
+  {
+    "id": "x-1798213241072-yrjy4s",
+    "source": "x",
+    "ts": "2026-12-25T15:40:41.072Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-25T15:37:00.000Z",
+    "reason": "Significant on-chain data point with actual token destruction.",
+    "text": "Polygon Burns 86 MILLION POL Tokens.\n\n@0xPolygon's latest community burn has removed 85.93 million POL tokens from supply forever.\n\nAt time of writing, those tokens have a market value of nearly $5 million.",
+    "url": "https://x.com/BSCNews/status/2136486374253408573",
+    "images": [
+      "https://pbs.twimg.com/media/HaS8O_8XIAA0NrI.jpg"
+    ],
+    "video": null
   }
 ]
