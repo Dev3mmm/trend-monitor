@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798009936635-z95kjj",
-    "source": "x",
-    "ts": "2026-12-23T07:12:16.635Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-23T07:05:00.000Z",
-    "reason": "No notable crypto-related event.",
-    "text": "🇬🇧 HACK: Hackers took the records of 8.5 MILLION people from the UK tax office HMRC in 2023, and those people were never told.",
-    "url": "https://x.com/BSCNews/status/2135632749629473239"
-  },
-  {
     "id": "x-1798010533816-jsiuey",
     "source": "x",
     "ts": "2026-12-23T07:22:13.816Z",
@@ -7760,5 +7747,26 @@
       "https://pbs.twimg.com/media/HaZAlqdbcAAP0dE.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798209726819-bz1nnv",
+    "source": "x",
+    "ts": "2026-12-25T14:42:06.819Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-25T14:30:00.000Z",
+    "reason": "No notable move in ETH price within recent range.",
+    "text": "Are quantum fears slowing banks' Bitcoin plans?\n\n@SALTLending CEO @Shawn_OwenJ on why he doesn't think so:\n\n\"If you're a bank and you've gone that far, you're probably not going to change gears because of this scare.\"\n\n\"It's actually been way more of the fear around banking in",
+    "url": "https://x.com/BitcoinMagazine/status/2136470188878967248",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2135760352449318913/vid/avc1/1280x720/DqVOFfSWxIn3ZqvH.mp4?tag=29",
+      "duration": 151,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135760352449318913/img/dCjYqEHIF6j_-nxl.jpg"
+    }
   }
 ]
