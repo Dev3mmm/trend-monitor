@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798015940334-s2e6gt",
-    "source": "x",
-    "ts": "2026-12-23T08:52:20.334Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T08:51:00.000Z",
-    "reason": "Unusually large withdrawal amount for BTC.",
-    "text": "🚨BREAKING: 6,666 $BTC worth $317 MILLION withdrawn from @Gemini exchange.",
-    "url": "https://x.com/BSCNews/status/2135659425067069523",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798015943081-vwqw9u",
-    "source": "x",
-    "ts": "2026-12-23T08:52:23.081Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-23T08:49:15.000Z",
-    "reason": "Vague opinion with no factual claim",
-    "text": "AI is moving faster than anyone can keep up with.\n\nWe asked the people building it, funding it, and betting on it: what happens next?\n\nAI State. Coming 2027.",
-    "url": "https://x.com/Cointelegraph/status/2135658987077165212"
-  },
-  {
     "id": "x-1798016527977-kdfpcf",
     "source": "x",
     "ts": "2026-12-23T09:02:07.977Z",
@@ -7754,5 +7725,31 @@
     "url": "https://x.com/BSCNews/status/2136490903896477949",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798215132400-je2zvp",
+    "source": "x",
+    "ts": "2026-12-25T16:12:12.400Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-25T16:07:15.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+    "url": "https://x.com/DecryptMedia/status/2136493989717020727"
+  },
+  {
+    "id": "x-1798215134232-nqogb1",
+    "source": "x",
+    "ts": "2026-12-25T16:12:14.232Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-25T16:03:23.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Imagine playing chess against someone who can move every piece at once.\n\n@FireblocksHQ CEO Michael Shaulov tells @itsciaranlyons how swarms of AI agents can execute thousands of commands to find a way into a system.\n\n#TRADESECRETS",
+    "url": "https://x.com/Cointelegraph/status/2136493016734896351"
   }
 ]
