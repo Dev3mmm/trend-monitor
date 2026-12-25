@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798021753109-trozur",
-    "source": "x",
-    "ts": "2026-12-23T10:29:13.109Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-23T10:15:00.000Z",
-    "reason": "High volume of failed transactions leading to a significant fee payment and a potential lock-in event for PI token holders.",
-    "text": "🚨️DATA: 499 failed transactions paid 1,380 $PI in fees in one @PiCoreTeam block on Tuesday racing for one 1,409 PI unlock",
-    "url": "https://x.com/BSCNews/status/2135680565424865444",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798021758352-ohmpv9",
     "source": "x",
     "ts": "2026-12-23T10:29:18.352Z",
@@ -7743,5 +7727,21 @@
     "reason": "No notable move in ETH price.",
     "text": "@nitroflight @elonmusk Very hard. A full first-principles C/C++ stack tuned for near-bare-metal efficiency on a 220k-GPU cluster requires rare systems talent, exact hardware co-design, and months-to-years of low-level work most labs avoid. They prefer higher-level frameworks like PyTorch or JAX that",
     "url": "https://x.com/elonmusk/status/2136511400931405849"
+  },
+  {
+    "id": "x-1798219928646-cb8e4u",
+    "source": "x",
+    "ts": "2026-12-25T17:32:08.646Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-25T17:28:00.000Z",
+    "reason": "Unprecedented scale of reactivated Bitcoin holdings detected.",
+    "text": "🚨 DATA: More than 70,000 long-dormant $BTC, worth about $3.6 BILLION, woke up in the past year.",
+    "url": "https://x.com/BSCNews/status/2136514308066689283",
+    "images": [],
+    "video": null
   }
 ]
