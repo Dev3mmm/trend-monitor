@@ -1,420 +1,62 @@
 {
- "generated": "2026-12-25T14:54:48+00:00",
+ "generated": "2026-12-25T20:41:21+00:00",
  "note": "Candidates only. Cross-check in Reddit/LinkedIn/X (logged-in Chrome) and 2+ news/tracker sources before writing.",
- "news_clusters": [
-  {
-   "score": 27,
-   "outlets": [
-    "ABC News & Headlines – Australian Broadcasting Corporation",
-    "ABC7 Chicago",
-    "AgroLatam",
-    "BBC",
-    "Bar Harbor Story | Carrie Jones | Substack",
-    "Cape Cod Times",
-    "Electric Choice",
-    "Fox 28"
-   ],
-   "headline": "Harris County Power Outages — 400 Without Power - Electric Choice",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81cTB6eWxuSmhWX3JtSG93c3Y4V3prUWgzbnNqMTZLLTVGaklEQ2RnSWh1dmdkOGpaUVI4Qk5jUkM5YmM5dEZqbF9LQmlNc1dOMkVOZUVKdnJ2WXljUlBOcHI1N0s1WUtjN3U0?oc=5",
-   "pub": "Fri, 25 Dec 2026 06:59:40 GMT",
-   "keywords": [
-    "47000",
-    "across",
-    "adjust",
-    "alerts",
-    "away",
-    "batters",
-    "begins",
-    "brings"
-   ]
-  },
-  {
-   "score": 7,
-   "outlets": [
-    "Anadolu Ajansı",
-    "CASRAI",
-    "Coverager",
-    "Nation Thailand",
-    "SWI swissinfo.ch",
-    "The Korea Daily",
-    "shattered.io"
-   ],
-   "headline": "Swiss railway subsidiary hit by data breach affecting 31,000 customers - Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjZRLUY5UGRxU2NRUHZqRXVEMWJEU09qWGF6RWJEU3JJTWNrbVZ1M1JFV2NZODFyU2hpVDctTGNBSnlKdGJVRGZ0a2tneDZvaGpQS1NFQ2xvV19aZVlIWW5BT3hCcU1KYXhRY2hIajBKRG5HRnh3VHRDOTF6SkpWRTVSQk9xVm92cVY0NG1vd0ZHLUN1OUJUX1A5UkwxTUZoWUZOQTFNYVVQQQ?oc=5",
-   "pub": "Fri, 25 Dec 2026 11:44:54 GMT",
-   "keywords": [
-    "affecting",
-    "breach",
-    "customers",
-    "customs",
-    "data",
-    "discloses",
-    "erie",
-    "fujita"
-   ]
-  },
-  {
-   "score": 5,
-   "outlets": [
-    "DT Next",
-    "Gujarat Samachar",
-    "Howl.link",
-    "NDTV",
-    "The Daily Star"
-   ],
-   "headline": "13 of 14 cyberattack-hit institutions had servers down: Bangladesh Bank - The Daily Star",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTVpUWTFSakdzV1IyUWJKS3lKYWlzYnZzSEpjYTltSm4wY2JUUlNFd1JiUUY5SnhvNndtbDZrT3ZIY05ETEFMMjZDbVJKNG1FRnIyVDdXNTBfdUlEVFFEWW1FVk1TampOWktpS1dYM3RDWldKbFJ4UlcyaXBhY1pyM0EyNk9qNXliVGZhUFpMeGRfLV9lQU80SHR6a25adk9FMDVlMGx3d3pIMXlTVXFoR0N6TkFLUTJrRGc?oc=5",
-   "pub": "Fri, 25 Dec 2026 13:23:06 GMT",
-   "keywords": [
-    "attempted",
-    "bangladesh",
-    "bank",
-    "banking",
-    "cyberattack",
-    "digital",
-    "happening",
-    "india"
-   ]
-  },
-  {
-   "score": 4,
-   "outlets": [
-    "Al Arabiya English",
-    "CNN",
-    "The Mighty 790 KFGO",
-    "upday News"
-   ],
-   "headline": "Finland’s president says object shot down in Finland was a Russian cruise missile - The Mighty 790 KFGO",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNREVDOHJxYzR4Q29IS1ZMM255aWE1dVlfNGZCTFZNZ0oyUWoycUdxNDNvTEk1THJDWmstOXZDT1hHMWNSLXQyLTZVcnZUX2NrM3U0Q0FoYjNodDhzbThhTzdhLWtma2JDOThzV1M3c2VMaG1Za3ZvYkR5MTNIdnVoWXRmT2ljeGRrU0J3WVFvb0ZMNkV5Z1Ytd1N0dTM0ZWt3UDR5UFpvRlpjWHRjR2c?oc=5",
-   "pub": "Fri, 25 Dec 2026 11:31:43 GMT",
-   "keywords": [
-    "airspace",
-    "cruise",
-    "finland",
-    "likely",
-    "missile",
-    "object",
-    "over",
-    "president"
-   ]
-  },
-  {
-   "score": 4,
-   "outlets": [
-    "ForkLog",
-    "French Breaches",
-    "Incrypted",
-    "shattered.io"
-   ],
-   "headline": "The WalletConnect Team Reported a Leak of Users’ Personal Data - Incrypted",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcHZka29RWW9YUTZuR2VKMmFiM0xJRjJ3d3lJS0FqMFhHcnJLSlFmM1ZMekN0ZjY3Rk00RVBfR3FGbFgwUDFYX1ZhSlNmVTYxdWFGUTY1dktIbTBqQ1hnSzQ3WnpNQTZVaFV4WHBDWnJRSDd0NXlHUDJfd29RcXlXdGRpajBweTctSEhKaDd6bWk?oc=5",
-   "pub": "Fri, 25 Dec 2026 07:33:17 GMT",
-   "keywords": [
-    "breach",
-    "contamines",
-    "data",
-    "leak",
-    "montjoie",
-    "personal",
-    "reported",
-    "skiers"
-   ]
-  },
-  {
-   "score": 3,
-   "outlets": [
-    "News12 | Connecticut",
-    "News12 | Long Island",
-    "News12 | Westchester"
-   ],
-   "headline": "LIVE UPDATES: Downed trees, power lines and power outages across the Hudson Valley. Here's how your plans could change - News12 | Westchester",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOQ25pNmM4Yy0xTFM4dHVqMkNaMVRSVDJycmFVdVBDeU5fZkN4SkEwXzlEZHR0MXZ4SEZXS1ZPREFlUzRsUll6WVFTTzNOV3p0b2dNWDFNVXRsTU9odWFpWVpXN0xlNjdVRnFnYVkzWVNKaGttNHZ0aS1fdW5VWDkyN0ZLUVJoWmZETmF5b0JadzBvRTYxdWhiU19lSm0wbzBMMGdyZE5SM3VudjE5M1cyOG9RNUtnUzM5RUl1dF9SLW9kY1hIZUtzRG5wSzlUWFZLNGRkdzlCcWpybFQ3eGV6dXdqdHV4clhoeWcwVmJuMnlxQmRibGJKb1hnOUl4RHFsNGZIbUtmOEN5ekhmZjJsdV81VjBFZw?oc=5",
-   "pub": "Fri, 25 Dec 2026 10:27:58 GMT",
-   "keywords": [
-    "across",
-    "change",
-    "could",
-    "downed",
-    "here",
-    "hudson",
-    "lines",
-    "outages"
-   ]
-  },
-  {
-   "score": 3,
-   "outlets": [
-    "BigGo Finance",
-    "Bloomberg.com",
-    "Howl.link"
-   ],
-   "headline": "Bank of India Halts Fund Transfers After Suspected Data Breach - Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSVRCVUxyRG1hcGd2UWJMVXBYNENuLWlVWnJRd0VuWXhfakcwWlJqRmNUcVFWM09KWWxnMENJSVhia1VKX2dQc1lfSDN4ZlZsdVhLMUJOWF9vajFvZEdEdUZSWGs3LTNBTHhKanR3eDY4cWJqTmRHVGRQRGtVOTBtdjRYMmR1a0h4aEtjSVM5bFFKX2dhdWt4OHVRV1hLZTlFM2Rnc2lLR1lpOWdGdVFfZzNlSQ?oc=5",
-   "pub": "Fri, 25 Dec 2026 03:43:00 GMT",
-   "keywords": [
-    "across",
-    "attempted",
-    "bank",
-    "breach",
-    "cyber",
-    "cyberattack",
-    "data",
-    "fund"
-   ]
-  },
-  {
-   "score": 3,
-   "outlets": [
-    "36Kr",
-    "CEO Economy",
-    "shattered.io"
-   ],
-   "headline": "Japanese food maker Fujicco says breach exposed 2.43 million customer data records - CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV29hN2M0VzJvZXBIdkZoclY2WHY0LVZJTHl5QnFGUV9IbEhYZjFFc203bUdGZERmWEZ4ZFlEN2VjdGRXR2F6ZVY4V2ZmVXhuTFJYbEE3a250UmkxVVN2a3hwZDJKdmNlckFJdVo4Nk1QQU9Pc05xYkxnUXdQU1YybUVITk9VSk5OY2xrem1ROE1pZDBaREdOQnpaWG9pRTJoUVE?oc=5",
-   "pub": "Fri, 25 Dec 2026 14:32:14 GMT",
-   "keywords": [
-    "1password",
-    "breach",
-    "cloned",
-    "cloud",
-    "code",
-    "company",
-    "computers",
-    "customer"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Superpower Daily",
-    "WESH"
-   ],
-   "headline": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says - WESH",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVY5Nnh2Z29jaGVzdXRFaHVGRnJBbmtWcTFsTjNkdllPanRPNmF2S2JJU1NIWHFCT3VyQXE0SVc3c1VBdXdHdEptNXNEVGRFZkZKZTV1Q2tKLU4wdnR1LW9OTnJkNlNSOEhfZ0gwUWdkWGxNU052U255RHdaVFRwN1J2VFRfMFdvTzNnT214MVRGWUE?oc=5",
-   "pub": "Fri, 25 Dec 2026 04:30:00 GMT",
-   "keywords": [
-    "against",
-    "enabled",
-    "fighting",
-    "hacking",
-    "health",
-    "hospital",
-    "orlando",
-    "protecting"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "The CSR Journal",
-    "Yahoo Finance"
-   ],
-   "headline": "Indian Banks Are Under Attack. Who Pays for the Stolen Money? - Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWlQxVlJqNWhuOUdRclU2MUhBS1JWb252c3hpMENhRV9TVVcwNDJUdXdnZjBESTNFcEhVeWI2eHY2eG42VHdJVUNYR0JBbkYtdzF2eFJZYVZuTS1BOWVxSkhrMXdmUzNMbTJ0WHhlMmZ2RHZySDN5R1V1MjJTcjZndk9tT2w2OUtlQWdtUXdVVmJJdmVVeUliSGJmSQ?oc=5",
-   "pub": "Fri, 25 Dec 2026 10:25:21 GMT",
-   "keywords": [
-    "attack",
-    "banks",
-    "cyberattacks",
-    "december",
-    "disrupt",
-    "indian",
-    "money",
-    "pays"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "OnlineKhabar English News",
-    "myRepublica"
-   ],
-   "headline": "NEA gives service providers 30 days to clean up wires on poles - OnlineKhabar English News",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBhbkNoOHJ5aFZWWnlxZkdzSTNZTVBWcHNQUVV3ZHhpMlhfQU5RWldWa3hodEJCMHZLTGVCVWhxS1ZXTXJSbWpMcnI2SWhKNHdZUTFocDFyaVlxbDhSS1BSYmNoTVd1MjB2VGFTV3RXUWdsUFBxMklkVEdGM1hSUQ?oc=5",
-   "pub": "Fri, 25 Dec 2026 09:01:00 GMT",
-   "keywords": [
-    "cables",
-    "clean",
-    "days",
-    "gives",
-    "manage",
-    "overhead",
-    "poles",
-    "providers"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "12News",
-    "AOL.com"
-   ],
-   "headline": "Bitcoin Is Down for 2026. Is It a Buy for 2027? - AOL.com",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5NXhwR21sQ041MHdfdU9oOTFHVjZqODVYUXA5U250RW5tMDR6dzg0VVpNOVVCTWd0UG1Wa3pLaGdCRnNzanhxY0FfVjBEamRiWXhhYzlhcHNSbENRNjJzQ1U1LUJKaUgwV05HTVJxQUJDcDVicEptR3J3?oc=5",
-   "pub": "Fri, 25 Dec 2026 13:28:02 GMT",
-   "keywords": [
-    "2026",
-    "2027",
-    "anticipated",
-    "best",
-    "bitcoin",
-    "books",
-    "breaking",
-    "most"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "most.ks.ua",
-    "Головне в Україні"
-   ],
-   "headline": "Trolleybus service in Kherson suspended due to power outage - most.ks.ua",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmNhMm9nNF9Lc3RzVDFHdXhadnZxcy1fMnY4WW0wX2lrdGlibnk0UkMtQVM4a0lwSXJRNUZNNjF3ckF2LVByLWFMOUVLUXlDbjV2anpKMDc3TDZJcDJZUzdUbDNJTXlnN0NwblBUM2g5TTFuc2h3a20za25ZcDdqVmpMc2xFWlJGMEhYeFM4U2g3UQ?oc=5",
-   "pub": "Fri, 25 Dec 2026 08:39:38 GMT",
-   "keywords": [
-    "attack",
-    "electricity",
-    "happening",
-    "kherson",
-    "kyiv",
-    "power",
-    "remain",
-    "schedules"
-   ]
-  }
- ],
+ "news_clusters": [],
  "google_trends_flagged": [
   {
-   "geo": "US",
-   "term": "nyc flooding",
-   "traffic": "500000+",
-   "news": [
-    [
-     "Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide",
-     "CNN"
-    ],
-    [
-     "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-     "BBC"
-    ],
-    [
-     "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
-     "Gothamist"
-    ]
-   ]
-  },
-  {
-   "geo": "US",
-   "term": "nfl playoff standings week 16",
+   "geo": "KE",
+   "term": "israel",
    "traffic": "500+",
    "news": [
     [
-     "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
-     "NFL.com"
-    ],
-    [
-     "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-     "NBC Sports"
-    ],
-    [
-     "Week 16 NFL playoff scenarios: Broncos can lock down AFC West, Giants can clinch NFC East",
-     "Yahoo Sports"
-    ]
-   ]
-  },
-  {
-   "geo": "US",
-   "term": "nocturne episode 10",
-   "traffic": "200+",
-   "news": [
-    [
-     "‘Nocturne’ Season 2 release date info, ‘Lazarus’ book summary, and more",
-     "Decider"
-    ],
-    [
-     "Nocturne’s fascination with its villain shoots the season finale in the foot",
-     "A.V. Club"
-    ],
-    [
-     "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
-     "IndieWire"
-    ]
-   ]
-  },
-  {
-   "geo": "KE",
-   "term": "iraq",
-   "traffic": "200+",
-   "news": [
-    [
-     "Explosions rock former Kataib Hezbollah stronghold in Iraq",
+     "Israel finds its military most likely killed captive soldier in Gaza",
      "Al Jazeera"
     ],
     [
-     "U.S. forces launch strike in Iraq against Iranian-backed militia, official says",
-     "The Washington Post"
+     "IDF: Tamir Nimrodi was abducted alive on Oct. 7, killed 2 days later in Israeli strike",
+     "The Times of Israel"
     ],
     [
-     "Iraqi Intelligence Document Rules Out Airstrike on Two Vehicles in Jurf Al-Sakhar",
-     "ASHARQ AL-AWSAT English"
-    ]
-   ]
-  },
-  {
-   "geo": "KE",
-   "term": "kenya national highways authority",
-   "traffic": "500+",
-   "news": [
-    [
-     "KeNHA announces eight-hour traffic disruption on Kisumu-Kakamega Highway",
-     "The Star, Kenya"
-    ],
-    [
-     "KeNHA sets eight-hour Vihiga traffic disruption for December 30",
-     "5050 Markets Kenya"
-    ],
-    [
-     "KeNHA announces temporary traffic disruptions along Kisumu-Kakamega highway",
-     "KBC Digital"
+     "Israeli army investigation finds captive soldier likely killed by Israeli airstrike in Gaza",
+     "Middle East Monitor"
     ]
    ]
   },
   {
    "geo": "NG",
-   "term": "iraq",
+   "term": "eden hazard",
    "traffic": "1000+",
    "news": [
     [
-     "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-     "Al Jazeera"
+     "Hazard: \"In pure footballing terms, I had nothing to envy Cristiano for\"",
+     "BeSoccer Livescore"
     ],
     [
-     "U.S. forces launch strike in Iraq against Iranian-backed militia, official says",
-     "The Washington Post"
+     "Hazard on sitting at a table with Messi and Cristiano: Yes, to serve them food and drinks",
+     "Goal.com"
     ],
     [
-     "Five killed in Iraq attack, drones target Kuwait, tankers struck off Oman",
-     "The Jerusalem Post"
+     "'I could do what Ronaldo did' — Hazard doubles down on claim",
+     "Pulse Nigeria"
     ]
    ]
   },
   {
    "geo": "AU",
-   "term": "qantas christmas flight cancellations",
-   "traffic": "1000+",
+   "term": "pj 2.1 covid variant australia",
+   "traffic": "100+",
    "news": [
     [
-     "At least 50 Qantas domestic flights cancelled on Christmas Eve",
-     "ABC News & Headlines – Australian Broadcasting Corporation"
+     "Covid cases surge in lead-up to Christmas as new variant spreads in Australia",
+     "The Guardian"
     ],
     [
-     "Christmas plans in chaos as more flights axed",
-     "News.com.au"
+     "Sydney’s Christmas COVID surge driven by new variant",
+     "SMH.com.au"
     ],
     [
-     "Travellers disrupted as more Qantas flights axed amid pilots’ strike",
-     "The Australian"
+     "COVID crashes Christmas as experts warn of summer wave",
+     "The Age"
     ]
    ]
   }
@@ -443,19 +85,19 @@
    "desc": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
-     "impact": "minor",
-     "status": "investigating"
-    },
-    {
-     "name": "SMS Delivery Delays from Twilio to Mobile Oman",
+     "name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
      "impact": "minor",
      "status": "identified"
     },
     {
      "name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
      "impact": "minor",
-     "status": "investigating"
+     "status": "identified"
+    },
+    {
+     "name": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+     "impact": "minor",
+     "status": "monitoring"
     },
     {
      "name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
@@ -477,19 +119,6 @@
    ]
   }
  ],
- "hackernews": [
-  {
-   "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-   "points": 294,
-   "comments": 365,
-   "id": "51048515"
-  },
-  {
-   "title": "KFC Japan breach exposes up to 17.45M app accounts",
-   "points": 79,
-   "comments": 27,
-   "id": "51048325"
-  }
- ],
+ "hackernews": [],
  "status_pages_checked": 12
 }
