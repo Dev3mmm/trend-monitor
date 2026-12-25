@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797991358456-bppjco",
-    "source": "x",
-    "ts": "2026-12-23T02:02:38.456Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 53,
-    "originTimestamp": "2026-12-23T01:09:43.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Loving the text option.  Bot A-team's working nicely. Upgraded to ultra yesterday 👏",
-    "url": "https://x.com/elonmusk/status/2135556152679379077"
-  },
-  {
-    "id": "x-1797991360790-wesirn",
-    "source": "x",
-    "ts": "2026-12-23T02:02:40.790Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-23T01:59:51.000Z",
-    "reason": "Specific security news impacting potentially millions of users.",
-    "text": "🚨 LATEST: Apple patches an iOS flaw that may have been used in a highly sophisticated attack on targeted iPhone users, per Reuters.",
-    "url": "https://x.com/Cointelegraph/status/2135555956809380124",
-    "images": [
-      "https://pbs.twimg.com/media/HaME0zvXUAAT5-g.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797991948389-81r4b6",
     "source": "x",
     "ts": "2026-12-23T02:12:28.389Z",
@@ -7748,6 +7717,38 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "🇪🇺 UPDATE: Every EU country had until December 24 to offer its people a digital ID wallet.\n\nThe EU's official list of certified wallets is still empty.",
     "url": "https://x.com/BSCNews/status/2136396028890972169",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798192301876-sqy8nu",
+    "source": "x",
+    "ts": "2026-12-25T09:51:41.876Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-25T09:51:00.000Z",
+    "reason": "SuiNetwork achieving a significant transaction speed ranking.",
+    "text": "SPEED: @SuiNetwork $SUI now the world's 5th fastest blockchain with a real weekly average of 138.9 tx/s.",
+    "url": "https://x.com/BSCNews/status/2136399300439494845",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798192304442-weivfb",
+    "source": "x",
+    "ts": "2026-12-25T09:51:44.442Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-25T09:46:40.000Z",
+    "reason": "Price is well outside the recent trading range, a genuine breakout even though the tweet doesn't say so explicitly.",
+    "text": "🚨NOW: $BTC breaks above $50,000",
+    "url": "https://x.com/BSCNews/status/2136398212638691334",
     "images": [],
     "video": null
   }
