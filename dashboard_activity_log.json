@@ -1,45 +1,5 @@
 [
   {
-    "id": "x-1797984144471-c9ehfo",
-    "source": "x",
-    "ts": "2026-12-23T00:02:24.471Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-23T00:00:03.000Z",
-    "reason": "No notable move; the tweet is a vague opinion without factual claim.",
-    "text": "Adam Back: We May See Satoshi’s Bitcoin Move in Our Lifetime\n\nOn December 17, 2026, Blockstream CEO Adam Back @adam3us said in an interview with Natalie Brunell @natbrunell that a significant number of early Bitcoin holdings have recently been moved to newer address formats,",
-    "url": "https://x.com/WuBlockchain/status/2135525806550012182",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2135288031779467264/vid/avc1/1280x720/xdfwiOI_MahtiiwV.mp4?tag=29",
-      "duration": 98,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135288031779467264/img/WeVL-gMXbauQbSSB.jpg"
-    }
-  },
-  {
-    "id": "x-1797984148988-juxfoe",
-    "source": "x",
-    "ts": "2026-12-23T00:02:28.988Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Bitcoin Magazine",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-22T23:56:07.000Z",
-    "reason": "Cryptocurrency security update impacting wallet access.",
-    "text": "NEW: Anthropic's Claude says cracking a Bitcoin wallet using the proposed post-quantum upgrade would be \"nearly as hard as brute force,\" even across 100 million keys 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2135524816883011732",
-    "images": [
-      "https://pbs.twimg.com/media/HaLof9gWgAAXDjJ.jpg",
-      "https://pbs.twimg.com/media/HaLof9kXIAAevN8.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797984771647-g1saxx",
     "source": "x",
     "ts": "2026-12-23T00:12:51.647Z",
@@ -7747,5 +7707,37 @@
     "reason": "No notable move in Ethereum price.",
     "text": "Fetch AI Launches MASSIVE London Campaign.\n\n@Fetch_ai has announced that its ASI:One tool is \"taking over London\", sharing photos of advertising billboards now live in the UK capital.\n\n$FET's adverts even extend to the London Underground, which handles roughly 23 million to 25",
     "url": "https://x.com/BSCNews/status/2136338147378106584"
+  },
+  {
+    "id": "x-1798178543904-g99htl",
+    "source": "x",
+    "ts": "2026-12-25T06:02:23.904Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-25T06:00:57.000Z",
+    "reason": "Specific institutional action with a notable financial package announcement.",
+    "text": "⚡️ NEW: Bitmine's Tom Lee stands by his $188M pay package, stressing it's mostly performance-based, as the company's stock sits 51% down this year.",
+    "url": "https://x.com/Cointelegraph/status/2136341406125838423",
+    "images": [
+      "https://pbs.twimg.com/media/HaXPLzXWIAAoHMB.jpg",
+      "https://pbs.twimg.com/media/HaXPL-vW8AAbq7W.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798178547567-nuu88f",
+    "source": "x",
+    "ts": "2026-12-25T06:02:27.567Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-25T06:00:04.000Z",
+    "reason": "Generic holiday message with no factual claim.",
+    "text": "Merry Christmas from Binance! 🎄💛\n\nWishing you and your loved ones a holiday filled with joy, love and warmth.",
+    "url": "https://x.com/binance/status/2136341185404805520"
   }
 ]
