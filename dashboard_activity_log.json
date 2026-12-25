@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1797976915035-c3uiq3",
-    "source": "x",
-    "ts": "2026-12-22T22:01:55.035Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T22:00:39.000Z",
-    "reason": "Price movement is significant enough to be news.",
-    "text": "🚨 LATEST: Bitcoin fell 25.2% over the past 30 days, underperforming every crypto sector tracked by Delphi Digital.",
-    "url": "https://x.com/Cointelegraph/status/2135495761617924371",
-    "images": [
-      "https://pbs.twimg.com/media/HaLOE6vWEAAoqap.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1797976918049-hg5coi",
     "source": "x",
     "ts": "2026-12-22T22:01:58.049Z",
@@ -7756,5 +7738,18 @@
     "url": "https://x.com/BSCNews/status/2136294358693605702",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798168320728-8gg6yo",
+    "source": "x",
+    "ts": "2026-12-25T03:12:00.728Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-25T03:08:00.000Z",
+    "reason": "No direct relation to cryptocurrencies.",
+    "text": "🇺🇸 UPDATE: The US is $471 BILLION away from hitting its $41.1 TRILLION debt limit.\n\nThe debt has grown by about $6.7 BILLION a day over the past year.",
+    "url": "https://x.com/BSCNews/status/2136297882214903963"
   }
 ]
