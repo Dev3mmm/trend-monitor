@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1797974601148-axc9fy",
-    "source": "x",
-    "ts": "2026-12-22T21:23:21.148Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 46,
-    "originTimestamp": "2026-12-22T20:36:35.000Z",
-    "reason": "No notable move or specific information provided.",
-    "text": "How it started.   v/s   How it's going",
-    "url": "https://x.com/elonmusk/status/2135484220055175450"
-  },
-  {
-    "id": "x-1797974604241-onyjmu",
-    "source": "x",
-    "ts": "2026-12-22T21:23:24.241Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 98,
-    "originTimestamp": "2026-12-22T19:44:58.000Z",
-    "reason": "Noise: generic anecdote without crypto content.",
-    "text": "My Uber driver in Texas asked me the other day where my accent was from. When I said South Africa, she asked if what President Trump said about farm murders was true.\n\nI said yes and told her about the horrific stories of what happens to our children. She was absolutely shocked",
-    "url": "https://x.com/elonmusk/status/2135484088970871197"
-  },
-  {
     "id": "x-1797974607088-c59m3u",
     "source": "x",
     "ts": "2026-12-22T21:23:27.088Z",
@@ -7729,6 +7703,41 @@
     "text": "🇯🇵 JAPAN: The Bank of Japan has tested a tokenized version of its money on a blockchain with the country's biggest banks.\n\nThe tests used dummy money, and no launch date has been set.",
     "url": "https://x.com/BSCNews/status/2136276994765840761",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798164186735-u9n2pm",
+    "source": "x",
+    "ts": "2026-12-25T02:03:06.735Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-25T02:02:00.000Z",
+    "reason": "New EU regulation adding crypto compliance requirements.",
+    "text": "🇪🇺LATEST: The EU’s new Anti-Money Laundering Regulation takes effect in July 2027, adding crypto compliance requirements on top of MiCA.",
+    "url": "https://x.com/BSCNews/status/2136281273224028273",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798164189644-am22op",
+    "source": "x",
+    "ts": "2026-12-25T02:03:09.644Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-25T02:00:52.000Z",
+    "reason": "Notable increase in TRON accounts.",
+    "text": "🔥 UPDATE: TRON surpasses 422 million total accounts, adding 1 million in a week, says Justin Sun.",
+    "url": "https://x.com/Cointelegraph/status/2136280988275605740",
+    "images": [
+      "https://pbs.twimg.com/media/HaWYO-jXAAAxCQP.jpg",
+      "https://pbs.twimg.com/media/HaWYPMIXEAAedtd.jpg"
+    ],
     "video": null
   }
 ]
