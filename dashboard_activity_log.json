@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1797978737714-sifmtr",
-    "source": "x",
-    "ts": "2026-12-22T22:32:17.714Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-22T22:31:00.000Z",
-    "reason": "Price outside the recent range, potential significant move.",
-    "text": "🚀 BIG DAY: $BTC is up 8.7% today to $48,900, on track for its best day since February.",
-    "url": "https://x.com/BSCNews/status/2135503397138907641",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1797978739467-442vny",
-    "source": "x",
-    "ts": "2026-12-22T22:32:19.467Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-22T22:25:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "REPORT: $PI Network in 2026.\n\nCatch up on the biggest and most important updates from @PiCoreTeam this year:",
-    "url": "https://x.com/BSCNews/status/2135501887176675405"
-  },
-  {
     "id": "x-1797978741301-79xf8v",
     "source": "x",
     "ts": "2026-12-22T22:32:21.301Z",
@@ -7747,5 +7718,42 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "The @Hedera team wants to go fully post-quantum as soon as next year.\n\nHere's what we know so far:",
     "url": "https://x.com/BSCNews/status/2136305431815569478"
+  },
+  {
+    "id": "x-1798171627337-nd2t3r",
+    "source": "x",
+    "ts": "2026-12-25T04:07:07.337Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-25T04:00:00.000Z",
+    "reason": "Coinbase launches prediction markets for AI, allowing users to trade on real-world outcomes.",
+    "text": "🔥 NEW: Coinbase launches prediction markets for AI agents, so users can set up a bot to trade on real-world outcomes.",
+    "url": "https://x.com/Cointelegraph/status/2136310968158490709",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2136208695721689088/vid/avc1/720x720/QBXj7vIbajIebihH.mp4?tag=29",
+      "duration": 32,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136208695721689088/img/_jhRiA64DI-B6XoQ.jpg"
+    }
+  },
+  {
+    "id": "x-1798171629440-yjfczf",
+    "source": "x",
+    "ts": "2026-12-25T04:07:09.440Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-25T03:58:00.000Z",
+    "reason": "Notable on-chain data point with specific validator count increase.",
+    "text": "ONCHAIN: @Algorand's validator count rises to 1,581. Fourth highest in the industry.",
+    "url": "https://x.com/BSCNews/status/2136310464921653330",
+    "images": [],
+    "video": null
   }
 ]
