@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1797996491065-vescc9",
-    "source": "x",
-    "ts": "2026-12-23T03:28:11.065Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-23T03:25:00.000Z",
-    "reason": "Sui Network achieved a new block time record of 62 milliseconds.",
-    "text": "⚡️SPEED: Sui Network Sets New Block Time Record\n\n@SuiNetwork reached a block time of jut 62 milliseconds at the weekend - The fastest ever per @chainspect_app data.\n\nBeyond this, $SUI has maintained a block time of under 100ms for 205 days straight...",
-    "url": "https://x.com/BSCNews/status/2135577384703373432",
-    "images": [
-      "https://pbs.twimg.com/media/HaJSK1NXAAAgC_i.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1797997503188-xz50ja",
-    "source": "x",
-    "ts": "2026-12-23T03:45:03.188Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-23T03:40:47.000Z",
-    "reason": "No notable move, price is well within the recent trading range.",
-    "text": "BREAKING: Elon Musk questions whether humans are still fully in control of AI at Anthropic.\n\nMusk reacted after a researcher revealed how Anthropic researchers are increasingly handing work over to massive teams of autonomous AI agents.\n\nAccording to the evaluator, hundreds of",
-    "url": "https://x.com/coinbureau/status/2135581358751887744"
-  },
-  {
     "id": "x-1797997928143-tdm872",
     "source": "x",
     "ts": "2026-12-23T03:52:08.143Z",
@@ -7742,6 +7711,41 @@
     "reason": "Hack highlights increasing cyber threats to financial institutions.",
     "text": "🇬🇧 ALERT: Hackers stole customer data from Fidelity International, one of the UK's big investment platforms.\n\nIt's the latest British investment firm hit this month, after Hargreaves Lansdown and AJ Bell.",
     "url": "https://x.com/BSCNews/status/2136428492740763803",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798200115096-5genau",
+    "source": "x",
+    "ts": "2026-12-25T12:01:55.096Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-25T12:01:08.000Z",
+    "reason": "Notable regulatory move involving major financial institutions and cryptocurrencies.",
+    "text": "🇮🇪 NEW: Ireland appoints executives from Ripple, BlackRock and Kraken to a 15-member panel advising the government on crypto and tokenization.",
+    "url": "https://x.com/Cointelegraph/status/2136432052039770198",
+    "images": [
+      "https://pbs.twimg.com/media/HaYhn6HWsAAB9xm.jpg",
+      "https://pbs.twimg.com/media/HaYhoNWWoAAy5El.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798200116863-ri6bpt",
+    "source": "x",
+    "ts": "2026-12-25T12:01:56.863Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-25T12:01:00.000Z",
+    "reason": "Notable advancement in quantum cryptography technology.",
+    "text": "QUANTUM: @SeiNetwork tests post-quantum signatures across 40 validators, maintaining up to 265K TPS.",
+    "url": "https://x.com/BSCNews/status/2136432017067618609",
     "images": [],
     "video": null
   }
