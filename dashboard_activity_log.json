@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1798004561794-q9ruqi",
-    "source": "x",
-    "ts": "2026-12-23T05:42:41.794Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-23T05:36:00.000Z",
-    "reason": "This is massive. If those rules had gone into effect, it would have had significant tax implications for crypto users.",
-    "text": "France Kills Controversial Crypto Tax Laws.\n\nFrance's Parliament has dropped three of its most controversial crypto tax plans in its amended 2027 budget.\n\n- Stablecoin Swap Tax.\n- Tax on unrealised gains.\n- Self-custody reporting.\n\nThis is massive. If those rules had gone",
-    "url": "https://x.com/BSCNews/status/2135610351622222226",
-    "images": [
-      "https://pbs.twimg.com/media/HaJSSjoWwAEFLe8.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798005154092-qlvpte",
-    "source": "x",
-    "ts": "2026-12-23T05:52:34.092Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-23T05:52:00.000Z",
-    "reason": "Cardano's perps trading goes live on EVEDEX, a notable institutional move.",
-    "text": "LATEST: @Cardano $ADA perps trading goes live on @EVEDEX.",
-    "url": "https://x.com/BSCNews/status/2135614378057871381",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798005757057-yffj4b",
     "source": "x",
     "ts": "2026-12-23T06:02:37.057Z",
@@ -7741,6 +7707,40 @@
     "images": [
       "https://pbs.twimg.com/media/HaS8EsIWoAAuTh0.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798206124213-75t8wr",
+    "source": "x",
+    "ts": "2026-12-25T13:42:04.213Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "PeckShieldAlert",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-25T13:36:07.000Z",
+    "reason": "Exploit involving wallet theft and large scale token swaps.",
+    "text": "#PeckShieldAlert A wallet withdrew ~$80 million from @coinbase over the past few hours, mostly in USDC with a small amount of cbBTC, then swapped the funds for 38,191.9 $ETH ($61 million) and 18.7 million $DAI, which are now sitting in intermediate addresses.",
+    "url": "https://x.com/PeckShieldAlert/status/2136455952996143234",
+    "images": [
+      "https://pbs.twimg.com/media/HaY3VjGaYAAAmon.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798206127133-0vst3r",
+    "source": "x",
+    "ts": "2026-12-25T13:42:07.133Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-25T13:34:42.000Z",
+    "reason": "Coinbase confirms a platform bug theft without affecting customer funds.",
+    "text": "🚨 BREAKING: Coinbase (@coinbase) confirms company cash was stolen through a bug in its platform, but says no customer funds were affected.",
+    "url": "https://x.com/BSCNews/status/2136455596471992381",
+    "images": [],
     "video": null
   }
 ]
