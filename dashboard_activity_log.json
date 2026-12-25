@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1797972150226-z8v4rr",
-    "source": "x",
-    "ts": "2026-12-22T20:42:30.226Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 45,
-    "originTimestamp": "2026-12-22T19:57:05.000Z",
-    "reason": "Generic vague opinion without factual claim.",
-    "text": "One small catch for mankind",
-    "url": "https://x.com/elonmusk/status/2135474323435446652"
-  },
-  {
     "id": "x-1797972153009-goqh8f",
     "source": "x",
     "ts": "2026-12-22T20:42:33.009Z",
@@ -7721,5 +7708,23 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "Raoul Pal says Bitcoin's share of the crypto market will fall over the next decade.\n\nHis reason: $BTC is a share of global savings, and that has a ceiling.",
     "url": "https://x.com/BSCNews/status/2136252583765299645"
+  },
+  {
+    "id": "x-1798158180574-g9bogq",
+    "source": "x",
+    "ts": "2026-12-25T00:23:00.574Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-25T00:21:00.000Z",
+    "reason": "Notable developer activity and ecosystem growth for ADA.",
+    "text": "More Than 1,000 Devs Building on $ADA. \n\nAccording to the @Cardano_CF, its recent DevX Hackathon saw more than 1,000 developers build over 330 different projects on the @Cardano L1. \n\n2026 has not always been easy for the $ADA ecosystem, but the announcement seems to show that",
+    "url": "https://x.com/BSCNews/status/2136255855536505335",
+    "images": [
+      "https://pbs.twimg.com/media/HaOGEJ-WsAAo3ZX.jpg"
+    ],
+    "video": null
   }
 ]
