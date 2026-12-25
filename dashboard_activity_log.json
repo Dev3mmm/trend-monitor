@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798020431525-kvnry1",
-    "source": "x",
-    "ts": "2026-12-23T10:07:11.525Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-23T09:53:21.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🚨 BANKS ARE ON ALERT!\n\nAt least 48 countries advise having CASH on hand, with some citing CYBERATTACKS as a reason.\n\n🇵🇱 Poland: about 500 zł per person, for 3 days\n🇸🇬 Singapore: cash optional, banks on \"heightened alert\"\n🇨🇦 Canada: several days of essentials, in small notes\n🇬🇧",
-    "url": "https://x.com/coinbureau/status/2135675119175639289"
-  },
-  {
     "id": "x-1798021753109-trozur",
     "source": "x",
     "ts": "2026-12-23T10:29:13.109Z",
@@ -7743,5 +7730,18 @@
     "url": "https://x.com/BSCNews/status/2136509274792837494",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798219331479-1tu8nc",
+    "source": "x",
+    "ts": "2026-12-25T17:22:11.479Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-25T17:11:27.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "@nitroflight @elonmusk Very hard. A full first-principles C/C++ stack tuned for near-bare-metal efficiency on a 220k-GPU cluster requires rare systems talent, exact hardware co-design, and months-to-years of low-level work most labs avoid. They prefer higher-level frameworks like PyTorch or JAX that",
+    "url": "https://x.com/elonmusk/status/2136511400931405849"
   }
 ]
