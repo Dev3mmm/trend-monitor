@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798002719297-gxj2s2",
-    "source": "x",
-    "ts": "2026-12-23T05:11:59.297Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-23T05:03:58.000Z",
-    "reason": "Uniswap founder's statement about trading volume is a notable use of a token/DEX data point.",
-    "text": "Hayden Adams: Uniswap Processed $690B in 2026 Spot Trading Volume, Second Only to Binance\n\nUniswap founder Hayden Adams released his 2026 year-in-review, stating that Uniswap recorded over $690 billion in annual trading volume, expanding its share of DEX volume across EVM chains",
-    "url": "https://x.com/WuBlockchain/status/2135602291688517849",
-    "images": [
-      "https://pbs.twimg.com/media/HaMugfuagAATVfi.jpg",
-      "https://pbs.twimg.com/media/HaMuhmKaIAAyGm6.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798003312431-98c5rk",
-    "source": "x",
-    "ts": "2026-12-23T05:21:52.431Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-23T05:12:00.000Z",
-    "reason": "No notable move, price is well inside the recent range.",
-    "text": "🚨LATEST: Michael @Saylor says it would take at least 20 BILLION years to threaten $BTC with classical computers.",
-    "url": "https://x.com/BSCNews/status/2135604311879290908"
-  },
-  {
     "id": "x-1798004561794-q9ruqi",
     "source": "x",
     "ts": "2026-12-23T05:42:41.794Z",
@@ -7738,5 +7706,41 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "Merry Christmas, and thank you for reading Decrypt this year. Here's to our biggest year yet in 2027. 🎄",
     "url": "https://x.com/DecryptMedia/status/2136447533451010413"
+  },
+  {
+    "id": "x-1798205520496-kk5foc",
+    "source": "x",
+    "ts": "2026-12-25T13:32:00.496Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-25T13:30:00.000Z",
+    "reason": "The tweet is a news alert, but the price move is not noteworthy given the recent range.",
+    "text": "🚨ALERT: Traders spend $13.7 MILLION on Sandisk ($SNDK) call options after shares plunged 53% since mid-September.\n\nNearly 10,000 contracts changed hands, compared with just 107 previously open.\n\nSandisk needs to climb 45% from $89 to $129 by July 2027 for buyers to break even at",
+    "url": "https://x.com/coinbureau/status/2136454415955472641",
+    "images": [
+      "https://pbs.twimg.com/media/HaYz63VasAApzZo.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798205523025-takbgb",
+    "source": "x",
+    "ts": "2026-12-25T13:32:03.025Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-25T13:26:00.000Z",
+    "reason": "Sberbank's entry into crypto trading is notable institutionally.",
+    "text": "🚨HUGE: Russia's Largest Bank Launches Crypto Trading\n\nRussian banking giant, Sberbank, has just opened up crypto trading to all its clients.\n\nIt has received 40,000+ applications to open crypto wallets and plans to launch trading for @Tether's $USDT.",
+    "url": "https://x.com/BSCNews/status/2136453406881378563",
+    "images": [
+      "https://pbs.twimg.com/media/HaS8EsIWoAAuTh0.jpg"
+    ],
+    "video": null
   }
 ]
