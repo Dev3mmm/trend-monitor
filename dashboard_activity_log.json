@@ -1,65 +1,5 @@
 [
   {
-    "id": "x-1798055520747-a3o0xd",
-    "source": "x",
-    "ts": "2026-12-23T19:52:00.747Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-23T19:47:25.000Z",
-    "reason": "No notable move or concrete action described.",
-    "text": "What would it cost to make Bitcoin quantum-resistant?\n\nAnthropic’s Claude estimates that Bitcoin could process 93.2% fewer payments per block if every transaction relied on one proposed quantum-resistant backup.",
-    "url": "https://x.com/BitcoinMagazine/status/2135824940842844454"
-  },
-  {
-    "id": "x-1798055523411-zwnc3e",
-    "source": "x",
-    "ts": "2026-12-23T19:52:03.411Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-23T19:45:00.000Z",
-    "reason": "Bitcoin whale transaction of significant size and impact.",
-    "text": "WHALE: Bitcoin miner Hut 8 (@Hut8Corp) has moved 1,623 $BTC ($73M) to trading firm FalconX (@falconxglobal).",
-    "url": "https://x.com/BSCNews/status/2135824009769992627",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798056168860-wx436n",
-    "source": "x",
-    "ts": "2026-12-23T20:02:48.861Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T20:01:10.000Z",
-    "reason": "Significant on-chain data point affecting Bitcoin's supply dynamics.",
-    "text": "🔥 INSIGHT: Bitcoin’s quantum-exposed supply share hits a record low as 1.8M BTC moves to addresses with hidden public keys in a month, per CryptoQuant.",
-    "url": "https://x.com/Cointelegraph/status/2135828080753012984",
-    "images": [
-      "https://pbs.twimg.com/media/HaP8UaDXYAI4nSl.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798056173355-2vsd46",
-    "source": "x",
-    "ts": "2026-12-23T20:02:53.355Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-23T20:00:15.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "NEW: 🇺🇸 U.S. Treasury Department bought back $6 billion in longer-term debt AGAIN yesterday 👀          \n\nBuy Bitcoin 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2135827847423930776"
-  },
-  {
     "id": "x-1798056181391-ci9ywu",
     "source": "x",
     "ts": "2026-12-23T20:03:01.391Z",
@@ -7657,5 +7597,62 @@
     "reason": "No notable move or specific event is described.",
     "text": "MARKETS: $BTC is back near $50,000, but the Crypto Fear &amp; Greed Index is still at 15, which means \"Extreme Fear.\"",
     "url": "https://x.com/BSCNews/status/2136745833710129570"
+  },
+  {
+    "id": "x-1798277510491-4pu7qz",
+    "source": "x",
+    "ts": "2026-12-26T09:31:50.491Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-26T09:30:49.000Z",
+    "reason": "Regulatory scrutiny and potential partnership implications.",
+    "text": "⚡ LATEST: Binance's Yi He is backing Coinbase after its Christmas exploit.\n\nShe says it will fix its bugs and calls Brian Armstrong \"a powerful CEO.\"",
+    "url": "https://x.com/Cointelegraph/status/2136756609237803077",
+    "images": [
+      "https://pbs.twimg.com/media/HadIz-DW4AAICJL.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798277514613-tp8rjd",
+    "source": "x",
+    "ts": "2026-12-26T09:31:54.613Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-26T09:30:01.000Z",
+    "reason": "No notable move in crypto prices or significant events related to crypto mentioned.",
+    "text": "🇺🇸 HUGE: Citi unveils its 2027 stock market PLAYBOOK.\n\nHere are Citi's TOP picks behind its 8,300 S&amp;P 500 target for 2027 year-end:\n\nChips:\n\n• Broadcom $AVGO.\n• Texas Instruments $TXN.\n• KLA $KLAC.\n• Synopsys $SNPS.\n• Entegris $ENTG.\n\nInternet:\n\n• Meta $META.\n• Amazon",
+    "url": "https://x.com/coinbureau/status/2136756408133759331"
+  },
+  {
+    "id": "x-1798277517716-gsye6n",
+    "source": "x",
+    "ts": "2026-12-26T09:31:57.716Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-26T09:24:36.000Z",
+    "reason": "No notable crypto-related information or move mentioned.",
+    "text": "SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model\n\nElon Musk shared a chart revealing how significantly SpaceX has improved power utilization across its main training runs\n\nEach rack has a rated power capacity of 136",
+    "url": "https://x.com/elonmusk/status/2136755607969599538"
+  },
+  {
+    "id": "x-1798277520404-6714x1",
+    "source": "x",
+    "ts": "2026-12-26T09:32:00.404Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 46,
+    "originTimestamp": "2026-12-26T08:45:12.000Z",
+    "reason": "No notable crypto-related news mentioned.",
+    "text": "Given that frontier labs will start taxing more heavily and gatekeeping their most frontier models, Elon doesn't have a choice but to have his own frontier internally in order to stay at the forefront of space exploration technologies and designs for robotics and cars.",
+    "url": "https://x.com/elonmusk/status/2136755329694306484"
   }
 ]
