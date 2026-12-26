@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798067595458-33bb6v",
-    "source": "x",
-    "ts": "2026-12-23T23:13:15.458Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 99,
-    "originTimestamp": "2026-12-23T21:33:50.000Z",
-    "reason": "No notable crypto-related news or move in the tweet.",
-    "text": "We’re excited to share that the first participant of the LINK Pivotal Study has received their Neuralink implant. \nWe look forward to working with more participants with ALS to explore how telepathic computer control can help restore independence in their daily lives.",
-    "url": "https://x.com/elonmusk/status/2135873835257995269"
-  },
-  {
-    "id": "x-1798068207894-56g2tr",
-    "source": "x",
-    "ts": "2026-12-23T23:23:27.894Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-23T23:20:00.000Z",
-    "reason": "No factual claim, speculative and without basis.",
-    "text": "🚨BULLISH: Whale Withdraws 416 BILLION $PEPE from Binance.\n\nA new whale wallet address just withdrew a staggering 416.29 billion @pepecoineth tokens from the @Binance exchange.\n\nThe tokens were worth nearly $1.7 million at time of transfer.",
-    "url": "https://x.com/BSCNews/status/2135878116564189512"
-  },
-  {
-    "id": "x-1798069348986-osy16r",
-    "source": "x",
-    "ts": "2026-12-23T23:42:28.986Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-23T23:40:00.000Z",
-    "reason": "Potential regulatory or security concerns related to Zcash token withdrawals.",
-    "text": "VOTE: Zcash teams want to freeze withdrawals from an older $ZEC privacy pool on January 12 over quantum fears. Holders are being told to move their coins before then.",
-    "url": "https://x.com/BSCNews/status/2135883149213348067",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798069902786-uhof2o",
     "source": "x",
     "ts": "2026-12-23T23:51:42.786Z",
@@ -7627,5 +7585,55 @@
     "reason": "No notable move, statement is vague and lacks specific details.",
     "text": "Every AI Tool You Need in 2027",
     "url": "https://x.com/DecryptMedia/status/2136841387282669636"
+  },
+  {
+    "id": "x-1798298540221-7yvzvc",
+    "source": "x",
+    "ts": "2026-12-26T15:22:20.221Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "CZ 🔶 BNB",
+    "ageMin": 58,
+    "originTimestamp": "2026-12-26T14:24:05.000Z",
+    "reason": "Noise: generic comment without real content.",
+    "text": "Bhutan is beautiful!",
+    "url": "https://x.com/cz_binance/status/2136843432811524466"
+  },
+  {
+    "id": "x-1798298544662-rqaa4w",
+    "source": "x",
+    "ts": "2026-12-26T15:22:24.662Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-26T15:15:00.000Z",
+    "reason": "Crypto executive comment does not constitute a concrete, verifiable event.",
+    "text": "🔥 CZ guarantees Bitcoin will be upgraded before quantum computers can crack it.\n\nIf quantum were going to crack Bitcoin next month, \"then this month, I can guarantee you, in the last four days of this month, we will upgrade it.\"",
+    "url": "https://x.com/coinbureau/status/2136843226208407799",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2136834573199958016/vid/avc1/1280x720/dPHIEy-cKam60Jpx.mp4?tag=29",
+      "duration": 19,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136834573199958016/img/XCHIo9gX3dCTEO0o.jpg"
+    }
+  },
+  {
+    "id": "x-1798298547708-nscttr",
+    "source": "x",
+    "ts": "2026-12-26T15:22:27.708Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-26T15:13:00.000Z",
+    "reason": "Significant institutional investment in Bitcoin ETFs.",
+    "text": "BULLISH: Investors put +$281.71M into spot $BTC ETFs on Christmas Eve.",
+    "url": "https://x.com/BSCNews/status/2136842722120208403",
+    "images": [],
+    "video": null
   }
 ]
