@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798092131365-qo5mcd",
-    "source": "x",
-    "ts": "2026-12-24T06:02:11.365Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-24T06:01:13.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Stacked with purpose",
-    "url": "https://x.com/binance/status/2135979086082199611"
-  },
-  {
     "id": "x-1798092135767-6h4y0s",
     "source": "x",
     "ts": "2026-12-24T06:02:15.767Z",
@@ -7618,6 +7605,24 @@
     "text": "🇯🇵 Yen stablecoin issuer JPYC has raised about $41 MILLION in a round led by Pegasus Tech Ventures.",
     "url": "https://x.com/BSCNews/status/2136926020947398764",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798318927927-8anhnu",
+    "source": "x",
+    "ts": "2026-12-26T21:02:07.927Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-26T20:59:00.000Z",
+    "reason": "Specific, verifiable institutional launch on a new blockchain.",
+    "text": "🇯🇵Japanese Financial Giant Launches Yen Stablecoin on Jan. 6\n\nJapan's SBI Holdings has just revealed that its trust-backed JPYSC stablecoin will go live for external deposits and withdrawals on January 6.\n\nFor now, the launch is limited to the @Ethereum blockchain.",
+    "url": "https://x.com/BSCNews/status/2136929795728671231",
+    "images": [
+      "https://pbs.twimg.com/media/HadXtGGWAAElDeB.jpg"
+    ],
     "video": null
   }
 ]
