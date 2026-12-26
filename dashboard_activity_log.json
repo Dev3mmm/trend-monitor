@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798087918331-l580tg",
-    "source": "x",
-    "ts": "2026-12-24T04:51:58.331Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-24T04:47:00.000Z",
-    "reason": "Specific institutional adoption of a stablecoin.",
-    "text": "BULLISH: $SHIB's holder count on @Ethereum is back above 1.7 million.",
-    "url": "https://x.com/BSCNews/status/2135960408314040718",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798088598691-65mtum",
-    "source": "x",
-    "ts": "2026-12-24T05:03:18.691Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-24T05:00:03.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "⚡️ TODAY: Silicon Valley VC Naval Ravikant says, “AI is the death of IP.”",
-    "url": "https://x.com/Cointelegraph/status/2135963693594656931"
-  },
-  {
     "id": "x-1798089131994-cnybdm",
     "source": "x",
     "ts": "2026-12-24T05:12:11.994Z",
@@ -7619,5 +7590,34 @@
       "https://pbs.twimg.com/media/HadXpU4XIAA20bf.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798315946185-sf4ev5",
+    "source": "x",
+    "ts": "2026-12-26T20:12:26.185Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-26T20:05:00.000Z",
+    "reason": "Notable regulatory move involving major crypto players and a central bank.",
+    "text": "🇹🇭 Tether (@Tether_to) and Circle (@circle) met Thailand's central bank and SEC, and limits on moving stablecoins between wallets are starting to ease.",
+    "url": "https://x.com/BSCNews/status/2136916206464782391",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798315948818-0114yc",
+    "source": "x",
+    "ts": "2026-12-26T20:12:28.818Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-26T20:02:10.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "A trade-only API key doesn't eliminate the risk of financial loss.\n\nSeparating trading authority from asset custody is essential to managing third-party trading risks.\n\nLearn how Binance helps institutions do this 👇",
+    "url": "https://x.com/binance/status/2136915495538368910"
   }
 ]
