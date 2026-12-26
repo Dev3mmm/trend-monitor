@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798069907262-gp30oh",
-    "source": "x",
-    "ts": "2026-12-23T23:51:47.262Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-23T23:42:12.000Z",
-    "reason": "No notable move in crypto, Sam Altman's comments are vague and not specific to the crypto market.",
-    "text": "🇺🇸 JUST IN: OpenAI CEO Sam Altman calls for a federal agency to oversee the most advanced AI and limit how smart it can get.\n\n\"Models are now smarter than people in some important ways.\"",
-    "url": "https://x.com/Cointelegraph/status/2135883703423295969"
-  },
-  {
-    "id": "x-1798070721715-h744u0",
-    "source": "x",
-    "ts": "2026-12-24T00:05:21.715Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-24T00:00:06.000Z",
-    "reason": "Generic opinion without factual claim or verified data.",
-    "text": "🇺🇸 JUST IN: President Trump says, “The biggest problem we have isn’t China, it’s the Fed, and their ridiculous interest rate hikes!”",
-    "url": "https://x.com/Cointelegraph/status/2135888208596484240"
-  },
-  {
     "id": "x-1798070727090-zh72oa",
     "source": "x",
     "ts": "2026-12-24T00:05:27.090Z",
@@ -7638,6 +7612,40 @@
     "url": "https://x.com/BSCNews/status/2136846748836671689",
     "images": [
       "https://pbs.twimg.com/media/HadXcD6X0AAZpK0.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798300403240-zgi85q",
+    "source": "x",
+    "ts": "2026-12-26T15:53:23.240Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-26T15:51:00.000Z",
+    "reason": "Security incident leading to temporary account closures and losses.",
+    "text": "🇹🇷 LATEST: Turkish exchange Paribu briefly paused deposits and withdrawals after a security incident. Losses of more than $10 million.",
+    "url": "https://x.com/BSCNews/status/2136852285078782036",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798300408754-xokla9",
+    "source": "x",
+    "ts": "2026-12-26T15:53:28.754Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-26T15:47:13.000Z",
+    "reason": "Earnings out of staking is much faster than deposits, potential liquidity risk.",
+    "text": "🚨 UPDATE: There's now almost 8x more $ETH trying to leave staking than get in.\n\nLeaving takes over 22 days while getting in takes less than 3.\n\nEasier to check in than check out.",
+    "url": "https://x.com/Cointelegraph/status/2136851335228092846",
+    "images": [
+      "https://pbs.twimg.com/media/Haee9wLWIAEcyrX.jpg"
     ],
     "video": null
   }
