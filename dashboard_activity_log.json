@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798047720943-1ryl10",
-    "source": "x",
-    "ts": "2026-12-23T17:42:00.943Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-23T17:36:00.000Z",
-    "reason": "On-chain data point with specific transaction details.",
-    "text": "🚨️DATA: @chainspect_app data shows $1 paid for 24,570 transactions on Internet Computer (@dfinity) $ICP on Monday, at an average fee of $0.0000407",
-    "url": "https://x.com/BSCNews/status/2135791545559179295",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798047723215-ncazde",
     "source": "x",
     "ts": "2026-12-23T17:42:03.215Z",
@@ -7634,5 +7618,21 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in",
     "url": "https://x.com/elonmusk/status/2136671501071864005"
+  },
+  {
+    "id": "x-1798258932199-aomydv",
+    "source": "x",
+    "ts": "2026-12-26T04:22:12.199Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-26T04:12:00.000Z",
+    "reason": "Specific institutional move with potential wider impact on stablecoin adoption.",
+    "text": "🇯🇵 JUST IN: Japanese giant SBI will open its yen stablecoin to transfers on Ethereum on January 6.",
+    "url": "https://x.com/BSCNews/status/2136676376128475450",
+    "images": [],
+    "video": null
   }
 ]
