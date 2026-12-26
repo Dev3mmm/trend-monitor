@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798089131994-cnybdm",
-    "source": "x",
-    "ts": "2026-12-24T05:12:11.994Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-24T05:10:00.000Z",
-    "reason": "Specific price mention outside recent ETH range indicates a notable move.",
-    "text": "Despite insane fundamentals, @chainlink $LINK ETFs are on for their worst month in history:",
-    "url": "https://x.com/BSCNews/status/2135966196411379727",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798090344270-c79kcu",
-    "source": "x",
-    "ts": "2026-12-24T05:32:24.270Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-24T05:29:00.000Z",
-    "reason": "The tweet is a meme and not a verifiable financial news event.",
-    "text": "Burned $SHIB Now Worth $1.3 BILLION.\n\nThe @Shibtoken burn address holds more $SHIB than any other wallet in existence.\n\nCurrently, it holds roughly 410 TRILLION tokens, with a current market value of more than $1.3 billion.",
-    "url": "https://x.com/BSCNews/status/2135970977926254985"
-  },
-  {
-    "id": "x-1798090348080-tt80rv",
-    "source": "x",
-    "ts": "2026-12-24T05:32:28.080Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-24T05:27:09.000Z",
-    "reason": "No notable move, the price is within its recent range.",
-    "text": "🚨MASSIVE: GoPro stock soars +51% in a single session after activist investor goes long.\n\nYouTuber and trader Togi claims to have acquired over 1% of $GPRO, roughly 2 million shares, and is demanding a seat on the board to help turn the company around.\n\nGoPro has lost over 97% of",
-    "url": "https://x.com/coinbureau/status/2135970513671647260"
-  },
-  {
     "id": "x-1798090352962-0ixez1",
     "source": "x",
     "ts": "2026-12-24T05:32:32.962Z",
@@ -7619,5 +7577,49 @@
     "reason": "No notable move in ETH price.",
     "text": "A trade-only API key doesn't eliminate the risk of financial loss.\n\nSeparating trading authority from asset custody is essential to managing third-party trading risks.\n\nLearn how Binance helps institutions do this 👇",
     "url": "https://x.com/binance/status/2136915495538368910"
+  },
+  {
+    "id": "x-1798317136218-7bi05n",
+    "source": "x",
+    "ts": "2026-12-26T20:32:16.218Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-26T20:30:49.000Z",
+    "reason": "Large scale BTC movement and exposure to quantum computing risks.",
+    "text": "🚨 BIG: 1.77M $BTC just moved out of quantum danger in 30 days.\n\nGlassnode says that's the biggest monthly drop on record.\n\nStill exposed: 5.46M $BTC, worth about $269B. Satoshi's coins included.",
+    "url": "https://x.com/Cointelegraph/status/2136922705140044272",
+    "images": [
+      "https://pbs.twimg.com/media/Haff388WUAAkARj.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798317140893-41oktv",
+    "source": "x",
+    "ts": "2026-12-26T20:32:20.893Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-26T20:30:00.000Z",
+    "reason": "No notable move in cryptocurrency or related news.",
+    "text": "🚨 The people building AI are preparing for the WORST.\n\nSam Altman, Mark Zuckerberg and newly rich Anthropic and OpenAI staff are all turning to secluded compounds:\n\n1. Sam Altman's Napa Valley compound is a roughly $30 MILLION project, and a shelter builder who saw aerial photos",
+    "url": "https://x.com/coinbureau/status/2136922499879514141"
+  },
+  {
+    "id": "x-1798317145226-b63581",
+    "source": "x",
+    "ts": "2026-12-26T20:32:25.226Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-26T20:29:00.000Z",
+    "reason": "No notable crypto-related news mentioned.",
+    "text": "🚨 ALERT: About 90% of this year's AI-assisted cyberattacks happened in the last three months.\n\n\"Hacking has been democratized,\" says Adam Meyers of CrowdStrike (@CrowdStrike), as banks take a disproportionate share of the threats.",
+    "url": "https://x.com/BSCNews/status/2136922246031593935"
   }
 ]
