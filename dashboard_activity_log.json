@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1798050739708-8ka8i4",
-    "source": "x",
-    "ts": "2026-12-23T18:32:19.708Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-23T18:25:00.000Z",
-    "reason": "Exploit involving a fake Dogecoin instance and substantial funds",
-    "text": "🚨 HACK: A hacker created about a SEPTILLION fake $DOGE through the third-party bridge DOGE(.)GAY and got away with nearly $5 MILLION. \n\nThe real @dogecoin network was not hacked.",
-    "url": "https://x.com/BSCNews/status/2135803876804608371",
-    "images": [
-      "https://pbs.twimg.com/media/HaPlCudWkAA86n_.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798051383388-kvehzj",
-    "source": "x",
-    "ts": "2026-12-23T18:43:03.388Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-23T18:40:00.000Z",
-    "reason": "Specific event with potential impact on crypto payments.",
-    "text": "🇨🇦 BREAKING: Canadian bank branches are running out of cash, days after the government told people to keep money at home in case of a cyberattack.",
-    "url": "https://x.com/BSCNews/status/2135807652823199865",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798051386253-1ku2kw",
     "source": "x",
     "ts": "2026-12-23T18:43:06.253Z",
@@ -7646,5 +7612,36 @@
       "https://pbs.twimg.com/media/Hacap-SbsAEVo-n.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798266749368-z81z45",
+    "source": "x",
+    "ts": "2026-12-26T06:32:29.368Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-26T06:28:54.000Z",
+    "reason": "It shows a significant price drop outside the recent range.",
+    "text": "🚨 TODAY: Bitcoin just slipped below $49,000.\n\nIt was above $50,000 a few hours ago. That was quick.",
+    "url": "https://x.com/Cointelegraph/status/2136710827256193160",
+    "images": [
+      "https://pbs.twimg.com/media/HacfLIwW4AA9ekM.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798266753315-9ig7cg",
+    "source": "x",
+    "ts": "2026-12-26T06:32:33.315Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-26T06:28:00.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🚨 CUBA: A US Navy warship has been spotted off the coast of Cuba as fears of a military strike grow, Reuters reports.",
+    "url": "https://x.com/BSCNews/status/2136710601443545398"
   }
 ]
