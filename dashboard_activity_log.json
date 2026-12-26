@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1798095728249-b8379x",
-    "source": "x",
-    "ts": "2026-12-24T07:02:08.250Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-24T06:53:00.000Z",
-    "reason": "No notable move; price is within the recent range.",
-    "text": "LATEST: $Pi Network targets Launchpad, DEX, and AMM rollout for Q1 2027.",
-    "url": "https://x.com/BSCNews/status/2135992117138772167"
-  },
-  {
-    "id": "x-1798096348896-mug2ay",
-    "source": "x",
-    "ts": "2026-12-24T07:12:28.896Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-24T07:11:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🇦🇺LATEST: Australia's new crypto licensing regime takes effect April 8, 2027, opening a transition window for firms to apply.",
-    "url": "https://x.com/BSCNews/status/2135996647213781368"
-  },
-  {
-    "id": "x-1798096350961-8q9k72",
-    "source": "x",
-    "ts": "2026-12-24T07:12:30.961Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 27,
-    "originTimestamp": "2026-12-24T06:45:04.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Grok Bot is genuinely life-changing once you see what it actually does.\nIt tracks breaking news, cuts and captions videos, schedules posts, clears my inbox, and knocks out everyday errands in the background while I focus on my family and my actual work.\nIt feels less like an app",
-    "url": "https://x.com/elonmusk/status/2135995089877123385"
-  },
-  {
     "id": "x-1798097556306-5nodun",
     "source": "x",
     "ts": "2026-12-24T07:32:36.306Z",
@@ -7609,5 +7570,55 @@
     "url": "https://x.com/BSCNews/status/2136950683425292465",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798324356555-toqnch",
+    "source": "x",
+    "ts": "2026-12-26T22:32:36.555Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-26T22:30:49.000Z",
+    "reason": "Potential security or fraud alert involving a large BTC transfer.",
+    "text": "🔥 JUST IN: Whale Alert found someone who moved 1,199 $BTC to Binance.\n\nThat's $58.7M from an unknown wallet. Probably nothing?",
+    "url": "https://x.com/Cointelegraph/status/2136952903411601711",
+    "images": [
+      "https://pbs.twimg.com/media/Haf7VxqXcAEIjg8.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798324360591-lf2n5j",
+    "source": "x",
+    "ts": "2026-12-26T22:32:40.591Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-26T22:30:01.000Z",
+    "reason": "Notable move involving major financial institutions in digital assets.",
+    "text": "🇮🇪 NEW: Ireland appoints executives from Ripple, BlackRock, Kraken and other major financial institutions to a 15-member panel advising the government on crypto and tokenization.\n\nThe new Digital Assets Industry Group will provide strategic advice on tokenized financial",
+    "url": "https://x.com/coinbureau/status/2136952700260728863",
+    "images": [
+      "https://pbs.twimg.com/media/Hafw_6EbIAARFRM.jpg",
+      "https://pbs.twimg.com/media/HafxAshb0AAmqtc.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798324363814-tcddum",
+    "source": "x",
+    "ts": "2026-12-26T22:32:43.814Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 117,
+    "originTimestamp": "2026-12-26T20:34:57.000Z",
+    "reason": "No notable move in crypto price or event.",
+    "text": "I am fully blown away with v15.2 🤯\n\nI just asked Grok to make a right turn at the light and go through a neighborhood back way instead to get to my destination. \n\nWe are now in the twilight zone, entering true Jarvis territory.",
+    "url": "https://x.com/elonmusk/status/2136952141596299773"
   }
 ]
