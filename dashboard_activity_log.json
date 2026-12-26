@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1798066338165-l61pba",
-    "source": "x",
-    "ts": "2026-12-23T22:52:18.165Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T22:50:31.000Z",
-    "reason": "Multiple U.S. states declare emergency over cyber attacks on critical infrastructure.",
-    "text": "🚨 BREAKING: Multiple U.S. states, including Kansas and Missouri, have declared a state of emergency over cyber attacks on critical infrastructure.",
-    "url": "https://x.com/BSCNews/status/2135870695804371437",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2135809770103689216/vid/avc1/1280x720/yRfhwtTGV264l1ZE.mp4?tag=29",
-      "duration": 124,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135809770103689216/img/xLkapHj8ey69klzN.jpg"
-    }
-  },
-  {
-    "id": "x-1798066341203-8e6puq",
-    "source": "x",
-    "ts": "2026-12-23T22:52:21.203Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-23T22:50:00.000Z",
-    "reason": "Coinbase stopping trading multiple high-risk tokens.",
-    "text": "JUST IN: Coinbase (@coinbase) will stop trading $BLUR, Peanut the Squirrel, Dolomite, Ancient 8 and Highstreet on January 22.",
-    "url": "https://x.com/BSCNews/status/2135870566322114693",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798066986672-7zomt9",
     "source": "x",
     "ts": "2026-12-23T23:03:06.672Z",
@@ -7638,5 +7601,36 @@
       "https://pbs.twimg.com/media/HadXYqmXcAAaAsa.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798295491339-5kj7g7",
+    "source": "x",
+    "ts": "2026-12-26T14:31:31.339Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-26T14:30:49.000Z",
+    "reason": "Japan's digital yen project raising significant Series B funding.",
+    "text": "🇯🇵 BIG: Japan's yen stablecoin JPYC just pushed its Series B to about $41M.\n\nIt's already issued over $80M in about a year. The digital yen crowd is getting serious money.\n\nPegasus Tech Ventures is the new name on the cap table.",
+    "url": "https://x.com/Cointelegraph/status/2136832107146092903",
+    "images": [
+      "https://pbs.twimg.com/media/HaeNefQW8AAKBqE.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798295493617-tjreae",
+    "source": "x",
+    "ts": "2026-12-26T14:31:33.617Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-26T14:30:00.000Z",
+    "reason": "No notable crypto-related event or significant price movement.",
+    "text": "🇰🇵 HUGE: North Korean hackers used ChatGPT, Gemini, Claude and Grok in a scheme that stole over $400 MILLION in crypto, per WSJ.\n\nThe FBI calls it FaceStealer, and it hit more than 1,400 victims.\n\nThe hackers hijack someone's account, then invite that person's contacts to a FAKE",
+    "url": "https://x.com/coinbureau/status/2136831901264691487"
   }
 ]
