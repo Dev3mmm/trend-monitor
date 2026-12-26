@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1798094925359-i37nx1",
-    "source": "x",
-    "ts": "2026-12-24T06:48:45.359Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-24T06:39:28.000Z",
-    "reason": "Trump family-linked crypto projects experiencing significant value losses.",
-    "text": "🇺🇸 JUST IN: Trump family-linked crypto projects have shed about $8.5B in market value this year, with $WLFI down 95%, per FT.",
-    "url": "https://x.com/Cointelegraph/status/2135988713385521232",
-    "images": [
-      "https://pbs.twimg.com/media/HaSOaZUXAAA06Gx.jpg",
-      "https://pbs.twimg.com/media/HaSOakSW8AAOpEf.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798095126852-gg36df",
     "source": "x",
     "ts": "2026-12-24T06:52:06.852Z",
@@ -7620,5 +7601,18 @@
     "url": "https://x.com/BSCNews/status/2136941372091298139",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798322517886-0e0fwv",
+    "source": "x",
+    "ts": "2026-12-26T22:01:57.886Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-26T22:00:02.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "🇨🇳JUST IN: Chinese tech firms are starting to BAN Anthropic, the company that banned China from Claude first.\n\nAlipay owner Ant Group has released a new AI model with one unusual rule: Anthropic can't use it.\n\nThe license is called \"MIT + NO CLAUDE\", and it shuts out:\n\nAnthropic",
+    "url": "https://x.com/coinbureau/status/2136945155831984374"
   }
 ]
