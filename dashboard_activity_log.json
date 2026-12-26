@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1798083729916-pe6ng7",
-    "source": "x",
-    "ts": "2026-12-24T03:42:09.916Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-24T03:37:00.000Z",
-    "reason": "No notable crypto-specific news provided.",
-    "text": "⚠️WARNING: Governments Shut Down Online Services Through Holidays.\n\nGovernment bodies from Australia and Japan, through to France and Switzerland, are suspended online services for various financial apps over the next few days.\n\nThe decisions are driven by a fear that",
-    "url": "https://x.com/BSCNews/status/2135942792388215078"
-  },
-  {
-    "id": "x-1798083734695-on8faz",
-    "source": "x",
-    "ts": "2026-12-24T03:42:14.695Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 23,
-    "originTimestamp": "2026-12-24T03:18:22.000Z",
-    "reason": "Notable security update impacting financial institutions in Singapore.",
-    "text": "Singapore's banks have been put on heightened cyber alert, with reported incidents in the country running at about three times their earlier pace 🚨\n\nThe full story is in the article below.",
-    "url": "https://x.com/BSCNews/status/2135942198785155241",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798084934999-wh4tas",
-    "source": "x",
-    "ts": "2026-12-24T04:02:14.999Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-24T04:00:01.000Z",
-    "reason": "Notable bank institution integrating crypto into traditional banking services.",
-    "text": "🇺🇸 LATEST: Aave rolls out virtual dollar accounts for US users, with bank transfers built right into its app.",
-    "url": "https://x.com/Cointelegraph/status/2135948586835996677",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2135772458179321857/vid/avc1/1280x720/eTHZXDUV2Jcq26gb.mp4?tag=29",
-      "duration": 28,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135772458179321857/img/OBKyR5djKXxyj_bn.jpg"
-    }
-  },
-  {
     "id": "x-1798084938390-cf5q9x",
     "source": "x",
     "ts": "2026-12-24T04:02:18.390Z",
@@ -7622,5 +7572,44 @@
       "https://pbs.twimg.com/media/HadXkdBX0AAuIBP.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798311761487-f74ubd",
+    "source": "x",
+    "ts": "2026-12-26T19:02:41.487Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-26T19:00:01.000Z",
+    "reason": "No notable move in the given context.",
+    "text": "🚨 HUGE: Peter Thiel-backed startup Panthalassa, taking AI data centers to sea, hits a $2 BILLION valuation.\n\nThe Portland-based startup is developing floating data centers powered by ocean waves and cooled by seawater, with low Earth orbit satellites transmitting data back to",
+    "url": "https://x.com/coinbureau/status/2136899852835717167"
+  },
+  {
+    "id": "x-1798311763637-0282dp",
+    "source": "x",
+    "ts": "2026-12-26T19:02:43.637Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-26T18:56:15.000Z",
+    "reason": "No factual claim or specific event is mentioned.",
+    "text": "🤣扎心了",
+    "url": "https://x.com/PhyrexNi/status/2136899735051215028"
+  },
+  {
+    "id": "x-1798311766631-su5f7x",
+    "source": "x",
+    "ts": "2026-12-26T19:02:46.631Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 48,
+    "originTimestamp": "2026-12-26T18:14:23.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Tesla FSD V15.2 eliminates many of the few remaining reasons people would disengage FSD, including choosing a specific parking spot, whether to back in or pull in forward, where and how to park in their garage, etc.\n\nAlso, look how quickly the car reacts to my input when flipping",
+    "url": "https://x.com/elonmusk/status/2136899214068043887"
   }
 ]
