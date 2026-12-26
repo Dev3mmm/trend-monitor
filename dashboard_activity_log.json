@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798080311950-s5bsc1",
-    "source": "x",
-    "ts": "2026-12-24T02:45:11.950Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-24T02:30:03.000Z",
-    "reason": "Notable statement from a key figure in the stablecoin industry regarding post-quantum cryptography solutions.",
-    "text": "⚡️ NOW: Tether CEO Paolo Ardoino says, “I am confident we will have solid post quantum solutions early in the new year.”",
-    "url": "https://x.com/Cointelegraph/status/2135925946750239098",
-    "images": [
-      "https://pbs.twimg.com/media/HaRVUwpWUAAGDsR.jpg",
-      "https://pbs.twimg.com/media/HaRVVCbWcAA2riI.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798080316399-l5dp4f",
-    "source": "x",
-    "ts": "2026-12-24T02:45:16.399Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-24T02:26:00.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🚨 BREAKING: Sam Altman (@sama) says AI is now smarter than people in some important ways, and wants a new US agency to oversee it.\n\nOpenAI's plan would let the agency inspect top AI companies and limit how powerful their systems can get.",
-    "url": "https://x.com/BSCNews/status/2135924924451881221"
-  },
-  {
     "id": "x-1798081383943-2vfk5n",
     "source": "x",
     "ts": "2026-12-24T03:03:03.943Z",
@@ -7631,5 +7599,34 @@
     "reason": "No notable move in ETH price.",
     "text": "Join the SpaceX super intelligence team and help build towards a K3 civilization!\n\nWe still believe in hiring junior engineers who have demonstrated exceptional ability.",
     "url": "https://x.com/elonmusk/status/2136883838664200474"
+  },
+  {
+    "id": "x-1798309140690-4cvid6",
+    "source": "x",
+    "ts": "2026-12-26T18:19:00.690Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-26T18:15:00.000Z",
+    "reason": "Government-backed digital ID launch could impact digital asset adoption.",
+    "text": "🇩🇪 DIGITAL ID: Germany launches its state-backed digital ID wallet on January 2, and the government says it will be free and voluntary.",
+    "url": "https://x.com/BSCNews/status/2136888525001814487",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798309145364-9tqxvj",
+    "source": "x",
+    "ts": "2026-12-26T18:19:05.364Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-26T18:15:00.000Z",
+    "reason": "No notable crypto-related information provided.",
+    "text": "🚨 Jensen Huang says Nvidia already LEADS the AI frontier in 4 out of 5 areas, and now it's pushing into the 5th.\n\nNvidia builds AI models for language, physical AI, humanoid robots, navigation and biology.\n\n\"With the exception of language, we are the frontier,\" the Nvidia CEO",
+    "url": "https://x.com/coinbureau/status/2136888523915677795"
   }
 ]
