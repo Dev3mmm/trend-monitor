@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798042388943-krud6j",
-    "source": "x",
-    "ts": "2026-12-23T16:13:08.943Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-23T16:00:04.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Truth is the first casualty in war",
-    "url": "https://x.com/elonmusk/status/2135769855626531288"
-  },
-  {
     "id": "x-1798042393062-6vlt4u",
     "source": "x",
     "ts": "2026-12-23T16:13:13.062Z",
@@ -7685,5 +7672,23 @@
     "reason": "No factual claim or specific event mentioned.",
     "text": "📉 MARKETS: Silver has crashed 63% from its January record.",
     "url": "https://x.com/BSCNews/status/2136623024694501789"
+  },
+  {
+    "id": "x-1798246963212-649tv8",
+    "source": "x",
+    "ts": "2026-12-26T01:02:43.212Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-26T01:00:50.000Z",
+    "reason": "Exploit involving significant losses in crypto positions",
+    "text": "🚨 REKT: $270M in crypto positions wiped out in 24 hours.\n\nShorts lost $182M, longs lost $88M. Merry Christmas, bears.",
+    "url": "https://x.com/Cointelegraph/status/2136628270191796237",
+    "images": [
+      "https://pbs.twimg.com/media/HabUFqQWUAAn9Xj.jpg"
+    ],
+    "video": null
   }
 ]
