@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798049592993-7jnm92",
-    "source": "x",
-    "ts": "2026-12-23T18:13:12.993Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-23T18:08:00.000Z",
-    "reason": "US inflation could impact crypto markets.",
-    "text": "🚨 BREAKING: US core inflation just hit 3.4%, its highest in three years. \n\n$BTC has slipped to $46,700 after touching $49,500.",
-    "url": "https://x.com/BSCNews/status/2135799598673248570",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798049595888-4smd9h",
-    "source": "x",
-    "ts": "2026-12-23T18:13:15.888Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 112,
-    "originTimestamp": "2026-12-23T16:21:07.000Z",
-    "reason": "No notable move, just a personal endorsement.",
-    "text": "Congratulations @elonmusk on creating the world’s first rapid reusable launch vehicle. BTW best boss ever!",
-    "url": "https://x.com/elonmusk/status/2135799415663382711"
-  },
-  {
     "id": "x-1798050734857-b747zn",
     "source": "x",
     "ts": "2026-12-23T18:32:14.857Z",
@@ -7638,5 +7609,36 @@
     "reason": "No notable crypto-related news or on-chain data point identified.",
     "text": "🇺🇸 BREAKING: US-Cuba tensions escalate as American intelligence believes Cuba has acquired 300+ drones from Russia and Iran, per The Washington Post.\n\nThe developments come as US military activity around Florida and the Caribbean heighten, with US Navy warships spotted within 7",
     "url": "https://x.com/coinbureau/status/2136699780239958170"
+  },
+  {
+    "id": "x-1798264946658-ffxp7m",
+    "source": "x",
+    "ts": "2026-12-26T06:02:26.658Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-26T06:00:26.000Z",
+    "reason": "No factual claim or specific move mentioned.",
+    "text": "All aboard for 2027",
+    "url": "https://x.com/binance/status/2136703665226305676"
+  },
+  {
+    "id": "x-1798264953170-n8op8q",
+    "source": "x",
+    "ts": "2026-12-26T06:02:33.170Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-26T05:53:00.000Z",
+    "reason": "High concentration of a token's supply held by a small number of wallets.",
+    "text": "29 Wallets Hold More Than Half of $BONK's Supply.\n\nAccording to data from Solscan at time of writing, just 29 whale wallets currently hold 56.43% of @bonk_inu's supply.\n\nExtend that to the 151 top wallets and that figure rises to a full 81.53%.",
+    "url": "https://x.com/BSCNews/status/2136701793455521868",
+    "images": [
+      "https://pbs.twimg.com/media/HaTC3q9WMAAzxPZ.jpg"
+    ],
+    "video": null
   }
 ]
