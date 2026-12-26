@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798045352533-mhlmb8",
-    "source": "x",
-    "ts": "2026-12-23T17:02:32.533Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-23T16:58:00.000Z",
-    "reason": "Ripple accelerating the XRP Ledger upgrade timeline",
-    "text": "🚨 BREAKING: Ripple (@Ripple) is speeding up its plan to protect $XRP from quantum computers. The XRP Ledger's full upgrade is now planned for 2027, not 2028.",
-    "url": "https://x.com/BSCNews/status/2135781982516723744",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798045940913-xmevdl",
-    "source": "x",
-    "ts": "2026-12-23T17:12:20.913Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Elon Musk",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-23T16:57:46.000Z",
-    "reason": "First mention of a new use of a token/stablecoin (Cybercab) in crypto.",
-    "text": "First Cybercab delivery to an external customer",
-    "url": "https://x.com/elonmusk/status/2135784277367533998",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798045945185-qi0ui1",
     "source": "x",
     "ts": "2026-12-23T17:12:25.185Z",
@@ -7668,5 +7636,34 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Pi Network (@PiCoreTeam) has set aside up to 20 MILLION $PI to reward people who invite friends to its apps.",
     "url": "https://x.com/BSCNews/status/2136656243242786883"
+  },
+  {
+    "id": "x-1798254732254-pjwjd6",
+    "source": "x",
+    "ts": "2026-12-26T03:12:12.254Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 111,
+    "originTimestamp": "2026-12-26T01:21:19.000Z",
+    "reason": "Generic, nonsensical tweet without any concrete information or event.",
+    "text": "I love our cpp trainer",
+    "url": "https://x.com/elonmusk/status/2136661160862916633"
+  },
+  {
+    "id": "x-1798254735260-c5uis4",
+    "source": "x",
+    "ts": "2026-12-26T03:12:15.260Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-26T03:08:00.000Z",
+    "reason": "Notable institutional investment in the crypto sector.",
+    "text": "🇦🇪 UPDATE: UAE investors have also given up their 49% stake in the Trump family's planned crypto bank, a source tells CNBC.",
+    "url": "https://x.com/BSCNews/status/2136660269892010456",
+    "images": [],
+    "video": null
   }
 ]
