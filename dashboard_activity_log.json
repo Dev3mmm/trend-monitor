@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1798045945185-qi0ui1",
-    "source": "x",
-    "ts": "2026-12-23T17:12:25.185Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-23T17:06:00.000Z",
-    "reason": "No notable move, price is well within the recent range.",
-    "text": "DID YOU KNOW: @StellarOrg has a fee pool of 11.3 MILLION $XLM that grows with every transaction, and nobody can spend it.",
-    "url": "https://x.com/BSCNews/status/2135783995942064222"
-  },
-  {
-    "id": "x-1798046526530-fn6nrz",
-    "source": "x",
-    "ts": "2026-12-23T17:22:06.530Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "CryptoNewsLive",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-23T17:21:35.000Z",
-    "reason": "Notable on-chain price movement for an AI token.",
-    "text": "OpenGradient's base:0xfbc2051ae2265686a469421b2c5a2d5462fbf5eb fell 21.3% on Dec 23, from $0.1632 (05:00 UTC) to $0.1284 (14:00 UTC), while Bitcoin gained 3.3% and ETH 2.5%. AI tokens rose too: VIRTUAL +7.7%, RENDER +3.7%, TAO +1.4%.",
-    "url": "https://x.com/CryptoNwsOrg/status/2135787919361360339",
-    "images": [
-      "https://pbs.twimg.com/media/HaPXybtWwAA6qcl.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798046528634-3aeup2",
-    "source": "x",
-    "ts": "2026-12-23T17:22:08.634Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-23T17:21:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "DATA: @base and @solana ($SOL) are fighting for the number 2 spot in DeFi with $4 BILLION locked on each",
-    "url": "https://x.com/BSCNews/status/2135787770740433001",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798046531095-sw28fh",
     "source": "x",
     "ts": "2026-12-23T17:22:11.095Z",
@@ -7665,5 +7618,44 @@
     "url": "https://x.com/BSCNews/status/2136660269892010456",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798255378364-0n3s7q",
+    "source": "x",
+    "ts": "2026-12-26T03:22:58.364Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 29,
+    "originTimestamp": "2026-12-26T02:53:42.000Z",
+    "reason": "No notable move in the crypto markets.",
+    "text": "Happy holidays Elon!  I just landed at SFO and saw your wonderful reminiscences. Those were fun times when two college grads drove, no FSD, across America and talked about everything, from electric cars, space travel, energy storage, nano-fabrication, to world languages. We",
+    "url": "https://x.com/elonmusk/status/2136663131917287453"
+  },
+  {
+    "id": "x-1798255380299-m0jiuk",
+    "source": "x",
+    "ts": "2026-12-26T03:23:00.299Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 90,
+    "originTimestamp": "2026-12-26T01:52:54.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Tesla FSD V15.2 is now starting to roll out. Downloading now on my Model Y.\n\nThis version lets you tap on the screen and tell FSD where to park, where to pull over, or exit a garage. You can also choose whether your car backs into a parking spot or pulls in forward.",
+    "url": "https://x.com/elonmusk/status/2136662443610849656"
+  },
+  {
+    "id": "x-1798255382465-8bkl7x",
+    "source": "x",
+    "ts": "2026-12-26T03:23:02.465Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 110,
+    "originTimestamp": "2026-12-26T01:32:50.000Z",
+    "reason": "No notable move in crypto, purely unrelated content about SpaceX training.",
+    "text": "Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running\n\nHere's a clear breakdown of what Elon shared earlier today that anyone can understand:\n\nElon Musk explained that SpaceX is training a",
+    "url": "https://x.com/elonmusk/status/2136661244069486822"
   }
 ]
