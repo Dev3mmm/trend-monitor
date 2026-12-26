@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798051396425-lsaawp",
-    "source": "x",
-    "ts": "2026-12-23T18:43:16.425Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-23T18:32:15.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "JUST IN: Hyperscale Data’s Todd Ault calls the recent Bitcoin quantum FUD “absolutely a hit job” 👀\n\n“It makes Anthropic and others look very powerful that their technology can potentially break something that’s never been broken. Well, you haven’t broken it yet, right?”",
-    "url": "https://x.com/BitcoinMagazine/status/2135805701796884572"
-  },
-  {
-    "id": "x-1798052537976-7uhawq",
-    "source": "x",
-    "ts": "2026-12-23T19:02:17.976Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-23T18:55:00.000Z",
-    "reason": "Specific and notable regulatory move affecting BTC mining.",
-    "text": "🇨🇳 BREAKING: China wants to widen its $BTC mining ban to cover making, selling and even repairing the machines.",
-    "url": "https://x.com/BSCNews/status/2135811426597966149",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798053115779-ms0e1n",
     "source": "x",
     "ts": "2026-12-23T19:11:55.779Z",
@@ -7652,6 +7623,40 @@
     "images": [
       "https://pbs.twimg.com/media/HacqHWkaUAA4Lek.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798270307674-72o9k0",
+    "source": "x",
+    "ts": "2026-12-26T07:31:47.674Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-26T07:30:50.000Z",
+    "reason": "El Salvador's Bitcoin purchases are consistent with its policy of using Bitcoin as legal tender.",
+    "text": "🇸🇻 LATEST: El Salvador just bought another Bitcoin.\n\nThat's 31 $BTC in 30 days and over 7,876 in total. \n\nOne a day, like vitamins.",
+    "url": "https://x.com/Cointelegraph/status/2136726413130559656",
+    "images": [
+      "https://pbs.twimg.com/media/HactWI3XsAAyOGM.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798270311177-jk9ts0",
+    "source": "x",
+    "ts": "2026-12-26T07:31:51.177Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-26T07:28:00.000Z",
+    "reason": "Potential massive financial impact on the XRP token.",
+    "text": "🔥 PROPOSAL: A new community proposal would destroy the 30.8 BILLION $XRP held in Ripple's (@Ripple) escrow, worth about $25 BILLION.",
+    "url": "https://x.com/BSCNews/status/2136725701030207688",
+    "images": [],
     "video": null
   }
 ]
