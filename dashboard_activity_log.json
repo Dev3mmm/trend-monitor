@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1798056732311-gdcopy",
-    "source": "x",
-    "ts": "2026-12-23T20:12:12.311Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-23T20:06:01.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-    "url": "https://x.com/DecryptMedia/status/2135829298472730750"
-  },
-  {
-    "id": "x-1798056736966-mjum6x",
-    "source": "x",
-    "ts": "2026-12-23T20:12:16.966Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-23T20:05:00.000Z",
-    "reason": "Notifiable crypto theft and loss event.",
-    "text": "🇹🇷 HACK: Thieves took $13.6 MILLION from Turkish crypto exchange Paribu (@ParibuCom) in just 12 minutes. Paribu says it will cover every loss.",
-    "url": "https://x.com/BSCNews/status/2135829043089981549",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798057329591-mxww40",
-    "source": "x",
-    "ts": "2026-12-23T20:22:09.591Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-23T20:20:00.000Z",
-    "reason": "Unverified tweet, lack of source makes it noise.",
-    "text": "WHALE: Trump Media has moved another 500 $BTC ($24M) to crypto exchange Bybit (@Bybit_Official).",
-    "url": "https://x.com/BSCNews/status/2135832817489555722",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798057332698-0pnqpp",
     "source": "x",
     "ts": "2026-12-23T20:22:12.698Z",
@@ -7656,5 +7611,47 @@
       "https://pbs.twimg.com/media/HadIh8bWQAAJT5D.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798280556411-gr7eod",
+    "source": "x",
+    "ts": "2026-12-26T10:22:36.411Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 40,
+    "originTimestamp": "2026-12-26T09:42:10.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more.\n\nV15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only.",
+    "url": "https://x.com/elonmusk/status/2136768397257978193"
+  },
+  {
+    "id": "x-1798280560554-7f1gn4",
+    "source": "x",
+    "ts": "2026-12-26T10:22:40.554Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-26T10:16:00.000Z",
+    "reason": "Large-scale outflows from USDT highlighting potential liquidity issues.",
+    "text": "DATA: More than $4 BILLION has left $USDT in the past month, while the supply of Ripple's (@Ripple) stablecoin RLUSD grew by about 12%.",
+    "url": "https://x.com/BSCNews/status/2136767979685904724",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798280564293-kihwui",
+    "source": "x",
+    "ts": "2026-12-26T10:22:44.293Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-26T10:15:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "JUST IN: Jensen Huang says NVIDIA, $NVDA, will become a frontier AI model company.\n\nIn a new interview, Huang outlined NVIDIA's ambition to compete at the highest level of AI research, taking on OpenAI, Anthropic, Google and xAI.\n\nThe company plans to build core foundation models",
+    "url": "https://x.com/coinbureau/status/2136767728128344309"
   }
 ]
