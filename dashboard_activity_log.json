@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1798111379573-hkyvov",
-    "source": "x",
-    "ts": "2026-12-24T11:22:59.573Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-24T11:19:00.000Z",
-    "reason": "An exploit involving stolen Bitcoin fees.",
-    "text": "🚨️DATA: In the past month, a bot-like wallet took 2.23 $BTC from two addresses and gave 98% of it to miners as fees",
-    "url": "https://x.com/BSCNews/status/2136059058624864739",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798111382991-4ctf0e",
-    "source": "x",
-    "ts": "2026-12-24T11:23:02.991Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "PeckShieldAlert",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-24T11:17:12.000Z",
-    "reason": "Exploit involving multiple blockchains resulting in significant loss of funds.",
-    "text": "#PeckShieldAlert @ButterNetworkio has been exploited on #Base, #Ethereum, #BNBchain and #Arbitrum, resulting in a loss of $2.8M.",
-    "url": "https://x.com/PeckShieldAlert/status/2136058606831464759",
-    "images": [
-      "https://pbs.twimg.com/media/HaTN-JGa0AADPRF.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798111931064-ae2ik3",
     "source": "x",
     "ts": "2026-12-24T11:32:11.064Z",
@@ -7613,5 +7579,31 @@
     "url": "https://x.com/BSCNews/status/2137023664394478046",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798342355241-3g6x8u",
+    "source": "x",
+    "ts": "2026-12-27T03:32:35.241Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-27T03:30:49.000Z",
+    "reason": "No notable crypto-related event described.",
+    "text": "🔥 HUGE: Tesla just delivered its first Cybercab to a private buyer.\n\nIt has no steering wheel and no pedals.\n\nThe car drove itself to his house. The delivery guy was the delivery.",
+    "url": "https://x.com/Cointelegraph/status/2137028402901135726"
+  },
+  {
+    "id": "x-1798342358137-ksdsw6",
+    "source": "x",
+    "ts": "2026-12-27T03:32:38.137Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-27T03:25:00.000Z",
+    "reason": "No notable crypto-related event or news in the tweet.",
+    "text": "🚨 CUBA UPDATE: US Ambassador to the UN Mike Waltz says Cuba’s regime is “shaky” and “losing its footing” as US forces train near the island.",
+    "url": "https://x.com/BSCNews/status/2137026935922548941"
   }
 ]
