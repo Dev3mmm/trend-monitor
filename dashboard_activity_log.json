@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798102971331-v44y1t",
-    "source": "x",
-    "ts": "2026-12-24T09:02:51.331Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-24T09:00:01.000Z",
-    "reason": "Evrisky token hack and potential new token issuance.",
-    "text": "🚨 LATEST: Evernode tells investors not to buy $EVR as it plans a full shutdown and relaunch with a new token after a hack.",
-    "url": "https://x.com/Cointelegraph/status/2136024081505898677",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798102974983-spnuiy",
-    "source": "x",
-    "ts": "2026-12-24T09:02:54.983Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-24T08:58:00.000Z",
-    "reason": "On-chain data point indicating significant concentration of a token's supply.",
-    "text": "🚨DATA: Largest 41 @BabyDoge wallet addresses hold 68.50% of supply.",
-    "url": "https://x.com/BSCNews/status/2136023574490005651",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798102978263-4fwr5m",
     "source": "x",
     "ts": "2026-12-24T09:02:58.263Z",
@@ -7636,5 +7604,37 @@
     "url": "https://x.com/BSCNews/status/2136984154176643212",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798333989581-k69yum",
+    "source": "x",
+    "ts": "2026-12-27T01:13:09.581Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-27T01:08:24.000Z",
+    "reason": "Cybersecurity breach affecting customer information",
+    "text": "🚨ALERT: Canadian telecom giant Rogers Communications confirms a cybersecurity breach affecting some internet and TV customers, per Reuters.\n\nAn unauthorized third party may have accessed customer names, addresses, emails, phone numbers and account numbers.\n\nRogers says financial",
+    "url": "https://x.com/coinbureau/status/2136992561462202545",
+    "images": [
+      "https://pbs.twimg.com/media/HagfRdhbQAAXhXX.png",
+      "https://pbs.twimg.com/media/HagfWNEbIAAsVyh.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798333991167-r3czck",
+    "source": "x",
+    "ts": "2026-12-27T01:13:11.167Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-27T01:05:00.000Z",
+    "reason": "No notable crypto-related event.",
+    "text": "🇮🇳 CYBERATTACK: 121 government websites in India’s Rajasthan state were knocked offline for a second day after a cyberattack.",
+    "url": "https://x.com/BSCNews/status/2136991704536555635"
   }
 ]
