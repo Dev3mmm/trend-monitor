@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798117946269-5mnsgp",
-    "source": "x",
-    "ts": "2026-12-24T13:12:26.269Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-24T13:02:00.000Z",
-    "reason": "On-chain data point with a significant volume growth.",
-    "text": "DATA: Shielded volume on @zama's $ZAMA protocol grew from $532 MILLION to $1 BILLION in three months",
-    "url": "https://x.com/BSCNews/status/2136084980417622366",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798118535504-7awtoo",
     "source": "x",
     "ts": "2026-12-24T13:22:15.504Z",
@@ -7574,5 +7558,18 @@
     "reason": "No notable move or specific, verifiable event.",
     "text": "QUANTUM: Tezos (@tezos) developers have put an upgrade to a vote that could bring quantum-resistant accounts to tezos:native as early as February 25, 2027.",
     "url": "https://x.com/BSCNews/status/2137057889831297073"
+  },
+  {
+    "id": "x-1798350742507-t2bfaf",
+    "source": "x",
+    "ts": "2026-12-27T05:52:22.507Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-27T05:50:00.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "The @Ripple $XRP ecosystem has been moving to DOMINATE the Asia region.\n\nHere's how it's doing it:",
+    "url": "https://x.com/BSCNews/status/2137063426404802578"
   }
 ]
