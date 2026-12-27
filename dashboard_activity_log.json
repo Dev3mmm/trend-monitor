@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798117935421-9bmju6",
-    "source": "x",
-    "ts": "2026-12-24T13:12:15.421Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-24T13:05:05.000Z",
-    "reason": "No notable move or specific event, just a commentary.",
-    "text": "@FireblocksHQ CEO Michael Shaulov explains why he’s “not too worried” about the quantum computing threat to crypto in the latest episode of Trade Secrets with @itsciaranlyons. \n\n“I think it is much sexier to publish an article that would say crypto is dead.”",
-    "url": "https://x.com/Cointelegraph/status/2136085757588852803"
-  },
-  {
-    "id": "x-1798117941675-b60qe1",
-    "source": "x",
-    "ts": "2026-12-24T13:12:21.675Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-24T13:02:26.000Z",
-    "reason": "Notable statement from a Tether CEO regarding post-quantum cryptography and Bitcoin support.",
-    "text": "🔥LATEST: Tether CEO Paolo Ardoino expects the company to have \"solid post-quantum solutions\" by early 2027, he revealed in a recent interview.\n\nArdoino also expressed confidence that Bitcoin will support post-quantum cryptography, with proposals already underway to protect BTC",
-    "url": "https://x.com/coinbureau/status/2136085087322308835",
-    "images": [
-      "https://pbs.twimg.com/media/HaTj2pDbMAATGWl.jpg",
-      "https://pbs.twimg.com/media/HaTj3pbboAAm7dw.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798117946269-5mnsgp",
     "source": "x",
     "ts": "2026-12-24T13:12:26.269Z",
@@ -7575,5 +7543,36 @@
     "url": "https://x.com/BSCNews/status/2137052102128255251",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798349520908-gba790",
+    "source": "x",
+    "ts": "2026-12-27T05:32:00.908Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-27T05:30:49.000Z",
+    "reason": "The Fed's inflation target is being pushed much closer to reality, spurring discussions on monetary policy.",
+    "text": "🇺🇸 LATEST: The Fed's favorite inflation gauge just hit its highest level since 2023.\n\nCore PCE has climbed every month since August, from 3.1% to 3.4%.\n\nThe target is 2%. Close enough, right?",
+    "url": "https://x.com/Cointelegraph/status/2137058599775965688",
+    "images": [
+      "https://pbs.twimg.com/media/HahbeGUXoAAB7sK.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798349523070-6p1p3q",
+    "source": "x",
+    "ts": "2026-12-27T05:32:03.070Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-27T05:28:00.000Z",
+    "reason": "No notable move or specific, verifiable event.",
+    "text": "QUANTUM: Tezos (@tezos) developers have put an upgrade to a vote that could bring quantum-resistant accounts to tezos:native as early as February 25, 2027.",
+    "url": "https://x.com/BSCNews/status/2137057889831297073"
   }
 ]
