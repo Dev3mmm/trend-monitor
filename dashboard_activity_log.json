@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798129335295-mh0dxd",
-    "source": "x",
-    "ts": "2026-12-24T16:22:15.295Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-24T16:20:00.000Z",
-    "reason": "Unusually large inflow of funds into a wallet, potentially indicative of a significant move or exploit.",
-    "text": "🚨️DATA: A brand-new wallet took in 16 BILLION $LUNC in 28 hours this week and has not moved a single coin since",
-    "url": "https://x.com/BSCNews/status/2136134807658913833",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798129339550-lfwx93",
-    "source": "x",
-    "ts": "2026-12-24T16:22:19.550Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 63,
-    "originTimestamp": "2026-12-24T15:18:35.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "We haven't been teaching this in school for a while. Possibly never have. So much to learn.",
-    "url": "https://x.com/elonmusk/status/2136133466374963585"
-  },
-  {
     "id": "x-1798129911087-45a4zl",
     "source": "x",
     "ts": "2026-12-24T16:31:51.087Z",
@@ -7546,5 +7517,36 @@
       "https://pbs.twimg.com/media/Hailttoa4AAKCBX.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798370542815-7lsnwo",
+    "source": "x",
+    "ts": "2026-12-27T11:22:22.815Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-27T11:19:00.000Z",
+    "reason": "Significant amount of a stablecoin burned and its impact on the ecosystem.",
+    "text": "More Than 10,000 $TAO Has Been Burned Forever.\n\n@opentensor introduced its brand-new token burning mechanism just 10 days ago.\n\nAlready, more than 10,000 $TAO has been burned worth nearly $2 MILLION at time of writing.\n\n2027 could be a big year for the leading crypto AI",
+    "url": "https://x.com/BSCNews/status/2137146222163218767",
+    "images": [
+      "https://pbs.twimg.com/media/HaiQeLcWIAA_ZYE.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798370546437-glwz14",
+    "source": "x",
+    "ts": "2026-12-27T11:22:26.437Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-27T11:15:48.000Z",
+    "reason": "No notable financial information related to crypto or tokens.",
+    "text": "🔥 HUGE: Micron made $47.2B in profit last quarter. A year ago it was $5.2B.\n\nRevenue went from $13.6B to $63.6B in the same time.\n\nTurns out AI has a terrible memory and pays a lot to fix it.",
+    "url": "https://x.com/Cointelegraph/status/2137145418890793215"
   }
 ]
