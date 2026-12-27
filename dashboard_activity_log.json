@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798138949546-0t0u6y",
-    "source": "x",
-    "ts": "2026-12-24T19:02:29.546Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-24T18:53:20.000Z",
-    "reason": "Vague opinion with no factual claim",
-    "text": "My hot take of the day is Elon is not controversial \n\nHe’s actually just a nerd who goes to work everyday engineering \n\nThe media overdramatizes everything to an insane degree",
-    "url": "https://x.com/elonmusk/status/2136175419363852677"
-  },
-  {
-    "id": "x-1798138953349-kza8ac",
-    "source": "x",
-    "ts": "2026-12-24T19:02:33.349Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-24T19:00:42.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "🚨 ALERT: Experts warn companies may have less than six months to upgrade encryption as AI codebreaking advances, per Axios.",
-    "url": "https://x.com/Cointelegraph/status/2136175248974164425"
-  },
-  {
     "id": "x-1798138958310-tw0ub1",
     "source": "x",
     "ts": "2026-12-24T19:02:38.310Z",
@@ -7520,5 +7494,42 @@
     "url": "https://x.com/BSCNews/status/2137202091751862682",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798384329480-b8gd5q",
+    "source": "x",
+    "ts": "2026-12-27T15:12:09.480Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-27T15:07:13.000Z",
+    "reason": "Price and regulatory focus on prediction markets for insider trading.",
+    "text": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+    "url": "https://x.com/DecryptMedia/status/2137203653790310461",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798384334890-8sajnw",
+    "source": "x",
+    "ts": "2026-12-27T15:12:14.890Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-27T15:03:23.000Z",
+    "reason": "Notable security incident and financial impact reported.",
+    "text": "🔥 INSIGHT: Hackers were already inside, and AI spotted them.\n\nOver three months, @fireblocksHQ warned 80 customers they had intruders in their systems and helped block access to more than $500 million in crypto, CEO Michael Shaulov told @itsciaranlyons.\n\nThe tool learns how each",
+    "url": "https://x.com/Cointelegraph/status/2137202691331797232",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2137202655537606656/vid/avc1/1280x720/D6XAoguV0IpeMD-9.mp4?tag=16",
+      "duration": 58,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137202655537606656/img/6yw958952Fn23B03.jpg"
+    }
   }
 ]
