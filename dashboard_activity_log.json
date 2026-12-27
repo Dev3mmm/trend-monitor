@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798135345359-jjb32q",
-    "source": "x",
-    "ts": "2026-12-24T18:02:25.360Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-24T18:00:47.000Z",
-    "reason": "No notable move in ETH price within the recent range.",
-    "text": "🔥 UPDATE: Vitalik Buterin recalls when zero-knowledge proofs were considered “moon math” in 2013.",
-    "url": "https://x.com/Cointelegraph/status/2136160172800086353"
-  },
-  {
-    "id": "x-1798135347670-ac35eh",
-    "source": "x",
-    "ts": "2026-12-24T18:02:27.670Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-24T18:00:20.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Ending the year in Binance style. 💛",
-    "url": "https://x.com/binance/status/2136160059482587423"
-  },
-  {
     "id": "x-1798135351917-qconm3",
     "source": "x",
     "ts": "2026-12-24T18:02:31.917Z",
@@ -7521,6 +7495,40 @@
     "text": "🇳🇿HACKED: Two biggest supermarket groups in New Zealand pause online shopping following cyberattacks.",
     "url": "https://x.com/BSCNews/status/2137184977607430545",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798380707543-jdnhg3",
+    "source": "x",
+    "ts": "2026-12-27T14:11:47.543Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-27T14:09:00.000Z",
+    "reason": "Specific on-chain data point",
+    "text": "DATA: @kaspaunchained $KAS has now processed nearly 2.5 BILLION transactions.",
+    "url": "https://x.com/BSCNews/status/2137189003875238109",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798380710501-2wjy26",
+    "source": "x",
+    "ts": "2026-12-27T14:11:50.501Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-27T14:05:00.000Z",
+    "reason": "The tweet provides specific, quantifiable data about a significant move in Bitcoin wallets.",
+    "text": "🚨 HUGE: Bitcoin holders just moved a record $88 BILLION into wallets that are safer from quantum computers.\n\nThat's 1.77 MILLION Bitcoin in just 30 days, the biggest move of its kind on record, per Glassnode.\n\nAbout 73% of all Bitcoin is now in these safer wallets, up from 66% a",
+    "url": "https://x.com/coinbureau/status/2137187998382903632",
+    "images": [
+      "https://pbs.twimg.com/media/Hai8Ad8awAIeZMz.jpg"
+    ],
     "video": null
   }
 ]
