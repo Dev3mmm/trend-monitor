@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798146720806-r0g7oc",
-    "source": "x",
-    "ts": "2026-12-24T21:12:00.806Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-24T21:10:00.000Z",
-    "reason": "Cryptographic data suggests no significant news related to crypto in this tweet.",
-    "text": "🇸🇬 ALERT: Hackers may have accessed the data of 1.1 MILLION people at a Singapore public healthcare group.\n\nOfficials suspect AI tools were used in the attack.",
-    "url": "https://x.com/BSCNews/status/2136207788498206893",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798147334300-hc11xm",
     "source": "x",
     "ts": "2026-12-24T21:22:14.300Z",
@@ -7524,5 +7508,18 @@
       "https://pbs.twimg.com/media/Haj9LGJaYAAZIIS.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798392753586-xvrw5t",
+    "source": "x",
+    "ts": "2026-12-27T17:32:33.586Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-27T17:24:00.000Z",
+    "reason": "The tweet does not provide a specific crypto-related claim.",
+    "text": "🇺🇸 NEW: Internal documents show US immigration agents are allowed to use a facial recognition app on CHILDREN, The Intercept reports.",
+    "url": "https://x.com/BSCNews/status/2137238077084959094"
   }
 ]
