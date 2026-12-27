@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798128743869-bjdc16",
-    "source": "x",
-    "ts": "2026-12-24T16:12:23.869Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-24T16:05:00.000Z",
-    "reason": "Notable institutional trading data highlight",
-    "text": "DATA: Traders on @aeroxyz ($AERO) paid $2.1 MILLION in fees over the past 7 days against $1.15 MILLION for the whole Ethereum network",
-    "url": "https://x.com/BSCNews/status/2136131033292767363",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798129335295-mh0dxd",
     "source": "x",
     "ts": "2026-12-24T16:22:15.295Z",
@@ -7541,6 +7525,26 @@
     "text": "🚨JUST IN: @Tether sends $269 MILLION worth of $USDT to the @bitfinex exchange.",
     "url": "https://x.com/BSCNews/status/2137140685442629991",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798369929708-d1pfhk",
+    "source": "x",
+    "ts": "2026-12-27T11:12:09.708Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-27T11:05:11.000Z",
+    "reason": "Hackers successfully breached a major crypto exchange, causing significant losses.",
+    "text": "🇹🇷 SHOCKING: Hackers drained $13.6 MILLION in just 12 minutes from Paribu, one of Turkey's biggest crypto exchanges.\n\nThey broke in through the software meant to protect it, using one employee's stolen login.\n\nParibu says AI played a decisive role, cutting months of work down to",
+    "url": "https://x.com/coinbureau/status/2137142746498605551",
+    "images": [
+      "https://pbs.twimg.com/media/HaidkUgbQAEgIMw.png",
+      "https://pbs.twimg.com/media/HaillmjbIAAADHt.jpg",
+      "https://pbs.twimg.com/media/Hailttoa4AAKCBX.jpg"
+    ],
     "video": null
   }
 ]
