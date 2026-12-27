@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798157544182-5eykm2",
-    "source": "x",
-    "ts": "2026-12-25T00:12:24.182Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-25T00:08:00.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Raoul Pal says Bitcoin's share of the crypto market will fall over the next decade.\n\nHis reason: $BTC is a share of global savings, and that has a ceiling.",
-    "url": "https://x.com/BSCNews/status/2136252583765299645"
-  },
-  {
     "id": "x-1798158180574-g9bogq",
     "source": "x",
     "ts": "2026-12-25T00:23:00.574Z",
@@ -7508,6 +7495,24 @@
     "images": [
       "https://pbs.twimg.com/media/HakrEbnaEAANvaw.png",
       "https://pbs.twimg.com/media/HakrFqgboAAr3CJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798407741820-phnqqb",
+    "source": "x",
+    "ts": "2026-12-27T21:42:21.820Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-27T21:40:00.000Z",
+    "reason": "Notable institutional adoption and supply holding.",
+    "text": "ETFs Now Hold More Than 1 in Every 50 $LINK Tokens.\n\nDespite minimal activity in the past month, the two spot @Chainlink ETFs now hold 2.20% of $LINK's current supply.\n\nThis is a higher % of supply than all crypto ETFs outside $BTC, $ETH, $SOL and $ZEC.",
+    "url": "https://x.com/BSCNews/status/2137302501615436015",
+    "images": [
+      "https://pbs.twimg.com/media/HaiSYzZXMAAfuZm.jpg"
     ],
     "video": null
   }
