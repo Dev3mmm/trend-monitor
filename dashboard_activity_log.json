@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798125119526-wk96rm",
-    "source": "x",
-    "ts": "2026-12-24T15:11:59.526Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-24T15:04:00.000Z",
-    "reason": "Significant change in solo mining activity with historical context.",
-    "text": "🚨️DATA: Solo miners have won 27 $BTC blocks in 2026, up from 21 in all of 2025",
-    "url": "https://x.com/BSCNews/status/2136115683176108277",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798125752753-5soavf",
-    "source": "x",
-    "ts": "2026-12-24T15:22:32.753Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-24T15:19:00.000Z",
-    "reason": "Notable transaction volume on a newly live feature.",
-    "text": "DATA: 70 MILLION Batch transactions have been sent on the $XRP Ledger since the feature went live on October 9",
-    "url": "https://x.com/BSCNews/status/2136119457139298731",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798125754618-v4w3ry",
     "source": "x",
     "ts": "2026-12-24T15:22:34.618Z",
@@ -7534,5 +7502,36 @@
     "reason": "No notable crypto-related event or move.",
     "text": "🇺🇸🇲🇽 HUGE: Trump wants to cut America's $214 BILLION trade gap with Mexico, but Mexico's AI servers keep making it bigger.\n\nMexico is now America's top AI server supplier ahead of Taiwan, with more than half of all US server imports.\n\nAmerica bought $214 BILLION more goods from",
     "url": "https://x.com/coinbureau/status/2137102433733988624"
+  },
+  {
+    "id": "x-1798362743940-7798u1",
+    "source": "x",
+    "ts": "2026-12-27T09:12:23.940Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-27T09:10:00.000Z",
+    "reason": "No notable move in AI models rankings.",
+    "text": "🚨 JUST IN: Elon Musk reveals his unreleased Grok 4.8 already ranks 6th among the world's top AI models, up from 26th.\n\nThe new Grok 4.8 scores 56.8 on the Artificial Analysis Intelligence Index, compared to the 34.4 scored by its previous version, Grok 4.7.\n\nThat brings Grok",
+    "url": "https://x.com/coinbureau/status/2137113758082425128"
+  },
+  {
+    "id": "x-1798362748338-5lq8i3",
+    "source": "x",
+    "ts": "2026-12-27T09:12:28.338Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-27T09:04:19.000Z",
+    "reason": "ONDO token is down significantly from its previous week, despite a broader recovery in the crypto market.",
+    "text": "🚨PRICE: Ondo Collapses -30% as Crypto Market Recovers.\n\n@Ondo's $ONDO token is down -29.5% on the week, despite a long-awaited recovery among may major crypto tokens.\n\nONDO is currently the worst performing asset among the top-100 digital assets on CMC.",
+    "url": "https://x.com/BSCNews/status/2137112326960828688",
+    "images": [
+      "https://pbs.twimg.com/media/HaiMVVBXEAAUVU-.jpg"
+    ],
+    "video": null
   }
 ]
