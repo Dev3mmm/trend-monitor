@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1798111940340-og1yzd",
-    "source": "x",
-    "ts": "2026-12-24T11:32:20.340Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "PeckShieldAlert",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-24T11:17:12.000Z",
-    "reason": "Exploit involving multiple blockchains and significant loss of funds.",
-    "text": "#PeckShieldAlert @ButterNetworkio has been exploited on #Base, #Ethereum, #BNBchain and #Arbitrum, resulting in a loss of $2.8M.",
-    "url": "https://x.com/PeckShieldAlert/status/2136058606831464759",
-    "images": [
-      "https://pbs.twimg.com/media/HaTN-JGa0AADPRF.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798112532411-hp4c6u",
-    "source": "x",
-    "ts": "2026-12-24T11:42:12.411Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-24T11:34:00.000Z",
-    "reason": "Unstaking ETH details and estimated queue size",
-    "text": "DATA: Unstaking $ETH now means a 24 day wait with 1.3 MILLION ETH in the exit queue",
-    "url": "https://x.com/BSCNews/status/2136062833531994252",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798112535878-p71wuk",
     "source": "x",
     "ts": "2026-12-24T11:42:15.878Z",
@@ -7607,5 +7573,34 @@
     "reason": "No notable move or specific factual claim.",
     "text": "🚨 Wall Street sees gold rebounding 24% in 2027.\n\nGold has plunged 15% this year to $3,630 an ounce, putting it on track for its worst annual performance since 2013.\n\nThe median 2027 year-end forecast stands at $4,500, per the Financial Times.\n\nHere’s where analysts see gold by",
     "url": "https://x.com/coinbureau/status/2137031969493913644"
+  },
+  {
+    "id": "x-1798344118451-q9f3kb",
+    "source": "x",
+    "ts": "2026-12-27T04:01:58.451Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-27T04:00:00.000Z",
+    "reason": "No notable move, price is well within its recent range.",
+    "text": "CZ Recalls His First Bear Market: Even He Had Doubts When Bitcoin Fell to $150\n\nBinance founder Changpeng Zhao (CZ) @cz_binance  recalled in a November 28 interview with New Era Finance Podcast that Bitcoin fell from around $1,000 to $150 in 2015, when many believed the crypto",
+    "url": "https://x.com/WuBlockchain/status/2137035746498490603"
+  },
+  {
+    "id": "x-1798344120679-ntcp5j",
+    "source": "x",
+    "ts": "2026-12-27T04:02:00.679Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-27T03:52:00.000Z",
+    "reason": "Notable hack affecting multiple Chinese payment companies",
+    "text": "🇨🇳 HACK: Hackers using AI hit more than 50 Chinese payment companies and diverted MILLIONS of yuan, the first such case in mainland China.",
+    "url": "https://x.com/BSCNews/status/2137033730774663277",
+    "images": [],
+    "video": null
   }
 ]
