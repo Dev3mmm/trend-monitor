@@ -1,60 +1,5 @@
 [
   {
-    "id": "x-1798116110485-9my1am",
-    "source": "x",
-    "ts": "2026-12-24T12:41:50.485Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-24T12:33:00.000Z",
-    "reason": "Specific event with potential impact on decentralized finance.",
-    "text": "🚨️UPDATE: The @KaspaDollar fundraiser for a decentralized stablecoin on $KAS is now 71% funded",
-    "url": "https://x.com/BSCNews/status/2136077681439760446",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798116757864-l0x428",
-    "source": "x",
-    "ts": "2026-12-24T12:52:37.864Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-24T12:48:00.000Z",
-    "reason": "Significant institutional vote on LUNC, a notable use of a stablecoin.",
-    "text": "Terra Classic Vote on 1 BILLION LUNC Audit Payment Leads With 77% Yes\n\nThe $LUNC would come from the community pool and pay for a security audit of the chain's core code.\n\nAbstentions are excluded from that count, and turnout has passed the 40% quorum.\n\nAnother 87B LUNC voted \"no",
-    "url": "https://x.com/BSCNews/status/2136081456287846633",
-    "images": [
-      "https://pbs.twimg.com/media/HaTevwiWwAAc6Gm.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798117930282-pqhqnc",
-    "source": "x",
-    "ts": "2026-12-24T13:12:10.282Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-24T13:09:44.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Anthropic called Zcash's cryptography \"perhaps the most sophisticated\" ever deployed. Is AI starting to help secure crypto?\n\n@farokh says the theme of 2027 could be \"AI building safe guardrails for cryptocurrency and cryptography.\"",
-    "url": "https://x.com/DecryptMedia/status/2136086927954903065",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2136086816050581504/vid/avc1/1280x720/nQvOfjP5lXvQgUFG.mp4?tag=29",
-      "duration": 36,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136086816050581504/img/TwPYMiOZzl5GDll_.jpg"
-    }
-  },
-  {
     "id": "x-1798117935421-9bmju6",
     "source": "x",
     "ts": "2026-12-24T13:12:15.421Z",
@@ -7588,5 +7533,47 @@
     "reason": "No factual claim or specific move is stated.",
     "text": "NEW: Traders on Hyperliquid (@HyperliquidX) can now bet on OpenAI’s value before it goes public, and the market prices it near $1.6 TRILLION, with under $1M in open bets.",
     "url": "https://x.com/BSCNews/status/2137050340029821344"
+  },
+  {
+    "id": "x-1798348326036-772vtj",
+    "source": "x",
+    "ts": "2026-12-27T05:12:06.036Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 26,
+    "originTimestamp": "2026-12-27T04:45:34.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Yes",
+    "url": "https://x.com/elonmusk/status/2137053194534478130"
+  },
+  {
+    "id": "x-1798348327684-qwssx2",
+    "source": "x",
+    "ts": "2026-12-27T05:12:07.684Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-27T05:05:32.000Z",
+    "reason": "Generic vague opinion without a factual claim.",
+    "text": "Grandma understood the assignment",
+    "url": "https://x.com/binance/status/2137052236928704938"
+  },
+  {
+    "id": "x-1798348330789-5ptkdt",
+    "source": "x",
+    "ts": "2026-12-27T05:12:10.789Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-27T05:05:00.000Z",
+    "reason": "Cyberattack on hospital system reported, with no indication of noteworthy news beyond a reported event.",
+    "text": "🇺🇸 CYBERATTACK: Florida hospital group Orlando Health says an AI hacking tool forced its systems offline six days ago, and it has no date for bringing them back.",
+    "url": "https://x.com/BSCNews/status/2137052102128255251",
+    "images": [],
+    "video": null
   }
 ]
