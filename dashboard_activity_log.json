@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1798225304284-v2pwkk",
-    "source": "x",
-    "ts": "2026-12-25T19:01:44.284Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-25T19:00:01.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "🚨ALERT: Bitcoin’s market bottom may NOT be in yet, according to Glassnode.\n\nDespite $BTC reclaiming $50,000 on Christmas Day, its December low of $41,000 remains at risk.\n\nHistory shows:\n\n• 6 of 7 major crashes since 2018 saw Bitcoin close below its initial low within three",
-    "url": "https://x.com/coinbureau/status/2136537466739826964",
-    "images": [
-      "https://pbs.twimg.com/media/HaZxt_ebkAA8uul.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798225306804-nvkz7r",
-    "source": "x",
-    "ts": "2026-12-25T19:01:46.804Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-25T18:56:00.000Z",
-    "reason": "Exploit involving Ethereum wallet compromise and funds loss.",
-    "text": "Why $800 MILLION in Ethereum Can Never Be Moved\n\nOn November 6, 2017 an anonymous user took control of a shared piece of code behind Parity's multi-signature wallets and deleted it.\n\n587 wallets relied on that code to send funds. Together, they hold 514,000 $ETH and have no other",
-    "url": "https://x.com/BSCNews/status/2136536454574575815",
-    "images": [
-      "https://pbs.twimg.com/media/HaTk1lgXcAAKk_K.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798226660472-uip2wv",
-    "source": "x",
-    "ts": "2026-12-25T19:24:20.472Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-25T19:12:00.000Z",
-    "reason": "Exploit and significant security breach announcement.",
-    "text": "🚨 HACK: Evernode (@EvernodeXRPL) says its network is \"too compromised to save\" and is telling people not to buy $EVR.",
-    "url": "https://x.com/BSCNews/status/2136540480477540591",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798227135743-fh2edd",
     "source": "x",
     "ts": "2026-12-25T19:32:15.743Z",
@@ -7448,5 +7396,56 @@
       "https://pbs.twimg.com/media/HaoxbTjXYAAz4oU.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798480926483-3vosx5",
+    "source": "x",
+    "ts": "2026-12-28T18:02:06.483Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T18:01:16.000Z",
+    "reason": "New information about institutional activity with Bitcoin.",
+    "text": "🔥 NEW: Strategy has ended its eight-week Bitcoin buying streak, putting $242.6 million into $STRC buybacks.",
+    "url": "https://x.com/Cointelegraph/status/2137609844278407595",
+    "images": [
+      "https://pbs.twimg.com/media/HapQ0fXW8AA-po6.jpg",
+      "https://pbs.twimg.com/media/HapQ0x0WkAAP75y.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798480931726-gptdxv",
+    "source": "x",
+    "ts": "2026-12-28T18:02:11.727Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-28T18:00:03.000Z",
+    "reason": "US removes a Chinese company from its list of military entities, potentially impacting tech supply chains.",
+    "text": "🇺🇸 BREAKING: The US removes China's largest DRAM chipmaker, CXMT, from its list of Chinese military companies.\n\nThe move comes just months after Apple reportedly sought clearance to purchase memory chips from CXMT.\n\nThe Pentagon says the removal follows an August court ruling,",
+    "url": "https://x.com/coinbureau/status/2137609538488746027",
+    "images": [
+      "https://pbs.twimg.com/media/HapGJhba8AA6sjc.jpg",
+      "https://pbs.twimg.com/media/HapGKJJaQAAbzF9.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798480935520-x755oc",
+    "source": "x",
+    "ts": "2026-12-28T18:02:15.520Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-28T17:52:02.000Z",
+    "reason": "Trump dropping bombs and cryptocurrencies are not related, no factual claim.",
+    "text": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
+    "url": "https://x.com/DecryptMedia/status/2137607522244534333"
   }
 ]
