@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1798205523025-takbgb",
-    "source": "x",
-    "ts": "2026-12-25T13:32:03.025Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-25T13:26:00.000Z",
-    "reason": "Sberbank's entry into crypto trading is notable institutionally.",
-    "text": "🚨HUGE: Russia's Largest Bank Launches Crypto Trading\n\nRussian banking giant, Sberbank, has just opened up crypto trading to all its clients.\n\nIt has received 40,000+ applications to open crypto wallets and plans to launch trading for @Tether's $USDT.",
-    "url": "https://x.com/BSCNews/status/2136453406881378563",
-    "images": [
-      "https://pbs.twimg.com/media/HaS8EsIWoAAuTh0.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798206124213-75t8wr",
-    "source": "x",
-    "ts": "2026-12-25T13:42:04.213Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "PeckShieldAlert",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-25T13:36:07.000Z",
-    "reason": "Exploit involving wallet theft and large scale token swaps.",
-    "text": "#PeckShieldAlert A wallet withdrew ~$80 million from @coinbase over the past few hours, mostly in USDC with a small amount of cbBTC, then swapped the funds for 38,191.9 $ETH ($61 million) and 18.7 million $DAI, which are now sitting in intermediate addresses.",
-    "url": "https://x.com/PeckShieldAlert/status/2136455952996143234",
-    "images": [
-      "https://pbs.twimg.com/media/HaY3VjGaYAAAmon.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798206127133-0vst3r",
-    "source": "x",
-    "ts": "2026-12-25T13:42:07.133Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-25T13:34:42.000Z",
-    "reason": "Coinbase confirms a platform bug theft without affecting customer funds.",
-    "text": "🚨 BREAKING: Coinbase (@coinbase) confirms company cash was stolen through a bug in its platform, but says no customer funds were affected.",
-    "url": "https://x.com/BSCNews/status/2136455596471992381",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798206726944-mb209r",
     "source": "x",
     "ts": "2026-12-25T13:52:06.944Z",
@@ -7456,5 +7404,47 @@
     "url": "https://x.com/BSCNews/status/2137534531335008466",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798464139708-i7uh76",
+    "source": "x",
+    "ts": "2026-12-28T13:22:19.708Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-28T13:17:23.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "Starship will enable radical breakthroughs in understanding the universe. \n\nThe instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space.",
+    "url": "https://x.com/elonmusk/status/2137538405051535698"
+  },
+  {
+    "id": "x-1798464143890-c9eao8",
+    "source": "x",
+    "ts": "2026-12-28T13:22:23.890Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-28T13:17:00.000Z",
+    "reason": "The tweet is noise as it is vague and does not provide specific, concrete information about crypto.",
+    "text": "🇺🇸DATA: US cash in circulation saw its biggest six-week jump since 2021 and is now at a record $2.52 TRILLION",
+    "url": "https://x.com/BSCNews/status/2137538305545863672",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798464146203-iw9o8b",
+    "source": "x",
+    "ts": "2026-12-28T13:22:26.203Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-28T13:13:32.000Z",
+    "reason": "No factual claim or specific event described.",
+    "text": "BULLISH: America bombed Cuba and Bitcoin didn't shit itself",
+    "url": "https://x.com/BSCNews/status/2137537433428189418"
   }
 ]
