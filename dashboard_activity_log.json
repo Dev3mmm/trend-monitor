@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798203722404-1ydiow",
-    "source": "x",
-    "ts": "2026-12-25T13:02:02.404Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-25T12:54:00.000Z",
-    "reason": "Price movement outside recent range for XRP.",
-    "text": "🚨 NOW: $XRP climbs 5% in 24 hours to $0.83, beating Bitcoin, Ethereum and Solana.\n\nIt's up 16% from its December 16 low.",
-    "url": "https://x.com/BSCNews/status/2136445353767383400",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798204326916-s12pjv",
-    "source": "x",
-    "ts": "2026-12-25T13:12:06.916Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-25T13:05:00.000Z",
-    "reason": "No notable move, fee generation is not a news-worthy event in the crypto context.",
-    "text": "🚨MONEY: @aeroxyz $AERO has now generated $629 MILLION in total fees.",
-    "url": "https://x.com/BSCNews/status/2136448122947531127"
-  },
-  {
     "id": "x-1798204329321-wpcc1a",
     "source": "x",
     "ts": "2026-12-25T13:12:09.321Z",
@@ -7451,5 +7422,36 @@
     "reason": "No notable move or specific event is described.",
     "text": "InterLink's Post-Quantum Devnet Is Set for January\n\n@inter_link has completed the first stage of its post-quantum plan. The next step is a test network for its new quantum-safe security, planned for next month.\n\nThe project started early on purpose. Data sent today can be stored",
     "url": "https://x.com/BSCNews/status/2137531007775711462"
+  },
+  {
+    "id": "x-1798462940245-p3npos",
+    "source": "x",
+    "ts": "2026-12-28T13:02:20.245Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T13:01:13.000Z",
+    "reason": "Notable regulatory move affecting crypto security in South Korea.",
+    "text": "🇰🇷 UPDATE: South Korea will tighten crypto security rules, requiring PQC migration disclosures for listings from 2027.",
+    "url": "https://x.com/Cointelegraph/status/2137534336521908706",
+    "images": [
+      "https://pbs.twimg.com/media/HaoMJnCX0AA-r4H.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798462943309-1pzhnb",
+    "source": "x",
+    "ts": "2026-12-28T13:02:23.309Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-28T12:59:51.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Bitcoin to $80k, AI Crash &amp; 2027 Predictions [Cuba Attack Special!]",
+    "url": "https://x.com/coinbureau/status/2137533989078327680"
   }
 ]
