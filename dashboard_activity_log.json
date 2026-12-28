@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1798224115790-16egv2",
-    "source": "x",
-    "ts": "2026-12-25T18:41:55.790Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-25T18:34:00.000Z",
-    "reason": "No notable crypto-related action or news.",
-    "text": "🇺🇸 Social Security checks go up 3.6% in January, while the average worker's pay rose just 3.0% over the past year.",
-    "url": "https://x.com/BSCNews/status/2136530917787361354"
-  },
-  {
-    "id": "x-1798224732719-28gxa1",
-    "source": "x",
-    "ts": "2026-12-25T18:52:12.719Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 43,
-    "originTimestamp": "2026-12-25T18:09:11.000Z",
-    "reason": "No notable crypto-related event or news.",
-    "text": "While in college, Elon Musk and his roommate Adeo Ressi rented a 10-bedroom house.\n\nWhy would two college students rent a house with 10 bedrooms?\n\nAdeo was disappointed with the social life in their university dorm, so he persuaded Elon to move off campus. They found a vacant",
-    "url": "https://x.com/elonmusk/status/2136533761332269116"
-  },
-  {
-    "id": "x-1798225301693-s07gjj",
-    "source": "x",
-    "ts": "2026-12-25T19:01:41.693Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-25T19:00:58.000Z",
-    "reason": "Notable regulatory and security move by a major crypto platform.",
-    "text": "🔥 NEW: Binance Wallet launches a $1M protection program to help cover user losses from third-party cross-chain bridge exploits.",
-    "url": "https://x.com/Cointelegraph/status/2136537704984695292",
-    "images": [
-      "https://pbs.twimg.com/media/HaaBuECXwAAfoQG.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798225304284-v2pwkk",
     "source": "x",
     "ts": "2026-12-25T19:01:44.284Z",
@@ -7447,6 +7403,50 @@
     "text": "🇦🇿JUST IN: Azerbaijan's new crypto law bans the use of crypto as a means of payment in the country",
     "url": "https://x.com/BSCNews/status/2137603484983923190",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798480329663-wbldjb",
+    "source": "x",
+    "ts": "2026-12-28T17:52:09.663Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T17:51:11.000Z",
+    "reason": "Prediction with no basis given.",
+    "text": "Dragonfly’s Haseeb Qureshi Predicts $80K Bitcoin by End of 2027, With Altcoins Outperforming BTC\n\nDragonfly managing partner Haseeb Qureshi predicts that the post-quantum transition will force the crypto industry to make difficult trade-offs between security and decentralization.",
+    "url": "https://x.com/WuBlockchain/status/2137607308398252321"
+  },
+  {
+    "id": "x-1798480331537-2dys9g",
+    "source": "x",
+    "ts": "2026-12-28T17:52:11.537Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T17:51:06.000Z",
+    "reason": "Generic hype with no factual claim.",
+    "text": "BREAKING: Crypto Casino @MetaWin announces 20x more FREE Plinko Balls today\n\nEveryone who deposits $10 or more and uses code BALLS20 is instantly credited with the free balls on their Christmas Plinko game \n\nNo wagering or turn required afterwards to withdraw",
+    "url": "https://x.com/BSCNews/status/2137607286021407000"
+  },
+  {
+    "id": "x-1798480334658-06vz9c",
+    "source": "x",
+    "ts": "2026-12-28T17:52:14.658Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T17:51:00.000Z",
+    "reason": "New token standard for stablecoins on BNB Chain",
+    "text": "BNB Chain Now Has a Token Standard Built for Stablecoins\n\n@BNBCHAIN $BNB switched on CAS20 on its BSC mainnet today. It also supports tokenized real-world assets and runs alongside BEP-20, which remains unchanged.\n\nIssuers get built-in tools such as optional block and allow",
+    "url": "https://x.com/BSCNews/status/2137607259874329039",
+    "images": [
+      "https://pbs.twimg.com/media/HaoxbTjXYAAz4oU.jpg"
+    ],
     "video": null
   }
 ]
