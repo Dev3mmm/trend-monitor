@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798243345149-rgif8l",
-    "source": "x",
-    "ts": "2026-12-26T00:02:25.149Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-26T00:00:50.000Z",
-    "reason": "Exploit of a significant amount of staked ETH.",
-    "text": "🚨 BIG: $289M in staked $ETH reportedly went offline two days before Lido disclosed the breach.\n\nLido hasn't confirmed the figure.",
-    "url": "https://x.com/Cointelegraph/status/2136613170290594127",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798243350327-2qmh68",
-    "source": "x",
-    "ts": "2026-12-26T00:02:30.327Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-26T00:00:48.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Has Bitcoin sold out to Wall Street?\n\nWe asked industry experts @EricBalchunas, @Matt_Hougan and @natbrunell whether institutional adoption threatens Bitcoin’s original promise of financial freedom and decentralization.\n\n@NateLostWords reports.",
-    "url": "https://x.com/Cointelegraph/status/2136613159607652364",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798243355395-8bhtyp",
     "source": "x",
     "ts": "2026-12-26T00:02:35.395Z",
@@ -7475,6 +7443,35 @@
     "images": [
       "https://pbs.twimg.com/media/HaogEl0WcAAHayP.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798498349516-86woks",
+    "source": "x",
+    "ts": "2026-12-28T22:52:29.516Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 54,
+    "originTimestamp": "2026-12-28T21:58:10.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "Digital Credit is an idea whose time has come. $MSTR $STRC",
+    "url": "https://x.com/saylor/status/2137681732656882086"
+  },
+  {
+    "id": "x-1798498353361-08ra6s",
+    "source": "x",
+    "ts": "2026-12-28T22:52:33.361Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-28T22:44:00.000Z",
+    "reason": "Putin's law criminalizing crypto mining could impact Russian cryptocurrency ecosystem.",
+    "text": "🇷🇺 UPDATE: Putin has signed a law making illegal crypto mining a crime in Russia, with up to 5 years in prison.",
+    "url": "https://x.com/BSCNews/status/2137680995788681424",
+    "images": [],
     "video": null
   }
 ]
