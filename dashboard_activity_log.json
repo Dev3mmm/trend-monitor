@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798170178923-hodzl3",
-    "source": "x",
-    "ts": "2026-12-25T03:42:58.923Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-25T03:38:00.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "The @Hedera team wants to go fully post-quantum as soon as next year.\n\nHere's what we know so far:",
-    "url": "https://x.com/BSCNews/status/2136305431815569478"
-  },
-  {
     "id": "x-1798171627337-nd2t3r",
     "source": "x",
     "ts": "2026-12-25T04:07:07.337Z",
@@ -7505,6 +7492,25 @@
     "url": "https://x.com/BSCNews/status/2137375485923631463",
     "images": [
       "https://pbs.twimg.com/media/HaiaU8JWQAEE96V.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798426308032-f7cy3s",
+    "source": "x",
+    "ts": "2026-12-28T02:51:48.032Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-28T02:44:36.000Z",
+    "reason": "Notable use case failure leading to asset closure.",
+    "text": "🚨 NOW: Sui-based DEX Turbos Finance is shutting down, with users given until Feb. 26, 2027 to withdraw their assets.",
+    "url": "https://x.com/Cointelegraph/status/2137379158531481976",
+    "images": [
+      "https://pbs.twimg.com/media/Hal_A5FXUAA8y3B.jpg",
+      "https://pbs.twimg.com/media/Hal_BDWWQAEjyd_.jpg"
     ],
     "video": null
   }
