@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1798239761701-lm2jj8",
-    "source": "x",
-    "ts": "2026-12-25T23:02:41.701Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-25T23:02:08.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "AI-assisted hacks pose a more immediate threat than quantum computing, warns @FireblocksHQ CEO Michael Shaulov.\n\nHe tells @itsciaranlyons that banks, law firms and payment providers are already falling victim to these attacks.\n\n#TRADESECRETS",
-    "url": "https://x.com/Cointelegraph/status/2136598395221348518",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2136598364514885632/vid/avc1/1280x720/m1S3h0S4LqKD9Grd.mp4?tag=16",
-      "duration": 57,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136598364514885632/img/7DNF_PYcRu2oEaVs.jpg"
-    }
-  },
-  {
-    "id": "x-1798239764166-08llxo",
-    "source": "x",
-    "ts": "2026-12-25T23:02:44.166Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-25T23:00:02.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "More blockchain activity means more data to verify. \n\nData availability helps keep that data accessible, supporting secure and scalable networks.\n\nUnderstand how it works 👇",
-    "url": "https://x.com/binance/status/2136597869557850257"
-  },
-  {
-    "id": "x-1798240316556-pz9rkc",
-    "source": "x",
-    "ts": "2026-12-25T23:11:56.556Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 111,
-    "originTimestamp": "2026-12-25T21:20:11.000Z",
-    "reason": "No notable move or concrete price information provided.",
-    "text": "临睡前看了下目前的盘口数据，确实流行性下来很多，目前主要的买卖盘的力度也就是 5,000 万美元左右，虽然抛售稍微多一些，但也没有形成决定性的力量。",
-    "url": "https://x.com/PhyrexNi/status/2136598647899136431"
-  },
-  {
     "id": "x-1798240926252-lst94j",
     "source": "x",
     "ts": "2026-12-25T23:22:06.252Z",
@@ -7476,5 +7429,53 @@
     "reason": "No notable move in price or specific event.",
     "text": "A founder can operate like an entire company.\n\nA creator can run a studio from a laptop.\n\nA small team can take on problems once reserved for governments.\n\nAI is fundamentally changing what individuals are capable of.\n\nThis is why we're building i27. ↓",
     "url": "https://x.com/BitcoinMagazine/status/2137663667021971684"
+  },
+  {
+    "id": "x-1798495523964-4dlxr7",
+    "source": "x",
+    "ts": "2026-12-28T22:05:23.964Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-28T22:01:04.000Z",
+    "reason": "No notable move or specific information provided.",
+    "text": "∞ / 21 million Bitcoin",
+    "url": "https://x.com/BitcoinMagazine/status/2137670191513305349"
+  },
+  {
+    "id": "x-1798495528755-nlv9u6",
+    "source": "x",
+    "ts": "2026-12-28T22:05:28.755Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-28T22:00:54.000Z",
+    "reason": "Coinbase incident with significant crypto withdrawal but no losses to users.",
+    "text": "🚨 UPDATE: $87.51M in crypto withdrawn in Coinbase incident, but no outflows detected from 44 recipient wallets, per BlockSec.",
+    "url": "https://x.com/Cointelegraph/status/2137670149360501135",
+    "images": [
+      "https://pbs.twimg.com/media/HaqHqygW4AIYW2F.jpg",
+      "https://pbs.twimg.com/media/HaqHq-yWAAAP4xg.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798495532575-jbr88u",
+    "source": "x",
+    "ts": "2026-12-28T22:05:32.575Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-28T21:52:00.000Z",
+    "reason": "Specific regulatory announcement affecting crypto investments.",
+    "text": "🇯🇵 REGULATION: Japan plans to keep crypto ETFs out of its tax-free NISA investment accounts.",
+    "url": "https://x.com/BSCNews/status/2137667909426245742",
+    "images": [],
+    "video": null
   }
 ]
