@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798212133601-yyvcrb",
-    "source": "x",
-    "ts": "2026-12-25T15:22:13.601Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 29,
-    "originTimestamp": "2026-12-25T14:52:21.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "From our Apple family to yours, Merry Christmas!",
-    "url": "https://x.com/elonmusk/status/2136480267996967103"
-  },
-  {
-    "id": "x-1798212138180-m5bnv3",
-    "source": "x",
-    "ts": "2026-12-25T15:22:18.180Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-25T15:12:00.000Z",
-    "reason": "Regulatory update on insurance coverage for crypto theft",
-    "text": "🚨 WARNING: FDIC insurance does NOT cover money stolen by hackers.\n\nIt only pays out if your bank fails.\n\nOther US laws may protect you, but report the theft to your bank fast.",
-    "url": "https://x.com/BSCNews/status/2136480083002953949",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798212740339-0rpms8",
     "source": "x",
     "ts": "2026-12-25T15:32:20.339Z",
@@ -7444,6 +7415,35 @@
       "https://pbs.twimg.com/media/Haoj1MpXUAEpLib.jpg",
       "https://pbs.twimg.com/media/Haoj2AUWIAADjQ8.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798470712882-wcy2l5",
+    "source": "x",
+    "ts": "2026-12-28T15:11:52.882Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-28T15:09:28.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+    "url": "https://x.com/DecryptMedia/status/2137566608893546516"
+  },
+  {
+    "id": "x-1798470715117-cs0eb4",
+    "source": "x",
+    "ts": "2026-12-28T15:11:55.117Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-28T15:04:00.000Z",
+    "reason": "Bank hack affecting multiple Indian金融机构.",
+    "text": "🇮🇳 BANK HACK UPDATE: 10 Indian banks have now reported cyber incidents in December.",
+    "url": "https://x.com/BSCNews/status/2137565233745170725",
+    "images": [],
     "video": null
   }
 ]
