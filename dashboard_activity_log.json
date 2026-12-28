@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798192304442-weivfb",
-    "source": "x",
-    "ts": "2026-12-25T09:51:44.442Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-25T09:46:40.000Z",
-    "reason": "Price is well outside the recent trading range, a genuine breakout even though the tweet doesn't say so explicitly.",
-    "text": "🚨NOW: $BTC breaks above $50,000",
-    "url": "https://x.com/BSCNews/status/2136398212638691334",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798192959395-6xorzb",
     "source": "x",
     "ts": "2026-12-25T10:02:39.395Z",
@@ -7465,5 +7449,18 @@
     "url": "https://x.com/BSCNews/status/2137488477222519225",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798452839758-dyz9e3",
+    "source": "x",
+    "ts": "2026-12-28T10:13:59.758Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-28T10:09:00.000Z",
+    "reason": "The tweet is about politics and not related to crypto.",
+    "text": "🇺🇸🇨🇺JUST IN: US President Donald Trump says Cuba is \"ready to talk\" after the US strike on Havana",
+    "url": "https://x.com/BSCNews/status/2137490993817776364"
   }
 ]
