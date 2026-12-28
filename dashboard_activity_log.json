@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1798171627337-nd2t3r",
-    "source": "x",
-    "ts": "2026-12-25T04:07:07.337Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-25T04:00:00.000Z",
-    "reason": "Coinbase launches prediction markets for AI, allowing users to trade on real-world outcomes.",
-    "text": "🔥 NEW: Coinbase launches prediction markets for AI agents, so users can set up a bot to trade on real-world outcomes.",
-    "url": "https://x.com/Cointelegraph/status/2136310968158490709",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2136208695721689088/vid/avc1/720x720/QBXj7vIbajIebihH.mp4?tag=29",
-      "duration": 32,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2136208695721689088/img/_jhRiA64DI-B6XoQ.jpg"
-    }
-  },
-  {
-    "id": "x-1798171629440-yjfczf",
-    "source": "x",
-    "ts": "2026-12-25T04:07:09.440Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-25T03:58:00.000Z",
-    "reason": "Notable on-chain data point with specific validator count increase.",
-    "text": "ONCHAIN: @Algorand's validator count rises to 1,581. Fourth highest in the industry.",
-    "url": "https://x.com/BSCNews/status/2136310464921653330",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798171917104-s4hd92",
     "source": "x",
     "ts": "2026-12-25T04:11:57.104Z",
@@ -7511,6 +7474,37 @@
     "images": [
       "https://pbs.twimg.com/media/Hal_A5FXUAA8y3B.jpg",
       "https://pbs.twimg.com/media/Hal_BDWWQAEjyd_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798426939439-nfe4t6",
+    "source": "x",
+    "ts": "2026-12-28T03:02:19.439Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T03:00:51.000Z",
+    "reason": "No concrete or specific event related to crypto or financial institutions mentioned.",
+    "text": "🇺🇸 TODAY: President Trump slams the Fed and demands the US have the world's lowest interest rate.\n\n\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy.\"",
+    "url": "https://x.com/Cointelegraph/status/2137383248372097254"
+  },
+  {
+    "id": "x-1798426945633-70dqsw",
+    "source": "x",
+    "ts": "2026-12-28T03:02:25.633Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-28T02:55:00.000Z",
+    "reason": "Notable DeFi activity with substantial volume increase on the Arbitrum network.",
+    "text": "Metric Hits $400M Monthly Volume on Arbitrum.\n\n@arbitrum has become a leading chain for DeFi activity this year, with $4.7 BILLION worth of DEX volume in the past month alone.\n\nWithin the $ARB ecosystem, @metricxyz has become a serious player, its volume on the chain surging +48%",
+    "url": "https://x.com/BSCNews/status/2137381774322012182",
+    "images": [
+      "https://pbs.twimg.com/media/Haj3lCqWsAAXue4.jpg"
     ],
     "video": null
   }
