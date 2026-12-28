@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1798221766829-gh8lkl",
-    "source": "x",
-    "ts": "2026-12-25T18:02:46.829Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-25T18:00:03.000Z",
-    "reason": "SoftBank's IPO pause for AI data center project is notable regulatory news.",
-    "text": "🚨NEW: SoftBank has PAUSED the IPO of SB Energy, the company behind its $500B AI data center project in Ohio, per Bloomberg.\n\nSB Energy needs $176B to complete its contracted projects and plans to borrow up to 90% of construction costs for each building in Ohio.\n\nThe IPO pause",
-    "url": "https://x.com/coinbureau/status/2136522373243519239",
-    "images": [
-      "https://pbs.twimg.com/media/HaZl_kBaEAEgyF4.png",
-      "https://pbs.twimg.com/media/HaZpefzb0AA4Mwb.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798221772250-0cecft",
-    "source": "x",
-    "ts": "2026-12-25T18:02:52.250Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-25T18:00:02.000Z",
-    "reason": "No notable move, as the tweet is a generic regulatory update with no specific, actionable information outside its usual context.",
-    "text": "🇬🇧 WARNING: UK crypto users with older exchange accounts have until December 31 to hand over their tax details. Here's what to know:",
-    "url": "https://x.com/BSCNews/status/2136522371682992316",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798222384357-5z1fuw",
     "source": "x",
     "ts": "2026-12-25T18:13:04.357Z",
@@ -7440,5 +7405,34 @@
     "url": "https://x.com/DecryptMedia/status/2137594237369651530",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798478182459-ukz37g",
+    "source": "x",
+    "ts": "2026-12-28T17:16:22.459Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-28T17:06:00.000Z",
+    "reason": "Notable wallet spamming event with potential security concerns.",
+    "text": "🚨WARNING: A third wallet on @PiCoreTeam is spamming $PI users with a link, this time to a betting site where withdrawals need admin approval",
+    "url": "https://x.com/BSCNews/status/2137595935416786947",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798478186297-f70yg2",
+    "source": "x",
+    "ts": "2026-12-28T17:16:26.297Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-28T16:55:27.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "The vision behind $STRC: High yield. High liquidity. Low volatility. $MSTR",
+    "url": "https://x.com/saylor/status/2137595349061550586"
   }
 ]
