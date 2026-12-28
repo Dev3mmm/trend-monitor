@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798228948554-w7981l",
-    "source": "x",
-    "ts": "2026-12-25T20:02:28.554Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-25T19:52:00.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "Pi Network (@PiCoreTeam) is paying 1 $PI for every friend you bring to its apps. Here's how it works:",
-    "url": "https://x.com/BSCNews/status/2136550546819731877"
-  },
-  {
-    "id": "x-1798229586368-z8u6px",
-    "source": "x",
-    "ts": "2026-12-25T20:13:06.368Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 47,
-    "originTimestamp": "2026-12-25T19:25:09.000Z",
-    "reason": "No notable move or specific event is described.",
-    "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from",
-    "url": "https://x.com/elonmusk/status/2136554261697757694"
-  },
-  {
-    "id": "x-1798230731400-suhwha",
-    "source": "x",
-    "ts": "2026-12-25T20:32:11.400Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-25T20:22:00.000Z",
-    "reason": "Bangladesh orders banks to repay customers affected by hacker theft",
-    "text": "🇧🇩 UPDATE: Bangladesh has ordered its banks to repay customers whose money was stolen by hackers.",
-    "url": "https://x.com/BSCNews/status/2136558096583405788",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798231908954-thugbi",
     "source": "x",
     "ts": "2026-12-25T20:51:48.954Z",
@@ -7446,5 +7404,53 @@
     "reason": "No notable move or specific event is described.",
     "text": "A lot of people have been talking about $PEARL lately, and for good reason. The idea of using the same computing power to perform useful AI workloads and secure a blockchain at the same time is probably one of the most interesting things to happen to GPU mining in years.\n\nToday",
     "url": "https://x.com/BSCNews/status/2137620437563810004"
+  },
+  {
+    "id": "x-1798484564205-mezj7w",
+    "source": "x",
+    "ts": "2026-12-28T19:02:44.205Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T19:01:46.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "NEW: The Bitcoin Fear &amp; Greed Index is now at 13, \"Extreme Fear\" 👀  \n\nDips like this are where legends are made 🙌",
+    "url": "https://x.com/BitcoinMagazine/status/2137625070705291455"
+  },
+  {
+    "id": "x-1798484566776-jg7us9",
+    "source": "x",
+    "ts": "2026-12-28T19:02:46.776Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T19:01:07.000Z",
+    "reason": "Price is far outside the recent trading range for Bitcoin.",
+    "text": "🔥 UPDATE: Strive buys 94 $BTC for $4.6 million, bringing total Bitcoin holdings to 44,444 $BTC.",
+    "url": "https://x.com/Cointelegraph/status/2137624906309218754",
+    "images": [
+      "https://pbs.twimg.com/media/HapehPDXwAIVOLv.jpg",
+      "https://pbs.twimg.com/media/HapehbrWoAEsqY3.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798484568597-bgejvj",
+    "source": "x",
+    "ts": "2026-12-28T19:02:48.597Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-28T18:57:45.000Z",
+    "reason": "Notable security issue with potential privacy concerns",
+    "text": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
+    "url": "https://x.com/DecryptMedia/status/2137624058741002727",
+    "images": [],
+    "video": null
   }
 ]
