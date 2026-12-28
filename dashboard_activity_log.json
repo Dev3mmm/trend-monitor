@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798175632416-7qjjnf",
-    "source": "x",
-    "ts": "2026-12-25T05:13:52.416Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-25T05:00:52.000Z",
-    "reason": "Large amount of BTC and ETH options expiring.",
-    "text": "🚨 UPDATE: $10.83 billion in $BTC and $ETH options is set to expire today at 08:00 UTC, the last quarterly expiry of 2026.",
-    "url": "https://x.com/Cointelegraph/status/2136326286641381686",
-    "images": [
-      "https://pbs.twimg.com/media/HaXBbwIW0AAZ1cS.jpg",
-      "https://pbs.twimg.com/media/HaXBb7QX0AApuWU.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798175635730-7e6yps",
-    "source": "x",
-    "ts": "2026-12-25T05:13:55.730Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-25T04:54:00.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🇺🇸 NEW: From January 1, new phones in California will have to tell apps which age group you're in.\n\nThe law covers app stores and operating systems, so it reaches Apple and Google.",
-    "url": "https://x.com/BSCNews/status/2136324557736972297"
-  },
-  {
     "id": "x-1798175640372-kwgx83",
     "source": "x",
     "ts": "2026-12-25T05:14:00.372Z",
@@ -7497,5 +7465,34 @@
     "reason": "No notable move in crypto related to tariffs.",
     "text": "🇺🇸 TARIFFS: US companies got $130 BILLION in tariff refunds, and a Fed survey found just 16% are passing any of it on to customers.",
     "url": "https://x.com/BSCNews/status/2137399390608228779"
+  },
+  {
+    "id": "x-1798432344077-5tsuj3",
+    "source": "x",
+    "ts": "2026-12-28T04:32:24.077Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T04:30:49.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "⚡️ TODAY: Naval Ravikant says the first ASI will be the only one, because whoever controls it, or the ASI itself, will shut out rivals.\n\n\"ASI is a singleton - the One Ring - but there is no Mt. Doom.\"",
+    "url": "https://x.com/Cointelegraph/status/2137405887975191011"
+  },
+  {
+    "id": "x-1798432346417-ykbomf",
+    "source": "x",
+    "ts": "2026-12-28T04:32:26.417Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-28T04:25:00.000Z",
+    "reason": "Cybersecurity breach involving Chinese financial systems and institutions",
+    "text": "🇨🇳 HACK: Hackers used AI to break into payment systems linking banks and businesses in China, stealing millions of yuan. More than 50 firms were targeted.",
+    "url": "https://x.com/BSCNews/status/2137404423349616996",
+    "images": [],
+    "video": null
   }
 ]
