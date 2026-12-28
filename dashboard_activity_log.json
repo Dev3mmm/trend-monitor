@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1798203137400-crv3fq",
-    "source": "x",
-    "ts": "2026-12-25T12:52:17.400Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Wu Blockchain",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-25T12:42:21.000Z",
-    "reason": "No notable move; price well inside the recent range.",
-    "text": "Breaking: Coinbase confirms that $80m was stolen through a platform bug, but says its systems and accounts were not breached. The bug has been patched, and customer funds remain unaffected.\n\nEarlier, on-chain analyst MLM reported that an entity had withdrawn approximately $80",
-    "url": "https://x.com/WuBlockchain/status/2136442422242799797",
-    "images": [
-      "https://pbs.twimg.com/media/HaYq61UbIAAmOso.jpg",
-      "https://pbs.twimg.com/media/HaYq7EBa8AAUMmt.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798203713184-bquuw9",
-    "source": "x",
-    "ts": "2026-12-25T13:01:53.184Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-25T12:59:57.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Historical #Bitcoin prices on Christmas 🎅   \n\n2013 - $682\n2014 - $319\n2015 - $456\n2016 - $896\n2017 - $14,027\n2018 - $3,815\n2019 - $7,275\n2020 - $24,665\n2021 - $50,430\n2022 - $16,831\n2023 - $43,790\n2024 - $98,150\n2025 - $87,800\n2026 - $50,240",
-    "url": "https://x.com/BitcoinMagazine/status/2136446851373273300"
-  },
-  {
-    "id": "x-1798203717515-9rzix4",
-    "source": "x",
-    "ts": "2026-12-25T13:01:57.515Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-25T12:58:07.000Z",
-    "reason": "Platform exploit leading to corporate funds theft.",
-    "text": "🚨 JUST IN: Coinbase confirms a platform exploit led to the theft of corporate funds on Christmas Day.\n\nThe bug is patched, and customer funds are unaffected.",
-    "url": "https://x.com/Cointelegraph/status/2136446390372913542",
-    "images": [
-      "https://pbs.twimg.com/media/HaYuq3SWMAA3iMj.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798203722404-1ydiow",
     "source": "x",
     "ts": "2026-12-25T13:02:02.404Z",
@@ -7456,5 +7406,50 @@
     "url": "https://x.com/BSCNews/status/2137527232956367297",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798462322094-86yxki",
+    "source": "x",
+    "ts": "2026-12-28T12:52:02.094Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-28T12:50:43.000Z",
+    "reason": "Noise: generic hype with no real content.",
+    "text": "🚨 The US has now ATTACKED at least 53 countries since 1776:\n\n🇦🇫 Afghanistan\n🇩🇿 Algeria\n🇦🇹 Austria\n🇧🇸 Bahamas\n🇧🇦 Bosnia and Herzegovina\n🇧🇬 Bulgaria\n🇰🇭 Cambodia\n🇨🇦 Canada\n🇨🇳 China\n🇰🇲 Comoros\n🇭🇷 Croatia\n🇨🇺 Cuba\n🇩🇴 Dominican Republic\n🇫🇯 Fiji\n🇫🇷 France\n🇩🇪 Germany\n🇬🇩 Grenada\n🇭🇹 Haiti",
+    "url": "https://x.com/coinbureau/status/2137531693028593929"
+  },
+  {
+    "id": "x-1798462324805-hs85zq",
+    "source": "x",
+    "ts": "2026-12-28T12:52:04.805Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-28T12:49:48.000Z",
+    "reason": "Noteworthy regulatory move affecting cryptocurrency listings.",
+    "text": "🚨JUST IN: South Korea plans to require QUANTUM risk checks before listing new cryptocurrencies.\n\nStarting in H2 2027, exchanges would assess private key security and projects’ quantum-resistance plans.\n\nExchanges would upgrade their systems from Q4 2027 through 2030,",
+    "url": "https://x.com/coinbureau/status/2137531461972684918",
+    "images": [
+      "https://pbs.twimg.com/media/HaoJJINbUAAo5v7.png",
+      "https://pbs.twimg.com/media/HaoJduvakAEwljM.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798462326864-3n650b",
+    "source": "x",
+    "ts": "2026-12-28T12:52:06.864Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-28T12:48:00.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "InterLink's Post-Quantum Devnet Is Set for January\n\n@inter_link has completed the first stage of its post-quantum plan. The next step is a test network for its new quantum-safe security, planned for next month.\n\nThe project started early on purpose. Data sent today can be stored",
+    "url": "https://x.com/BSCNews/status/2137531007775711462"
   }
 ]
