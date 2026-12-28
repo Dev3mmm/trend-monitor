@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798202502801-wvo37e",
-    "source": "x",
-    "ts": "2026-12-25T12:41:42.801Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-25T12:32:00.000Z",
-    "reason": "Notable amount pulled out and swapped, potential institutional activity.",
-    "text": "🚨 ALERT: More than $86 MILLION was pulled out of Coinbase (@coinbase) overnight, and most of it was swapped into $ETH.",
-    "url": "https://x.com/BSCNews/status/2136439817672040668",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798203131881-b098jm",
-    "source": "x",
-    "ts": "2026-12-25T12:52:11.881Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-25T12:43:00.000Z",
-    "reason": "On-chain data point with a significant price increase for RWA tokens.",
-    "text": "🚨DATA: @StellarOrg's RWA count grew from $869M to over $6 BILLION in 2026.",
-    "url": "https://x.com/BSCNews/status/2136442585598095460",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798203137400-crv3fq",
     "source": "x",
     "ts": "2026-12-25T12:52:17.400Z",
@@ -7457,6 +7425,35 @@
     "reason": "Data point showing extreme and suspicious use of a token.",
     "text": "DATA: The buyer of @telegram username \"angel\" paid 2.13 MILLION $GRAM and sent the name back to the seller 26 seconds later",
     "url": "https://x.com/BSCNews/status/2137523457693036719",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798461733149-jav4p1",
+    "source": "x",
+    "ts": "2026-12-28T12:42:13.149Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-28T12:35:49.000Z",
+    "reason": "No notable move in cryptocurrency prices or events.",
+    "text": "@beffjezos @naval Even “locally” there will be many. \n\nLight only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. \n\nSuper intelligences separated by thousands of km will not be able to remain fully synchronized. I think those small differences will matter.",
+    "url": "https://x.com/elonmusk/status/2137529145970274526"
+  },
+  {
+    "id": "x-1798461737569-9ld4c1",
+    "source": "x",
+    "ts": "2026-12-28T12:42:17.569Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-28T12:33:00.000Z",
+    "reason": "Notable security incident involving a major tech company",
+    "text": "🇰🇷HACK: A South Korean lawmaker says hackers broke into @Samsung Electronics' cloud systems through one of its suppliers",
+    "url": "https://x.com/BSCNews/status/2137527232956367297",
     "images": [],
     "video": null
   }
