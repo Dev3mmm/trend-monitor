@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798242772749-i9blmn",
-    "source": "x",
-    "ts": "2026-12-25T23:52:52.749Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-25T23:51:05.000Z",
-    "reason": "No notable move in crypto or token related to the tweet.",
-    "text": "SpaceX team has significantly improved power usage of training compute for each successive training run",
-    "url": "https://x.com/elonmusk/status/2136610716605878511"
-  },
-  {
-    "id": "x-1798242776499-bobggy",
-    "source": "x",
-    "ts": "2026-12-25T23:52:56.500Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-25T23:50:00.000Z",
-    "reason": "No notable move as the price is within the recent range.",
-    "text": "🇯🇵 Japan's central bank tested tokenized money on a blockchain with the country's three biggest banks. Here's what it found:",
-    "url": "https://x.com/BSCNews/status/2136610441728262394",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798243345149-rgif8l",
     "source": "x",
     "ts": "2026-12-26T00:02:25.149Z",
@@ -7468,6 +7439,42 @@
     "text": "Google Moves to Stop Gemini From Helping Users Break Encryption",
     "url": "https://x.com/DecryptMedia/status/2137673257792737765",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798497125914-jvc9z5",
+    "source": "x",
+    "ts": "2026-12-28T22:32:05.914Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Phyrex",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-28T22:27:56.000Z",
+    "reason": "Notable institutional Bitcoin sale with specific token details.",
+    "text": "门头沟又双叒叕抛售 Bitcoin 了？？？ \n\n看到有人说昨天 Mt. Gox（门头沟）出售了价值 16.6 亿美元的 bitcoin:native ，我特意去查了一下这两笔转账的数据。\n\n12月28日 门头沟确实分两笔转出了 34,358 枚 BTC，其中一笔是 24,051.76 枚，另外一笔是 10,306.35 枚。\n\n这第二笔 6月2日",
+    "url": "https://x.com/PhyrexNi/status/2137676953713099157",
+    "images": [
+      "https://pbs.twimg.com/media/HaqN1oCaIAAgGjr.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798497128218-bx86sv",
+    "source": "x",
+    "ts": "2026-12-28T22:32:08.218Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-28T22:26:00.000Z",
+    "reason": "Possible security exploit involving unauthorized token transfers.",
+    "text": "🚨EXPLOIT?: Velo Updates Community on Unauthorised Transfers\n\nPointing to reports of $VELO tokens leaving user wallets without authorisation, @veloprotocol says the transfers were likely the result of...\n\n\"existing token approvals granted by users who previously interacted with a",
+    "url": "https://x.com/BSCNews/status/2137676465923842202",
+    "images": [
+      "https://pbs.twimg.com/media/HaogEl0WcAAHayP.jpg"
+    ],
     "video": null
   }
 ]
