@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798233170234-w6d8s9",
-    "source": "x",
-    "ts": "2026-12-25T21:12:50.234Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-25T21:02:12.000Z",
-    "reason": "No notable move in crypto prices mentioned.",
-    "text": "🇬🇧 NEW: King Charles III warns in his Christmas speech that rapid technological advances have “almost limitless” potential for good and harm.",
-    "url": "https://x.com/Cointelegraph/status/2136568216017080819"
-  },
-  {
-    "id": "x-1798233753240-0of1j1",
-    "source": "x",
-    "ts": "2026-12-25T21:22:33.240Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-25T21:22:00.000Z",
-    "reason": "Specific event involving sensitive traveler data exposure",
-    "text": "🇰🇷 BREAKING: South Korea says a suspected AI-powered hack may have exposed the data of 860,000 travelers.",
-    "url": "https://x.com/BSCNews/status/2136573196078129609",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798234329378-iqm3qy",
     "source": "x",
     "ts": "2026-12-25T21:32:09.378Z",
@@ -7461,6 +7432,41 @@
     "reason": "Technical issues do not constitute a notable news event.",
     "text": "🇮🇳 BREAKING: State Bank of India, India's largest bank, has reported digital banking disruptions four times in two hours, blaming a technical issue.",
     "url": "https://x.com/BSCNews/status/2137638558403830232",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798489369533-hf74da",
+    "source": "x",
+    "ts": "2026-12-28T20:22:49.533Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-28T20:16:42.000Z",
+    "reason": "Notable institutional sell-off following losses in crypto arm.",
+    "text": "🇯🇵 HUGE: Japan's biggest brokerage, Nomura, is SELLING its crypto arm just 4 months after it won a historic license.\n\nApproved in August, it was Japan's first new crypto exchange license in 4 YEARS.\n\nBut the unit had already lost MILLIONS on bad crypto bets, and trading had",
+    "url": "https://x.com/coinbureau/status/2137643926521860223",
+    "images": [
+      "https://pbs.twimg.com/media/HapmA1ibwAAS3Lp.png",
+      "https://pbs.twimg.com/media/HapmHwyaYAE_8F-.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798489373494-oevils",
+    "source": "x",
+    "ts": "2026-12-28T20:22:53.494Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-28T20:12:00.000Z",
+    "reason": "Notable change in RLUSD supply on the XRP Ledger.",
+    "text": "$XRP: Ripple's (@Ripple) RLUSD supply on the XRP Ledger fell by 55 MILLION today, down 7.8% in under eight hours.",
+    "url": "https://x.com/BSCNews/status/2137642743530930408",
     "images": [],
     "video": null
   }
