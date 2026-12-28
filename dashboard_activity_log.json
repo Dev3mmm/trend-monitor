@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798234918671-o4iy83",
-    "source": "x",
-    "ts": "2026-12-25T21:41:58.671Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-25T21:39:52.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "I’ll hold Bitcoin with you, Claudia. 🧡",
-    "url": "https://x.com/saylor/status/2136577695211303376"
-  },
-  {
-    "id": "x-1798234923225-l501qn",
-    "source": "x",
-    "ts": "2026-12-25T21:42:03.225Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-25T21:33:00.000Z",
-    "reason": "Notable geopolitical tension between China and the US regarding chip laws.",
-    "text": "🇨🇳 WARNING: China says the new US chip law would cause \"massive disruption and chaos\" in global supply chains.",
-    "url": "https://x.com/BSCNews/status/2136575964431704099",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798235520930-2nbhu5",
     "source": "x",
     "ts": "2026-12-25T21:52:00.930Z",
@@ -7472,5 +7443,37 @@
     "url": "https://x.com/BSCNews/status/2137645763425419618",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798490833908-6aw63p",
+    "source": "x",
+    "ts": "2026-12-28T20:47:13.908Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-28T20:39:48.000Z",
+    "reason": "Notable institutional investment in Bitcoin by a public company.",
+    "text": "NEW: 🇬🇧 Publicly traded The Smarter Web Company has now bought 20.7 Bitcoin in December, raising their treasury holdings to 2,121 BTC 🚀",
+    "url": "https://x.com/BitcoinMagazine/status/2137649741592658334",
+    "images": [
+      "https://pbs.twimg.com/media/Hap1BJ1XcAA3Phs.jpg",
+      "https://pbs.twimg.com/media/Hap1CCWXoAEM7T6.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798490837769-6j19oa",
+    "source": "x",
+    "ts": "2026-12-28T20:47:17.769Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-28T20:36:00.000Z",
+    "reason": "The tweet is unrelated to crypto and does not contain any relevant financial or technical information.",
+    "text": "🇺🇸JUST IN: American Oil Reserves Fall to 1982 Lows.\n\nThe United States Emergency Oil Reserve has plummeted to just 259.4 million barrels.\n\nThe lowest levels seen since 1982.\n\nThe fall comes after Trump's attack on Iran triggered a global oil crisis.",
+    "url": "https://x.com/BSCNews/status/2137648783353958832"
   }
 ]
