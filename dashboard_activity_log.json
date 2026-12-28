@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798200769320-cyhlss",
-    "source": "x",
-    "ts": "2026-12-25T12:12:49.320Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-25T12:07:22.000Z",
-    "reason": "No notable crypto-related event or use of crypto technology.",
-    "text": "🚨 BREAKING: Finland says it shot down what was very likely a Russian cruise missile.\n\nIt was carrying explosives. The president says there's no sign it was aimed at Finland.",
-    "url": "https://x.com/BSCNews/status/2136433619585429679"
-  },
-  {
-    "id": "x-1798201317845-dx8t1u",
-    "source": "x",
-    "ts": "2026-12-25T12:21:57.845Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-25T12:21:02.000Z",
-    "reason": "An alarming withdrawal suggests potential cyber attack or insider manipulation.",
-    "text": "🚨ALERT: An $80 MILLION withdrawal from Coinbase raises suspicions of ANOTHER potential bank or corporate hack.\n\nPer on-chain analyst MLM Onchain, a single wallet withdrew mostly USDC and some cbBTC before swapping the funds for:\n\n- 38,000 ETH worth $61M\n- 18.7 million DAI",
-    "url": "https://x.com/coinbureau/status/2136437059263025552",
-    "images": [
-      "https://pbs.twimg.com/media/HaYl8yXawAA7dH6.jpg",
-      "https://pbs.twimg.com/media/HaYl-CAbAAApMvF.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798201322476-y5hhvd",
     "source": "x",
     "ts": "2026-12-25T12:22:02.476Z",
@@ -7461,6 +7429,35 @@
     "images": [
       "https://pbs.twimg.com/media/Han-XzyW8AA7rgI.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798459958026-9thzxb",
+    "source": "x",
+    "ts": "2026-12-28T12:12:38.026Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-28T12:07:46.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+    "url": "https://x.com/DecryptMedia/status/2137520885535834113"
+  },
+  {
+    "id": "x-1798459962689-bltz78",
+    "source": "x",
+    "ts": "2026-12-28T12:12:42.689Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-28T12:03:00.000Z",
+    "reason": "Notable institutional action with a large payment for security audit.",
+    "text": "LATEST: Terra Classic voters approved the 1.05 BILLION $LUNC payment for a security audit of the chain",
+    "url": "https://x.com/BSCNews/status/2137519683624390900",
+    "images": [],
     "video": null
   }
 ]
