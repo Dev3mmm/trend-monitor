@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1798377742182-bm9wnx",
-    "source": "x",
-    "ts": "2026-12-27T13:22:22.182Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-27T13:19:35.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "JUST IN: 🇺🇸 Public company Strive CEO hints at buying more Bitcoin. 👀  \n\n\"One last dot for 2026.\" 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2137176567105131007",
-    "images": [
-      "https://pbs.twimg.com/media/HajGwtWXMAAeTDu.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798378947806-3l2g8u",
-    "source": "x",
-    "ts": "2026-12-27T13:42:27.806Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-27T13:32:00.000Z",
-    "reason": "Unstaking of ETH at such a high rate is noteworthy and unusual.",
-    "text": "Investors Are Unstaking ETH Like There's No Tomorrow.\n\nThe amount of $ETH waiting to be staked on @Ethereum has been collapsing since the start of May.\n\nAt time of writing, there is 1,207,795 $ETH waiting to unstaked - roughly 8.5x the amount waiting to be staked.\n\nAre investors",
-    "url": "https://x.com/BSCNews/status/2137179692943671624",
-    "images": [
-      "https://pbs.twimg.com/media/HaiQlrxWoAA8SdM.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798379544317-5m8l9w",
-    "source": "x",
-    "ts": "2026-12-27T13:52:24.317Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-27T13:51:11.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "I’d like to phone a friend.",
-    "url": "https://x.com/saylor/status/2137184522404041103"
-  },
-  {
     "id": "x-1798379547840-58timk",
     "source": "x",
     "ts": "2026-12-27T13:52:27.840Z",
@@ -7652,5 +7603,55 @@
     "reason": "No notable crypto-related content.",
     "text": "🚨LEAKED: Meta's AI chief Alexandr Wang says \"humans are so stupid\" and AI will REPLACE them, per NYT.\n\nIn a recording from a private retreat, he told startup founders that tech giants will hollow out society, \"kind of like slurping a bone marrow.\"\n\nHe said he joined Meta so he",
     "url": "https://x.com/coinbureau/status/2138047428913770942"
+  },
+  {
+    "id": "x-1798585936735-ustfhk",
+    "source": "x",
+    "ts": "2026-12-29T23:12:16.735Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-29T23:07:00.000Z",
+    "reason": "Data breach affecting a major bank's online banking services.",
+    "text": "🇲🇹 BANK HACK UPDATE: Malta's biggest bank still has no online or mobile banking after its data breach.",
+    "url": "https://x.com/BSCNews/status/2138049171672207815",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798585941580-er8y4q",
+    "source": "x",
+    "ts": "2026-12-29T23:12:21.580Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 90,
+    "originTimestamp": "2026-12-29T21:42:09.000Z",
+    "reason": "No notable move in crypto related to Tesla.",
+    "text": "All the tweets are right: latest Tesla FSD is remarkable. Leaps and bounds (and smooth turns) better than it was a few years ago. The idea of migrating back to a car that doesn’t drive itself this way feels like the idea of switching to dialup or clambering back up into the",
+    "url": "https://x.com/elonmusk/status/2138048679399629035"
+  },
+  {
+    "id": "x-1798585946561-w7gloo",
+    "source": "x",
+    "ts": "2026-12-29T23:12:26.561Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-29T23:01:48.000Z",
+    "reason": "Crypto hacks are reported to have immediate impact on Twitter, unlike traditional finance breaches.",
+    "text": "🎙️ INSIGHT: @fireblocksHQ CEO Michael Shaulov tells @itsciaranlyons that crypto hacks hit Twitter instantly, while traditional finance breaches can go undisclosed for months or even years.",
+    "url": "https://x.com/Cointelegraph/status/2138047862529216967",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2138047836126167040/vid/avc1/1280x720/TZ_CNPb87R3WKwZr.mp4?tag=16",
+      "duration": 43,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138047836126167040/img/_Nzr8V6foBizui-e.jpg"
+    }
   }
 ]
