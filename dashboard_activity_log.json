@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798312310800-ubx3fw",
-    "source": "x",
-    "ts": "2026-12-26T19:11:50.800Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-26T19:05:00.000Z",
-    "reason": "Notable security incident involving staked ETH.",
-    "text": "🚨 SECURITY: About $289 MILLION in staked $ETH is being moved off one Lido (@LidoFinance) operator after a security breach, and none of it is reported stolen.",
-    "url": "https://x.com/BSCNews/status/2136901107171406018",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798312930520-egb9x7",
     "source": "x",
     "ts": "2026-12-26T19:22:10.520Z",
@@ -7559,6 +7543,24 @@
     "text": "🇸🇬LATEST: Singapore's largest private hospital group has taken 4 hospital websites offline after a cyber breach",
     "url": "https://x.com/BSCNews/status/2137887607241515081",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798548772406-gr589i",
+    "source": "x",
+    "ts": "2026-12-29T12:52:52.406Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-29T12:49:00.000Z",
+    "reason": "Unlost successfully returned stolen cryptocurrency to rightful owners.",
+    "text": "First \"Rescued\" Kaspa Coins Are Back With Their Owners\n\nA service called Unlost moved 1.59B $KAS out of 71 wallets on December 12, saying a flaw in an old Ledger app had left them open to theft.\n\nPayouts have now started. One wallet received 1.04M KAS on Saturday, and Unlost",
+    "url": "https://x.com/BSCNews/status/2137893647290868116",
+    "images": [
+      "https://pbs.twimg.com/media/HatJgTwW4AAVPPJ.jpg"
+    ],
     "video": null
   }
 ]
