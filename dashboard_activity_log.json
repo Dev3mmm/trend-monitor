@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798292520132-35mlbc",
-    "source": "x",
-    "ts": "2026-12-26T13:42:00.132Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-26T13:38:00.000Z",
-    "reason": "Specific price mention outside recent trading range.",
-    "text": "🚨BEARISH: $ETH staking demand falls to lows not seen since mid-2025.",
-    "url": "https://x.com/BSCNews/status/2136818814729977875",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798292954324-jewz3k",
-    "source": "x",
-    "ts": "2026-12-26T13:49:14.324Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-26T13:45:00.000Z",
-    "reason": "No notable move, price is well within its recent range.",
-    "text": "BREAKING: Major banks are preparing to unlock virtually unlimited defense budgets amid an \"onslaught\" of AI-powered cyberattacks, per the Financial Times.\n\nRoughly 90% of all AI-driven cyber incidents in 2026 occurred in the last three months alone, with financial firms taking a",
-    "url": "https://x.com/coinbureau/status/2136820577348317297"
-  },
-  {
     "id": "x-1798293510395-1zfuwg",
     "source": "x",
     "ts": "2026-12-26T13:58:30.395Z",
@@ -7522,6 +7493,37 @@
     "text": "🇨🇳LATEST: China looks to clamp down on unauthorized yuan-linked stablecoin issuance",
     "url": "https://x.com/BSCNews/status/2137823182715502942",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798533152241-uk3sak",
+    "source": "x",
+    "ts": "2026-12-29T08:32:32.241Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 84,
+    "originTimestamp": "2026-12-29T07:08:34.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "看了下目前得数据，Bitcoin 的机器人挂单抛售还是挺多的，现在这种流动性下应该很多都是做套利的机器人。\n\n现货的资金量还是比较有限的，尤其是现货的长期挂单比较少，但合约就非常踊跃了。\n\n实时订单薄和K线挂单图对于短线小伙伴来说挺有用的。\n\n一个 @Gate ，交易更多市场",
+    "url": "https://x.com/PhyrexNi/status/2137828698355298546"
+  },
+  {
+    "id": "x-1798533155163-yk9gc4",
+    "source": "x",
+    "ts": "2026-12-29T08:32:35.163Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-29T08:30:00.000Z",
+    "reason": "On-chain data point with significant growth in transaction volume.",
+    "text": "Sui Transactions Surge +400% in Just Four Months.\n\nHighlighted by @bluefinapp's @ToreroRomero, @SuiNetwork has seen a 5x increase in its monthly transaction count in the space of under half a year.\n\n$SUI is now processing more txns than @BNBChain, @Base, and @trondao combined...",
+    "url": "https://x.com/BSCNews/status/2137828467668603212",
+    "images": [
+      "https://pbs.twimg.com/media/Haog2WBXAAAEo7J.jpg"
+    ],
     "video": null
   }
 ]
