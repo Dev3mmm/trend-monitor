@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798284183532-oacl59",
-    "source": "x",
-    "ts": "2026-12-26T11:23:03.532Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-26T11:22:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "BEARISH: Standard Chartered cut its $BTC end-of-2027 price prediction from $200,000 to $100,000.",
-    "url": "https://x.com/BSCNews/status/2136784588949323852"
-  },
-  {
-    "id": "x-1798284185268-kw2vx5",
-    "source": "x",
-    "ts": "2026-12-26T11:23:05.268Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-26T11:15:47.000Z",
-    "reason": "No notable move or concrete, specific event.",
-    "text": "🔥 BIG: Amazon is in talks to let OpenAI and Meta's AI agents shop on its site, per the FT.\n\nIt has spent more than a year keeping outside bots out.",
-    "url": "https://x.com/Cointelegraph/status/2136783026927398971"
-  },
-  {
     "id": "x-1798284187796-m2cqgh",
     "source": "x",
     "ts": "2026-12-26T11:23:07.796Z",
@@ -7498,5 +7472,40 @@
     "reason": "No notable move or specific, verifiable event.",
     "text": "🚨BULLISH: TradFi Giants Going All-In on Injective\n\nFirms with a combined AUM of roughly $4 TRILLION have found their blockchain home on @injective $INJ in Q4 2026.\n\nHere's what you need to know before 2027 begins...",
     "url": "https://x.com/BSCNews/status/2137800533326884929"
+  },
+  {
+    "id": "x-1798527718844-3gdjqt",
+    "source": "x",
+    "ts": "2026-12-29T07:01:58.844Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-29T07:00:38.000Z",
+    "reason": "Acquisition and focus shift indicating changes in the crypto industry landscape.",
+    "text": "⚡️ NOW: Crypto data platform Artemis closes its crypto business after 4.5 years following its acquisition by Token Terminal, and will shift focus to social investing.",
+    "url": "https://x.com/Cointelegraph/status/2137805979467104533",
+    "images": [
+      "https://pbs.twimg.com/media/HasDNNhXIAAdZKP.png",
+      "https://pbs.twimg.com/media/HasDNYdXQAA-PwN.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798527721773-hgw2jp",
+    "source": "x",
+    "ts": "2026-12-29T07:02:01.773Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-29T06:54:00.000Z",
+    "reason": "Hong Kong regulatory alert due to cyberattacks",
+    "text": "🇭🇰HACKS: Hong Kong Monetary Authority tells banks to be on alert after wave of cyberattacks.",
+    "url": "https://x.com/BSCNews/status/2137804308137537929",
+    "images": [],
+    "video": null
   }
 ]
