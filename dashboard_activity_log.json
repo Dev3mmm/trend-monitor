@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798290123175-2v6tkg",
-    "source": "x",
-    "ts": "2026-12-26T13:02:03.175Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-26T12:55:00.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🇺🇦LATEST: Ukraine's population falls from 22-25 million in May, to now just 21 million.",
-    "url": "https://x.com/BSCNews/status/2136807993337381357"
-  },
-  {
     "id": "x-1798290726185-8vqzxb",
     "source": "x",
     "ts": "2026-12-26T13:12:06.185Z",
@@ -7511,6 +7498,22 @@
     "images": [
       "https://pbs.twimg.com/media/HaoguJ4WEAEcOQG.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798530171529-ksreck",
+    "source": "x",
+    "ts": "2026-12-29T07:42:51.529Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-29T07:41:00.000Z",
+    "reason": "Noteworthy institutional move with a specific token purchase.",
+    "text": "MONEY: @Chainlink's Official Reserve crosses 7.5 million $LINK tokens after latest purchase.",
+    "url": "https://x.com/BSCNews/status/2137816136079065228",
+    "images": [],
     "video": null
   }
 ]
