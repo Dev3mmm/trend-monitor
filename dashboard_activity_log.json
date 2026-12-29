@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798365121661-sbwijo",
-    "source": "x",
-    "ts": "2026-12-27T09:52:01.661Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-27T09:45:00.000Z",
-    "reason": "Notable increase in Stellar's stablecoin market cap",
-    "text": "STABLES: @StellarOrg has added +$85.6M to its stablecoin market cap in the past week.",
-    "url": "https://x.com/BSCNews/status/2137122566506488005",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798366998077-mix2yb",
-    "source": "x",
-    "ts": "2026-12-27T10:23:18.077Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-27T10:12:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "📣 The @Celo Ecosystem Has Had an Incredible 2026.\n\nFrom user growth to stablecoin dominance, here's Celo's year-to-date expressed in seven simple figures.",
-    "url": "https://x.com/BSCNews/status/2137129360763285738"
-  },
-  {
-    "id": "x-1798367647207-jdlbe4",
-    "source": "x",
-    "ts": "2026-12-27T10:34:07.207Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-27T10:30:49.000Z",
-    "reason": "No notable move or regulatory/cryptocurrency related action.",
-    "text": "🇺🇸 TODAY: Elon Musk says SpaceX will send 2 shares to every US child whose account was claimed after last week's drop.\n\nRound one put about $2.8B of stock into 9.2M kids' accounts.\n\nToddlers are getting better airdrops than you.",
-    "url": "https://x.com/Cointelegraph/status/2137134096690086266"
-  },
-  {
     "id": "x-1798368127606-bambaf",
     "source": "x",
     "ts": "2026-12-27T10:42:07.606Z",
@@ -7656,5 +7614,50 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "What has the rest of the world been building while the headlines focused on Wall Street?\n\nIn his editor’s letter, Shinobi sets the stage for The Global Issue: a closer look at the people putting Bitcoin to work around the world.",
     "url": "https://x.com/BitcoinMagazine/status/2138009904476729776"
+  },
+  {
+    "id": "x-1798576928657-6jdb0e",
+    "source": "x",
+    "ts": "2026-12-29T20:42:08.657Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 98,
+    "originTimestamp": "2026-12-29T19:03:25.000Z",
+    "reason": "Large number of ZEC locked in a fixed position.",
+    "text": "$ZEC's big quantum upgrade won't make holders move a single coin 🔐\n\nAbout 4.44 million ZEC, worth roughly $3.8 billion, stays right where it sits.\n\nFull details in the article 👇",
+    "url": "https://x.com/BSCNews/status/2138012562818212324",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798576930856-d3s2o6",
+    "source": "x",
+    "ts": "2026-12-29T20:42:10.856Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-29T20:41:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "Did You Miss Polkadot's Important December 26th Upgrade?\n\nOn December 26, @Polkadot activated upgrade v2.8.0 on $DOT mainnet.\n\nThough it didn't provide any new consumer features, it did implement an important freeze function on Asset Hub, which prevents specific issues from",
+    "url": "https://x.com/BSCNews/status/2138012429988639072"
+  },
+  {
+    "id": "x-1798576933544-r5auhk",
+    "source": "x",
+    "ts": "2026-12-29T20:42:13.544Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Decrypt",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-29T20:36:15.000Z",
+    "reason": "Notable move involving a major institution (FBI investigation) and a powerful AI model (Google).",
+    "text": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+    "url": "https://x.com/DecryptMedia/status/2138011235559821585",
+    "images": [],
+    "video": null
   }
 ]
