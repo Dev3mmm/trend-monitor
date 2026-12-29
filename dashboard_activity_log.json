@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798315946185-sf4ev5",
-    "source": "x",
-    "ts": "2026-12-26T20:12:26.185Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-26T20:05:00.000Z",
-    "reason": "Notable regulatory move involving major crypto players and a central bank.",
-    "text": "🇹🇭 Tether (@Tether_to) and Circle (@circle) met Thailand's central bank and SEC, and limits on moving stablecoins between wallets are starting to ease.",
-    "url": "https://x.com/BSCNews/status/2136916206464782391",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798315948818-0114yc",
-    "source": "x",
-    "ts": "2026-12-26T20:12:28.818Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-26T20:02:10.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "A trade-only API key doesn't eliminate the risk of financial loss.\n\nSeparating trading authority from asset custody is essential to managing third-party trading risks.\n\nLearn how Binance helps institutions do this 👇",
-    "url": "https://x.com/binance/status/2136915495538368910"
-  },
-  {
     "id": "x-1798317136218-7bi05n",
     "source": "x",
     "ts": "2026-12-26T20:32:16.218Z",
@@ -7568,6 +7539,41 @@
     "reason": "Notable regulatory move affecting banking services.",
     "text": "🇳🇱JUST IN: Three Dutch banks have shut off online services over cybersecurity threats",
     "url": "https://x.com/BSCNews/status/2137898680690540780",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798550543838-ni9ciu",
+    "source": "x",
+    "ts": "2026-12-29T13:22:23.838Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-29T13:17:36.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨JUST IN: Three Dutch banks have RESTRICTED online banking services amid rising cyber threats, per Reuters.\n\nNIBC and Ayvens Bank, which together serve around 600,000 savings customers, have blocked access to their savings platforms as a precaution.\n\nBNG Bank, which serves",
+    "url": "https://x.com/coinbureau/status/2137900847111836101",
+    "images": [
+      "https://pbs.twimg.com/media/HatYWsgagAA6tOU.png",
+      "https://pbs.twimg.com/media/HatZOc4a4AIOY5C.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798550548446-47wyzn",
+    "source": "x",
+    "ts": "2026-12-29T13:22:28.446Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-29T13:17:00.000Z",
+    "reason": "Specific institutional mining project using BTC for state reserve.",
+    "text": "🇰🇿JUST IN: Kazakhstan's first strategic mining project is live, and part of the mined $BTC goes to the state crypto reserve",
+    "url": "https://x.com/BSCNews/status/2137900693549903899",
     "images": [],
     "video": null
   }
