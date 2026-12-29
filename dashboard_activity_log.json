@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798347119580-243bhv",
-    "source": "x",
-    "ts": "2026-12-27T04:51:59.580Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-27T04:43:00.000Z",
-    "reason": "No notable move in crypto prices or adoption, price is within recent range.",
-    "text": "Binance Founder CZ Now Twice as Rich as Satoshi!\n\n@Binance founder @cz_binance has a nearly $115 BILLION fortune, according to a study published by @Alphractal founder @joao_wedson. \n\nThe study has Satoshi Nakamoto's holdings are worth just $53 billion by comparison.",
-    "url": "https://x.com/BSCNews/status/2137046565307236405"
-  },
-  {
-    "id": "x-1798347733981-hyf4gd",
-    "source": "x",
-    "ts": "2026-12-27T05:02:13.981Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-27T04:58:00.000Z",
-    "reason": "No factual claim or specific move is stated.",
-    "text": "NEW: Traders on Hyperliquid (@HyperliquidX) can now bet on OpenAI’s value before it goes public, and the market prices it near $1.6 TRILLION, with under $1M in open bets.",
-    "url": "https://x.com/BSCNews/status/2137050340029821344"
-  },
-  {
     "id": "x-1798348326036-772vtj",
     "source": "x",
     "ts": "2026-12-27T05:12:06.036Z",
@@ -7606,5 +7580,37 @@
     "reason": "Tweet is about crypto usage in the UK but no specific crypto-related event or news is mentioned.",
     "text": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
     "url": "https://x.com/DecryptMedia/status/2137980230815916070"
+  },
+  {
+    "id": "x-1798570332965-szx6sj",
+    "source": "x",
+    "ts": "2026-12-29T18:52:12.965Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Michael Saylor",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-29T18:37:46.000Z",
+    "reason": "Specific institutional launch of a new crypto product.",
+    "text": "$STRC continues to serve as a base layer for financial innovation. Hashdex launched STRH11 today in Brazil, a currency-hedged ETF targeting 85% STRC and 15% cash invested primarily in Brazilian government bonds.",
+    "url": "https://x.com/saylor/status/2137984312087822720",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798570337794-1xvzsn",
+    "source": "x",
+    "ts": "2026-12-29T18:52:17.794Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-29T18:47:00.000Z",
+    "reason": "Federal Reserve's new rule could impact cryptocurrency and payment systems.",
+    "text": "🇺🇸 HUGE: The Federal Reserve will soon let banks send instant payments overseas through FedNow. The new rule starts January 4.",
+    "url": "https://x.com/BSCNews/status/2137983740651446610",
+    "images": [],
+    "video": null
   }
 ]
