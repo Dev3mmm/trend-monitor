@@ -1112,5 +1112,19 @@
     "fetchedAt": "2026-12-29T12:22:17.428Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-892e2afcb7a25cd7",
+    "title": "Consensus Layer upgrade for January 7, 2027: temporarily pausing automatic attester slashings",
+    "url": "https://blog.ethereum.org/en/2026/12/29/cl-upgrade-jan727",
+    "description": "If you run an Ethereum node or validator, update your consensus client before January 7, 2027 at 06:27:35 UTC. If you run validators, update both your beacon node and validator client. Everyone else: no action is required. From that time (epoch 501248), EIP-8560 will temporarily pause automatic attester slashings...",
+    "publishedAt": "2026-12-29T00:00:00.000Z",
+    "source": "Ethereum",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-29T13:12:13.687Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
