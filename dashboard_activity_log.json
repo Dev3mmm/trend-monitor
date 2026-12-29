@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798257173209-1c2upt",
-    "source": "x",
-    "ts": "2026-12-26T03:52:53.209Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-26T03:50:00.000Z",
-    "reason": "Notable regulatory response to cyberattack.",
-    "text": "🇮🇳 Bank of India froze online transfers after detecting an attempted cyberattack. Here's what customers need to know:",
-    "url": "https://x.com/BSCNews/status/2136670839743394243",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798257761440-v0rpss",
-    "source": "x",
-    "ts": "2026-12-26T04:02:41.440Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-26T04:00:01.000Z",
-    "reason": "Generic price call with no factual claim or basis given.",
-    "text": "Strive CEO: Now Is Probably the Best Buying Opportunity in Bitcoin's History\n\nOn December 18, Strive Chairman and CEO Matt Cole @ColeMacro said on Schwab Network @SchwabNetwork that now may be the best time to buy Bitcoin. \n\nHe said tighter market liquidity over the past few",
-    "url": "https://x.com/WuBlockchain/status/2136673363485405273"
-  },
-  {
-    "id": "x-1798257765958-cdfyc9",
-    "source": "x",
-    "ts": "2026-12-26T04:02:45.958Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 38,
-    "originTimestamp": "2026-12-26T03:23:53.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in",
-    "url": "https://x.com/elonmusk/status/2136671501071864005"
-  },
-  {
     "id": "x-1798258932199-aomydv",
     "source": "x",
     "ts": "2026-12-26T04:22:12.199Z",
@@ -7508,6 +7466,54 @@
     "reason": "Notable regulatory move involving a major semiconductor company.",
     "text": "🇹🇼LATEST: Taiwan’s Winbond Electronics reported a December 27 cyberattack on its semiconductor operations.",
     "url": "https://x.com/BSCNews/status/2137742903908679946",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798513373630-gg2a6y",
+    "source": "x",
+    "ts": "2026-12-29T03:02:53.630Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-29T03:01:01.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "How does blockchain make sure every transaction follows the rules?\n\nBefore a transaction is added, the network verifies it and reaches consensus on the final record.\n\nExplore how crypto transactions are verified 👇",
+    "url": "https://x.com/binance/status/2137745676653965531"
+  },
+  {
+    "id": "x-1798513377761-0valoy",
+    "source": "x",
+    "ts": "2026-12-29T03:02:57.761Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-29T03:00:31.000Z",
+    "reason": "Specific statement from a high-profile figure in the crypto industry about a significant trend.",
+    "text": "⚡️ NOW: Robinhood CEO Vlad Tenev says, “The tokenization supercycle is picking up speed.”",
+    "url": "https://x.com/Cointelegraph/status/2137745549738606766",
+    "images": [
+      "https://pbs.twimg.com/media/HarMPm3XIAAKw-t.jpg",
+      "https://pbs.twimg.com/media/HarMP08XUAA66oh.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798513381038-1req6o",
+    "source": "x",
+    "ts": "2026-12-29T03:03:01.038Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-29T03:00:05.000Z",
+    "reason": "Notable cyber security incident involving a major Indian bank.",
+    "text": "🇮🇳 BANK HACK: Bandhan Bank says it detected a cyber security incident today, the latest Indian bank hit in two weeks.",
+    "url": "https://x.com/BSCNews/status/2137745442893181152",
     "images": [],
     "video": null
   }
