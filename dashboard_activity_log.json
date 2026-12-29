@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798305154244-p2l0it",
-    "source": "x",
-    "ts": "2026-12-26T17:12:34.244Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-26T17:10:14.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-    "url": "https://x.com/DecryptMedia/status/2136872225328251314"
-  },
-  {
-    "id": "x-1798305159036-momc69",
-    "source": "x",
-    "ts": "2026-12-26T17:12:39.036Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 43,
-    "originTimestamp": "2026-12-26T16:28:45.000Z",
-    "reason": "No notable crypto-related news or event mentioned.",
-    "text": "“Even better was what happened on my phone. Friends and relatives who wouldn’t be caught dead wearing a MAGA hat texted to ask how to activate their children’s accounts. \n\n“Even California Gov. Gavin Newsom urged families to claim them, calling the accounts “one of the best",
-    "url": "https://x.com/elonmusk/status/2136870837131030891"
-  },
-  {
     "id": "x-1798305164446-wpue32",
     "source": "x",
     "ts": "2026-12-26T17:12:44.446Z",
@@ -7520,5 +7494,39 @@
     "reason": "No notable move in crypto news, price is well inside the recent range.",
     "text": "🇷🇴🇺🇦LATEST: Romania has now committed over €100 MILLION to buy US weapons for Ukraine",
     "url": "https://x.com/BSCNews/status/2137860428248322281"
+  },
+  {
+    "id": "x-1798542754726-f9jbzh",
+    "source": "x",
+    "ts": "2026-12-29T11:12:34.726Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-29T11:05:00.000Z",
+    "reason": "No notable crypto-related event mentioned.",
+    "text": "🇺🇦🇷🇺CONFIRMED: Ukraine and Russia will each free 700 prisoners of war in a swap starting Wednesday",
+    "url": "https://x.com/BSCNews/status/2137867475505254876"
+  },
+  {
+    "id": "x-1798542758302-byhqj1",
+    "source": "x",
+    "ts": "2026-12-29T11:12:38.302Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-29T11:02:33.000Z",
+    "reason": "New quantum cryptography shift insights affecting blockchain throughput.",
+    "text": "🎙️ INSIGHT: @fireblocksHQ CEO Michael Shaulov tells @itsciaranlyons that crypto's post-quantum shift has few downsides.\n\nBut new algorithms could affect throughput and block sizes across blockchains, not just Bitcoin.",
+    "url": "https://x.com/Cointelegraph/status/2137866860490035348",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2137866829594755072/vid/avc1/1280x720/b2fQsT5KdBCiPGx2.mp4?tag=16",
+      "duration": 57,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137866829594755072/img/ZvndT-Go-VsLxInE.jpg"
+    }
   }
 ]
