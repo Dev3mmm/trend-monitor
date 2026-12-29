@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798255909794-ct6o74",
-    "source": "x",
-    "ts": "2026-12-26T03:31:49.794Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 34,
-    "originTimestamp": "2026-12-26T02:58:00.000Z",
-    "reason": "No notable move in crypto prices or events mentioned.",
-    "text": "🚨 Tesla Full Self-Driving v15.2 Tap to Go feature:\n\n-Use Reality View and Tap a Spot\n-Wait for Spot to be Confirmed\n-Tap Hologram to change orientation\n\nAwesome job @TeslaSI!!",
-    "url": "https://x.com/elonmusk/status/2136664870364037503"
-  },
-  {
     "id": "x-1798255911573-iwb704",
     "source": "x",
     "ts": "2026-12-26T03:31:51.573Z",
@@ -7499,5 +7486,23 @@
     "reason": "No notable crypto-related news in the tweet.",
     "text": "🇯🇵 LATEST: The yen is stuck near 162 per dollar even after the Bank of Japan raised interest rates to 1.5%, the highest since 1995.",
     "url": "https://x.com/BSCNews/status/2137734598973178022"
+  },
+  {
+    "id": "x-1798511570542-83g9a7",
+    "source": "x",
+    "ts": "2026-12-29T02:32:50.542Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-29T02:28:00.000Z",
+    "reason": "Major blockchain upgrade on Hedera mainnet",
+    "text": "🚨TODAY: Hedera Undergoes Major Blockchain Upgrade\n\nToday, December 29, @Hedera undergoes its v0.79 upgrade on mainnet.\n\nThe upgrade overhauls the network's backend data architecture, moving from legacy record streams toward a single, cryptographically verifiable Block Stream, as",
+    "url": "https://x.com/BSCNews/status/2137737367247028395",
+    "images": [
+      "https://pbs.twimg.com/media/HaogTVeX0AEe5fm.jpg"
+    ],
+    "video": null
   }
 ]
