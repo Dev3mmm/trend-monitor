@@ -1,65 +1,5 @@
 [
   {
-    "id": "x-1798246963212-649tv8",
-    "source": "x",
-    "ts": "2026-12-26T01:02:43.212Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-26T01:00:50.000Z",
-    "reason": "Exploit involving significant losses in crypto positions",
-    "text": "🚨 REKT: $270M in crypto positions wiped out in 24 hours.\n\nShorts lost $182M, longs lost $88M. Merry Christmas, bears.",
-    "url": "https://x.com/Cointelegraph/status/2136628270191796237",
-    "images": [
-      "https://pbs.twimg.com/media/HabUFqQWUAAn9Xj.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798247660168-xbmjwf",
-    "source": "x",
-    "ts": "2026-12-26T01:14:20.168Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-26T01:08:00.000Z",
-    "reason": "Data breach involving bank account numbers is noteworthy.",
-    "text": "🇯🇵 ALERT: Hackers may have accessed the data of 300,000 people through Japan's national ID portal, including 11,000 bank account numbers.",
-    "url": "https://x.com/BSCNews/status/2136630070890377417",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798248124449-63w7jp",
-    "source": "x",
-    "ts": "2026-12-26T01:22:04.449Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-26T01:15:00.000Z",
-    "reason": "No notable crypto-related news in the tweet.",
-    "text": "🇺🇸 ALARMING: AI agents pretending to be a US Air Force COLONEL successfully got into a Pentagon platform, per SOCRadar.\n\nThe agents signed up with fake identities, set up two-step login and got access tokens, though the accounts had only limited access.\n\nThe same hacking tool",
-    "url": "https://x.com/coinbureau/status/2136631832645161196"
-  },
-  {
-    "id": "x-1798248728057-7gpiwj",
-    "source": "x",
-    "ts": "2026-12-26T01:32:08.057Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-26T01:24:00.000Z",
-    "reason": "No notable crypto-related event or news is mentioned.",
-    "text": "🚨 DEVELOPING EVENT: POTENTIAL HIGH MARKET IMPACT\n\nFlight trackers on X say up to 19 US Air Force refueling tankers are heading or preparing to head to Florida, with several bound for MacDill Air Force Base in Tampa, as tensions rise over Cuba.\n\nPresident Trump told NBC News he",
-    "url": "https://x.com/BSCNews/status/2136634097715876188"
-  },
-  {
     "id": "x-1798250080636-2h2gjb",
     "source": "x",
     "ts": "2026-12-26T01:54:40.636Z",
@@ -7480,5 +7420,66 @@
     "reason": "No notable move or specific event described.",
     "text": "2026 might have been @PiCoreTeam's busiest year ever. \n\nFrom events, to investments, here's what you need to know about $PI before 2027 begins:",
     "url": "https://x.com/BSCNews/status/2137696598591430897"
+  },
+  {
+    "id": "x-1798502781487-1gr5j3",
+    "source": "x",
+    "ts": "2026-12-29T00:06:21.487Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-29T00:05:00.000Z",
+    "reason": "Vague predictions with no factual claim or basis given.",
+    "text": "🚨 Citi, Bank of America and 4 other Wall Street giants ALL expect Bitcoin to RISE in 2027, up to $150,000.\n\n1. Bernstein: $150,000 by mid 2027 (set in August)\n\n2. TD Cowen: $104,038, cut from $159,159\n\n3. Standard Chartered: $100,000, cut from $200,000\n\n4. Morgan Stanley: around",
+    "url": "https://x.com/coinbureau/status/2137701380680745461"
+  },
+  {
+    "id": "x-1798502785778-zb0v94",
+    "source": "x",
+    "ts": "2026-12-29T00:06:25.778Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-29T00:05:00.000Z",
+    "reason": "Specific regulatory move affecting stablecoin approvals.",
+    "text": "🇺🇸 STABLECOINS: Only two companies have applied for a US stablecoin waiver, three weeks before the GENIUS Act starts, and none is approved.",
+    "url": "https://x.com/BSCNews/status/2137701380663939485",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798502790360-grc4mb",
+    "source": "x",
+    "ts": "2026-12-29T00:06:30.360Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-29T00:00:44.000Z",
+    "reason": "SEC decision could impact tokenized stocks market.",
+    "text": "🇺🇸 LATEST: The SEC stands by its decision to scrap the 2005 trade-through rule, a move that could boost tokenized stocks, as Citadel Securities sues to block it.",
+    "url": "https://x.com/Cointelegraph/status/2137700308201414742",
+    "images": [
+      "https://pbs.twimg.com/media/HaqjGTwXIAAPXrB.jpg",
+      "https://pbs.twimg.com/media/HaqjGgSWEAAhAwW.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798502795387-g3qu89",
+    "source": "x",
+    "ts": "2026-12-29T00:06:35.387Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-29T00:00:02.000Z",
+    "reason": "No notable move or newsworthy event described.",
+    "text": "CZ: Bitcoin Isn't Perfect, but It Remains the Most Decentralized Form of Money\n\nBinance founder Changpeng Zhao (CZ)@cz_binance  said in a November 28 interview with New Era Finance Podcast that Bitcoin is not a perfect form of money and is not necessarily better than other",
+    "url": "https://x.com/WuBlockchain/status/2137700130480656708"
   }
 ]
