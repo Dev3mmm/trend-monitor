@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798338761934-19oqx9",
-    "source": "x",
-    "ts": "2026-12-27T02:32:41.934Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-27T02:30:49.000Z",
-    "reason": "Vague and speculative without concrete evidence.",
-    "text": "🚨 REKT: Bitcoin is about to do something it has never done. Lose two years in a row.\n\n$BTC slipped about 6% in 2025 and is down about 44% this year.\n\nEvery losing year before this was followed by a green one.",
-    "url": "https://x.com/Cointelegraph/status/2137013301280223559"
-  },
-  {
-    "id": "x-1798338764204-lwz6ki",
-    "source": "x",
-    "ts": "2026-12-27T02:32:44.204Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-27T02:19:38.000Z",
-    "reason": "Noise: Generic hype with no real content.",
-    "text": "I had to write this down",
-    "url": "https://x.com/elonmusk/status/2137012610822520875"
-  },
-  {
     "id": "x-1798338768536-m7vm0i",
     "source": "x",
     "ts": "2026-12-27T02:32:48.536Z",
@@ -7586,6 +7560,41 @@
     "images": [
       "https://pbs.twimg.com/media/Has-0loWUAANmHN.png",
       "https://pbs.twimg.com/media/Has-22BXkAALqAQ.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798564975009-zv3le9",
+    "source": "x",
+    "ts": "2026-12-29T17:22:55.009Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-29T17:21:00.000Z",
+    "reason": "All-time low of $ZRO four weeks after LayerZero's launch",
+    "text": "🚨️LATEST: $ZRO hits an all-time low four weeks after @LayerZero_Core launched its ATLAS trading engine",
+    "url": "https://x.com/BSCNews/status/2137962098046927290",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798564978585-dwm1ga",
+    "source": "x",
+    "ts": "2026-12-29T17:22:58.585Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-29T17:13:57.000Z",
+    "reason": "AI CEOs testify together before Congress for the first time",
+    "text": "🇺🇸 BREAKING: Elon Musk, Sam Altman, Mark Zuckerberg, Sundar Pichai and Dario Amodei will testify together before Congress on AI safety.\n\nFor the first time ever, incoming chair Frank Pallone announces that CEOs of frontier AI companies will appear together at a House hearing",
+    "url": "https://x.com/coinbureau/status/2137960323240083551",
+    "images": [
+      "https://pbs.twimg.com/media/HauNqCUa0AERrzD.png",
+      "https://pbs.twimg.com/media/HauNtd3bQAEi8v3.jpg"
     ],
     "video": null
   }
