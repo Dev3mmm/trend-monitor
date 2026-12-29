@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798288927882-0zof59",
-    "source": "x",
-    "ts": "2026-12-26T12:42:07.882Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-26T12:33:00.000Z",
-    "reason": "No notable move, price is outside the recent trading range but the tweet lacks detail.",
-    "text": "🚨JUST IN: @Ripple's $RLUSD stablecoin surges to new all-time high of more than $3.15 BILLION.",
-    "url": "https://x.com/BSCNews/status/2136802457103528398"
-  },
-  {
     "id": "x-1798290123175-2v6tkg",
     "source": "x",
     "ts": "2026-12-26T13:02:03.175Z",
@@ -7507,5 +7494,23 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "不知道小伙伴有没有注意，我这个工具的下方有六家交易所的买卖评分，基本来说 50 分就是买入和卖出是平衡的，分数越高说明买入的越强，分数越低说明卖出越强。\n\n所以从目前的数据来看 Binance 的买入是最强的，买入量是卖出量的一倍以上，说明现在主要的流动性在 Binance ，其次是 Kraken 和 Coinbase",
     "url": "https://x.com/PhyrexNi/status/2137809652372865409"
+  },
+  {
+    "id": "x-1798529577189-fesn8w",
+    "source": "x",
+    "ts": "2026-12-29T07:32:57.189Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-29T07:22:00.000Z",
+    "reason": "Stellar showing significant growth in RWA supply.",
+    "text": "Stellar Added More RWAs than ANY Other Chain in 2026.\n\n@StellarOrg has been on a generational run in 2026.\n\nSo far, it has added $4.2 BILLION to its RWA supply, more than both @BNBChain ($3B) and @Ripple's $XRP Ledger ($2.6B).\n\nData: RWA Foundation.",
+    "url": "https://x.com/BSCNews/status/2137811354731921878",
+    "images": [
+      "https://pbs.twimg.com/media/HaoguJ4WEAEcOQG.jpg"
+    ],
+    "video": null
   }
 ]
