@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1798293778194-qnclog",
-    "source": "x",
-    "ts": "2026-12-26T14:02:58.194Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-26T14:02:00.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🇯🇵LATEST: Tokyo's core inflation hits 18-month high of 3.1%, hinting at further interest rate hikes.",
-    "url": "https://x.com/BSCNews/status/2136824855081439256"
-  },
-  {
-    "id": "x-1798293780881-f6pioj",
-    "source": "x",
-    "ts": "2026-12-26T14:03:00.881Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-26T14:00:03.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "my shadow stays locked in 🤷‍♂️",
-    "url": "https://x.com/binance/status/2136824365346168872"
-  },
-  {
-    "id": "x-1798294956211-lwmycj",
-    "source": "x",
-    "ts": "2026-12-26T14:22:36.211Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-26T14:22:00.000Z",
-    "reason": "Ripple advising Irish government on crypto strategy",
-    "text": "🚨HUGE: Ripple Now Advising Irish Government on Crypto Strategy\n\nIreland has named 15 crypto experts, to a new Digital Assets Industry Group which will advise the government on crypto and tokenisation.\n\nThe named experts include @Ripple $XRP's Matt Osborne, and @BlackRock's Tom",
-    "url": "https://x.com/BSCNews/status/2136829887922982993",
-    "images": [
-      "https://pbs.twimg.com/media/HadXYqmXcAAaAsa.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798295491339-5kj7g7",
     "source": "x",
     "ts": "2026-12-26T14:31:31.339Z",
@@ -7529,6 +7485,53 @@
     "images": [
       "https://pbs.twimg.com/media/HasaLuKagAAcwE4.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798534929956-xt6gfp",
+    "source": "x",
+    "ts": "2026-12-29T09:02:09.956Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-29T09:00:40.000Z",
+    "reason": "Solana's stablecoin borrowing and volume hit record highs.",
+    "text": "🔥 UPDATE: Solana captures over 90% of stablecoin borrowing last week as 30-day volume hits a record $21.87 billion.",
+    "url": "https://x.com/Cointelegraph/status/2137836185997164995",
+    "images": [
+      "https://pbs.twimg.com/media/HaserltXYAAEQSL.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798534933852-fh9r49",
+    "source": "x",
+    "ts": "2026-12-29T09:02:13.852Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "ZachXBT",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-29T08:51:59.000Z",
+    "reason": "Memes and personal attacks are not newsworthy.",
+    "text": "@trading_axe @CC Well regularly abusing drugs at a young age fried HZ’s brain",
+    "url": "https://x.com/zachxbt/status/2137834037700075727"
+  },
+  {
+    "id": "x-1798534938347-7h3pw1",
+    "source": "x",
+    "ts": "2026-12-29T09:02:18.347Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-29T08:52:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨BULLISH: @Ethereum has added $2.6 BILLION to its stablecoin supply in the past 30 days.",
+    "url": "https://x.com/BSCNews/status/2137834003898015744",
+    "images": [],
     "video": null
   }
 ]
