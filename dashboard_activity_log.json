@@ -1,68 +1,5 @@
 [
   {
-    "id": "x-1798312930520-egb9x7",
-    "source": "x",
-    "ts": "2026-12-26T19:22:10.520Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-26T19:20:00.000Z",
-    "reason": "Cyberattack on Bangladesh's financial sector downing servers at multiple banks.",
-    "text": "🇧🇩 BANK HACK UPDATE: Bangladesh's central bank found servers down at 13 of the 14 banks and financial firms hit in this month's cyberattack.",
-    "url": "https://x.com/BSCNews/status/2136904881738846678",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798313521597-p35zr4",
-    "source": "x",
-    "ts": "2026-12-26T19:32:01.597Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-26T19:30:49.000Z",
-    "reason": "Minting large amounts of stablecoin on Solana is noteworthy.",
-    "text": "🔥 JUST IN: Circle minted 250M $USDC on Solana today.\n\nIs someone getting a late Christmas present?",
-    "url": "https://x.com/Cointelegraph/status/2136907604735451192",
-    "images": [
-      "https://pbs.twimg.com/media/HafSJCTWUAA0E9E.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798314124420-kbhep4",
-    "source": "x",
-    "ts": "2026-12-26T19:42:04.420Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-26T19:37:00.000Z",
-    "reason": "Crypto-related hack affecting a major bank, with actual monetary theft and arrests.",
-    "text": "🇮🇳 HACK ARRESTS: Indian police arrested five more people yesterday over a ₹13.96 crore (about $1.5M) cyber heist at Central Bank of India.\n\nHackers got into the bank’s system in October and moved the money to 36 banks in 187 transactions.\n\n17 people are now arrested, 19 are",
-    "url": "https://x.com/BSCNews/status/2136909159971082320",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798314744355-t8b0js",
-    "source": "x",
-    "ts": "2026-12-26T19:52:24.355Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-26T19:45:00.000Z",
-    "reason": "No notable move, price is well inside its normal recent range.",
-    "text": "🚨JUST IN: Michael Saylor's Strategy says it can keep paying dividends on its preferred shares for 34 YEARS even if Bitcoin stays completely FLAT.\n\nThose payments cost about $1.26 BILLION a year, including debt interest.\n\nIts dollar reserve of $3.66 BILLION covers about 3 years",
-    "url": "https://x.com/coinbureau/status/2136911173777805615"
-  },
-  {
     "id": "x-1798315339194-tngz3d",
     "source": "x",
     "ts": "2026-12-26T20:02:19.194Z",
@@ -7560,6 +7497,79 @@
     "url": "https://x.com/BSCNews/status/2137893647290868116",
     "images": [
       "https://pbs.twimg.com/media/HatJgTwW4AAVPPJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798549383939-n9augc",
+    "source": "x",
+    "ts": "2026-12-29T13:03:03.939Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-29T13:02:00.000Z",
+    "reason": "Notable regulatory move affecting crypto and financial institutions.",
+    "text": "🇺🇸LATEST: US financial firms will be banned from moving money or crypto to or from MEXC starting January 9",
+    "url": "https://x.com/BSCNews/status/2137896919791988961",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798549387888-ynryn6",
+    "source": "x",
+    "ts": "2026-12-29T13:03:07.888Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-29T13:00:49.000Z",
+    "reason": "Notable regulatory impact on banking services.",
+    "text": "🇳🇱 ALERT: Three Dutch banks suspend online services over cybersecurity concerns, delaying welfare payments in several municipalities.",
+    "url": "https://x.com/Cointelegraph/status/2137896623866839391",
+    "images": [
+      "https://pbs.twimg.com/media/HatVpOSXgAAjFqV.jpg",
+      "https://pbs.twimg.com/media/HatVpjUX0AAEWUF.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798549393637-a4xugq",
+    "source": "x",
+    "ts": "2026-12-29T13:03:13.637Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-29T13:00:05.000Z",
+    "reason": "Notable exploit and significant funds stolen from a crypto exchange.",
+    "text": "🚨 BREAKING: Brazilian crypto exchange Brasil Bitcoin may have been HACKED, with over $4 MILLION in crypto moved out of its hot wallets.\n\nThe transfers began at 08:15 UTC across 15 blockchains, including USDT, BTC, ETH, XRP and SOL, according to security firm Scam Sniffer.",
+    "url": "https://x.com/coinbureau/status/2137896435253408227",
+    "images": [
+      "https://pbs.twimg.com/media/HatRgA-WMAAEpRW.png",
+      "https://pbs.twimg.com/media/HatRfSRWgAExr40.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798549398960-9hbg40",
+    "source": "x",
+    "ts": "2026-12-29T13:03:18.961Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 4,
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-29T13:00:02.000Z",
+    "reason": "Malicious wallet exploit warning for Cashtab cryptocurrency wallet",
+    "text": "eCash Says Attacker Published a Malicious Cashtab Web Wallet, Warns Anyone Who Opened It to Treat Their Seed Phrase as Compromised.\n\nThe Sunday breach hit Cashtab's deployment infrastructure. The site is offline, and the mobile app and extension appear unaffected so far.",
+    "url": "https://x.com/DecryptMedia/status/2137896423630795256",
+    "images": [
+      "https://pbs.twimg.com/media/Hasi1G3XwAAdjkt.png",
+      "https://pbs.twimg.com/media/HasjhuwXMAAWirX.jpg"
     ],
     "video": null
   }
