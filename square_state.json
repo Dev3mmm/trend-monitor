@@ -2003,16 +2003,6 @@
   ],
   "queue": [
     {
-      "text": "JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀",
-      "url": "https://x.com/BitcoinMagazine/status/2137902266321690881",
-      "images": [
-        "https://pbs.twimg.com/media/HatYHoPXcAE0m8k.jpg",
-        "https://pbs.twimg.com/media/HatYKZAX0AADonn.png"
-      ],
-      "video": null,
-      "enqueuedAt": 1798551169359
-    },
-    {
       "text": "JUST IN: 🇺🇸 U.S. spot Bitcoin ETFs bought about 3,000 BTC worth $147.8 million yesterday 👀\n\nThat makes three straight days of inflows 🚀",
       "url": "https://x.com/BitcoinMagazine/status/2137913263757341044",
       "images": [
@@ -2485,7 +2475,17 @@
       "at": 1798552927548,
       "status": "posted",
       "link": "https://app.binance.com/uni-qr/cpos/404118502316479?r=XAQZ06ZX&l=en"
+    },
+    {
+      "text": "JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀",
+      "final": "JUST IN: Bitcoin processed over 1 million transactions yesterday for the first time ever 🚀\n\n#Bitcoin $BTC",
+      "images": [
+        "https://pbs.twimg.com/media/HatYHoPXcAE0m8k.jpg",
+        "https://pbs.twimg.com/media/HatYKZAX0AADonn.png"
+      ],
+      "at": 1798554706516,
+      "status": "posting"
     }
   ],
-  "lastPostAt": 1798552927548
+  "lastPostAt": 1798554706516
 }
