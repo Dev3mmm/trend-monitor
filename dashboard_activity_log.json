@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798254177849-70cqem",
-    "source": "x",
-    "ts": "2026-12-26T03:02:57.849Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-26T02:52:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Pi Network (@PiCoreTeam) has set aside up to 20 MILLION $PI to reward people who invite friends to its apps.",
-    "url": "https://x.com/BSCNews/status/2136656243242786883"
-  },
-  {
-    "id": "x-1798254732254-pjwjd6",
-    "source": "x",
-    "ts": "2026-12-26T03:12:12.254Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 111,
-    "originTimestamp": "2026-12-26T01:21:19.000Z",
-    "reason": "Generic, nonsensical tweet without any concrete information or event.",
-    "text": "I love our cpp trainer",
-    "url": "https://x.com/elonmusk/status/2136661160862916633"
-  },
-  {
     "id": "x-1798254735260-c5uis4",
     "source": "x",
     "ts": "2026-12-26T03:12:15.260Z",
@@ -7485,5 +7459,36 @@
     "reason": "No notable move in token price or regulatory/news event.",
     "text": "🇲🇽 NOW: Mexico's minimum wage rises 10.5% on January 1, to 348.12 pesos a day.",
     "url": "https://x.com/BSCNews/status/2137722771946013095"
+  },
+  {
+    "id": "x-1798508519782-kyzqyb",
+    "source": "x",
+    "ts": "2026-12-29T01:41:59.782Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-29T01:40:00.000Z",
+    "reason": "Announcement of a significant halving event for a crypto asset.",
+    "text": "Sible Network's First Ever Halving Event Approaches.\n\n@SibleNetworkAI has announced that its first $SIB halving event is coming soon.\n\nThe halving will see the base mining rate reduced by -50% from 0.1 $SIB/hour to just 0.05 $SIB.\n\nThe $SIB coin itself has not been launched for",
+    "url": "https://x.com/BSCNews/status/2137725287513137312",
+    "images": [
+      "https://pbs.twimg.com/media/HaogPPxXUAABbF_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798508522981-u1vj62",
+    "source": "x",
+    "ts": "2026-12-29T01:42:02.981Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-29T01:35:00.000Z",
+    "reason": "No relation to cryptocurrencies.",
+    "text": "🇺🇸 BREAKING: US emergency oil reserve falls to a 44 YEAR LOW, enough for just 12 DAYS of demand.\n\nThe US uses about 20.6 MILLION barrels a day, and only 255.7 MILLION are left in the reserve.\n\nIt lent nearly 160 MILLION barrels to oil companies this year to keep gas prices down",
+    "url": "https://x.com/coinbureau/status/2137724029549019356"
   }
 ]
