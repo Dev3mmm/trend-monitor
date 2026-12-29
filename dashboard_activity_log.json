@@ -1,23 +1,5 @@
 [
   {
-    "id": "x-1798346063011-edapvb",
-    "source": "x",
-    "ts": "2026-12-27T04:34:23.011Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-27T04:30:49.000Z",
-    "reason": "Price well outside recent range, potential major regulatory or security impact.",
-    "text": "🚨 BIG: Hackers stole over $10B in crypto this year, the most ever.\n\nThat's more than double 2025's $4.34B.\n\nSuspected North Korean hackers took nearly $8B of it in just 41 attacks.",
-    "url": "https://x.com/Cointelegraph/status/2137043501137240098",
-    "images": [
-      "https://pbs.twimg.com/media/HahNvQBWAAACS49.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798346065553-4hn3cq",
     "source": "x",
     "ts": "2026-12-27T04:34:25.553Z",
@@ -7613,6 +7595,24 @@
     "images": [
       "https://pbs.twimg.com/media/HaucXYobQAAeib-.jpg",
       "https://pbs.twimg.com/media/HaucmQ1bsAA7Kab.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798569126807-6o4jq8",
+    "source": "x",
+    "ts": "2026-12-29T18:32:06.807Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-29T18:31:00.000Z",
+    "reason": "Notable internal Binance transaction involving a significant amount of ETH.",
+    "text": "🚨Binance Moves $349 MILLION in $ETH. \n\n@Binance transferred out 225,350 $ETH from a wallet that it seems to use for staking purposes, per @Proxonchain.\n\nThe exact purpose of the move is not clear, but he exchange made a similar move in March/April but with dramatically less",
+    "url": "https://x.com/BSCNews/status/2137979714669347122",
+    "images": [
+      "https://pbs.twimg.com/media/HaozWUqW8AAEUeY.jpg"
     ],
     "video": null
   }
