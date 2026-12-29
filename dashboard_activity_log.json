@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798348326036-772vtj",
-    "source": "x",
-    "ts": "2026-12-27T05:12:06.036Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 26,
-    "originTimestamp": "2026-12-27T04:45:34.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Yes",
-    "url": "https://x.com/elonmusk/status/2137053194534478130"
-  },
-  {
-    "id": "x-1798348327684-qwssx2",
-    "source": "x",
-    "ts": "2026-12-27T05:12:07.684Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-27T05:05:32.000Z",
-    "reason": "Generic vague opinion without a factual claim.",
-    "text": "Grandma understood the assignment",
-    "url": "https://x.com/binance/status/2137052236928704938"
-  },
-  {
-    "id": "x-1798348330789-5ptkdt",
-    "source": "x",
-    "ts": "2026-12-27T05:12:10.789Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-27T05:05:00.000Z",
-    "reason": "Cyberattack on hospital system reported, with no indication of noteworthy news beyond a reported event.",
-    "text": "🇺🇸 CYBERATTACK: Florida hospital group Orlando Health says an AI hacking tool forced its systems offline six days ago, and it has no date for bringing them back.",
-    "url": "https://x.com/BSCNews/status/2137052102128255251",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798349520908-gba790",
     "source": "x",
     "ts": "2026-12-27T05:32:00.908Z",
@@ -7611,6 +7569,62 @@
     "text": "🇺🇸 HUGE: The Federal Reserve will soon let banks send instant payments overseas through FedNow. The new rule starts January 4.",
     "url": "https://x.com/BSCNews/status/2137983740651446610",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798570900215-46vcqu",
+    "source": "x",
+    "ts": "2026-12-29T19:01:40.215Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-29T19:00:48.000Z",
+    "reason": "AI safety experts agreeing to testify to Congress on AI safety",
+    "text": "🇺🇸 LATEST: Sam Altman, Dario Amodei, Elon Musk, Mark Zuckerberg and Sundar Pichai have agreed to testify to Congress on AI safety on Feb. 9.",
+    "url": "https://x.com/Cointelegraph/status/2137987215246455253",
+    "images": [
+      "https://pbs.twimg.com/media/HauoCXJW0AAmXkG.jpg",
+      "https://pbs.twimg.com/media/HauoCn3XYAAtHgl.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798570906187-0iv240",
+    "source": "x",
+    "ts": "2026-12-29T19:01:46.187Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-29T18:58:17.000Z",
+    "reason": "Judge's ruling could impact multiple cryptocurrency trading platforms.",
+    "text": "🚨BREAKING: Hyperliquid ($HYPE) plunges nearly 5% as a US judge blocks stock perps trading.\n\nJudge Lorna Schofield ruled that the CFTC likely lacked the authority to approve these contracts.\n\nCoinbase, Kalshi and Bitnomial face a trading HALT, with the CFTC given until January 5,",
+    "url": "https://x.com/coinbureau/status/2137986580753285165",
+    "images": [
+      "https://pbs.twimg.com/media/Haum8zcbsAA2yQe.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798570912007-1pskjf",
+    "source": "x",
+    "ts": "2026-12-29T19:01:52.007Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Wu Blockchain",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-29T18:53:09.000Z",
+    "reason": "New regulatory move involving CFTC approvals and derivatives.",
+    "text": "U.S. Federal Court Stays CFTC Approvals for Stock Perpetuals on Kalshi, Bitnomial and Coinbase Derivatives\n\nThe U.S. District Court for the Southern District of New York granted a preliminary injunction on December 29, staying the CFTC’s November 3 approvals for single-stock",
+    "url": "https://x.com/WuBlockchain/status/2137985290023387286",
+    "images": [
+      "https://pbs.twimg.com/media/HaumRiYbEAA4AtM.jpg",
+      "https://pbs.twimg.com/media/HaumSSab0AAna6K.png"
+    ],
     "video": null
   }
 ]
