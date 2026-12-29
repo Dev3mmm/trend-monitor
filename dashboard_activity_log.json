@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798370546437-glwz14",
-    "source": "x",
-    "ts": "2026-12-27T11:22:26.437Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-27T11:15:48.000Z",
-    "reason": "No notable financial information related to crypto or tokens.",
-    "text": "🔥 HUGE: Micron made $47.2B in profit last quarter. A year ago it was $5.2B.\n\nRevenue went from $13.6B to $63.6B in the same time.\n\nTurns out AI has a terrible memory and pays a lot to fix it.",
-    "url": "https://x.com/Cointelegraph/status/2137145418890793215"
-  },
-  {
-    "id": "x-1798371747257-y931ey",
-    "source": "x",
-    "ts": "2026-12-27T11:42:27.258Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-27T11:42:00.000Z",
-    "reason": "Notable institutional sale of a stablecoin token.",
-    "text": "MARKETS: @KyleSamani has now sold 1.91 MILLION $SOL in under one month.",
-    "url": "https://x.com/BSCNews/status/2137152010038440298",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798372326735-aht4vw",
     "source": "x",
     "ts": "2026-12-27T11:52:06.735Z",
@@ -7654,6 +7625,41 @@
     "text": "🚨 GENIUS ACT UPDATE: 7 companies have applied for US approval to issue stablecoins, with 3 weeks until the law takes effect: Fidelity, SoFi, MoonPay, Paxos, Brale, Anzens and 1Money.",
     "url": "https://x.com/BSCNews/status/2138024509265580419",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798580529261-jdrzlc",
+    "source": "x",
+    "ts": "2026-12-29T21:42:09.261Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-29T21:37:15.000Z",
+    "reason": "Anonymity of the hacker and details of the heist make it noteworthy.",
+    "text": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+    "url": "https://x.com/DecryptMedia/status/2138026586674696349",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798580532824-ebnbwx",
+    "source": "x",
+    "ts": "2026-12-29T21:42:12.824Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-29T21:35:00.000Z",
+    "reason": "Notable satellite deployment for lunar internet network.",
+    "text": "🚨JUST IN: Elon Musk's SpaceX wants to bring high speed INTERNET to the MOON with up to 605 satellites.\n\nThe network is called Lunarlink, and SpaceX has just asked US regulators to approve it.\n\n288 satellites would orbit the Moon, while 317 would fly between the Moon and Earth.",
+    "url": "https://x.com/coinbureau/status/2138026019454156990",
+    "images": [
+      "https://pbs.twimg.com/media/HavBZDUbgAAgPAy.jpg",
+      "https://pbs.twimg.com/media/HavBctbaQAE_PeU.png"
+    ],
     "video": null
   }
 ]
