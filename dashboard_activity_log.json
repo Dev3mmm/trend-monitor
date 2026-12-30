@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1798467728026-ytb3o4",
-    "source": "x",
-    "ts": "2026-12-28T14:22:08.026Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T14:18:00.000Z",
-    "reason": "Bank data breach incident with significant customer impact",
-    "text": "🇨🇾 BANK HACK UPDATE: Bank of Cyprus has restored all online services and says no customer data or money was stolen",
-    "url": "https://x.com/BSCNews/status/2137553657189040349",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798469027832-57tlbt",
-    "source": "x",
-    "ts": "2026-12-28T14:43:47.832Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Michael Saylor",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-28T14:41:00.000Z",
-    "reason": "Notable performance of a stablecoin compared to bank preferreds.",
-    "text": "Over the past year, $STRC beat 129 of 130 U.S.-listed bank preferreds. It returned 11.5%, including dividends. The typical bank preferred lost 7.8%, and 100 of the 130 lost money.",
-    "url": "https://x.com/saylor/status/2137559447589281829",
-    "images": [
-      "https://pbs.twimg.com/media/HaoiZL1WUAAgwFR.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798469033253-ikty9z",
     "source": "x",
     "ts": "2026-12-28T14:43:53.253Z",
@@ -7788,5 +7754,34 @@
     "reason": "Memes and humorous tweets are not news.",
     "text": "My 2-year-old is potty trained, can sing her ABCs, and is now a part-owner of SpaceX.\n\nThank you, @elonmusk! \n\nShe loves watching rocket launches. 🚀",
     "url": "https://x.com/elonmusk/status/2138318270130237853"
+  },
+  {
+    "id": "x-1798650709662-xgteaq",
+    "source": "x",
+    "ts": "2026-12-30T17:11:49.662Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 17,
+    "originTimestamp": "2026-12-30T16:55:00.000Z",
+    "reason": "No notable crypto-related event or movement.",
+    "text": "JUST IN: Minnesota's top taxpayer-funded daycare reportedly reopened under a new name just weeks after closing over its owners' fraud charges.",
+    "url": "https://x.com/elonmusk/status/2138321034449191198"
+  },
+  {
+    "id": "x-1798650711888-kfwri9",
+    "source": "x",
+    "ts": "2026-12-30T17:11:51.888Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-30T17:06:00.000Z",
+    "reason": "New regulatory move affecting stablecoins in New York",
+    "text": "🇺🇸JUST IN: New York has adopted new stablecoin rules to match the GENIUS Act",
+    "url": "https://x.com/BSCNews/status/2138320711190184379",
+    "images": [],
+    "video": null
   }
 ]
