@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798499534303-mc16qj",
-    "source": "x",
-    "ts": "2026-12-28T23:12:14.303Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T23:07:41.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Credit is supposed to pay you for the risk you take. Over the past year, none of these seven credit ETFs beat simply holding T-bills, and five lost money. $STRC had the best return at 11.2%, the highest yield and the only positive Sharpe ratio. Stretch paid you for the risk.",
-    "url": "https://x.com/saylor/status/2137686956645700033"
-  },
-  {
-    "id": "x-1798499536894-2iwi65",
-    "source": "x",
-    "ts": "2026-12-28T23:12:16.894Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-28T23:03:00.000Z",
-    "reason": "No direct connection to cryptocurrencies or relevant financial data.",
-    "text": "🇺🇸 DEBT: The US paid $107 billion in interest on its debt in November alone, more than it spent on its military.",
-    "url": "https://x.com/BSCNews/status/2137685777828216962"
-  },
-  {
     "id": "x-1798500101390-bczbtx",
     "source": "x",
     "ts": "2026-12-28T23:21:41.390Z",
@@ -7771,5 +7745,39 @@
     "reason": "No notable move or concrete event is reported.",
     "text": "美国政府再次催促加快抗量子升级，这次对于 Bitcoin 来说反而是利好。",
     "url": "https://x.com/PhyrexNi/status/2138413598133412167"
+  },
+  {
+    "id": "x-1798673533961-sd0o5d",
+    "source": "x",
+    "ts": "2026-12-30T23:32:13.961Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T23:31:04.000Z",
+    "reason": "Specific cyberattack on financial institutions.",
+    "text": "🚨🇮🇹 BREAKING: About 30 Italian financial firms were hit by a cyberattack, including Deutsche Bank's Italian arm.",
+    "url": "https://x.com/BSCNews/status/2138417618960920727",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798673537621-m0pg2x",
+    "source": "x",
+    "ts": "2026-12-30T23:32:17.621Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-30T23:28:22.000Z",
+    "reason": "US agencies call for increased urgency in cryptography advancements.",
+    "text": "🇺🇸 JUST IN: US agencies including the NSA call for faster post-quantum cryptography migration after frontier AI labs' math breakthroughs.\n\nThey want it treated with an \"increased sense of urgency and prioritization.\"",
+    "url": "https://x.com/Cointelegraph/status/2138416936065089558",
+    "images": [
+      "https://pbs.twimg.com/media/Ha0u3ujWYAAozxw.jpg"
+    ],
+    "video": null
   }
 ]
