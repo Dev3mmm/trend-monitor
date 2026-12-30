@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798401732326-umuakd",
-    "source": "x",
-    "ts": "2026-12-27T20:02:12.326Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-27T20:00:19.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "How do economic models help explain crypto markets? \n\nFrom supply and demand to tokenomics and bonding curves, explore how economic principles apply to crypto.\n\nLearn more 👇",
-    "url": "https://x.com/binance/status/2137277416590409898"
-  },
-  {
-    "id": "x-1798402316595-b457z3",
-    "source": "x",
-    "ts": "2026-12-27T20:11:56.595Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-27T20:05:00.000Z",
-    "reason": "No notable crypto-related event, more of a generic financial news.",
-    "text": "🇬🇧 HACKED: Vodafone, the UK's biggest mobile network, says hackers broke into its systems before Christmas and accessed data on up to 25,000 customers.",
-    "url": "https://x.com/BSCNews/status/2137278594900512830",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798402923685-wmyudz",
     "source": "x",
     "ts": "2026-12-27T20:22:03.685Z",
@@ -7713,6 +7684,41 @@
     "images": [
       "https://pbs.twimg.com/media/HapFl5nXAAA9546.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798613620592-8ukb8a",
+    "source": "x",
+    "ts": "2026-12-30T06:53:40.592Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T06:51:17.000Z",
+    "reason": "Important judicial decision impacting a major social media service.",
+    "text": "🚨HUGE: US judge rules Trump's $100,000 Truth Social feed is likely UNCONSTITUTIONAL.\n\nJudge J. Paul Oetken found that charging for early access likely violates the Constitution.\n\nNo order has been issued against the service, with further arguments due by Jan 15.\n\nThe service,",
+    "url": "https://x.com/coinbureau/status/2138166013845717417",
+    "images": [
+      "https://pbs.twimg.com/media/HaxKpqcbMAA-Tta.png",
+      "https://pbs.twimg.com/media/HaxKprHaEAAQHXH.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798613624266-0ugq9o",
+    "source": "x",
+    "ts": "2026-12-30T06:53:44.266Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-30T06:45:00.000Z",
+    "reason": "Bukele's election rival threatens to sell Bitcoin, indicating potential policy changes.",
+    "text": "🇸🇻 Bukele's election rival vows to SELL all of El Salvador's $BTC.",
+    "url": "https://x.com/BSCNews/status/2138164431968223660",
+    "images": [],
     "video": null
   }
 ]
