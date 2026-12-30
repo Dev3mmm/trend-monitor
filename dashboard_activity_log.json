@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798456971126-a8abx6",
-    "source": "x",
-    "ts": "2026-12-28T11:22:51.126Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T11:19:00.000Z",
-    "reason": "No notable crypto-related event or movement.",
-    "text": "🇺🇸🇨🇺LATEST: Miami police closed a street in Little Havana as Cuban Americans celebrate the US strike on Cuba",
-    "url": "https://x.com/BSCNews/status/2137508610070773793"
-  },
-  {
-    "id": "x-1798457546654-vw8t6n",
-    "source": "x",
-    "ts": "2026-12-28T11:32:26.654Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-28T11:29:26.000Z",
-    "reason": "Notable exploit involving crypto mining malware.",
-    "text": "⚠️ALERT: China warns of a TROJAN VIRUS that hijacks AI developers' computers to SECRETLY mine crypto.\n\nChina’s national virus center says the malware poses as a Windows service and can mine 30+ crypto using the victim's own CPU and GPU.\n\nThe 25 coins named are $KAS, ergo:native,",
-    "url": "https://x.com/coinbureau/status/2137511237382750656",
-    "images": [
-      "https://pbs.twimg.com/media/Han0Ss0bEAAUxu3.jpg",
-      "https://pbs.twimg.com/media/Han1fZ9bgAEH1Ck.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798458129331-rwhzdp",
     "source": "x",
     "ts": "2026-12-28T11:42:09.331Z",
@@ -7774,6 +7742,35 @@
     "images": [
       "https://pbs.twimg.com/media/Hay80RgWIAA9LL1.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798645334373-76bpo4",
+    "source": "x",
+    "ts": "2026-12-30T15:42:14.373Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-30T15:34:55.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "I hope AI gives us warp drives, time machines, teleporters, and quantum computers. I’m not holding my breath.",
+    "url": "https://x.com/saylor/status/2138297789599936755"
+  },
+  {
+    "id": "x-1798645337430-ki81gx",
+    "source": "x",
+    "ts": "2026-12-30T15:42:17.430Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-30T15:34:00.000Z",
+    "reason": "Potential disruption to a major HBAR node network",
+    "text": "LATEST: @hedera says it will retire the nodes of Google, IBM and 4 other departing council members with no disruption to the $HBAR network",
+    "url": "https://x.com/BSCNews/status/2138297559248404918",
+    "images": [],
     "video": null
   }
 ]
