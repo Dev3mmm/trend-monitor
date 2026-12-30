@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1798383305907-s9emss",
-    "source": "x",
-    "ts": "2026-12-27T14:55:05.907Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 32,
-    "originTimestamp": "2026-12-27T14:23:13.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Interesting. $MSTR",
-    "url": "https://x.com/saylor/status/2137198634139537456"
-  },
-  {
-    "id": "x-1798383745544-wln2r8",
-    "source": "x",
-    "ts": "2026-12-27T15:02:25.544Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-27T15:01:00.000Z",
-    "reason": "On-chain data point with significant implications for crypto investments.",
-    "text": "🚨MARKETS: December is the worst-performing month in history for spot $XRP ETFs, now down -$31.68M.",
-    "url": "https://x.com/BSCNews/status/2137202091751862682",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798384329480-b8gd5q",
-    "source": "x",
-    "ts": "2026-12-27T15:12:09.480Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-27T15:07:13.000Z",
-    "reason": "Price and regulatory focus on prediction markets for insider trading.",
-    "text": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-    "url": "https://x.com/DecryptMedia/status/2137203653790310461",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798384334890-8sajnw",
     "source": "x",
     "ts": "2026-12-27T15:12:14.890Z",
@@ -7657,5 +7612,55 @@
     "reason": "No notable crypto-related event.",
     "text": "🇦🇺 Demand for cash is rising in Australia after a wave of cyberattacks, but the government refuses to tell people to keep emergency cash at home and have said to shop normally.",
     "url": "https://x.com/BSCNews/status/2138073582509162659"
+  },
+  {
+    "id": "x-1798592506649-1oz3fo",
+    "source": "x",
+    "ts": "2026-12-30T01:01:46.649Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T01:00:45.000Z",
+    "reason": "New quantum-resistant proof system for Zcash upgrade.",
+    "text": "🔥 NEW: Zcash developer team Zakura unveils Hinoki, a quantum-resistant proof system planned for the NU9 upgrade.\n\nUsers won’t need to manually move their funds to benefit from the upgrade.",
+    "url": "https://x.com/Cointelegraph/status/2138077798564593929",
+    "images": [
+      "https://pbs.twimg.com/media/Hav6bFuXgAEg33g.png",
+      "https://pbs.twimg.com/media/Hav6bT0WQAA0lEu.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798592508767-bnxq8a",
+    "source": "x",
+    "ts": "2026-12-30T01:01:48.767Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T01:00:02.000Z",
+    "reason": "Regulatory change affecting US stablecoin issuance.",
+    "text": "🇺🇸GENIUS Act Finally Coming into Effect.\n\nSome 18 months after being passed into law, the GENIUS Act will come into effect on 18 January 2027.\n\nAfter then, issuing a stablecoin in the US without approval becomes illegal.",
+    "url": "https://x.com/BSCNews/status/2138077620650594375",
+    "images": [
+      "https://pbs.twimg.com/media/HaozyhjXAAA_Rzw.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798592511010-8oa4qx",
+    "source": "x",
+    "ts": "2026-12-30T01:01:51.010Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-30T00:53:28.000Z",
+    "reason": "No notable move in token or cryptocurrency.",
+    "text": "🇨🇳 JUST IN: Nvidia's former China chief unveils a 96GB gaming GPU with 3 TIMES the memory of the RTX 5090.\n\nZhang Jianzhong left Nvidia in 2020 to start Moore Threads, and his new card could handle bigger AI models at home than the RTX 5090, which has just 32GB.\n\nBut he's taking",
+    "url": "https://x.com/coinbureau/status/2138075966127865913"
   }
 ]
