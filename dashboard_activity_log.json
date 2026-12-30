@@ -1,57 +1,5 @@
 [
   {
-    "id": "x-1798380707543-jdnhg3",
-    "source": "x",
-    "ts": "2026-12-27T14:11:47.543Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-27T14:09:00.000Z",
-    "reason": "Specific on-chain data point",
-    "text": "DATA: @kaspaunchained $KAS has now processed nearly 2.5 BILLION transactions.",
-    "url": "https://x.com/BSCNews/status/2137189003875238109",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798380710501-2wjy26",
-    "source": "x",
-    "ts": "2026-12-27T14:11:50.501Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-27T14:05:00.000Z",
-    "reason": "The tweet provides specific, quantifiable data about a significant move in Bitcoin wallets.",
-    "text": "🚨 HUGE: Bitcoin holders just moved a record $88 BILLION into wallets that are safer from quantum computers.\n\nThat's 1.77 MILLION Bitcoin in just 30 days, the biggest move of its kind on record, per Glassnode.\n\nAbout 73% of all Bitcoin is now in these safer wallets, up from 66% a",
-    "url": "https://x.com/coinbureau/status/2137187998382903632",
-    "images": [
-      "https://pbs.twimg.com/media/Hai8Ad8awAIeZMz.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798382518960-6cijjg",
-    "source": "x",
-    "ts": "2026-12-27T14:41:58.960Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-27T14:39:00.000Z",
-    "reason": "High level of staking demonstrates significant conviction among holders.",
-    "text": "$1.36 BILLION Worth of $NEAR is Now Staked.\n\n607.9 million $NEAR tokens are now staked on @NEARProtocol mainnet, per @Coinbase data. \n\nThat's 46% of supply, demonstrating what seems to be a high level of conviction among holders.",
-    "url": "https://x.com/BSCNews/status/2137196553756647842",
-    "images": [
-      "https://pbs.twimg.com/media/HaiQ7icXgAADrp9.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798383149124-lmwqcj",
     "source": "x",
     "ts": "2026-12-27T14:52:29.124Z",
@@ -7662,5 +7610,49 @@
     "reason": "The tweet is a vague prediction without factual claim.",
     "text": "🚨 ALARMING: Microsoft's AI CEO Mustafa Suleyman predicts a DISASTER will force world leaders to pause AI in 2027.\n\nHe says neither the US nor China wants to slow down today, but an angry and frightened public would force their hand.\n\nIt's one of his 15 AI predictions for 2027,",
     "url": "https://x.com/coinbureau/status/2138059993417211994"
+  },
+  {
+    "id": "x-1798588920134-pcqhnt",
+    "source": "x",
+    "ts": "2026-12-30T00:02:00.134Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T00:00:47.000Z",
+    "reason": "No notable crypto-related news or move.",
+    "text": "⚡️ NEW: Meta's chief AI officer Alexandr Wang told founders at a private retreat that AI will beat humans at business, according to the NYT, saying \"We're such retards.\"\n\nHe has since apologized for his language, but says the excerpts were taken out of context.",
+    "url": "https://x.com/Cointelegraph/status/2138062705990725809"
+  },
+  {
+    "id": "x-1798588921691-z63tnb",
+    "source": "x",
+    "ts": "2026-12-30T00:02:01.691Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T00:00:13.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Three words to describe your 2026 👇",
+    "url": "https://x.com/binance/status/2138062564839821531"
+  },
+  {
+    "id": "x-1798588924046-w02gy3",
+    "source": "x",
+    "ts": "2026-12-30T00:02:04.046Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-29T23:56:00.000Z",
+    "reason": "Notable regulatory move affecting cryptocurrency transactions.",
+    "text": "🇧🇷HUGE: Brazil Clamps Down on Foreign Crypto Transfers Starting January 1.\n\nCome January 1, 2027, Brazil will enforce a 24-hour pause on any crypto transfer of more than $10,000 to any foreign exchange or wallet.\n\nTo many, the move undermines the borderless advantages upon which",
+    "url": "https://x.com/BSCNews/status/2138061503571849386",
+    "images": [
+      "https://pbs.twimg.com/media/HaozsAmWMAE6zC0.jpg"
+    ],
+    "video": null
   }
 ]
