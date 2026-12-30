@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798490837769-6j19oa",
-    "source": "x",
-    "ts": "2026-12-28T20:47:17.769Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-28T20:36:00.000Z",
-    "reason": "The tweet is unrelated to crypto and does not contain any relevant financial or technical information.",
-    "text": "🇺🇸JUST IN: American Oil Reserves Fall to 1982 Lows.\n\nThe United States Emergency Oil Reserve has plummeted to just 259.4 million barrels.\n\nThe lowest levels seen since 1982.\n\nThe fall comes after Trump's attack on Iran triggered a global oil crisis.",
-    "url": "https://x.com/BSCNews/status/2137648783353958832"
-  },
-  {
-    "id": "x-1798491193698-nfaz79",
-    "source": "x",
-    "ts": "2026-12-28T20:53:13.698Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-28T20:50:00.000Z",
-    "reason": "No notable move, price is well inside the recent trading range.",
-    "text": "🇵🇭 JUST IN: The Philippine peso closed at an all-time low of 64.30 per dollar today.",
-    "url": "https://x.com/BSCNews/status/2137652306678288780"
-  },
-  {
     "id": "x-1798491747297-2i9j08",
     "source": "x",
     "ts": "2026-12-28T21:02:27.297Z",
@@ -7757,5 +7731,41 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data.\n\nUtterly immaterial.\n\nAnd quite far from actually having “copied” Anthropic.",
     "url": "https://x.com/elonmusk/status/2138383700958064700"
+  },
+  {
+    "id": "x-1798666317183-aa9t6n",
+    "source": "x",
+    "ts": "2026-12-30T21:31:57.183Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T21:29:52.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "JUST IN: Bitcoin developers publish 3 new BIPs to upgrade Bitcoin's cryptography 👀\n\nThey \"strongly\" recommend every wallet switch to stronger signatures to protect coins from future attacks.",
+    "url": "https://x.com/BitcoinMagazine/status/2138387114303893780",
+    "images": [
+      "https://pbs.twimg.com/media/Ha0Tv0iWYAAA1Js.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798666324036-d88a87",
+    "source": "x",
+    "ts": "2026-12-30T21:32:04.036Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-30T21:27:00.000Z",
+    "reason": "USDe stablecoin now the largest USD asset on the Avalanche network.",
+    "text": "🚨JUST IN: Ethena's USDe Now The Biggest Stable on Avax.\n\n@ethena's $USDe stablecoin just crossed $300 MILLION in supply on the @Avax network.\n\nIt is now the single largest USD asset in the entire $AVAX ecosystem, ahead of both @Tether's $USDT and @Circle's $USDC. \n\nIt accounts",
+    "url": "https://x.com/BSCNews/status/2138386393780908509",
+    "images": [
+      "https://pbs.twimg.com/media/HayS6xLW0AAj3T4.jpg"
+    ],
+    "video": null
   }
 ]
