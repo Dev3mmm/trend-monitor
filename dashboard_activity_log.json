@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798390925166-drfrt7",
-    "source": "x",
-    "ts": "2026-12-27T17:02:05.166Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-27T17:00:02.000Z",
-    "reason": "Noise: generic statement without a specific claim.",
-    "text": "Small reminders",
-    "url": "https://x.com/binance/status/2137232047315808700"
-  },
-  {
     "id": "x-1798390926990-s9n8cp",
     "source": "x",
     "ts": "2026-12-27T17:02:06.990Z",
@@ -7658,6 +7645,25 @@
     "url": "https://x.com/BSCNews/status/2138110325127868691",
     "images": [
       "https://pbs.twimg.com/media/HapFhB2XoAA4jL1.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798601557089-z7zxvj",
+    "source": "x",
+    "ts": "2026-12-30T03:32:37.089Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-30T03:25:32.000Z",
+    "reason": "Coinbase confirms significant loss from Solana deposit bug incident.",
+    "text": "Coinbase Confirms $87.5M Loss From Solana Deposit Bug, Traces Attacker’s Earliest Tests to May 2025  \n\nCoinbase released an investigation report on its December 25 security incident, confirming an estimated loss of $87.5 million in corporate funds after attackers exploited a flaw",
+    "url": "https://x.com/WuBlockchain/status/2138114233141547210",
+    "images": [
+      "https://pbs.twimg.com/media/HawbhahbwAARQOd.jpg",
+      "https://pbs.twimg.com/media/HawbjYiaUAAO0ac.png"
     ],
     "video": null
   }
