@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798451506992-3siihs",
-    "source": "x",
-    "ts": "2026-12-28T09:51:46.992Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T09:48:00.000Z",
-    "reason": "No notable move, tweet appears to be a rumor without concrete evidence.",
-    "text": "🚨Trump Wants to Ban Money Transfers to Somalia\n\n@realDonaldTrump is planning to issue an executive order banning money transfers (remittances) from the United States to Somalia.\n\nHe claims that \"scammers\" are sending welfare money back to Somalia to fund \"criminals, terrorists,",
-    "url": "https://x.com/BSCNews/status/2137485709950787848"
-  },
-  {
-    "id": "x-1798452143172-btty9w",
-    "source": "x",
-    "ts": "2026-12-28T10:02:23.172Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-28T10:00:05.000Z",
-    "reason": "Generic, vague sentiment without concrete claim.",
-    "text": "There’s love… and then there’s Binance.",
-    "url": "https://x.com/binance/status/2137488749911027772"
-  },
-  {
     "id": "x-1798452147413-zi3ksv",
     "source": "x",
     "ts": "2026-12-28T10:02:27.413Z",
@@ -7766,5 +7740,39 @@
     "reason": "No notable move in token value, price is within the recent range.",
     "text": "🇨🇦DATA: Bank of Canada data shows cash in circulation rose twice as fast before Christmas as a year ago, to a new record high of C$131 BILLION",
     "url": "https://x.com/BSCNews/status/2138282207915450615"
+  },
+  {
+    "id": "x-1798450952674-90ys3c",
+    "source": "x",
+    "ts": "2026-12-28T09:42:32.674Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-28T09:32:00.000Z",
+    "reason": "Notable action by an Ethereum stakeholder indicating potential price movement.",
+    "text": "🚨BEARISH: Whale unstakes @Ethereum after three years and sends 15,300 $ETH to @krakenfx.",
+    "url": "https://x.com/BSCNews/status/2137481682840170861",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798642479397-1tbxgn",
+    "source": "x",
+    "ts": "2026-12-30T14:54:39.397Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-30T14:48:00.000Z",
+    "reason": "Crypto regulatory and security concerns.",
+    "text": "Two Crypto CEOs Disagree on How Safe Zcash's Old Privacy Pools Are\n\nStarkWare CEO @EliBenSasson praised @Zcash's new Hinoki upgrade plan, then warned that the older pools \"could break any minute\" and allow infinite minting of $ZEC.\n\nHis fix is to move the funds out and shut those",
+    "url": "https://x.com/BSCNews/status/2138285983132946757",
+    "images": [
+      "https://pbs.twimg.com/media/HaynGc4WkAAK1y5.jpg"
+    ],
+    "video": null
   }
 ]
