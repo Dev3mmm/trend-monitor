@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798430529016-6zz37n",
-    "source": "x",
-    "ts": "2026-12-28T04:02:09.016Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-28T04:00:50.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "🔥 SAYLOR: “AI may take your job. It can't take your Bitcoin.”",
-    "url": "https://x.com/Cointelegraph/status/2137398343340851516"
-  },
-  {
-    "id": "x-1798430531199-dvksc2",
-    "source": "x",
-    "ts": "2026-12-28T04:02:11.199Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-28T04:00:01.000Z",
-    "reason": "Generic opinion with no factual claim or concrete data.",
-    "text": "Arthur Hayes: Bitcoin Can't Escape the Fallout If the AI Bubble Bursts\n\nIn a December 19, 2026 interview with Kyle Chasse Crypto @Kylechasse, Maelstrom Chief Investment Officer Arthur Hayes @CryptoHayes said he remains optimistic about the next few months but expects Bitcoin to",
-    "url": "https://x.com/WuBlockchain/status/2137398137748889956"
-  },
-  {
     "id": "x-1798430533842-59vln4",
     "source": "x",
     "ts": "2026-12-28T04:02:13.842Z",
@@ -7717,6 +7691,41 @@
     "reason": "Potential exploit or security issue related to a token upgrade.",
     "text": "🚨️LATEST: Ex-NEAR developer @zacodil says the $TAO drain went through @opentensor's new quantum-safe key upgrade",
     "url": "https://x.com/BSCNews/status/2138215266253209634",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798626761101-7vtozp",
+    "source": "x",
+    "ts": "2026-12-30T10:32:41.101Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-30T10:29:22.000Z",
+    "reason": "Coinbase confirms significant financial loss due to a Solana exploit.",
+    "text": "UPDATE: Coinbase Says Christmas Day Exploit Cost It an Estimated $87.5 Million in Corporate Funds.\n\nCoinbase said attackers used a bug in how it processes Solana deposits to withdraw funds from deposits it never received, and that no customer funds were impacted.",
+    "url": "https://x.com/DecryptMedia/status/2138220896703644091",
+    "images": [
+      "https://pbs.twimg.com/media/Hax8VZlXkAA7Vcq.png",
+      "https://pbs.twimg.com/media/Hax8hsQWEAALJRI.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798626766066-t013n1",
+    "source": "x",
+    "ts": "2026-12-30T10:32:46.066Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-30T10:22:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🇯🇵LATEST: Mizuho Bank, one of Japan's 3 biggest banks, will shut online banking for 54 HOURS over New Year",
+    "url": "https://x.com/BSCNews/status/2138219041240314196",
     "images": [],
     "video": null
   }
