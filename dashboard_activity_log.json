@@ -1,84 +1,5 @@
 [
   {
-    "id": "x-1798478715804-9zgrzi",
-    "source": "x",
-    "ts": "2026-12-28T17:25:15.804Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-28T17:06:00.000Z",
-    "reason": "Notable wallet spamming event with potential security risks.",
-    "text": "🚨WARNING: A third wallet on @PiCoreTeam is spamming $PI users with a link, this time to a betting site where withdrawals need admin approval",
-    "url": "https://x.com/BSCNews/status/2137595935416786947",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798478717547-0b8mg3",
-    "source": "x",
-    "ts": "2026-12-28T17:25:17.547Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 30,
-    "originTimestamp": "2026-12-28T16:55:27.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "The vision behind $STRC: High yield. High liquidity. Low volatility. $MSTR",
-    "url": "https://x.com/saylor/status/2137595349061550586"
-  },
-  {
-    "id": "x-1798479137947-89rosu",
-    "source": "x",
-    "ts": "2026-12-28T17:32:17.947Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-28T17:30:23.000Z",
-    "reason": "No notable move in ETH within its recent range.",
-    "text": "JUST IN: $Buttcoin artist @wiuwiu1189, launches his own memecoin, $BULLY",
-    "url": "https://x.com/BSCNews/status/2137602071058604342"
-  },
-  {
-    "id": "x-1798479143329-a56nf3",
-    "source": "x",
-    "ts": "2026-12-28T17:32:23.329Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 62,
-    "originTimestamp": "2026-12-28T16:30:00.000Z",
-    "reason": "Specific quote from a financial influencer about Bitcoin security.",
-    "text": "Is the gap between Bitcoin's security record and traditional finance's closing? @TRowePrice_DA's Blue Macellari says it already is.\n\n\"In the background, Bitcoin has not been hacked. While traditional institutions continue to get picked off industry by industry.\"\n\n\"Bearer",
-    "url": "https://x.com/BitcoinMagazine/status/2137601683307786248",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2135767857095192576/vid/avc1/1280x720/ZKSW0Sx2mJ-KJ77r.mp4?tag=29",
-      "duration": 149,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2135767857095192576/img/jcSH4e00iX4Q9pd-.jpg"
-    }
-  },
-  {
-    "id": "x-1798479773649-7eorzj",
-    "source": "x",
-    "ts": "2026-12-28T17:42:53.649Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-28T17:36:00.000Z",
-    "reason": "Specific, verifiable regulatory change affecting cryptocurrency usage.",
-    "text": "🇦🇿JUST IN: Azerbaijan's new crypto law bans the use of crypto as a means of payment in the country",
-    "url": "https://x.com/BSCNews/status/2137603484983923190",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798480329663-wbldjb",
     "source": "x",
     "ts": "2026-12-28T17:52:09.663Z",
@@ -7777,5 +7698,83 @@
     "url": "https://x.com/BSCNews/status/2138359969703764064",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798660909616-c966i5",
+    "source": "x",
+    "ts": "2026-12-30T20:01:49.616Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T20:00:56.000Z",
+    "reason": "Notable move in stablecoin reserves and flows.",
+    "text": "⚡ BIG: $1.9B in stablecoins has flowed back into Binance this month, the most in about nine months.\n\nThat's after $11B walked out the door. Look who came crawling back.",
+    "url": "https://x.com/Cointelegraph/status/2138364736613790066",
+    "images": [
+      "https://pbs.twimg.com/media/Haz_ZSPWEAAZdhZ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798660911824-3ilcih",
+    "source": "x",
+    "ts": "2026-12-30T20:01:51.824Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T20:00:31.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Tis the season to sparkle 🎄",
+    "url": "https://x.com/binance/status/2138364632196677708"
+  },
+  {
+    "id": "x-1798660914373-fq9cjl",
+    "source": "x",
+    "ts": "2026-12-30T20:01:54.373Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T20:00:04.000Z",
+    "reason": "No notable move or specific event is indicated.",
+    "text": "JUST IN: The Bitcoin Fear &amp; Greed Index is now at 10, \"Extreme Fear\" 👀      \n\nHODL! ✊",
+    "url": "https://x.com/BitcoinMagazine/status/2138364516182188206"
+  },
+  {
+    "id": "x-1798660917140-bwuw3m",
+    "source": "x",
+    "ts": "2026-12-30T20:01:57.140Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-30T19:55:00.000Z",
+    "reason": "US Senator's warning on bank encryption vulnerabilities.",
+    "text": "⚠️ WARNING: The encryption protecting America's banks may SOON be vulnerable, says US Senator Mark Warner",
+    "url": "https://x.com/BSCNews/status/2138363242099409271",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2138311865113427969/vid/avc1/720x900/CBHMXIM5qcgME6kq.mp4?tag=29",
+      "duration": 35,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138311865113427969/img/Ux_eROEVrXul8QQU.jpg"
+    }
+  },
+  {
+    "id": "x-1798660920574-3h2x29",
+    "source": "x",
+    "ts": "2026-12-30T20:02:00.574Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 25,
+    "originTimestamp": "2026-12-30T19:36:49.000Z",
+    "reason": "No notable crypto-specific event or price movement is mentioned.",
+    "text": "从数据来看，今天和昨天一样都是属于换手率非常低的情况，这就说明这两天的交易较低，从成交量的数据也能看到，现在的数据也就勉强比周末高一点而已，所以市场其实已经提前进入了“休息期”，而美股则因为美股攻击古巴而持续下跌，这反而能证明之前我说的 Bitcoin 处于超跌的状态。",
+    "url": "https://x.com/PhyrexNi/status/2138363073887146152"
   }
 ]
