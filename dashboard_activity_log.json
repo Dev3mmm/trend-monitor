@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1798408931590-lsckp9",
-    "source": "x",
-    "ts": "2026-12-27T22:02:11.590Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-27T22:00:52.000Z",
-    "reason": "No factual claim or specific event.",
-    "text": "🚨 REKT: Silver is on pace for its worst year since 1981.\n\nIt gained over 140% in 2025. This year it's down 39%.\n\nAnd people say crypto is volatile.",
-    "url": "https://x.com/Cointelegraph/status/2137307754972746219"
-  },
-  {
-    "id": "x-1798409504355-uznghl",
-    "source": "x",
-    "ts": "2026-12-27T22:11:44.355Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-27T22:10:00.000Z",
-    "reason": "No notable crypto-related event or price movement mentioned.",
-    "text": "🚨WORLD: China's birth-rate has collapsed to levels not seen since 1949.",
-    "url": "https://x.com/BSCNews/status/2137310051580940711"
-  },
-  {
-    "id": "x-1798410717924-1zaoxr",
-    "source": "x",
-    "ts": "2026-12-27T22:31:57.924Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-27T22:26:00.000Z",
-    "reason": "JP Morgan's increased stake in MicroStrategy suggests potential bullishness towards Bitcoin.",
-    "text": "HUGE: JP Morgan Doubles Down on its Position in Michael Saylor's Strategy.\n\nBanking giant JP Morgan now 848,932 shares in Michael @Saylor's @Strategy $MSTR. \n\nIt has increased its holdings in 2026 by more than +50%.\n\nIs Wall Street quietly bullish on $BTC ...?",
-    "url": "https://x.com/BSCNews/status/2137314077982769561",
-    "images": [
-      "https://pbs.twimg.com/media/HaibGT4WsAA-jN8.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798412561385-axkarl",
     "source": "x",
     "ts": "2026-12-27T23:02:41.385Z",
@@ -7730,5 +7686,50 @@
       "https://pbs.twimg.com/media/HaxPTGSbQAAzWcP.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798408322958-oe2khw",
+    "source": "x",
+    "ts": "2026-12-27T21:52:02.958Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-27T21:47:31.000Z",
+    "reason": "The tweet discusses political opinions and does not provide any concrete or specific financial information.",
+    "text": "川普认为美联储是美国最大的敌人，主要是因为美联储维持高利率。\n\n话说回来，为啥美联储会维持高利率，鲍威尔好歹在2023年8月以后就没有加息过，反而是他最看重的沃什加息了。",
+    "url": "https://x.com/PhyrexNi/status/2137304394857414841"
+  },
+  {
+    "id": "x-1798616332825-9pnbwr",
+    "source": "x",
+    "ts": "2026-12-30T07:38:52.825Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "PeckShieldAlert",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T07:36:25.000Z",
+    "reason": "Exploit of a TAO token on Ethereum.",
+    "text": "#PeckShieldAlert A wallet 0xBace...c913A has made unauthorized mints of 139,204 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 on #Ethereum, 9,517 $TAO on #Base, and 9,344 $TAO on #Robinhood. These $TAO have been swapped for 7.872K $ETH ($12.34M), held at 0x0Cbd...2fa0b and",
+    "url": "https://x.com/PeckShieldAlert/status/2138177371224301599",
+    "images": [
+      "https://pbs.twimg.com/media/HaxU81obgAAYf4q.jpg",
+      "https://pbs.twimg.com/media/HaxU-ewawAAeVLR.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798616334689-2rhh9o",
+    "source": "x",
+    "ts": "2026-12-30T07:38:54.690Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 19,
+    "originTimestamp": "2026-12-30T07:20:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "The Current State of $KAS Mining: 2026 Edition\n\nRead now:",
+    "url": "https://x.com/BSCNews/status/2138173239079961047"
   }
 ]
