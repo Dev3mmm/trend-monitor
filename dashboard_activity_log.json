@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798383152308-9k8hxu",
-    "source": "x",
-    "ts": "2026-12-27T14:52:32.308Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 29,
-    "originTimestamp": "2026-12-27T14:23:13.000Z",
-    "reason": "Generic statement with no specific detail or price.",
-    "text": "Interesting. $MSTR",
-    "url": "https://x.com/saylor/status/2137198634139537456"
-  },
-  {
-    "id": "x-1798383302141-ujgxsp",
-    "source": "x",
-    "ts": "2026-12-27T14:55:02.141Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-27T14:52:00.000Z",
-    "reason": "No notable move in crypto markets described.",
-    "text": "🚨 CUBA UPDATE: Cuba’s president says his country will not surrender as the US moves at least 22 refueling tankers to Florida, 90 miles from the island.",
-    "url": "https://x.com/BSCNews/status/2137199825481507107"
-  },
-  {
     "id": "x-1798383304380-72vf7j",
     "source": "x",
     "ts": "2026-12-27T14:55:04.380Z",
@@ -7651,5 +7625,37 @@
     "url": "https://x.com/BSCNews/status/2138065530326073738",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798590731598-qemfhe",
+    "source": "x",
+    "ts": "2026-12-30T00:32:11.598Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T00:30:43.000Z",
+    "reason": "Potential regulatory change impacting social media platforms.",
+    "text": "🇺🇸 NEW: Judge says Trump Media's paid early access to Trump's Truth Social posts is likely unconstitutional and plans to block it, per Bloomberg.",
+    "url": "https://x.com/Cointelegraph/status/2138070241292816691",
+    "images": [
+      "https://pbs.twimg.com/media/HavzjN4W4AEgCLZ.jpg",
+      "https://pbs.twimg.com/media/HavzjcBXkAAQD2z.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798590735401-3xc3wp",
+    "source": "x",
+    "ts": "2026-12-30T00:32:15.401Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-30T00:28:00.000Z",
+    "reason": "No notable crypto-related event.",
+    "text": "🇺🇬 Uganda will cap cash withdrawals at banks to $11,600 a day per person starting January 1st.",
+    "url": "https://x.com/BSCNews/status/2138069555951948220"
   }
 ]
