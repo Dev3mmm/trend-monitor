@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798471301164-jojjo9",
-    "source": "x",
-    "ts": "2026-12-28T15:21:41.164Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-28T15:19:00.000Z",
-    "reason": "Unlikely and extreme concentration of a popular meme coin.",
-    "text": "🚨WHALE: One wallet has collected 8.6 TRILLION $PEPE over seven months without ever sending a transaction",
-    "url": "https://x.com/BSCNews/status/2137569008044183992",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798471938142-orhxva",
-    "source": "x",
-    "ts": "2026-12-28T15:32:18.142Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "ZachXBT",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T15:28:03.000Z",
-    "reason": "Noise: Generic hype without factual claim.",
-    "text": "be chase (@CC)\n\n&gt; steal crypto as a teen\n\n&gt; flex a $41K iced-out AP on X\n\n&gt; get tracked by Zach\n\n&gt; FBI seizes $250K+ and the watch\n\n&gt; get juvenile detention\n\n&gt; help extort $100M from 30+ companies\n\n&gt; flex laundering $16M on Signal\n\n&gt; swat another hacker over an eGirl\n\n&gt; get",
-    "url": "https://x.com/zachxbt/status/2137571900494905666"
-  },
-  {
-    "id": "x-1798472509245-cu42nu",
-    "source": "x",
-    "ts": "2026-12-28T15:41:49.245Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-28T15:34:00.000Z",
-    "reason": "The tweet is about Trump's personal opinion and not a concrete, specific event in crypto.",
-    "text": "🇺🇸🇨🇺 UPDATE: US President Donald Trump says Cuba was secretly building drones, missiles and underwater attack systems",
-    "url": "https://x.com/BSCNews/status/2137572783307501655"
-  },
-  {
     "id": "x-1798473119680-fqafrm",
     "source": "x",
     "ts": "2026-12-28T15:51:59.680Z",
@@ -7769,5 +7727,49 @@
     "reason": "No factual claim or verifiable event.",
     "text": "NY Times is truly the worst piece of shit rag that has ever blighted the face of this Earth. \n\nIt deserves negative credibility.",
     "url": "https://x.com/elonmusk/status/2138327597641601030"
+  },
+  {
+    "id": "x-1798653120556-cyngag",
+    "source": "x",
+    "ts": "2026-12-30T17:52:00.556Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T17:51:00.000Z",
+    "reason": "No notable news, just a proposal without concrete implementation.",
+    "text": "Sei Labs Proposes a Token Standard for Companies Run by AI Agents\n\n@Sei_Labs, the developer behind $SEI, calls them Autonomous Company Tokens, or ACTs. They are meant for businesses that operate with no humans involved.\n\nA standard token carries no proof of which company it",
+    "url": "https://x.com/BSCNews/status/2138332035643228314",
+    "images": [
+      "https://pbs.twimg.com/media/HazIkvDW8AAQgxA.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798653122401-96vo27",
+    "source": "x",
+    "ts": "2026-12-30T17:52:02.401Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T17:50:31.000Z",
+    "reason": "No notable move or concrete news.",
+    "text": "I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?",
+    "url": "https://x.com/elonmusk/status/2138331916348661985"
+  },
+  {
+    "id": "x-1798653124321-gt2kxm",
+    "source": "x",
+    "ts": "2026-12-30T17:52:04.321Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Decrypt",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-30T17:47:45.000Z",
+    "reason": "No notable move in Ethereum's price.",
+    "text": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+    "url": "https://x.com/DecryptMedia/status/2138331219251118140"
   }
 ]
