@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798394558820-vhwrqe",
-    "source": "x",
-    "ts": "2026-12-27T18:02:38.820Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-27T18:01:04.000Z",
-    "reason": "No newsworthy information or movement in the price indicated.",
-    "text": "🌈 LATEST: We already know that $BTC is well below the \"Fire Sale\" band.\n\nWhat's weird is that this cycle did not break above \"Maximum Bubble Territory\"... nor did it even get close.",
-    "url": "https://x.com/Cointelegraph/status/2137247406764720367"
-  },
-  {
-    "id": "x-1798394562405-cav39k",
-    "source": "x",
-    "ts": "2026-12-27T18:02:42.405Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 73,
-    "originTimestamp": "2026-12-27T16:49:33.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Grok @Bot can use Grok Build",
-    "url": "https://x.com/elonmusk/status/2137246492700094800"
-  },
-  {
     "id": "x-1798394566261-e1j64v",
     "source": "x",
     "ts": "2026-12-27T18:02:46.261Z",
@@ -7675,6 +7649,41 @@
     "reason": "Notable institution moving to secure against quantum computing threats.",
     "text": "QUANTUM: Lido (@LidoFinance), the biggest $ETH staking protocol, is moving to protect its validators from quantum computers by holding a vote to let node operators register post-quantum keys.",
     "url": "https://x.com/BSCNews/status/2138122655865975048",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798603973423-t2qrgr",
+    "source": "x",
+    "ts": "2026-12-30T04:12:53.423Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Bitcoin Magazine",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T04:10:58.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀\n\nHis new open-source count puts it at 1,116,702 BTC worth $53.3 million.",
+    "url": "https://x.com/BitcoinMagazine/status/2138125667221037466",
+    "images": [
+      "https://pbs.twimg.com/media/Hawl1pKXQAAh0aR.jpg",
+      "https://pbs.twimg.com/media/Hawl1pNXAAAevtZ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798603978221-eariih",
+    "source": "x",
+    "ts": "2026-12-30T04:12:58.221Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-30T04:07:03.000Z",
+    "reason": "Coinbase reveals significant losses from recent exploit.",
+    "text": "🚨 NOW: Coinbase puts its losses from the Christmas Day exploit at about $87.5M, and says it caught the fraudulent deposits within eight minutes.",
+    "url": "https://x.com/Cointelegraph/status/2138124682012541382",
     "images": [],
     "video": null
   }
