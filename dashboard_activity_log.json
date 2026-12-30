@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1798390926990-s9n8cp",
-    "source": "x",
-    "ts": "2026-12-27T17:02:06.990Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-27T16:52:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "So who actually uses @dfinity's Internet Computer?\n\nWe take a closer look at the $ICP community as it stands today:",
-    "url": "https://x.com/BSCNews/status/2137230024113852822"
-  },
-  {
-    "id": "x-1798391512642-8puluq",
-    "source": "x",
-    "ts": "2026-12-27T17:11:52.642Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-27T17:08:00.000Z",
-    "reason": "Notable regulatory move regarding Ripple's XRP tokens.",
-    "text": "🔥 $XRP BURN UPDATE: XRP Ledger validator Vet says the plan to destroy Ripple’s (@Ripple) 30.8 BILLION escrowed XRP is “dead in the water” and could split the network in two.",
-    "url": "https://x.com/BSCNews/status/2137234050599546925",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798392098137-y3d4rm",
-    "source": "x",
-    "ts": "2026-12-27T17:21:38.137Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-27T17:20:24.000Z",
-    "reason": "The tweet contains potential breaking news about a major bank suspension due to a cyberattack.",
-    "text": "🚨ALERT: Bank of Cyprus suspends web banking following a suspected cyberattack.\n\nBased in Cyprus, a popular international financial hub, the bank held €23.5 BILLION in customer deposits and €1.6B in international loans as of September 2026.\n\nSeveral insurance services and the",
-    "url": "https://x.com/coinbureau/status/2137237172893921336",
-    "images": [
-      "https://pbs.twimg.com/media/Haj86ABbAAAd02u.png",
-      "https://pbs.twimg.com/media/Haj9LGJaYAAZIIS.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798392753586-xvrw5t",
     "source": "x",
     "ts": "2026-12-27T17:32:33.586Z",
@@ -7666,5 +7618,58 @@
       "https://pbs.twimg.com/media/HawbjYiaUAAO0ac.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798602736185-m37emk",
+    "source": "x",
+    "ts": "2026-12-30T03:52:16.185Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T03:50:15.000Z",
+    "reason": "Notable and concrete information about Bitcoin's origins.",
+    "text": "JUST IN: Satoshi Nakamoto likely mined Bitcoin using multiple PlayStation 3 consoles, according to new forensic research by Coinbase Director Conor Grogan.\n\nGrogan's analysis links approximately 1.117 MILLION BTC worth $53.6 BILLION to Satoshi, around 20,800 BTC more than widely",
+    "url": "https://x.com/coinbureau/status/2138120455802462686",
+    "images": [
+      "https://pbs.twimg.com/media/HawgNVlbMAEfXKf.png",
+      "https://pbs.twimg.com/media/HawggKHaUAAew_3.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798602739625-dw9ijy",
+    "source": "x",
+    "ts": "2026-12-30T03:52:19.625Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-30T03:45:42.000Z",
+    "reason": "Noise, vague and speculative report without concrete evidence.",
+    "text": "🚨 LATEST: Nvidia CEO Jensen Huang helped Megaspeed exec Alice Huang, with whom he had an affair, turn her Singapore firm into a pipeline for US AI chips to China, per NYT.\n\nThe report draws on hundreds of internal Megaspeed documents, including company messages, plus dozens of",
+    "url": "https://x.com/Cointelegraph/status/2138119310077841729"
+  },
+  {
+    "id": "x-1798602743628-8sm35j",
+    "source": "x",
+    "ts": "2026-12-30T03:52:23.628Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2026-12-30T03:43:00.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "🇺🇸 Americans should NOT be worried about the safety of their bank accounts, says Comptroller of the Currency Jonathan Gould (@USComptroller)",
+    "url": "https://x.com/BSCNews/status/2138118629392867468",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2138110424524410881/vid/avc1/720x900/VcJToYd1Pce5NlGU.mp4?tag=29",
+      "duration": 31,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138110424524410881/img/-_dIUx5_k9D-KjmW.jpg"
+    }
   }
 ]
