@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798444925225-fipyq6",
-    "source": "x",
-    "ts": "2026-12-28T08:02:05.225Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-28T07:59:17.000Z",
-    "reason": "The tweet is unrelated to cryptocurrencies.",
-    "text": "🇺🇸 JUST IN: The US military has launched a \"precision strike\" against Cuba to eliminate its drone and missile program.",
-    "url": "https://x.com/Cointelegraph/status/2137458348798992854"
-  },
-  {
-    "id": "x-1798444930522-8o7irs",
-    "source": "x",
-    "ts": "2026-12-28T08:02:10.522Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-28T07:52:03.000Z",
-    "reason": "No notable crypto news related to the tweet.",
-    "text": "🚨BREAKING: US stock market futures FALL further as Trump announces a US military strike on Cuba.\n\nNasdaq 100 futures: -1.23%\nS&amp;P 500 futures: -0.59%\nDow futures: -0.23%\n\nFutures were already lower on tighter chip export limits before the announcement.",
-    "url": "https://x.com/coinbureau/status/2137456529909612691"
-  },
-  {
     "id": "x-1798445534763-rrcn7s",
     "source": "x",
     "ts": "2026-12-28T08:12:14.763Z",
@@ -7761,5 +7735,39 @@
     "reason": "No notable move, Jeff Bezos' backing of an electric truck is speculative and not a concrete news item.",
     "text": "🔥HUGE: Jeff Bezos backs a potential GAME CHANGER for US EVs, a $24,950 electric truck priced 78% below robinhood:0x322f0929c4625ed5bad873c95208d54e1c003b2d’s Cyberbeast.\n\nSlate is tackling one of the US auto industry's biggest challenges by making EVs both affordable and",
     "url": "https://x.com/coinbureau/status/2138266356315549847"
+  },
+  {
+    "id": "x-1798638176104-naoold",
+    "source": "x",
+    "ts": "2026-12-30T13:42:56.104Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-30T13:37:00.000Z",
+    "reason": "Not applicable, no specific concrete claim or move to verify.",
+    "text": "What Happens to Your Stablecoins if the Issuer Goes Bankrupt?\n\nFrom January 18, the GENIUS Act puts holders first in line for the reserves of a failed US-regulated issuer.\n\nIf the reserves fall short, the rest of a holder's claim ranks ahead of all other claims, including the",
+    "url": "https://x.com/BSCNews/status/2138268114756186396",
+    "images": [
+      "https://pbs.twimg.com/media/HaykA25WEAAcASg.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798638178957-2cstzj",
+    "source": "x",
+    "ts": "2026-12-30T13:42:58.958Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2026-12-30T13:32:00.000Z",
+    "reason": "Indian central bank taking cybersecurity measures seriously",
+    "text": "🇮🇳LATEST: Reuters sources say India's central bank is making banks run cyberattack drills and report back within 10 days",
+    "url": "https://x.com/BSCNews/status/2138266856456876434",
+    "images": [],
+    "video": null
   }
 ]
