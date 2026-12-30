@@ -1182,5 +1182,19 @@
     "fetchedAt": "2026-12-29T21:42:27.069Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-5f796f02d59a7538",
+    "title": "TrOCR: Lightweight OCR for Printed Text Recognition",
+    "url": "https://aioz.network/blog/trocr-lightweight-ocr-for-printed-text-recognition",
+    "description": "TL;DR TrOCR Printed Text Recognition, listed on AIOZ AI, converts images of single lines of printed English text into machine-readable strings. The model uses Microsoft's microsoft/trocr-small-printed checkpoint with approximately 61.4 million parameters, providing a compact OCR solution for document digitization, receipt parsing, and invoice processing. What the Model Is TrOCR is an end-to-end tr",
+    "publishedAt": "2026-12-30T00:39:10.000Z",
+    "source": "AIOZ Network",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-30T00:41:55.285Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
