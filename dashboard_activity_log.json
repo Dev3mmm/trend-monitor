@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1798430533842-59vln4",
-    "source": "x",
-    "ts": "2026-12-28T04:02:13.842Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-28T04:00:00.000Z",
-    "reason": "REVEALS ETHICAL ISSUE IN AI PLATFORM MANAGEMENT.",
-    "text": "🚨 This should NOT be legal.\n\nAnthropic has been caught shipping an encrypted device-scanning module inside Claude Desktop that remotely inspects users' computers and collects extensive system information.\n\nA developer reverse-engineered the module, called Umber Finch, finding",
-    "url": "https://x.com/coinbureau/status/2137398134120796481",
-    "images": [
-      "https://pbs.twimg.com/media/HamMmh3aoAAEPj6.jpg",
-      "https://pbs.twimg.com/media/HamMlkNbgAA9Giw.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798431159253-jnl0sk",
     "source": "x",
     "ts": "2026-12-28T04:12:39.253Z",
@@ -7728,5 +7709,18 @@
     "url": "https://x.com/BSCNews/status/2138219041240314196",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798627342530-2tu815",
+    "source": "x",
+    "ts": "2026-12-30T10:42:22.530Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-30T10:37:00.000Z",
+    "reason": "No direct connection to cryptocurrencies or blockchain technology.",
+    "text": "🇺🇦🇷🇺LATEST: President @ZelenskyyUa says Russia fired 55 missiles and 350 drones at Ukraine overnight, leaving 420,000 families without power",
+    "url": "https://x.com/BSCNews/status/2138222815937720644"
   }
 ]
