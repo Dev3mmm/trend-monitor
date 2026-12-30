@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798392753586-xvrw5t",
-    "source": "x",
-    "ts": "2026-12-27T17:32:33.586Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-27T17:24:00.000Z",
-    "reason": "The tweet does not provide a specific crypto-related claim.",
-    "text": "🇺🇸 NEW: Internal documents show US immigration agents are allowed to use a facial recognition app on CHILDREN, The Intercept reports.",
-    "url": "https://x.com/BSCNews/status/2137238077084959094"
-  },
-  {
-    "id": "x-1798393318595-n9uz2q",
-    "source": "x",
-    "ts": "2026-12-27T17:41:58.595Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-27T17:37:28.000Z",
-    "reason": "Bank hack involving significant cryptocurrency transactions.",
-    "text": "🇮🇳 BANK HACK UPDATE: ARRESTS MADE 🚨 \n\nPolice in India arrested a couple in dawn raids today over the ₹92.54 crore cyber theft from Bank of Maharashtra and are now tracing crypto transactions tied to the money.",
-    "url": "https://x.com/BSCNews/status/2137241465789006216",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798394558820-vhwrqe",
     "source": "x",
     "ts": "2026-12-27T18:02:38.820Z",
@@ -7671,5 +7642,40 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138110424524410881/img/-_dIUx5_k9D-KjmW.jpg"
     }
+  },
+  {
+    "id": "x-1798603395353-fpu21n",
+    "source": "x",
+    "ts": "2026-12-30T04:03:15.353Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T04:00:44.000Z",
+    "reason": "New stablecoin issuer application by financial institutions.",
+    "text": "🇺🇸 NEW: SoFi and Paxos apply to the OCC for approval to issue stablecoins under the GENIUS Act, which takes effect Jan. 18.",
+    "url": "https://x.com/Cointelegraph/status/2138123093671317593",
+    "images": [
+      "https://pbs.twimg.com/media/HawjniXW0AAbYxt.png",
+      "https://pbs.twimg.com/media/HawjnySWYAAotMP.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798603400132-mdn34c",
+    "source": "x",
+    "ts": "2026-12-30T04:03:20.132Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-30T03:59:00.000Z",
+    "reason": "Notable institution moving to secure against quantum computing threats.",
+    "text": "QUANTUM: Lido (@LidoFinance), the biggest $ETH staking protocol, is moving to protect its validators from quantum computers by holding a vote to let node operators register post-quantum keys.",
+    "url": "https://x.com/BSCNews/status/2138122655865975048",
+    "images": [],
+    "video": null
   }
 ]
