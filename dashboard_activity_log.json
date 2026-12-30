@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1798458720147-66nvb5",
-    "source": "x",
-    "ts": "2026-12-28T11:52:00.147Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-28T11:49:00.000Z",
-    "reason": "Notable use of a new token for a reward program.",
-    "text": "Pi Network's Invite Rewards Look Busy: 170,000 PI Paid in Six Days\n\nA wallet on @PiCoreTeam's blockchain received 2 million $PI on December 22 and has been paying it out since, in amounts of exactly 1 PI each.\n\nThat matches the invite program that went live on December 24, which",
-    "url": "https://x.com/BSCNews/status/2137516159952118191",
-    "images": [
-      "https://pbs.twimg.com/media/Han6myMXoAAco5x.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798459343890-t4un85",
-    "source": "x",
-    "ts": "2026-12-28T12:02:23.890Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-28T12:01:01.000Z",
-    "reason": "Significant increase in crypto liquidations reported.",
-    "text": "🚨 REKT: Crypto liquidations reach $319.46 million in 24 hours, with $242 million wiped from long positions, CoinGlass reports.",
-    "url": "https://x.com/Cointelegraph/status/2137519186536485015",
-    "images": [
-      "https://pbs.twimg.com/media/Han-XzyW8AA7rgI.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798459958026-9thzxb",
-    "source": "x",
-    "ts": "2026-12-28T12:12:38.026Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T12:07:46.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
-    "url": "https://x.com/DecryptMedia/status/2137520885535834113"
-  },
-  {
     "id": "x-1798459962689-bltz78",
     "source": "x",
     "ts": "2026-12-28T12:12:42.689Z",
@@ -7772,6 +7723,56 @@
     "ageMin": 8,
     "originTimestamp": "2026-12-30T15:45:00.000Z",
     "reason": "No notable move in Bitcoin's performance indicated.",
+    "text": "Bitcoin is on track for its FIRST back-to-back annual losses on record.\n\nUntil today, every red year was followed by a strong recovery:\n\n🔴 2014: −56%\n🟢 2015: +34%\n\n🔴 2018: −73.5%\n🟢 2019: +94.4%\n\n🔴 2022: −64.4%\n🟢 2023: +155%\n\n🔴 2025: −6.3%\n🔴 2026: −44% YTD\n\nBitcoin",
+    "url": "https://x.com/coinbureau/status/2138300328705442218"
+  },
+  {
+    "id": "x-1798646574459-5wcdet",
+    "source": "x",
+    "ts": "2026-12-30T16:02:54.459Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T16:01:14.000Z",
+    "reason": "Potential exploit vulnerability in Zcash pools.",
+    "text": "🔥 NEW: Zcash co-founder Eli Ben-Sasson says Zcash's older elliptic-curve privacy pools \"could break any minute,\" allowing infinite minting and pool draining.\n\nHis fix: migrate funds out, then shut the old pools down.\n\nIt comes a day after Zcash unveiled its quantum-resistant",
+    "url": "https://x.com/Cointelegraph/status/2138304414683205670",
+    "images": [
+      "https://pbs.twimg.com/media/HazIh6LXwAA0se3.png",
+      "https://pbs.twimg.com/media/HazIiGOXsAA6DKi.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798646578458-9acoja",
+    "source": "x",
+    "ts": "2026-12-30T16:02:58.458Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-30T15:49:00.000Z",
+    "reason": "Notable on-chain governance proposal with token burn and participation.",
+    "text": "InterLink's First On-Chain Vote Passes With 99% Support\n\nThe approved proposal will burn 95% of the monthly fees collected by @BitFlipITL, a Bitcoin price prediction app on InterLink.\n\n@inter_link says 898M $ITLG took part in the vote.\n\nBitFlip has collected 19M ITLG and 7,373",
+    "url": "https://x.com/BSCNews/status/2138301334021451865",
+    "images": [
+      "https://pbs.twimg.com/media/Hay2TwgWoAAgdu0.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798646583021-bom8o8",
+    "source": "x",
+    "ts": "2026-12-30T16:03:03.021Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 18,
+    "originTimestamp": "2026-12-30T15:45:00.000Z",
+    "reason": "No notable financial data or event is presented in the tweet.",
     "text": "Bitcoin is on track for its FIRST back-to-back annual losses on record.\n\nUntil today, every red year was followed by a strong recovery:\n\n🔴 2014: −56%\n🟢 2015: +34%\n\n🔴 2018: −73.5%\n🟢 2019: +94.4%\n\n🔴 2022: −64.4%\n🟢 2023: +155%\n\n🔴 2025: −6.3%\n🔴 2026: −44% YTD\n\nBitcoin",
     "url": "https://x.com/coinbureau/status/2138300328705442218"
   }
