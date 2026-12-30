@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798495905412-xiom6k",
-    "source": "x",
-    "ts": "2026-12-28T22:11:45.412Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-28T22:08:00.000Z",
-    "reason": "Notable regulatory action banning a major stablecoin.",
-    "text": "🚨 HUGE: The GENIUS Act will BAN $USDT from US exchanges on July 18, 2028, unless Tether (@Tether_to) gets US approval first.",
-    "url": "https://x.com/BSCNews/status/2137671936238817292",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798495908743-g0ophc",
-    "source": "x",
-    "ts": "2026-12-28T22:11:48.743Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T22:07:17.000Z",
-    "reason": "No notable move, price is well within recent range.",
-    "text": "🚨 BREAKING: Michael Saylor's Strategy $MSTR and Tom Lee's BitMine $BMNR HALT crypto buying, and buy $270 MILLION of their own shares instead.\n\nThe two biggest corporate crypto holders were both on a streak, with Saylor buying Bitcoin for 8 straight weeks and Lee buying ETH for",
-    "url": "https://x.com/coinbureau/status/2137671757419159563"
-  },
-  {
     "id": "x-1798496535500-hd609t",
     "source": "x",
     "ts": "2026-12-28T22:22:15.500Z",
@@ -7776,6 +7747,38 @@
     "text": "Only a handful of companies have actually applied for an official OCC stablecoin license ahead of the GENIUS Act going live in January.\n\nDoes it matter than @Ripple $XRP is not one of them...?",
     "url": "https://x.com/BSCNews/status/2138398474144260231",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798670784278-xihpy3",
+    "source": "x",
+    "ts": "2026-12-30T22:46:24.278Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T22:45:03.000Z",
+    "reason": "No notable move in the tweet provided.",
+    "text": "🚨 BREAKING: The NSA and four other US agencies are telling companies to move off the encryption behind most crypto wallets, fast.\n\nTheir new joint statement says pairing-based cryptography is among the \"most vulnerable\" and should be mitigated immediately. Most elliptic curve",
+    "url": "https://x.com/BSCNews/status/2138406038105915542"
+  },
+  {
+    "id": "x-1798670789695-w6e2s5",
+    "source": "x",
+    "ts": "2026-12-30T22:46:29.695Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T22:43:30.000Z",
+    "reason": "Notable move by US agencies regarding crypto security standards.",
+    "text": "BREAKING: The NSA and 4 other US agencies want the type of security Bitcoin, Ethereum and Solana use replaced FASTER, after AI discoveries.\n\nThe agencies say discoveries by top US AI labs \"pose a risk\" to some of the security used today.\n\nThey want these replaced faster:\n\n1. DSA",
+    "url": "https://x.com/coinbureau/status/2138405648551551468",
+    "images": [
+      "https://pbs.twimg.com/media/Ha0iAMna8AACRL9.png",
+      "https://pbs.twimg.com/media/Ha0jsI2b0AAebJk.png"
+    ],
     "video": null
   }
 ]
