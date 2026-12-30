@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1798489912413-yr0o4l",
-    "source": "x",
-    "ts": "2026-12-28T20:31:52.413Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-28T20:24:00.000Z",
-    "reason": "Physical BTC redemption is a notable use case for Bitcoin.",
-    "text": "🟠 NOW: 240 $BTC stored in physical Casascius coins since 2013 was redeemed and moved today.",
-    "url": "https://x.com/BSCNews/status/2137645763425419618",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798490833908-6aw63p",
-    "source": "x",
-    "ts": "2026-12-28T20:47:13.908Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-28T20:39:48.000Z",
-    "reason": "Notable institutional investment in Bitcoin by a public company.",
-    "text": "NEW: 🇬🇧 Publicly traded The Smarter Web Company has now bought 20.7 Bitcoin in December, raising their treasury holdings to 2,121 BTC 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2137649741592658334",
-    "images": [
-      "https://pbs.twimg.com/media/Hap1BJ1XcAA3Phs.jpg",
-      "https://pbs.twimg.com/media/Hap1CCWXoAEM7T6.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798490837769-6j19oa",
     "source": "x",
     "ts": "2026-12-28T20:47:17.769Z",
@@ -7761,5 +7726,36 @@
     "reason": "No notable move, price is within its normal recent range.",
     "text": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
     "url": "https://x.com/DecryptMedia/status/2138379100183994481"
+  },
+  {
+    "id": "x-1798665765460-lywc0b",
+    "source": "x",
+    "ts": "2026-12-30T21:22:45.460Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-30T21:18:16.000Z",
+    "reason": "Bitcoin cryptographic upgrade proposal adding new signature option narrows differences with another project.",
+    "text": "Bitcoin’s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader",
+    "url": "https://x.com/WuBlockchain/status/2138384197937156533",
+    "images": [
+      "https://pbs.twimg.com/media/Ha0RFonacAALmVq.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798665768876-f3k3te",
+    "source": "x",
+    "ts": "2026-12-30T21:22:48.876Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 114,
+    "originTimestamp": "2026-12-30T19:28:26.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data.\n\nUtterly immaterial.\n\nAnd quite far from actually having “copied” Anthropic.",
+    "url": "https://x.com/elonmusk/status/2138383700958064700"
   }
 ]
