@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1798412561385-axkarl",
-    "source": "x",
-    "ts": "2026-12-27T23:02:41.385Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-27T23:00:52.000Z",
-    "reason": "No notable move, statement is a fun fact without any specific price or action mentioned.",
-    "text": "🔥 FUN FACT: No one can print more $BTC.",
-    "url": "https://x.com/Cointelegraph/status/2137322855284998285"
-  },
-  {
-    "id": "x-1798412566684-0i3koz",
-    "source": "x",
-    "ts": "2026-12-27T23:02:46.684Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-27T22:58:00.000Z",
-    "reason": "1.7 million $BTC is a significant move in the crypto space, especially given the recent interest in quantum-safe crypto.",
-    "text": "🚨QUANTUM: 1.7 MILLION $BTC has been moved to quantum-safe accounts in just 30 days",
-    "url": "https://x.com/BSCNews/status/2137322131058819259",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798413154860-ngdiga",
-    "source": "x",
-    "ts": "2026-12-27T23:12:34.860Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-27T23:05:00.000Z",
-    "reason": "Notable court request affecting tokenized stock companies and securities regulations.",
-    "text": "🇺🇸 UPDATE: Trading giant Citadel Securities is asking a court to stop the SEC from scrapping the rule that stops brokers from filling your stock order at a worse price than another exchange is showing. Tokenized stock companies wanted that rule gone.",
-    "url": "https://x.com/BSCNews/status/2137323893119418808",
-    "images": [
-      "https://pbs.twimg.com/media/Haj_SGbXkAAlxUU.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798413737910-isgota",
     "source": "x",
     "ts": "2026-12-27T23:22:17.910Z",
@@ -7731,5 +7684,55 @@
     "reason": "No notable move, price is within its recent range.",
     "text": "The Current State of $KAS Mining: 2026 Edition\n\nRead now:",
     "url": "https://x.com/BSCNews/status/2138173239079961047"
+  },
+  {
+    "id": "x-1798410717924-1zaoxr",
+    "source": "x",
+    "ts": "2026-12-27T22:31:57.924Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-27T22:26:00.000Z",
+    "reason": "JP Morgan's increased stake in MicroStrategy suggests potential bullishness towards Bitcoin.",
+    "text": "HUGE: JP Morgan Doubles Down on its Position in Michael Saylor's Strategy.\n\nBanking giant JP Morgan now 848,932 shares in Michael @Saylor's @Strategy $MSTR. \n\nIt has increased its holdings in 2026 by more than +50%.\n\nIs Wall Street quietly bullish on $BTC ...?",
+    "url": "https://x.com/BSCNews/status/2137314077982769561",
+    "images": [
+      "https://pbs.twimg.com/media/HaibGT4WsAA-jN8.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798617003521-wg74eu",
+    "source": "x",
+    "ts": "2026-12-30T07:50:03.521Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-30T07:40:00.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Want Quickfire Updates on Crypto's Most Promising L1s...?\n\nJoin BSCN Insider:  \n\nWhether its @Injective and @Zcash' latest technical upgrades, or RWA and stablecoin growth from @StellarOrg and @Ripple $XRP, BSCN Insider has you covered.",
+    "url": "https://x.com/BSCNews/status/2138178272894886156"
+  },
+  {
+    "id": "x-1798617008734-9ugn9e",
+    "source": "x",
+    "ts": "2026-12-30T07:50:08.734Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "PeckShieldAlert",
+    "ageMin": 13,
+    "originTimestamp": "2026-12-30T07:36:25.000Z",
+    "reason": "Exploit involving stolen TAO tokens swapped for ETH.",
+    "text": "#PeckShieldAlert A wallet 0xBace...c913A has made unauthorized mints of 139,204 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 on #Ethereum, 9,517 $TAO on #Base, and 9,344 $TAO on #Robinhood. These $TAO have been swapped for 7.872K $ETH ($12.34M), held at 0x0Cbd...2fa0b and",
+    "url": "https://x.com/PeckShieldAlert/status/2138177371224301599",
+    "images": [
+      "https://pbs.twimg.com/media/HaxU81obgAAYf4q.jpg",
+      "https://pbs.twimg.com/media/HaxU-ewawAAeVLR.jpg"
+    ],
+    "video": null
   }
 ]
