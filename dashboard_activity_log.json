@@ -1,54 +1,5 @@
 [
   {
-    "id": "x-1798497125914-jvc9z5",
-    "source": "x",
-    "ts": "2026-12-28T22:32:05.914Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Phyrex",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T22:27:56.000Z",
-    "reason": "Notable institutional Bitcoin sale with specific token details.",
-    "text": "门头沟又双叒叕抛售 Bitcoin 了？？？ \n\n看到有人说昨天 Mt. Gox（门头沟）出售了价值 16.6 亿美元的 bitcoin:native ，我特意去查了一下这两笔转账的数据。\n\n12月28日 门头沟确实分两笔转出了 34,358 枚 BTC，其中一笔是 24,051.76 枚，另外一笔是 10,306.35 枚。\n\n这第二笔 6月2日",
-    "url": "https://x.com/PhyrexNi/status/2137676953713099157",
-    "images": [
-      "https://pbs.twimg.com/media/HaqN1oCaIAAgGjr.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798497128218-bx86sv",
-    "source": "x",
-    "ts": "2026-12-28T22:32:08.218Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-28T22:26:00.000Z",
-    "reason": "Possible security exploit involving unauthorized token transfers.",
-    "text": "🚨EXPLOIT?: Velo Updates Community on Unauthorised Transfers\n\nPointing to reports of $VELO tokens leaving user wallets without authorisation, @veloprotocol says the transfers were likely the result of...\n\n\"existing token approvals granted by users who previously interacted with a",
-    "url": "https://x.com/BSCNews/status/2137676465923842202",
-    "images": [
-      "https://pbs.twimg.com/media/HaogEl0WcAAHayP.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798498349516-86woks",
-    "source": "x",
-    "ts": "2026-12-28T22:52:29.516Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 54,
-    "originTimestamp": "2026-12-28T21:58:10.000Z",
-    "reason": "Vague opinion with no factual claim.",
-    "text": "Digital Credit is an idea whose time has come. $MSTR $STRC",
-    "url": "https://x.com/saylor/status/2137681732656882086"
-  },
-  {
     "id": "x-1798498353361-08ra6s",
     "source": "x",
     "ts": "2026-12-28T22:52:33.361Z",
@@ -7776,6 +7727,56 @@
     "ageMin": 5,
     "originTimestamp": "2026-12-30T22:55:00.000Z",
     "reason": "On-chain data point with a specific, large number of transactions.",
+    "text": "🚨DATA: @dfinity's $ICP has now processed 328 BILLION transactions. More than any other chain.",
+    "url": "https://x.com/BSCNews/status/2138408539861270975",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798671802136-e75px9",
+    "source": "x",
+    "ts": "2026-12-30T23:03:22.136Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T23:01:19.000Z",
+    "reason": "Notable shift from being a curiosity to a serious boardroom discussion.",
+    "text": "Crypto has gone from a curiosity to a boardroom discussion.\n\n@solana Chief Strategy Officer @rachelconlan tells @itsciaranlyons why TradFi’s growing involvement is giving crypto the credibility it needs to earn mainstream trust.\n\n#CHAINREACTION",
+    "url": "https://x.com/Cointelegraph/status/2138410128659345507",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2138410091229351936/vid/avc1/1280x720/5eZxGGUU20K4L_60.mp4?tag=16",
+      "duration": 51,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138410091229351936/img/1ePwa1y3Oa9YGVRZ.jpg"
+    }
+  },
+  {
+    "id": "x-1798671805604-lhsd20",
+    "source": "x",
+    "ts": "2026-12-30T23:03:25.604Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-30T22:55:55.000Z",
+    "reason": "No notable move or significant news in the tweet.",
+    "text": "无独有偶，就在 Bitcoin 开发者公布后，美国国家安全局（NSA）虽然再次要求加快抗量子升级，但明确表示与12月2日相比，AI 对加密技术的威胁并没有进一步升级。\n\n再次缓解了市场对于 bitcoin:native 可能被提前破解的担忧。\n\n一个 @Gate ，交易更多市场",
+    "url": "https://x.com/PhyrexNi/status/2138410086745960699"
+  },
+  {
+    "id": "x-1798671808980-2u24ri",
+    "source": "x",
+    "ts": "2026-12-30T23:03:28.980Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-30T22:55:00.000Z",
+    "reason": "On-chain transaction volume milestone for a crypto project.",
     "text": "🚨DATA: @dfinity's $ICP has now processed 328 BILLION transactions. More than any other chain.",
     "url": "https://x.com/BSCNews/status/2138408539861270975",
     "images": [],
