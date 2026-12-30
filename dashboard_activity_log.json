@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1798495523964-4dlxr7",
-    "source": "x",
-    "ts": "2026-12-28T22:05:23.964Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T22:01:04.000Z",
-    "reason": "No notable move or specific information provided.",
-    "text": "∞ / 21 million Bitcoin",
-    "url": "https://x.com/BitcoinMagazine/status/2137670191513305349"
-  },
-  {
-    "id": "x-1798495528755-nlv9u6",
-    "source": "x",
-    "ts": "2026-12-28T22:05:28.755Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T22:00:54.000Z",
-    "reason": "Coinbase incident with significant crypto withdrawal but no losses to users.",
-    "text": "🚨 UPDATE: $87.51M in crypto withdrawn in Coinbase incident, but no outflows detected from 44 recipient wallets, per BlockSec.",
-    "url": "https://x.com/Cointelegraph/status/2137670149360501135",
-    "images": [
-      "https://pbs.twimg.com/media/HaqHqygW4AIYW2F.jpg",
-      "https://pbs.twimg.com/media/HaqHq-yWAAAP4xg.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798495532575-jbr88u",
-    "source": "x",
-    "ts": "2026-12-28T22:05:32.575Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-28T21:52:00.000Z",
-    "reason": "Specific regulatory announcement affecting crypto investments.",
-    "text": "🇯🇵 REGULATION: Japan plans to keep crypto ETFs out of its tax-free NISA investment accounts.",
-    "url": "https://x.com/BSCNews/status/2137667909426245742",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798495905412-xiom6k",
     "source": "x",
     "ts": "2026-12-28T22:11:45.412Z",
@@ -7768,6 +7720,59 @@
     "ageMin": 10,
     "originTimestamp": "2026-12-30T22:15:00.000Z",
     "reason": "Notable regulatory and institutional adoption by banks, potential industry impact.",
+    "text": "Only a handful of companies have actually applied for an official OCC stablecoin license ahead of the GENIUS Act going live in January.\n\nDoes it matter than @Ripple $XRP is not one of them...?",
+    "url": "https://x.com/BSCNews/status/2138398474144260231",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798670109280-xjgvuu",
+    "source": "x",
+    "ts": "2026-12-30T22:35:09.280Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T22:34:00.000Z",
+    "reason": "Noteworthy governance proposal for a DAO.",
+    "text": "🚨NEW: Zebec Opens DAO Proposal for Community Feedback.\n\nBefore going to an onchain vote, @Zebec_HQ is looking for community feedback on its proposed governance overhaul.\n\nHere are the key changes...\n\n- Any ZBCN held in a Vault can now vote, whether staked or not, with no minimum",
+    "url": "https://x.com/BSCNews/status/2138403255394967653",
+    "images": [
+      "https://pbs.twimg.com/media/HayS-VcXsAEvRim.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798670112406-9iilv8",
+    "source": "x",
+    "ts": "2026-12-30T22:35:12.406Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-30T22:28:25.000Z",
+    "reason": "Notable security and cryptography update impacting public key cryptography.",
+    "text": "BREAKING: 🇺🇸 The NSA says new math discoveries by frontier labs \"pose a risk\" to some public key cryptography, and urges a faster move off elliptic curves like the one securing Bitcoin 👀",
+    "url": "https://x.com/BitcoinMagazine/status/2138401850827407651",
+    "images": [
+      "https://pbs.twimg.com/media/Ha0gg3nWIAAo8N-.png",
+      "https://pbs.twimg.com/media/Ha0ghzPXQAAHVQf.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798670115587-ctgxqi",
+    "source": "x",
+    "ts": "2026-12-30T22:35:15.587Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 20,
+    "originTimestamp": "2026-12-30T22:15:00.000Z",
+    "reason": "It highlights a notable omission of Ripple from a regulatory development.",
     "text": "Only a handful of companies have actually applied for an official OCC stablecoin license ahead of the GENIUS Act going live in January.\n\nDoes it matter than @Ripple $XRP is not one of them...?",
     "url": "https://x.com/BSCNews/status/2138398474144260231",
     "images": [],
