@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798500101390-bczbtx",
-    "source": "x",
-    "ts": "2026-12-28T23:21:41.390Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-28T23:21:00.000Z",
-    "reason": "No notable news or move, DeFi protocol shutdowns are common and not breaking news.",
-    "text": "Sui Network Loses Another DeFi Protocol.\n\nDeFi platform @Turbos_finance is the latest @SuiNetwork protocol to announced shutdown in 2026, with its website going offline on February 26, 2027.\n\nTurbos joins a list of $SUI native shutdowns which already includes...\n\n- @suiet_wallet",
-    "url": "https://x.com/BSCNews/status/2137690307231707588"
-  },
-  {
     "id": "x-1798501356265-ewubof",
     "source": "x",
     "ts": "2026-12-28T23:42:36.265Z",
@@ -7777,6 +7764,24 @@
     "url": "https://x.com/Cointelegraph/status/2138416936065089558",
     "images": [
       "https://pbs.twimg.com/media/Ha0u3ujWYAAozxw.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798674173396-1j3dkb",
+    "source": "x",
+    "ts": "2026-12-30T23:42:53.396Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-30T23:36:00.000Z",
+    "reason": "Notable Satoshi Nakamoto Bitcoin ownership attribution discovery.",
+    "text": "⚠️Satoshi Owns 20,000 $BTC More Than We Thought.\n\n@Coinbase Senior Director Conor Grogan has open-sourced a forensics-based ledger which attributes a staggering 1,116,702.49 $BTC to Satoshi Nakamoto.\n\nThis comes in at roughly 20,000 $BTC more than previously seen estimates.",
+    "url": "https://x.com/BSCNews/status/2138418857970647042",
+    "images": [
+      "https://pbs.twimg.com/media/HayTBzcWUAAJ2I_.jpg"
     ],
     "video": null
   }
