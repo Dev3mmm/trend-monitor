@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1798491752979-0b12u7",
-    "source": "x",
-    "ts": "2026-12-28T21:02:32.979Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-28T21:00:54.000Z",
-    "reason": "The tweet provides concrete information about Bitcoin's realized losses, though the scale is staggering.",
-    "text": "🚨 INSIGHT: Bitcoin records its largest-ever realized losses at $292B, surpassing the 2023 peak of $211B.",
-    "url": "https://x.com/Cointelegraph/status/2137655052105900457",
-    "images": [
-      "https://pbs.twimg.com/media/Hap58OXWoAA-SvG.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798491756881-iv622r",
-    "source": "x",
-    "ts": "2026-12-28T21:02:36.881Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-28T21:00:47.000Z",
-    "reason": "No notable crypto-related content.",
-    "text": "🇨🇺 CUBA: Cuba's president Miguel Díaz-Canel calls US attacks an attempt at \"genocide\" but says Cuba has \"nothing against the U.S. people.\"",
-    "url": "https://x.com/BSCNews/status/2137655023396065552"
-  },
-  {
-    "id": "x-1798492933922-mxida3",
-    "source": "x",
-    "ts": "2026-12-28T21:22:13.922Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-28T21:15:00.000Z",
-    "reason": "No notable move in crypto prices or events related to crypto.",
-    "text": "🇺🇸🇨🇺 CUBA: Cenk Uygur (@cenkuygur) says the US strike on Cuba proves Cuban-Americans \"can buy themselves a small war\" by paying off US politicians.",
-    "url": "https://x.com/BSCNews/status/2137658598033703038"
-  },
-  {
     "id": "x-1798494169206-n6x0c0",
     "source": "x",
     "ts": "2026-12-28T21:42:49.206Z",
@@ -7770,5 +7726,47 @@
     "url": "https://x.com/BSCNews/status/2138390420145213938",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798668149534-wp0roy",
+    "source": "x",
+    "ts": "2026-12-30T22:02:29.534Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T22:00:48.000Z",
+    "reason": "No notable move, price is within its recent range.",
+    "text": "🚨 LATEST: Google expects to match Nvidia's AI chip output in 2027, per Reuters sources.\n\nEven Meta is reportedly renting Google's chips.",
+    "url": "https://x.com/Cointelegraph/status/2138394901481951380"
+  },
+  {
+    "id": "x-1798668153005-8q7pfb",
+    "source": "x",
+    "ts": "2026-12-30T22:02:33.005Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-30T21:59:00.000Z",
+    "reason": "Notable institutional action involving a substantial ETH withdrawal.",
+    "text": "LATEST: Whale withdraws $136 MILLION worth of $ETH from @Coinbase Institutional.",
+    "url": "https://x.com/BSCNews/status/2138394446815465562",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798668156366-jpl73h",
+    "source": "x",
+    "ts": "2026-12-30T22:02:36.366Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-30T21:51:54.000Z",
+    "reason": "No notable move, no newsworthy information provided.",
+    "text": "🚨 BREAKING: Developers behind 2 rival Bitcoin plans finally AGREE on the MAIN issue in protecting nearly $1 TRILLION in $BTC from quantum computers.\n\nThe goal is to make Bitcoin's security stronger, including against future quantum computers, which could one day break the",
+    "url": "https://x.com/coinbureau/status/2138392662059389271"
   }
 ]
