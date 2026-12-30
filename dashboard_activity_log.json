@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1798478182459-ukz37g",
-    "source": "x",
-    "ts": "2026-12-28T17:16:22.459Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-28T17:06:00.000Z",
-    "reason": "Notable wallet spamming event with potential security concerns.",
-    "text": "🚨WARNING: A third wallet on @PiCoreTeam is spamming $PI users with a link, this time to a betting site where withdrawals need admin approval",
-    "url": "https://x.com/BSCNews/status/2137595935416786947",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798478186297-f70yg2",
-    "source": "x",
-    "ts": "2026-12-28T17:16:26.297Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-28T16:55:27.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "The vision behind $STRC: High yield. High liquidity. Low volatility. $MSTR",
-    "url": "https://x.com/saylor/status/2137595349061550586"
-  },
-  {
-    "id": "x-1798478711661-o802ss",
-    "source": "x",
-    "ts": "2026-12-28T17:25:11.661Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-28T17:21:00.000Z",
-    "reason": "Potential security breach and asset theft incident",
-    "text": "🚨LATEST: BitMart's court-appointed liquidators say \"substantial assets\" left the exchange's wallets without their permission",
-    "url": "https://x.com/BSCNews/status/2137599710076813467",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798478713926-blb0st",
     "source": "x",
     "ts": "2026-12-28T17:25:13.926Z",
@@ -7781,5 +7736,49 @@
     "url": "https://x.com/BSCNews/status/2138352413392384223",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798659136184-03yhuu",
+    "source": "x",
+    "ts": "2026-12-30T19:32:16.184Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T19:30:41.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "🚨 INTERESTING: Bitcoin spent most of 2026 in a bear market. Wall Street kept building.\n\nHere are three ways crypto could deepen its ties with Wall Street in 2027. 👇",
+    "url": "https://x.com/Cointelegraph/status/2138357121955598480"
+  },
+  {
+    "id": "x-1798659143023-jxka9s",
+    "source": "x",
+    "ts": "2026-12-30T19:32:23.023Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-30T19:25:00.000Z",
+    "reason": "Bitcoin sees a record-breaking daily transaction volume of 1 million for the first time in history.",
+    "text": "🚨LATEST: Bitcoin Sees 1 MILLION Daily Txns For First Time in History.\n\nOn December 28, $BTC surpassed 1 million transactions in a 24-hour period for the first time ever.\n\nThe exact total was 1,007,961 confirmed transactions, smashing the previous record of 966,414.\n\nRoughly 3/4",
+    "url": "https://x.com/BSCNews/status/2138355691567841510",
+    "images": [
+      "https://pbs.twimg.com/media/HaySxp8WYAAWh2C.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798659148318-dksggq",
+    "source": "x",
+    "ts": "2026-12-30T19:32:28.318Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-30T19:23:55.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🚨 TODAY: December FOMC minutes deliver a HAWKISH signal heading into 2027.\n\nALL Fed officials backed a 25 bps hike to 4%–4.25%, with nearly all expecting further increases if the economy evolves as forecast.\n\n- Most officials believe progress on inflation has stalled.\n- Nearly",
+    "url": "https://x.com/coinbureau/status/2138355420796473468"
   }
 ]
