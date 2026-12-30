@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798477174695-ye9yua",
-    "source": "x",
-    "ts": "2026-12-28T16:59:34.695Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 24,
-    "originTimestamp": "2026-12-28T16:35:00.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🇺🇦LATEST: Ukrainian President @ZelenskyyUa says Ukraine hit Russia using only Ukrainian-made missiles for the first time",
-    "url": "https://x.com/BSCNews/status/2137588134057837005"
-  },
-  {
     "id": "x-1798477351645-cvj4y5",
     "source": "x",
     "ts": "2026-12-28T17:02:31.645Z",
@@ -7778,5 +7765,21 @@
     "reason": "No notable crypto-related news in the tweet.",
     "text": "🚨 JUST IN: SpaceX engineers secretly used Anthropic's Claude to train Grok, per the NYT.\n\nThey got caught and lost access. Back in February, Elon Musk was calling Anthropic the thief.",
     "url": "https://x.com/Cointelegraph/status/2138349662914388335"
+  },
+  {
+    "id": "x-1798657931270-0obfv2",
+    "source": "x",
+    "ts": "2026-12-30T19:12:11.270Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T19:10:00.000Z",
+    "reason": "Notable loss of stablecoins by a major DeFi protocol network.",
+    "text": "DATA: @arbitrum $ARB has lost -$226.6 MILLION worth of stablecoins in the past week, but remains 7th largest stablecoin network.",
+    "url": "https://x.com/BSCNews/status/2138351916488757437",
+    "images": [],
+    "video": null
   }
 ]
