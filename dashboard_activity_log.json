@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798477351645-cvj4y5",
-    "source": "x",
-    "ts": "2026-12-28T17:02:31.645Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-28T17:01:34.000Z",
-    "reason": "No notable crypto-related event mentioned.",
-    "text": "🇺🇸🇮🇷 UPDATE: US sends Iran request for direct negotiations through Qatar, UAE and Iraq, Iranian state TV reports.",
-    "url": "https://x.com/Cointelegraph/status/2137594820281389197"
-  },
-  {
-    "id": "x-1798477355312-214bmv",
-    "source": "x",
-    "ts": "2026-12-28T17:02:35.312Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-28T16:59:15.000Z",
-    "reason": "Mt. Gox Wallets Reveal Significant Bitcoin Holdings",
-    "text": "Mt. Gox Wallets Move $1.66 Billion in Bitcoin, Nearly Emptying the Defunct Exchange's Stash",
-    "url": "https://x.com/DecryptMedia/status/2137594237369651530",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798478182459-ukz37g",
     "source": "x",
     "ts": "2026-12-28T17:16:22.459Z",
@@ -7779,6 +7750,35 @@
     "reason": "Notable loss of stablecoins by a major DeFi protocol network.",
     "text": "DATA: @arbitrum $ARB has lost -$226.6 MILLION worth of stablecoins in the past week, but remains 7th largest stablecoin network.",
     "url": "https://x.com/BSCNews/status/2138351916488757437",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798658560557-olf3f4",
+    "source": "x",
+    "ts": "2026-12-30T19:22:40.557Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Michael Saylor",
+    "ageMin": 115,
+    "originTimestamp": "2026-12-30T17:27:10.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "Great companies build products that compress time and expand human possibility.\n\nGoogle: Immediate intelligence\nTesla: Immediate transport\nAmazon: Immediate commerce\nStrategy: Immediate income",
+    "url": "https://x.com/saylor/status/2138354599731843572"
+  },
+  {
+    "id": "x-1798658565893-xr1ia1",
+    "source": "x",
+    "ts": "2026-12-30T19:22:45.893Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-30T19:11:58.000Z",
+    "reason": "Feds expect more rate hikes, impacting crypto market.",
+    "text": "🚨 FED MINUTES: Almost all Fed officials expect MORE rate hikes.\n\nThe December minutes say \"almost all participants\" judged further increases in the federal funds rate would likely be appropriate.\n\nThe Fed raised rates to 4-4.25% on Dec 9.",
+    "url": "https://x.com/BSCNews/status/2138352413392384223",
     "images": [],
     "video": null
   }
