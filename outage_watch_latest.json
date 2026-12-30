@@ -1,137 +1,159 @@
 {
- "generated": "2026-12-30T01:59:18+00:00",
+ "generated": "2026-12-30T09:34:50+00:00",
  "note": "Candidates only. Cross-check in Reddit/LinkedIn/X (logged-in Chrome) and 2+ news/tracker sources before writing.",
  "news_clusters": [
   {
-   "score": 6,
+   "score": 5,
    "outlets": [
-    "CNBC",
-    "Gridinsoft",
-    "New York Post",
-    "Reuters",
-    "SC Media UK",
-    "kare11.com"
+    "Axios",
+    "BeInCrypto",
+    "Forbes Australia",
+    "Forbes Middle East",
+    "Yahoo Tech"
    ],
-   "headline": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-   "pub": "Tue, 29 Dec 2026 22:13:28 GMT",
+   "headline": "Anthropic Ends Claude Tracking Test After Privacy Backlash - Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOalhONGFwR2E0bldLekhCemJjTTNFcC1PbkZKS2NPSUZSSkliWUExSW5YWXdkaE11VFZlSmQ0RWZ6ckxEV1h2ZHpZMjczbWp3QzdPNDlOMHdKeUJfXzNHcDZBbUJhTDZEZGw3bDRIVFI1MXU1b1dNcjVBVzh1dGZYdm1WbG1mTzh3bU96Z1FSbU9CcFlWX3dlSFFSUkRsbGxfaFBOMmp1QmVGR09SajVxUzhvbVBRMTJNVE4zc212MmNYWXlYdnpGcmxkY09zbE8zZVdBUTB6VmNBem9fYmhmVC1KbmVna1NHTVN5UDl5S2M?oc=5",
+   "pub": "Wed, 30 Dec 2026 05:18:52 GMT",
    "keywords": [
-    "attacker",
-    "available",
-    "bank",
-    "breach",
-    "cloud",
-    "code",
-    "cyber",
-    "data"
+    "anger",
+    "anthropic",
+    "backlash",
+    "cancel",
+    "canceling",
+    "claude",
+    "ends",
+    "fury"
    ]
   },
   {
    "score": 5,
    "outlets": [
-    "Boston 25 News",
-    "New Hampshire Public Radio",
-    "Patch",
-    "The Alexandria Brief",
-    "WMUR"
+    "BigGo Finance",
+    "Central Oregon Daily",
+    "Gridinsoft",
+    "THE ELEC, Korea Electronics Industry Media",
+    "The Korea Herald"
    ],
-   "headline": "Thousands still without power in NH after nor'easter storm - New Hampshire Public Radio",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWnpWOHJoSFFGX2s4azdNWWZfZXFSQlhDclVtUXVkR1V1MGQxXzFWejVqOGpjTHNWV2UtQXhGR24tTlB5R2psRkZNb29uTzl0SVBLOWRyc2pod25EZGVsTjUyV09UOWhUYVdxM2tHcUNyNHUzYXRzNWpZZzJXdkFNNldQUk9lRVptdXJ3enFwWV9VbXhYZk5teVdR?oc=5",
-   "pub": "Tue, 29 Dec 2026 22:05:00 GMT",
+   "headline": "South Korea's Neowiz Pimang Reports Data Breach Affecting 56,926 Users, Notified 18 Days After Reporting - BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ydm45SWZkX3hHWlFqbHc3OVNYYnNzNU5NRnJsb1AtcVN2RnEzZWg0aE9FRGlGbXNfT2lWelVjal84Q3VYMUFFajZSV2pMS1Q1ZmRlT2ZZSWlXREZ5UVFEN0cxTGVFWFpyVXVPdlYtU2RyV0ZOOHc?oc=5",
+   "pub": "Wed, 30 Dec 2026 07:05:00 GMT",
    "keywords": [
     "affecting",
-    "alexandria",
-    "brings",
-    "cleanup",
+    "bank",
+    "breach",
+    "data",
+    "days",
+    "explainer",
+    "fold",
+    "immigration"
+   ]
+  },
+  {
+   "score": 5,
+   "outlets": [
+    "5 EYEWITNESS NEWS",
+    "Fergus Now",
+    "Red Lake Nation News",
+    "WDIO News",
+    "kaaltv.com"
+   ],
+   "headline": "Minnesota Department of Revenue says data breach notices are coming; experts share ways to protect yourself now - 5 EYEWITNESS NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenRJQUdBTG5UZ0pvUDlrWVNjSXB3a29HcFg0UUpCQUNGWHpVNThxZnZOQVAtdUNBUHM0SzlZZzl1eWxVb195OFZWOXYycmhubVk1emdlZmZZakcxaTVkTDhCSnB3dW12V3g4OXY4WEVqUDU2aEZBYlZfM0lLYzJHdWlJQzlXSGpYdGRmdGhPZ1ZQSHlzeXFWUXZEUXFyYnpWOWhBdkUwVFpGSXFUaGxPNUdiZ2tjNWFqaFpPVjczQ3k0eXVXemVrRzNsMVJEbXNuWUZWMmJpaFJCSWU3NmhEQQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 00:08:03 GMT",
+   "keywords": [
+    "breach",
     "coming",
-    "continues",
-    "customers",
-    "easter"
+    "could",
+    "data",
+    "department",
+    "expect",
+    "experts",
+    "impact"
    ]
   },
   {
    "score": 4,
    "outlets": [
-    "Cryptonews.net",
-    "NewsCord",
-    "The Defiant",
-    "TradingView"
-   ],
-   "headline": "Solana lender Save to shut down after exploit, citing AI security risks - TradingView",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZUlZejZkcDItSFVrNXoyakJlenJveDhFZG0wMXZBUlNWalhqRkY0YVk3RlVvOFo1UktaV29VZ0RMOWV2d0RfT2YtSzVYSG9sc2hVaktlbER0TGlxYkRUb3ZDOTlJQXpnUU5RaE9hbUhjLXI0djh2UzdhNEEwVEtkZVRFRGxWY3RkSVp6dDR3ak4wSy1OWm1pUDRjWlBlRW9uWmRVOWptRGU4TmVLcThma1BwWlJoUzJrRlJDVURGMG1EU0MtN3A3NTNNNjFqLVk?oc=5",
-   "pub": "Tue, 29 Dec 2026 21:59:45 GMT",
-   "keywords": [
-    "announces",
-    "citing",
-    "compared",
-    "exploit",
-    "lender",
-    "outlets",
-    "risks",
-    "save"
-   ]
-  },
-  {
-   "score": 3,
-   "outlets": [
     "Electric Choice",
-    "NCPR: North Country Public Radio",
-    "WPTZ"
+    "KCRA",
+    "KSBW",
+    "The Roanoke Star"
    ],
-   "headline": "Virginia Power Outages — 149,086 Without Power - Electric Choice",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ibHVaVERIdWpweUg0RWEyZFYwZ19EX21NdmZlRzlMQW9YWXlRaGxHRUs0dGpPQW5hQzJQbzBRUkw2QkJ2ZllNUlJQYnpVN0x1SmdYSVdNUFkzaTY0?oc=5",
-   "pub": "Tue, 29 Dec 2026 21:44:55 GMT",
+   "headline": "Over 20,000 SMUD customers without power in North Highlands amid stormy weather - KCRA",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZFF5RmdZRHluZFlfN1JERTZRQ21SVFBCVC04ZjFDZndEcnpzZm9UcE1YLWhqbmgwNnotMWJtaDhzNERVWVRvaGtldndDbGo1TUM1WjF6QlVNTDZOSjc1R1hJZFVQTXdhNHB5N0FPZFZEdDVZU2RoVkN0TC1jeE4wWk9UaXJ6Zw?oc=5",
+   "pub": "Wed, 30 Dec 2026 07:22:00 GMT",
    "keywords": [
+    "across",
+    "appalachian",
     "california",
-    "closures",
+    "central",
+    "coast",
     "county",
-    "dallas",
-    "deal",
-    "deals",
-    "essex",
-    "heavy"
+    "customers",
+    "dallas"
+   ]
+  },
+  {
+   "score": 4,
+   "outlets": [
+    "FinanceX Magazine",
+    "Gridinsoft",
+    "India Today",
+    "Mathrubhumi English"
+   ],
+   "headline": "BNG Bank Outage Delays Dutch Municipal Payments - Gridinsoft",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tY0JoUmxWUkpwR1lBMy1MMk5CNUlaa0hhLXJpVXhydTJxc0xBUXR1d1lSUS16RF9rVDRjelF5YVV1LVRwMmNVNmtoLUhqVFZjanBKUnpadzJJUFpWeHBxWmV6YWo5MDI1QmNvb3d4cFc?oc=5",
+   "pub": "Wed, 30 Dec 2026 07:07:08 GMT",
+   "keywords": [
+    "bank",
+    "cyber",
+    "cyberattack",
+    "delays",
+    "dutch",
+    "incident",
+    "lenders",
+    "minutes"
    ]
   },
   {
    "score": 3,
    "outlets": [
-    "Boston 25 News",
-    "Nacionale",
-    "WCVB"
+    "Cardinal News",
+    "New Hampshire Public Radio",
+    "WMUR"
    ],
-   "headline": "National Grid: No guarantee power will be back for New Year's Eve after nor'easter - WCVB",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTVqODBqRFNYcEFCRm1qTDlWLTE4YzZsS0JmNHdaaHAyclZ6MG1BREFQQ2RHZGpVbHBOaFF5VG9WYXh1RW5GY1lpeWctVE9jTnA2LWRTcHN0dUdxNEQxRjJ2WTNDalc2VS1YdEZLaEpmWEFqYkVDWEdJUmR4dVpxYTNwTWNpY210NXp3YzJGVWlIa2g3ZnRoMVluRTdwd0RtSllNaVlNSnhiVTdTXzVEbEpZLV8?oc=5",
-   "pub": "Tue, 29 Dec 2026 22:10:00 GMT",
+   "headline": "Craig-Botetourt Electric Cooperative says customers still without power should prepare for an extended outage - Cardinal News",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZllpd2R4OURvc091WHZhZ0NfQ3Etb3JlWU5tdG9lcEJaS0M3b3VrUmxqRHhQbjVJSjI0eEtHemhTd25fUzREbjRfQkhiQUNWcmhaNXBsanMyY212cWg1SHVvVTl6TlNXUDBCOWUxTmJyQ1hHcEE4Q0otMUtVVGEtSHI3UzNLNGpKZWlQUjFGekF4UEowTFhIZGpYSFppOTNHRHJodGNST1RnMlNtM29BTVZLNjR4T2NZeVdWYTNZbEFhTmlJQUticUo2bW1JUEhqTlZNeEh1Rkd2YUdaTkE4?oc=5",
+   "pub": "Wed, 30 Dec 2026 08:45:00 GMT",
    "keywords": [
-    "aims",
+    "botetourt",
+    "cleanup",
+    "continues",
+    "cooperative",
+    "craig",
+    "customers",
     "easter",
-    "fully",
-    "grid",
-    "guarantee",
-    "mass",
-    "massachusetts",
-    "national"
+    "electric"
    ]
   },
   {
-   "score": 3,
+   "score": 2,
    "outlets": [
-    "Cumbria Crack",
-    "NewsBreak: Local News & Alerts",
-    "The Edinburgh Reporter"
+    "WJLA",
+    "WNYT.com"
    ],
-   "headline": "Michigan early winter snowfall is down this year - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZGEyaUpvb29YblZCaXpIOVRSMmM2OEllcWRsY29ZRkQxY0FFdlJYWi1hUERtLS1ScUdOX0R6bXJYb3NkcFYtanpVbDJCNHBNdjJ5bXA0X2k3aXN5SGtQTHJCTjhEQW0zbTQwNUctald2bWc5bTBEMHhFT1lSeHFEVExaVXZPdXFDVUtSVUV0RnlWQWZYZEpGako3RktlNjFwb2xweEZfempaUFIxQ0d5TGJiWFBVUQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 16:52:28 GMT",
+   "headline": "Wilton Mall closed due to power outage - WNYT.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XVnBYT1RWY1lhdEtaeVhPQThHZFAyaGtaS1FSaklwTmpQQXNxQXV1WjltbV84ekF0ZE9BOXRHWFkxVDF0dnhsZ3NnaVpnZWlPRjdyTzh1U3ZpX3BjNElHUGNXOFg4djBFYUEySXZCdDEyRUFjdkFv?oc=5",
+   "pub": "Wed, 30 Dec 2026 06:01:03 GMT",
    "keywords": [
-    "disruption",
-    "early",
-    "edinburgh",
-    "finish",
-    "hogmanay",
-    "michigan",
-    "over",
-    "passengers"
+    "closed",
+    "county",
+    "courthouses",
+    "loudoun",
+    "mall",
+    "power",
+    "tuesday",
+    "wilton"
    ]
   },
   {
@@ -157,219 +179,256 @@
   {
    "score": 2,
    "outlets": [
-    "WJLA",
-    "WNYT.com"
-   ],
-   "headline": "Loudoun County courthouses closed Tuesday due to power outage - WJLA",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb05qUnhDTUJRYXBMV0hvVFJRblNiUnJ3VTZUWlJfXzY0RXRueDZPSzhfemd3Ui1YcmlxRk42MU9ZajBUNWxrdFRZdklYN3JzSVN2VkZuRkJORVZQY3NCajJXOU1FLW9sMzBXQlo2S04xWTg4VDRJZ2lFSkh4QTBvZFpFUDR0djZYbndoVkJJQVo3OGwzRUZwYzZpQUZINnE0M2Z6MzA5bEI5NklrMGpoOW9GamRkRVdUdU1JcHhB?oc=5",
-   "pub": "Tue, 29 Dec 2026 22:50:21 GMT",
-   "keywords": [
-    "closed",
-    "county",
-    "courthouses",
-    "loudoun",
-    "mall",
-    "power",
-    "tuesday",
-    "wilton"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Forbes",
-    "Forbes Australia"
-   ],
-   "headline": "What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool - Forbes",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVmV6X2x3MV92TXVpUXJiMHgyclc0enJ6OXRGWllway05eEI2M0Y3TkhLYlp2bWpKV2RrWVBDekFhU2VvVWZacTBYc1Y3UW8tN2E4a0FDQWZsZDZETDEySFBkajJIbzdrSUU2WTQ2ZlRBUFBGSE1qUFJHVHVXbzUyQ3pSRlFJQTVQYV82U1c2QWhteTh5TkxCLVpwbk04TEl5NlFCLXhONVhJbzI4c1EyYVEycmNKQVhrWVJ3OE1iSXM5cFVyV0hv?oc=5",
-   "pub": "Tue, 29 Dec 2026 16:33:16 GMT",
-   "keywords": [
-    "anthropic",
-    "cancel",
-    "claude",
-    "desktop",
-    "finch",
-    "shuts",
-    "subscriptions",
-    "tool"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "The Sun",
-    "UG Diplomat"
+    "The Mirror",
+    "The Sun"
    ],
    "headline": "Updates as Archive of Our Own users unable to access site - The Sun",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNajVhMnhZTXcwN2IyX2FrUjBVZHZSR3VXcVVjYUVVbEMyNTVqM0FWc2dJb0JqMGZOMmdoTC03aUcxclBOM19rLTJ6bGZhNjBEdjREX2dKa08tQWlZM3NMSEd6VGhpM3FJeXJ5Z09UTFNVMVdMbHF5bnBnSzdoUEE5TTFMc0pBMXhiMkRDLXpoSlV5Y2plTFk2TDRUMFFRVTQ?oc=5",
-   "pub": "Tue, 29 Dec 2026 23:14:00 GMT",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTdwY1NmSkhNcnpudWFqM3ZmOUJjeVFvYk9rN0ZGbUdDZFNjZDZZTkhrbXhGOE85RzBnTHlzUE53Z0FJRUwxcWxsZm5ZTVZzai1ha3p6XzJjZ3ZadnJjZ19FS0tuUE0xblYwc3ZqaXdVbEk1RENoeUJQU2dXXzlxNk03S094MGwzT1FQemFFT3NXZ2lwSzhOUmVpX244eFk?oc=5",
+   "pub": "Wed, 30 Dec 2026 02:01:47 GMT",
    "keywords": [
     "access",
     "archive",
-    "microsoft",
-    "multiple",
-    "network",
-    "services",
-    "site",
-    "unable"
+    "bank",
+    "banking",
+    "customers",
+    "goes",
+    "major",
+    "million"
    ]
   },
   {
    "score": 2,
    "outlets": [
-    "The Decoder",
-    "USA Today"
+    "Mashable India",
+    "Tom's Guide"
    ],
-   "headline": "Anthropic collected Claude user data. Should you worry? - USA Today",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUdzc0tzak9fSFQ0RVN1QnBxUG9RN0YxT1hUMzVsUGtORzA5S2Zva2l2RVBnZ1Awc2wtQ0xIY3NfcFo4c0txZGtuR2FIVjdhM1M5SFZjTGhfWVdJQmpfVGprT1VfMC1wMXhfTzN3Vjc1S29fM0YyV191dTF6M3ZtcW5Rbk03c3liRDZIaGw0QS1xU2pMMURaXzN6X2RDM3pvTWdmaHNfSURWUWxrdUE?oc=5",
-   "pub": "Tue, 29 Dec 2026 22:09:00 GMT",
-   "keywords": [
-    "anthropic",
-    "apologizes",
-    "claude",
-    "collected",
-    "collecting",
-    "data",
-    "deleting",
-    "device"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "BigGo Finance",
-    "The Defiant"
-   ],
-   "headline": "Initia Shuts Down L1 Network, Will Open Ethereum Asset Claims in January 2027 - BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXSHdrQ2hQMzhiVEV4eXROSWp3VXg5T2I4cGtuOXROX3lJdEV6QXNEaU9LeXNpR1dqd19jYk5XUWtPTHozWG9lcXBxMEtmY2Mtb1NFR0V4V0RrTUhyY0NzTm1YSEh1akR6anpOc0R3Qm9QZEZSaVE?oc=5",
-   "pub": "Tue, 29 Dec 2026 20:35:00 GMT",
-   "keywords": [
-    "2027",
-    "asset",
-    "claims",
-    "ethereum",
-    "init",
-    "initia",
-    "january",
-    "layer"
-   ]
-  },
-  {
-   "score": 2,
-   "outlets": [
-    "Buttondown",
-    "NewsBreak: Local News & Alerts"
-   ],
-   "headline": "Crime down almost 19% in NEPA: the 2026 breakdown - NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcWo3ZnhUWDhFbk14MEl6UHkzT1dKeTdkV0thaUdaWVRVc09od3hJQTVDZ3pLakp1WUM2SFk0SFo5STJrSm5oTEc2aC1fV183SHpDbS14dGFvX0pHLV83THdvaERVSnBnREJQR0pkRGFQV19reXlnTzBZYXdscUlBUXFTRzNBZGtFajFRUGtpN2lnc21wd0IyZU9PS0xvSlJEd3c?oc=5",
-   "pub": "Tue, 29 Dec 2026 20:31:53 GMT",
+   "headline": "From Microsoft to YouTube: 10 Biggest Internet Outages That Disrupted 2026 - Mashable India",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYU1Zb1JCN2NFaTdqUDhoMXF5bnRMTURkNnhJR184djllUjlqOHZGQzBMS211YW5tc2hEZzZNeFVjZ1FMa1pseUZSSkZfdGRpeUs3OW15NFl6RkRLM0pZTHhuazkyYmNTcmJGU293dkpUMmxrS2s0a2NROXl0TjZKaXRqUk9ULVJpeFdPUmRINElsVzBDeERfeVVCVDdjQXQxekNtdzlYdjFQbFJxaHc?oc=5",
+   "pub": "Wed, 30 Dec 2026 02:59:37 GMT",
    "keywords": [
     "2026",
-    "almost",
-    "books",
-    "borrowed",
-    "breakdown",
-    "crime",
-    "hampshire",
-    "list"
+    "biggest",
+    "disrupted",
+    "impactful",
+    "internet",
+    "microsoft",
+    "most",
+    "outages"
    ]
   },
   {
    "score": 2,
    "outlets": [
-    "Windows Forum",
-    "Yahoo Tech"
+    "Palm Beach Daily News",
+    "The Des Moines Register"
    ],
-   "headline": "Windows File History users say backups report success but copy nothing new - Yahoo Tech",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXZoUmlscDVqdXF5SjJtel8zOUM0M1BwaWhLZTZOb05Jd2pOVXN6ZXpKUDNCd3dzSy1weldNRUl1OGswdU9BNFoyRllvT3g3QVQ4ejdpTFMyQ1R2VFpPckVYLUdrNHowblJadGxWLU42OVhTWVpKbDFLMlgtQjU3dEFvalVQQ3NLLVdWWW1sQTVRV2MxVnc?oc=5",
-   "pub": "Tue, 29 Dec 2026 17:19:47 GMT",
+   "headline": "AI Journaling App for Mental Health and Wellbeing: MeetYu Life Coach Unites Mood Tracking, Reflection and AI Coaching - Palm Beach Daily News",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQTlBkbUFrQ0tiMkdaT2VMVnRVeUtoUWpzSHJaUFMzOEphX1A2Qjg4VXJLOUdBdmJvaC1KX0llVzg2dXFpZXozT09Wc1JLVUl3Z1lsZFlvMXRaU1NRSFV1VG02NlFlck5vd3hkNkVXcGFQTnZyLVJ0Y3VtVWNLRzVMWDAzMENLVkJHQ0loV1c5c1VSOGl2OGJRZG1uSmtjcmNwbzkyYWVOeVFHUDFCZjhrS2JRai1Pcy11a1RtYmh0ZUhSWTY1QTJnV04wTjZRMkpnb0ZFODJfbERVclFQaGpDQnRleGJFMkhWQS1kaUZTd21TY2YwQ3VhXzJYY2RBcVNiMzVpTno0dENQQQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 05:57:10 GMT",
    "keywords": [
-    "backup",
-    "backups",
-    "checks",
-    "copy",
-    "dates",
-    "file",
-    "files",
-    "history"
+    "coach",
+    "coaching",
+    "growth",
+    "health",
+    "improvement",
+    "into",
+    "journaling",
+    "life"
    ]
   },
   {
    "score": 2,
    "outlets": [
-    "Chron",
-    "KSBW"
+    "Digital Pakistan",
+    "The Express Tribune"
    ],
-   "headline": "FDA warns of 'serious complications' tied to viral LED face masks - Chron",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc3NCU09MejF2RDRxYWJmNlNYVUlON3NwTEQ4SVduWmplclNtQW9SWDBIYjdfTHNVeENFMVBRMjlJOGMxeVBrdGVWV1dYa2J5RGdyNFR5SjFCN0VnUUFrVHNYdGw0cW84Sl9mSVJZaEJoVVBBeTZXZmE0dGtCUFF0LU40SFY4SjZ4UHc?oc=5",
-   "pub": "Tue, 29 Dec 2026 15:52:44 GMT",
+   "headline": "Digital wallets disrupted amid cyberattack fear - The Express Tribune",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVnItaklhWlJRVTFOMXY1N0M0bWU4d1A2Wjd2NFJmOVBkYi12c2VKSjBsWVVqRWtVS1NkN0MwOVNLSS1QZ0txQnZLT3hxS1Z2TkRndWFkcWJDaC1FN3BuY04xWWpQWGpsQV96X2xINW9GTDQ4WEJ3RjdRTHEtS1VLMFZKU3otVjNIeURIZ9IBlAFBVV95cUxQQnNUbEh4QkR1bHN4Z0swZGZjVjBUOWI3U21leE9ZOWkxczF0WlEwMTkxZ2pnd3VjZHg5YUFNdHlCTlM2UkU0MmNpUEs5Q0lFOUhjRG5Ud1dGbnBOS2ZBSEFPamRjV3RlZmpDWnY1ZGd6eUlhdUp1VkEzb1ZzR3ExQnFlcVBlc283cTZWNVFtcFYzWUZM?oc=5",
+   "pub": "Wed, 30 Dec 2026 00:45:07 GMT",
    "keywords": [
-    "burns",
-    "complications",
-    "face",
-    "masks",
-    "popular",
-    "problems",
-    "serious",
-    "tied"
+    "across",
+    "apps",
+    "banking",
+    "cyberattack",
+    "digital",
+    "disrupted",
+    "fear",
+    "major"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "The Online Citizen",
+    "shattered.io"
+   ],
+   "headline": "Singapore Pools breach exposes data of 494,000 customers as more firms report leaks - The Online Citizen",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOFFVQ2NWd00wZWxGYUZjNkNVT25feGQ4M3dRUWcxNUE0cXo5TmVibUFjR3pzV1Z2cnJITUFnLUJFV1RDLVFBYmdTMFV0YnJheWgtMzlaVGlWLU05ZnRhdUxDZUVWY1MxaGdWb1I1YUhpTVJYb3RBV25wNGlTaENKR25VcWYyR0JiaWQ3WXB4SC1kRlpEQUZTRjVCM0JfREhEeEZMdTlTTWhaZ191LUstdEhQSzV1RVFXZHZxYTFjczRBb2pOZjNj?oc=5",
+   "pub": "Wed, 30 Dec 2026 02:32:39 GMT",
+   "keywords": [
+    "blackboard",
+    "breach",
+    "customers",
+    "data",
+    "exposes",
+    "firms",
+    "hours",
+    "leaks"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "Escudo Digital",
+    "SecurityWeek"
+   ],
+   "headline": "ezTaxReturn Data Breach Impacts 2.6 Million People - SecurityWeek",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUXhPZFU3YWVCV3NkQklIdXVvQ2c2SnhwaTNBa2Y4QVdYMGdzRU9MakgtSDRJaTVXT3ZCd1RXM0dXQl9RMXh2MWxHekViYmx2amxoSTdlUXdTX01XLWJ5ZWVTclpoLUFYanFMVjdzR3ZoVWZBSnE5S0FQQXhJQW1GSmgzazJ4eW_SAYwBQVVfeXFMUGRhSFlSMFJZdE5vSnFYdVZlbk4teTVBZmxlc3Rha21NUk1EbW9INnVPdUw4RDdWR2pZcy1DVjFfaG9YMUJDblh1TGxHVEtwd1R3Z3o4bFoxejU1WGhZWUdkVklMc3VOXzBYR3ZLMUczb1hoYmxuVmRLZ0N3RDRqbDE3UkNteWpLXzVyT2s?oc=5",
+   "pub": "Wed, 30 Dec 2026 07:23:20 GMT",
+   "keywords": [
+    "athletes",
+    "breach",
+    "data",
+    "datasport",
+    "eztaxreturn",
+    "impacts",
+    "million",
+    "over"
+   ]
+  },
+  {
+   "score": 2,
+   "outlets": [
+    "Security Affairs",
+    "WJHL"
+   ],
+   "headline": "TWRA warns data breach exposed personal info on licensing platform - WJHL",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0pXcUN6Qm9hUGFRcTFXalpLbnNWWDg5VVpaQTRJS01oWXdjbVkxaWtybVdBdUJ5cllfaTNEZExrZURJNkJKUGFqUTVVUTNSNXNFc0JNQm1zaUFrLTk2ZUpkeTBCREZFaXAxWG02OUZQSE0xZDZJcTEtVFZUZi1nSlEyYm1zWjByNE9RZVduXy12dFBhTElCODhTNFYwVVFNMWp3SXU1N2l2U3dPeWxqWld30gG3AUFVX3lxTE5zSHIxNlNSYTRqeUFBaFRBNW9Va1lscVVCZGV5dXFQcFlrQlNxOWRHMi04OWQ2d0hwYk5sMjFzVW5zTkZvVzJvX2ZLLUZpd3FvNkV2b1lwVnEyTVVSXzhiTXJPSzFQRnlZaEdDN3docndjY1pWMFpjNW5PQ19JNkJQOGhSdlZjU19MWHVqRDJrS1dNcU16ZUpPd2s5UW5INENBQXhIU1hlQVpUR3kxRFdMTE1PZWhxUQ?oc=5",
+   "pub": "Wed, 30 Dec 2026 04:14:41 GMT",
+   "keywords": [
+    "accounts",
+    "breach",
+    "data",
+    "exposed",
+    "info",
+    "leaked",
+    "licensing",
+    "massive"
    ]
   }
  ],
  "google_trends_flagged": [
   {
    "geo": "US",
-   "term": "cooper flagg girlfriend",
+   "term": "flash flooding bay area",
+   "traffic": "5000+",
+   "news": [
+    [
+     "Bay Area storm updates: Power outages, flash floods and strong winds",
+     "KTVU"
+    ],
+    [
+     "Powerful storm brings flooding, rescues across Bay Area",
+     "ABC7 Bay Area"
+    ],
+    [
+     "Bay Area storm live updates: Widespread flooding, road closures and outages",
+     "NBC Bay Area"
+    ]
+   ]
+  },
+  {
+   "geo": "IN",
+   "term": "brisbane roar vs perth glory",
+   "traffic": "200+",
+   "news": [
+    [
+     "Brisbane Roar vs Perth Glory: A-League Men stats & head-to-head",
+     "BBC"
+    ],
+    [
+     "ALM MW10 Preview: Brisbane Roar vs Perth Glory",
+     "Brisbane Roar"
+    ],
+    [
+     "Late strike takes Perth Glory to top of ALW ladder",
+     "Blue Mountains Gazette"
+    ]
+   ]
+  },
+  {
+   "geo": "KE",
+   "term": "general dynamics f-16 fighting falcon",
+   "traffic": "200+",
+   "news": [
+    [
+     "US: F-16 fighter jets collide on tarmac of Arizona airport",
+     "DW.com"
+    ],
+    [
+     "Two fighter jets collide on airport runway",
+     "Al Jazeera"
+    ],
+    [
+     "Watch: Fiery F-16 crash on Tucson runway forces both pilots to eject",
+     "FOX 10 Phoenix"
+    ]
+   ]
+  },
+  {
+   "geo": "KE",
+   "term": "kisumu",
    "traffic": "500+",
    "news": [
     [
-     "Cooper Flagg, girlfriend continue to generate buzz with latest Christmas antics",
-     "Yahoo"
+     "FLLoCA programmes under scrutiny after failed projects in Kisumu",
+     "Citizen Digital"
     ],
     [
-     "Cooper Flagg, girlfriend Arianna Roberson drop perfect Polar Express Christmas dance",
-     "The Big Lead"
+     "Kisumu health workers threaten strike over medical cover",
+     "Capital FM Africa"
     ],
     [
-     "Cooper Flagg Is Turning His Filter Down To Low",
-     "Duke Basketball Report"
+     "Kisumu health workers threaten industrial action over medical cover crisis",
+     "Radio47 - Hapa Ndipo"
     ]
    ]
   },
   {
    "geo": "NG",
-   "term": "derby county vs sheffield united",
-   "traffic": "200+",
+   "term": "general dynamics f-16 fighting falcon",
+   "traffic": "100+",
    "news": [
     [
-     "Derby County vs Sheffield United: Championship stats & head-to-head",
-     "BBC"
+     "US: F-16 fighter jets collide on tarmac of Arizona airport",
+     "DW.com"
     ],
     [
-     "Derby vs Sheffield United Prediction, Betting Tips, Odds & Lineups (29 Dec 2026)",
-     "FootballPredictions.com"
+     "Two fighter jets collide on airport runway",
+     "Al Jazeera"
     ],
     [
-     "Derby 2-2 Sheffield United: Jordan Ayew and Ben Brereton Diaz strike as Blades hit back for a point",
-     "Sky Sports"
+     "Watch: Fiery F-16 crash on Tucson runway forces both pilots to eject",
+     "FOX 10 Phoenix"
     ]
    ]
   },
   {
    "geo": "AU",
-   "term": "tesla",
+   "term": "power outage near me",
    "traffic": "200+",
    "news": [
     [
-     "US expands Tesla door handle probe to almost all vehicles in the country",
-     "Al Jazeera"
+     "Near misses in Victoria and SA as fire warnings downgraded — as it happened",
+     "ABC News & Headlines – Australian Broadcasting Corporation"
     ],
     [
-     "The Government Is Probing 3.7 Million Teslas Over Potential Safety Defect",
-     "Gizmodo"
+     "Cool-change relief for Victoria as power restored to thousands",
+     "The Age"
     ],
     [
-     "Is Tesla (NASDAQ:TSLA) Edging Closer to a Recall as Door Probe Hits 3.7 Million Cars?",
-     "Kalkine"
+     "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
+     "The Guardian"
     ]
    ]
   }
@@ -381,9 +440,9 @@
    "desc": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "Errors on some R2 custom domains",
+     "name": "Network Interconnect issues in Phoenix",
      "impact": "minor",
-     "status": "identified"
+     "status": "investigating"
     },
     {
      "name": "Incorrect geo location for some Cloudflare WARP users",
@@ -403,24 +462,31 @@
    "desc": "Partially Degraded Service",
    "incidents": [
     {
-     "name": "SMS Delivery Delays from Twilio to GTA United States",
+     "name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
      "impact": "minor",
      "status": "monitoring"
+    },
+    {
+     "name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+     "impact": "minor",
+     "status": "identified"
     },
     {
      "name": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
      "impact": "minor",
      "status": "identified"
-    },
+    }
+   ]
+  },
+  {
+   "service": "Coinbase",
+   "indicator": "none",
+   "desc": "All Systems Operational",
+   "incidents": [
     {
-     "name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric and Long Codes to AT&T Mexico",
-     "impact": "minor",
-     "status": "identified"
-    },
-    {
-     "name": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-     "impact": "minor",
-     "status": "monitoring"
+     "name": "Disabled Trading & Send/Receives Delayed - Bittensor (TAO)",
+     "impact": "none",
+     "status": "investigating"
     }
    ]
   }
