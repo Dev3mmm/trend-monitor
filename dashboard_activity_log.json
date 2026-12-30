@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798389129877-qm9rac",
-    "source": "x",
-    "ts": "2026-12-27T16:32:09.877Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-27T16:25:00.000Z",
-    "reason": "Notifiable data breach involving sensitive employee information.",
-    "text": "🇺🇸 HACK: Deloitte says hackers reached the payroll records of 389,450 US employees, including Social Security numbers and bank account details.",
-    "url": "https://x.com/BSCNews/status/2137223229559222775",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798390923474-i9d3x2",
-    "source": "x",
-    "ts": "2026-12-27T17:02:03.474Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-27T17:01:05.000Z",
-    "reason": "No notable move or concrete news in the tweet.",
-    "text": "👀 LATEST: Vitalik Buterin says the real problem with running AI at home is hardware that mostly sits idle.\n\nHe thinks that matters far more than the efficiency gained by processing requests in batches.\n\nGym memberships have the same issue.",
-    "url": "https://x.com/Cointelegraph/status/2137232309686317142"
-  },
-  {
     "id": "x-1798390925166-drfrt7",
     "source": "x",
     "ts": "2026-12-27T17:02:05.166Z",
@@ -7649,6 +7620,45 @@
     "text": "🇰🇿 HUGE: Kazakhstan is now putting freshly mined $BTC straight into its national crypto reserve.\n\nMiners get access to power at regulated rates, and the country gets a cut of the Bitcoin they mine.",
     "url": "https://x.com/BSCNews/status/2138106046388613123",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798600338173-2pulfc",
+    "source": "x",
+    "ts": "2026-12-30T03:12:18.173Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T03:10:33.000Z",
+    "reason": "Notable regulatory and adoption move in the crypto industry.",
+    "text": "Two years ago, a $1.25M stablecoin transfer live on stage by a traditional payments giant would’ve been unheard of.\n\n@solana Chief Strategy Officer @RachelConlan tells @itsciaranlyons how Zelle’s demo shows just how far crypto adoption has come. \n\n#CHAINREACTION",
+    "url": "https://x.com/Cointelegraph/status/2138110462998753680",
+    "images": [],
+    "video": {
+      "url": "https://video.twimg.com/amplify_video/2138110425451446272/vid/avc1/1280x720/kc0pA05f7EzjEUzU.mp4?tag=16",
+      "duration": 45,
+      "gif": false,
+      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138110425451446272/img/7l9jaikdOATrQzIM.jpg"
+    }
+  },
+  {
+    "id": "x-1798600342325-2pbu6p",
+    "source": "x",
+    "ts": "2026-12-30T03:12:22.325Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-30T03:10:00.000Z",
+    "reason": "Significant increase in XRP Ledger's RWA market cap.",
+    "text": "XRP Ledger's RWA Count Will Not Stop Growing.\n\nAt time of writing, @Ripple's $XRP Ledger has added +$610.7 MILLION to its RWA market cap in the last 30 days.\n\n@XRP's growth is outpaced only by @Ethereum, which has added +$1 billion in the period.\n\nIn terms of RWAs, XRPL now ranks",
+    "url": "https://x.com/BSCNews/status/2138110325127868691",
+    "images": [
+      "https://pbs.twimg.com/media/HapFhB2XoAA4jL1.jpg"
+    ],
     "video": null
   }
 ]
