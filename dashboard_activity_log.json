@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798394566261-e1j64v",
-    "source": "x",
-    "ts": "2026-12-27T18:02:46.261Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-27T17:56:18.000Z",
-    "reason": "No notable crypto-related news",
-    "text": "🚨 BREAKING: Trump is banning money transfers from the US to Somalia, saying welfare cash ends up with terrorists. \n\nSomalis abroad sent home about $800 MILLION in a single quarter this year.",
-    "url": "https://x.com/BSCNews/status/2137246205092524271"
-  },
-  {
-    "id": "x-1798395130607-2s9ygh",
-    "source": "x",
-    "ts": "2026-12-27T18:12:10.607Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-27T18:05:23.000Z",
-    "reason": "No notable move or newsworthy development described.",
-    "text": "Grok Bot just got 27 new updates in a single week, and the biggest one is that it no longer waits for you to ask\n\nYour bot now keeps an eye on the tools you've connected, spots work that needs doing and checks with you before it acts\n\nSay your flight to San Francisco gets delayed",
-    "url": "https://x.com/elonmusk/status/2137249346693566474"
-  },
-  {
     "id": "x-1798395134102-os0bp7",
     "source": "x",
     "ts": "2026-12-27T18:12:14.102Z",
@@ -7685,6 +7659,43 @@
     "text": "🚨 NOW: Coinbase puts its losses from the Christmas Day exploit at about $87.5M, and says it caught the fraudulent deposits within eight minutes.",
     "url": "https://x.com/Cointelegraph/status/2138124682012541382",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798604519683-lq6w45",
+    "source": "x",
+    "ts": "2026-12-30T04:21:59.683Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-30T04:16:00.000Z",
+    "reason": "Solidity development on Algorand is a notable technological advancement.",
+    "text": "Solidity Devs can Now Build on Algorand.\n\nDecember saw @Algorand release an alpha version of 'Algorand Solidity', letting developers compile Solidity smart contracts to run on the Algorand Virtual Machine (AVM).\n\nFull release is not expected until early 2027, but it could see a",
+    "url": "https://x.com/BSCNews/status/2138126934639091998",
+    "images": [
+      "https://pbs.twimg.com/media/HapFsJlXAAAHcmJ.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798604522650-wgfcrv",
+    "source": "x",
+    "ts": "2026-12-30T04:22:02.650Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-30T04:13:37.000Z",
+    "reason": "Concrete and specific price milestone.",
+    "text": "JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀\n\nHis new open-source count puts it at 1,116,702 BTC worth $53.3 billion.",
+    "url": "https://x.com/BitcoinMagazine/status/2138126335352373539",
+    "images": [
+      "https://pbs.twimg.com/media/Hawl1pKXQAAh0aR.jpg",
+      "https://pbs.twimg.com/media/Hawl1pNXAAAevtZ.jpg"
+    ],
     "video": null
   }
 ]
