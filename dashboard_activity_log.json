@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798420953362-aqz0wk",
-    "source": "x",
-    "ts": "2026-12-28T01:22:33.362Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 110,
-    "originTimestamp": "2026-12-27T23:32:28.000Z",
-    "reason": "Generic opinion without factual claim.",
-    "text": "This imbecile is covered in my book Suicidal Empathy.",
-    "url": "https://x.com/elonmusk/status/2137355964189650959"
-  },
-  {
-    "id": "x-1798420955840-m5g30b",
-    "source": "x",
-    "ts": "2026-12-28T01:22:35.840Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-28T01:02:00.000Z",
-    "reason": "Cyberattack on a significant bank could impact cryptocurrency-related services.",
-    "text": "🇨🇾 BANK HACK: Bank of Cyprus, the country's largest bank, shut off its online banking after detecting a suspected cyberattack.",
-    "url": "https://x.com/BSCNews/status/2137353337049636885",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798421531675-flut7f",
     "source": "x",
     "ts": "2026-12-28T01:32:11.675Z",
@@ -7721,5 +7692,34 @@
       "https://pbs.twimg.com/media/Haxd_iLWAAA2tKV.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798620125855-r4933r",
+    "source": "x",
+    "ts": "2026-12-30T08:42:05.855Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-30T08:37:00.000Z",
+    "reason": "Notable regulatory action impacting crypto derivatives trading.",
+    "text": "🚨BREAKING: US Judge blocks stock perps trading. \n\nCFTC Chairman Selig says the regulator is \"disappointed\" with the ruling which shows a \"misunderstanding\" of how perps work.",
+    "url": "https://x.com/BSCNews/status/2138192617011806531",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798620128327-2qae1j",
+    "source": "x",
+    "ts": "2026-12-30T08:42:08.327Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Phyrex",
+    "ageMin": 77,
+    "originTimestamp": "2026-12-30T07:24:43.000Z",
+    "reason": "The tweet appears to be unrelated to crypto and focuses on personal financial advice.",
+    "text": "我稍微有点不同的想法，正好上次 BBW 的时候有小伙伴和我聊了这方面的情况。\n\n首先，有钱人并不是害怕女人图他的钱，钱这玩意本来就是花的，在大概10年前，我一个很好的朋友，他比我大几岁，还有些发福，女朋友比他小两轮，妆后怎么也有七分了。",
+    "url": "https://x.com/PhyrexNi/status/2138191751265522133"
   }
 ]
