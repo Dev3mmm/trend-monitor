@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798429943316-7u3jgx",
-    "source": "x",
-    "ts": "2026-12-28T03:52:23.316Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-28T03:50:00.000Z",
-    "reason": "On-chain data point verifying significant behavior change by large XRP holders.",
-    "text": "🚨 WHALE: $XRP whales are sending fewer coins to Binance than at any time since 2020, a sign big holders are not lining up to sell.",
-    "url": "https://x.com/BSCNews/status/2137395615239696828",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798430529016-6zz37n",
     "source": "x",
     "ts": "2026-12-28T04:02:09.016Z",
@@ -7719,5 +7703,21 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "As part of our continued post-incident operational management and restoration efforts, Binance is transferring funds from previously impacted hot wallets to newly designated wallets incorporated in our ongoing wallet infrastructure updates.\n\nToday, assets will be moved from the",
     "url": "https://x.com/binance/status/2138211706048315505"
+  },
+  {
+    "id": "x-1798625542950-g41a9j",
+    "source": "x",
+    "ts": "2026-12-30T10:12:22.950Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-30T10:07:00.000Z",
+    "reason": "Potential exploit or security issue related to a token upgrade.",
+    "text": "🚨️LATEST: Ex-NEAR developer @zacodil says the $TAO drain went through @opentensor's new quantum-safe key upgrade",
+    "url": "https://x.com/BSCNews/status/2138215266253209634",
+    "images": [],
+    "video": null
   }
 ]
