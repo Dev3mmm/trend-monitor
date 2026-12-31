@@ -1,44 +1,5 @@
 [
   {
-    "id": "x-1798501359308-p9796q",
-    "source": "x",
-    "ts": "2026-12-28T23:42:39.308Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 40,
-    "originTimestamp": "2026-12-28T23:02:44.000Z",
-    "reason": "Vague announcement with no specific details or price/milestone.",
-    "text": "Important to claim your child’s account by Wednesday and let your friends &amp; family know too",
-    "url": "https://x.com/elonmusk/status/2137694661947044157"
-  },
-  {
-    "id": "x-1798501958582-d1pthg",
-    "source": "x",
-    "ts": "2026-12-28T23:52:38.582Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-28T23:46:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "2026 might have been @PiCoreTeam's busiest year ever. \n\nFrom events, to investments, here's what you need to know about $PI before 2027 begins:",
-    "url": "https://x.com/BSCNews/status/2137696598591430897"
-  },
-  {
-    "id": "x-1798502781487-1gr5j3",
-    "source": "x",
-    "ts": "2026-12-29T00:06:21.487Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-29T00:05:00.000Z",
-    "reason": "Vague predictions with no factual claim or basis given.",
-    "text": "🚨 Citi, Bank of America and 4 other Wall Street giants ALL expect Bitcoin to RISE in 2027, up to $150,000.\n\n1. Bernstein: $150,000 by mid 2027 (set in August)\n\n2. TD Cowen: $104,038, cut from $159,159\n\n3. Standard Chartered: $100,000, cut from $200,000\n\n4. Morgan Stanley: around",
-    "url": "https://x.com/coinbureau/status/2137701380680745461"
-  },
-  {
     "id": "x-1798502785778-zb0v94",
     "source": "x",
     "ts": "2026-12-29T00:06:25.778Z",
@@ -7789,6 +7750,53 @@
       "https://pbs.twimg.com/media/Ha0v8DSbYAAcxl5.png",
       "https://pbs.twimg.com/media/Ha0wHunbEAAw1g4.png"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798675403079-ehhb6g",
+    "source": "x",
+    "ts": "2026-12-31T00:03:23.079Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-31T00:00:12.000Z",
+    "reason": "Bitcoin developers announce update to network security.",
+    "text": "🚨 LATEST: Bitcoin developers publish three BIPs for Waystone, a proposed upgrade to bring stronger cryptography to the network.\n\nThe updated plan now lets users stick with Bitcoin's current secp256k1 curve, with no coins frozen.",
+    "url": "https://x.com/Cointelegraph/status/2138424949672996962",
+    "images": [
+      "https://pbs.twimg.com/media/Ha02KK-W4AAEkYV.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798675408415-zdc34o",
+    "source": "x",
+    "ts": "2026-12-31T00:03:28.415Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-31T00:00:03.000Z",
+    "reason": "No notable move in Ethereum's consensus mechanism is described as happening soon.",
+    "text": "Vitalik On Ethereum's Emergency Goal: Switch Consensus Mechanisms Safely in About Three Weeks if Needed\n\nAt ETHChiangMai Summit 2026, Ethereum co-founder Vitalik Buterin @VitalikButerin introduced PQ-Orbit, a proposed short-term consensus algorithm designed to address security",
+    "url": "https://x.com/WuBlockchain/status/2138424910301290595"
+  },
+  {
+    "id": "x-1798675413458-h5zkb6",
+    "source": "x",
+    "ts": "2026-12-31T00:03:33.458Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-30T23:57:00.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "UPDATE: @Circle mints another 250,000,000 $USDC at @USDC Treasury.",
+    "url": "https://x.com/BSCNews/status/2138424142429106412",
+    "images": [],
     "video": null
   }
 ]
