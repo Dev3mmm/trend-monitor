@@ -1,59 +1,5 @@
 [
   {
-    "id": "x-1798549398960-9hbg40",
-    "source": "x",
-    "ts": "2026-12-29T13:03:18.961Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-29T13:00:02.000Z",
-    "reason": "Malicious wallet exploit warning for Cashtab cryptocurrency wallet",
-    "text": "eCash Says Attacker Published a Malicious Cashtab Web Wallet, Warns Anyone Who Opened It to Treat Their Seed Phrase as Compromised.\n\nThe Sunday breach hit Cashtab's deployment infrastructure. The site is offline, and the mobile app and extension appear unaffected so far.",
-    "url": "https://x.com/DecryptMedia/status/2137896423630795256",
-    "images": [
-      "https://pbs.twimg.com/media/Hasi1G3XwAAdjkt.png",
-      "https://pbs.twimg.com/media/HasjhuwXMAAWirX.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798549924433-qmg54s",
-    "source": "x",
-    "ts": "2026-12-29T13:12:04.433Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-29T13:09:00.000Z",
-    "reason": "Notable regulatory move affecting banking services.",
-    "text": "🇳🇱JUST IN: Three Dutch banks have shut off online services over cybersecurity threats",
-    "url": "https://x.com/BSCNews/status/2137898680690540780",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798550543838-ni9ciu",
-    "source": "x",
-    "ts": "2026-12-29T13:22:23.838Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-29T13:17:36.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨JUST IN: Three Dutch banks have RESTRICTED online banking services amid rising cyber threats, per Reuters.\n\nNIBC and Ayvens Bank, which together serve around 600,000 savings customers, have blocked access to their savings platforms as a precaution.\n\nBNG Bank, which serves",
-    "url": "https://x.com/coinbureau/status/2137900847111836101",
-    "images": [
-      "https://pbs.twimg.com/media/HatYWsgagAA6tOU.png",
-      "https://pbs.twimg.com/media/HatZOc4a4AIOY5C.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798550548446-47wyzn",
     "source": "x",
     "ts": "2026-12-29T13:22:28.446Z",
@@ -7820,6 +7766,53 @@
     "reason": "Production milestone with a significant block number and transaction count",
     "text": "🔥️JUST IN: @0xPolygon produced its 100 MILLIONTH block today and has now handled over 8.5 BILLION transactions on its $POL chain.",
     "url": "https://x.com/BSCNews/status/2138625469348192439",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798724516056-bro9n2",
+    "source": "x",
+    "ts": "2026-12-31T13:41:56.056Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "CZ 🔶 BNB",
+    "ageMin": 8,
+    "originTimestamp": "2026-12-31T13:33:25.000Z",
+    "reason": "Generic, vague sentiment without concrete action.",
+    "text": "I will not buy more crypto for the rest of the year.",
+    "url": "https://x.com/cz_binance/status/2138629600372818354"
+  },
+  {
+    "id": "x-1798724521008-iiiev0",
+    "source": "x",
+    "ts": "2026-12-31T13:42:01.008Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Phyrex",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-31T13:32:06.000Z",
+    "reason": "Notable new institutional use of crypto with a major player like Virgo Group.",
+    "text": "Kraken 首批参与 xPO 的企业中，Virgo Group 这家公司我在研究，本身是做了七年的加密货币交易所，现在却可以通过投资者在 Hyperliquid 上做合约赚钱。\n\nVirgo 是2019年成立的一家加拿大金融科技公司，投资方包括了 OKX Ventures、Draper Dragon",
+    "url": "https://x.com/PhyrexNi/status/2138629270633099651",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3v-S9akAA9ET5.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798724524658-cm9obp",
+    "source": "x",
+    "ts": "2026-12-31T13:42:04.658Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-31T13:32:00.000Z",
+    "reason": "Notable institutional lending move by Hong Kong banks.",
+    "text": "🇭🇰LATEST: Hong Kong banks borrowed another $146 MILLION from the central bank on Wednesday after repaying Monday's record $4.5 BILLION.",
+    "url": "https://x.com/BSCNews/status/2138629244569928009",
     "images": [],
     "video": null
   }
