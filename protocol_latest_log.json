@@ -1252,5 +1252,21 @@
     "fetchedAt": "2026-12-30T17:22:48.689Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-99ff7f9b60b713fc",
+    "title": "Cardano Quantum Resiliency Roadmap Announcement",
+    "url": "https://forum.cardano.org/t/cardano/159238",
+    "description": "Quantum computing has long been seen as an unresolved threat perched on the heads of public chains. While universal quantum computers capable of decrypting modern elliptic curve cryptography have not yet emerged, the potential for future decryption of data collected in advance has already prompted financial institutions and the cryptographic community to fortify defenses proactively. In December 2026, Cardano focused on key signals in the field of quantum-resilient security. From joint evaluations of the core node team to the opening of the three-stage schedule, including the breakthrough of the standard verification and contract proposal updates, this public chain, known for its rigorous academic standards, officially pushed quantum-resilient defense to a state of implementation readiness. However, upgrading the foundational cryptography is not a simple matter of replacing a single line of code.",
+    "publishedAt": "2026-12-31T02:50:43.000Z",
+    "source": "Cardano Forum",
+    "sourceType": "protocol",
+    "sourceKind": "forum",
+    "translated": true,
+    "originalTitle": "Cardano 양자 내성 로드맵 발표",
+    "originalDescription": "양자 컴퓨팅은 오랫동안 퍼블릭 체인의 머리 위에 매달린 머지않은 미래의 위협으로 여겨져 왔습니다. 현대의 타원곡선 암호를 해독할 수 있는 범용 양자 컴퓨터는 아직 등장하지 않았지만, 데이터를 먼저 수집한 뒤 향후 해독하는 잠재적 위협은 전 세계 금융권과 암호학계로 하여금 미리 방벽을 세우도록 만들고 있습니다. 2026년 12월, Cardano는 양자 내성 보안 분야에서 핵심 신호들을 집중적으로 발신했습니다. 핵심 노드 팀들의 합동 평가와 3단계 일정 공개부터 정형 검증 돌파구 및 컨트랙트 제안 업데이트에 이르기까지, 학술적 엄격함으로 정평이 난 이 퍼블릭 체인은 양자 내성 방어를 엔지니어링 구현 직전 단계로 공식 끌어올렸습니다. 그러나 기반 암호학을 업그레이드하는 일은 단순히 코드 한 줄을 교체하는 작업이 ",
+    "fetchedAt": "2026-12-31T02:52:51.400Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]
