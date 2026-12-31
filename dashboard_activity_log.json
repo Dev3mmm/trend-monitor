@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1798564396387-07gs7d",
-    "source": "x",
-    "ts": "2026-12-29T17:13:16.387Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-29T17:00:00.000Z",
-    "reason": "Exploit involving ETH and Aave DAO revealed.",
-    "text": "Aave DAO Approves Contributing Up to 39,639 ETH Toward Kelp Exploit Bad Debt on Ethereum.\n\nProposal 565 passed with 99.18% of votes in favor, and the contribution is to be funded from the DAO's existing treasury holdings without selling AAVE.",
-    "url": "https://x.com/DecryptMedia/status/2137956815233298708",
-    "images": [
-      "https://pbs.twimg.com/media/Has-0loWUAANmHN.png",
-      "https://pbs.twimg.com/media/Has-22BXkAALqAQ.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798564975009-zv3le9",
-    "source": "x",
-    "ts": "2026-12-29T17:22:55.009Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-29T17:21:00.000Z",
-    "reason": "All-time low of $ZRO four weeks after LayerZero's launch",
-    "text": "🚨️LATEST: $ZRO hits an all-time low four weeks after @LayerZero_Core launched its ATLAS trading engine",
-    "url": "https://x.com/BSCNews/status/2137962098046927290",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798564978585-dwm1ga",
     "source": "x",
     "ts": "2026-12-29T17:22:58.585Z",
@@ -7780,5 +7745,34 @@
     "url": "https://x.com/BSCNews/status/2138683098904637604",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798737755290-e2knlt",
+    "source": "x",
+    "ts": "2026-12-31T17:22:35.290Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-31T17:21:00.000Z",
+    "reason": "Notable regulatory move affecting crypto assets.",
+    "text": "🇭🇺WEALTH TAX: Hungary's new wealth tax takes effect today and counts crypto at today's closing price.",
+    "url": "https://x.com/BSCNews/status/2138686873900134467",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798737758694-jc3qwd",
+    "source": "x",
+    "ts": "2026-12-31T17:22:38.694Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T17:20:03.000Z",
+    "reason": "The tweet is about the stock market and not cryptocurrencies.",
+    "text": "🚨 Absolute BLOODBATH on New Year's Eve.\n\nNearly $1 TRILLION has been wiped out from the US stock market as the S&amp;P 500 extends its losses to 1.2%.",
+    "url": "https://x.com/coinbureau/status/2138686637534241260"
   }
 ]
