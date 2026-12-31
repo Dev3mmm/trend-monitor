@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798536139240-idhq0q",
-    "source": "x",
-    "ts": "2026-12-29T09:22:19.240Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "ZachXBT",
-    "ageMin": 28,
-    "originTimestamp": "2026-12-29T08:54:28.000Z",
-    "reason": "No notable move in token price or event described.",
-    "text": "@homelesstycoon @TheXerct @CC Yes she is their Com eGirl",
-    "url": "https://x.com/zachxbt/status/2137840510710739030"
-  },
-  {
-    "id": "x-1798536736366-jeq09i",
-    "source": "x",
-    "ts": "2026-12-29T09:32:16.366Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-29T09:30:01.000Z",
-    "reason": "Notable move in Saylor's strategy involving a major investment in crypto without Bitcoin.",
-    "text": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
-    "url": "https://x.com/DecryptMedia/status/2137843573970125298",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798537347873-pjy130",
-    "source": "x",
-    "ts": "2026-12-29T09:42:27.873Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-29T09:39:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Spot $LINK ETFs are Up +$115 MILLION in 2026.\n\nDespite ending the year with their first ever monthly outflows, spot @Chainlink ETFs have grown dramatically in 2026.\n\nAt time of writing, the products from @Grayscale and @Bitwise have soaked up +$114.86M in net inflows, with nearly",
-    "url": "https://x.com/BSCNews/status/2137845831969730741"
-  },
-  {
     "id": "x-1798538126269-g6e9t5",
     "source": "x",
     "ts": "2026-12-29T09:55:26.269Z",
@@ -7792,5 +7750,49 @@
       "https://pbs.twimg.com/media/Ha2vyfIXEAA0QTw.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798711327089-mlxgk8",
+    "source": "x",
+    "ts": "2026-12-31T10:02:07.089Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-31T10:00:43.000Z",
+    "reason": "Noise: Generic hype with no real content.",
+    "text": "365 days of being chronically online.",
+    "url": "https://x.com/binance/status/2138576074170593460"
+  },
+  {
+    "id": "x-1798711331739-voi24h",
+    "source": "x",
+    "ts": "2026-12-31T10:02:11.739Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-31T10:00:29.000Z",
+    "reason": "Security incident exposing customer transaction data.",
+    "text": "🚨 ALERT:  discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers’ transaction data.\n\nCustomer funds were never at risk, according to the exchange.",
+    "url": "https://x.com/Cointelegraph/status/2138576017287479798",
+    "images": [
+      "https://pbs.twimg.com/media/Ha2_jdRWcAA0Dh5.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798711337491-h2teqm",
+    "source": "x",
+    "ts": "2026-12-31T10:02:17.491Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T10:00:04.000Z",
+    "reason": "No notable move, likely a data leak or security issue news thread without a clear newsworthy element.",
+    "text": "🚨 SHOCKING: A third-party tracker uncovered in Claude Desktop logged chat titles.\n\nEvidence by David Bellamy show Sift Science, routed behind Anthropic’s subdomain, received plaintext chat titles, account IDs, chat URLs and about 75 device/browser fingerprint parameters.\n\nThe",
+    "url": "https://x.com/coinbureau/status/2138575911096381541"
   }
 ]
