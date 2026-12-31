@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1798604522650-wgfcrv",
-    "source": "x",
-    "ts": "2026-12-30T04:22:02.650Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-30T04:13:37.000Z",
-    "reason": "Concrete and specific price milestone.",
-    "text": "JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀\n\nHis new open-source count puts it at 1,116,702 BTC worth $53.3 billion.",
-    "url": "https://x.com/BitcoinMagazine/status/2138126335352373539",
-    "images": [
-      "https://pbs.twimg.com/media/Hawl1pKXQAAh0aR.jpg",
-      "https://pbs.twimg.com/media/Hawl1pNXAAAevtZ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798605769786-su7p3y",
-    "source": "x",
-    "ts": "2026-12-30T04:42:49.786Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-30T04:32:00.000Z",
-    "reason": "Ripple unlocking a significant amount of XRP from its escrow.",
-    "text": "🚨 1 BILLION $XRP, worth about $750 MILLION, unlocks from Ripple's (@Ripple) escrow on January 1.\n\nRipple usually locks most of it back up, so all eyes are on how much it keeps this time.",
-    "url": "https://x.com/BSCNews/status/2138130960818606178",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798606336597-7xk5fp",
-    "source": "x",
-    "ts": "2026-12-30T04:52:16.597Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-30T04:48:00.000Z",
-    "reason": "Generic promotion without specific claims or new information.",
-    "text": "🏠 Hold real estate. Get paid in stocks, $BTC or $XRP.\n\nShale Finance (@Shalefi) lets holders of its tokenized US property choose what their monthly payout arrives in: tokenized NVIDIA, Tesla, the S&amp;P 500, Bitcoin, XRP, gold and more.\n\nStart from $1.\n\nPick yours 👇",
-    "url": "https://x.com/BSCNews/status/2138134987350163737"
-  },
-  {
     "id": "x-1798607545772-xu5wm1",
     "source": "x",
     "ts": "2026-12-30T05:12:25.772Z",
@@ -7598,5 +7550,44 @@
       "https://pbs.twimg.com/media/Ha5bLR1XwAAMQ8D.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798759939735-tqtw9r",
+    "source": "x",
+    "ts": "2026-12-31T23:32:19.735Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T23:30:01.000Z",
+    "reason": "No factual claim or event is described.",
+    "text": "Companies that got killed by AI in 2026 👇",
+    "url": "https://x.com/coinbureau/status/2138779738865062013"
+  },
+  {
+    "id": "x-1798759943491-3nk3qw",
+    "source": "x",
+    "ts": "2026-12-31T23:32:23.491Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-31T23:29:00.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "🚨 So @Ripple's $XRP Ledger is capable of 10,000 transaction per second?!\n\nIt's not quite that simple:",
+    "url": "https://x.com/BSCNews/status/2138779483880767732"
+  },
+  {
+    "id": "x-1798759947783-gr3o4a",
+    "source": "x",
+    "ts": "2026-12-31T23:32:27.783Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 92,
+    "originTimestamp": "2026-12-31T22:00:02.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "I had Grok 5 rebuild an entire Diablo-like game simply by watching publicly available gameplay videos—while simultaneously shipping FSD v15 and handling many other tasks.\n\nOne of the most labor-intensive parts of game development is character animation. Grok 5 self-improved by",
+    "url": "https://x.com/elonmusk/status/2138777966830068061"
   }
 ]
