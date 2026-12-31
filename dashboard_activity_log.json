@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1798603395353-fpu21n",
-    "source": "x",
-    "ts": "2026-12-30T04:03:15.353Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-30T04:00:44.000Z",
-    "reason": "New stablecoin issuer application by financial institutions.",
-    "text": "🇺🇸 NEW: SoFi and Paxos apply to the OCC for approval to issue stablecoins under the GENIUS Act, which takes effect Jan. 18.",
-    "url": "https://x.com/Cointelegraph/status/2138123093671317593",
-    "images": [
-      "https://pbs.twimg.com/media/HawjniXW0AAbYxt.png",
-      "https://pbs.twimg.com/media/HawjnySWYAAotMP.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798603400132-mdn34c",
-    "source": "x",
-    "ts": "2026-12-30T04:03:20.132Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-30T03:59:00.000Z",
-    "reason": "Notable institution moving to secure against quantum computing threats.",
-    "text": "QUANTUM: Lido (@LidoFinance), the biggest $ETH staking protocol, is moving to protect its validators from quantum computers by holding a vote to let node operators register post-quantum keys.",
-    "url": "https://x.com/BSCNews/status/2138122655865975048",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798603973423-t2qrgr",
     "source": "x",
     "ts": "2026-12-30T04:12:53.423Z",
@@ -7607,5 +7572,37 @@
     "reason": "No notable move in ETH price within the 30-day range.",
     "text": "I built Grand Detour, a browser arcade racer inspired by Top Gear on the SNES, in a single Grok 5 session.\n\nIt coordinated 2,000+ agents across 20+ hill-climbing rounds on its own: building the tracks and cars, driving full laps, critiquing its own visuals, tuning the handling",
     "url": "https://x.com/elonmusk/status/2138768657094480066"
+  },
+  {
+    "id": "x-1798758126666-hc925h",
+    "source": "x",
+    "ts": "2026-12-31T23:02:06.666Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-31T23:00:28.000Z",
+    "reason": "Notable regulatory action by a Dutch bank due to cybercrime threats.",
+    "text": "🇳🇱 JUST IN: Dutch bank ASN has stopped opening new accounts, online and in branches, over cybercrime threats.\n\nThe Dutch cyber agency warned a day earlier that attackers are using AI to create accounts and probe banks' systems.\n\nExisting customers can still use their accounts. No",
+    "url": "https://x.com/Cointelegraph/status/2138772303571816780",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798758129068-aq22sj",
+    "source": "x",
+    "ts": "2026-12-31T23:02:09.068Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-31T22:52:00.000Z",
+    "reason": "Potential regulatory or industry-disruptive move from a major Japanese financial institution.",
+    "text": "🚨🇯🇵 JUST IN: Japan's SBI Securities is teasing a major reveal for January 4, saying \"footsteps are drawing closer\" and \"something is about to begin.\"",
+    "url": "https://x.com/BSCNews/status/2138770172513047016",
+    "images": [],
+    "video": null
   }
 ]
