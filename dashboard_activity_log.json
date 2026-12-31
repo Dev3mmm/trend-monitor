@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798520528981-i7p2ve",
-    "source": "x",
-    "ts": "2026-12-29T05:02:08.981Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-29T04:57:00.000Z",
-    "reason": "Price and market commentary on BTC/ETH is considered news when it's specific and outside recent ranges.",
-    "text": "$BTC: The cryptographer who leaked Anthropic's code-breaking paper says Bitcoin and crypto \"are not affected.\"",
-    "url": "https://x.com/BSCNews/status/2137774864203477078",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798521811081-mu9lz8",
-    "source": "x",
-    "ts": "2026-12-29T05:23:31.081Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-29T05:15:00.000Z",
-    "reason": "No notable crypto-related content",
-    "text": "🚨 ALERT: PlayStation’s new privacy policy quietly allows Sony to train its AI on customer data, with no opt-out.\n\nSony has begun notifying users of changes to its Global Privacy Policy, which allow the company to use personal information to develop, improve and optimise new",
-    "url": "https://x.com/coinbureau/status/2137779394882179239"
-  },
-  {
     "id": "x-1798521815195-y5aoq6",
     "source": "x",
     "ts": "2026-12-29T05:23:35.195Z",
@@ -7804,5 +7775,34 @@
     "reason": "Generic announcement with no specific factual content or move.",
     "text": "🇮🇳The Current State of Crypto Regulation in India...\n\nCatch up now, and find out if India risks falling behind when it comes to digital innovation:",
     "url": "https://x.com/BSCNews/status/2138488063680479652"
+  },
+  {
+    "id": "x-1798690978412-sbsyws",
+    "source": "x",
+    "ts": "2026-12-31T04:22:58.412Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-31T04:22:00.000Z",
+    "reason": "Specific institutional action on a notable crypto asset.",
+    "text": "BEARISH: 21Shares to shut down its @Solana $SOL staking ETF on January 28.",
+    "url": "https://x.com/BSCNews/status/2138490831841419682",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798690980755-b14hy7",
+    "source": "x",
+    "ts": "2026-12-31T04:23:00.755Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-31T04:17:22.000Z",
+    "reason": "Noise: memes and commentary",
+    "text": "@TheRabbitHole NY Times is a depraved necrosis",
+    "url": "https://x.com/elonmusk/status/2138490105560023368"
   }
 ]
