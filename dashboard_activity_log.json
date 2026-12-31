@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1798603973423-t2qrgr",
-    "source": "x",
-    "ts": "2026-12-30T04:12:53.423Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-30T04:10:58.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "JUST IN: Satoshi Nakamoto may hold $1 billion more Bitcoin than originally thought, says Coinbase director Conor Grogan 👀\n\nHis new open-source count puts it at 1,116,702 BTC worth $53.3 million.",
-    "url": "https://x.com/BitcoinMagazine/status/2138125667221037466",
-    "images": [
-      "https://pbs.twimg.com/media/Hawl1pKXQAAh0aR.jpg",
-      "https://pbs.twimg.com/media/Hawl1pNXAAAevtZ.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798603978221-eariih",
-    "source": "x",
-    "ts": "2026-12-30T04:12:58.221Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-30T04:07:03.000Z",
-    "reason": "Coinbase reveals significant losses from recent exploit.",
-    "text": "🚨 NOW: Coinbase puts its losses from the Christmas Day exploit at about $87.5M, and says it caught the fraudulent deposits within eight minutes.",
-    "url": "https://x.com/Cointelegraph/status/2138124682012541382",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798604519683-lq6w45",
     "source": "x",
     "ts": "2026-12-30T04:21:59.683Z",
@@ -7604,5 +7569,34 @@
     "url": "https://x.com/BSCNews/status/2138770172513047016",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798758783770-wripp6",
+    "source": "x",
+    "ts": "2026-12-31T23:13:03.771Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-31T23:08:00.000Z",
+    "reason": "Specific, verifiable regulatory and adoption news from a major economy.",
+    "text": "🚨🇨🇳 HUGE: China has written the digital yuan into law as official money that no one in the country may refuse, starting April 1, 2027.",
+    "url": "https://x.com/BSCNews/status/2138774199196110853",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798758788381-ir99ku",
+    "source": "x",
+    "ts": "2026-12-31T23:13:08.381Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-31T23:07:14.000Z",
+    "reason": "No notable move or specific event mentioned.",
+    "text": "Grok 5 only started training on Dec 12",
+    "url": "https://x.com/elonmusk/status/2138774005779755413"
   }
 ]
