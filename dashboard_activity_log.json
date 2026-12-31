@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798540369345-5l9554",
-    "source": "x",
-    "ts": "2026-12-29T10:32:49.345Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-29T10:24:00.000Z",
-    "reason": "Potential geopolitical shift affecting crypto markets.",
-    "text": "🇺🇸🇨🇺LATEST: President Trump says \"we may go all the way\" after Monday's US air strike on Havana's port",
-    "url": "https://x.com/BSCNews/status/2137857156636389403",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798541484613-o0hfya",
-    "source": "x",
-    "ts": "2026-12-29T10:51:24.613Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-29T10:37:00.000Z",
-    "reason": "Tweet is about geopolitical aid, not a crypto-related event.",
-    "text": "🇷🇴🇺🇦LATEST: Romania has now committed over €100 MILLION to buy US weapons for Ukraine",
-    "url": "https://x.com/BSCNews/status/2137860428248322281"
-  },
-  {
-    "id": "x-1798541611495-f3wa31",
-    "source": "x",
-    "ts": "2026-12-29T10:53:31.495Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-29T10:51:00.000Z",
-    "reason": "No notable move in crypto prices or events.",
-    "text": "Japan Sets Aside ¥33.9 BILLION for Its New Visitor Screening System\n\nThe sum, about $210M, is in the government's budget plan for fiscal 2027. It pays for JESTA, an online approval that travelers from visa-free countries will need before they fly.\n\nJESTA is set to launch in the",
-    "url": "https://x.com/BSCNews/status/2137863951446679665"
-  },
-  {
     "id": "x-1798541613692-tj8yae",
     "source": "x",
     "ts": "2026-12-29T10:53:33.693Z",
@@ -7807,5 +7765,53 @@
     "url": "https://x.com/BSCNews/status/2138591999792189644",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798716160639-w9caa5",
+    "source": "x",
+    "ts": "2026-12-31T11:22:40.639Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T11:20:00.000Z",
+    "reason": "Ethereum staked token TAO loss and recovery details.",
+    "text": "Bittensor Attacker Takes About 229,000 TAO Through Post-Quantum Wallet Migration Feature, Opentensor Says.\n\nOpentensor blamed a RISC Zero bug fixed Dec. 15 but not yet applied, adding that developers secured roughly 70,000 TAO and nearly half the losses are repaid.",
+    "url": "https://x.com/DecryptMedia/status/2138596025677812150",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3DuVTXAAA5D5H.png",
+      "https://pbs.twimg.com/media/Ha3EC9eXgAAOgGq.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798716164672-jo5gtd",
+    "source": "x",
+    "ts": "2026-12-31T11:22:44.672Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-31T11:19:00.000Z",
+    "reason": "No explicit price move, but significant shorts liquidation worth reporting.",
+    "text": "🚨DATA: $580 MILLION in shorts were liquidated over the past 24 hours as $BTC climbed back above $50,000.",
+    "url": "https://x.com/BSCNews/status/2138595773625299055",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798716168741-kvwvos",
+    "source": "x",
+    "ts": "2026-12-31T11:22:48.741Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-31T11:15:00.000Z",
+    "reason": "No notable crypto-related event or market movement described.",
+    "text": "🚨ALERT: The S&amp;P 500 hasn't closed higher on the final trading day of the year since 2020.\n\nThe index has now fallen for FIVE consecutive year-end sessions, its longest such losing streak since at least 1928.\n\n2021: −0.26% \n2022: −0.25%\n2023: −0.28%\n2024: −0.43%\n2025: −0.74%",
+    "url": "https://x.com/coinbureau/status/2138594769832186135"
   }
 ]
