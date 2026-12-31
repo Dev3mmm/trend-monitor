@@ -1356,5 +1356,19 @@
     "fetchedAt": "2026-12-31T15:32:04.060Z",
     "userStatus": null,
     "relevanceRejected": false
+  },
+  {
+    "id": "proto-36a5b0f2e129148c",
+    "title": "0x00 Validators Are Going Away, Starting with Hegotá",
+    "url": "https://blog.ethereum.org/en/2026/12/31/disallow-new-0x00-validators",
+    "description": "Ethereum is retiring 0x00 (BLS) withdrawal credentials. Starting with the Hegotá network upgrade, expected in 2027, Ethereum will no longer create validators with 0x00 credentials. A deposit that tries to create one will be skipped, and the deposited ETH will not be recoverable. Existing 0x00 validators have until Izar, the...",
+    "publishedAt": "2026-12-31T00:00:00.000Z",
+    "source": "Ethereum",
+    "sourceType": "protocol",
+    "sourceKind": "blog",
+    "translated": false,
+    "fetchedAt": "2026-12-31T15:42:11.866Z",
+    "userStatus": null,
+    "relevanceRejected": false
   }
 ]

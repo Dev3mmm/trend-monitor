@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798557719862-ub2d5j",
-    "source": "x",
-    "ts": "2026-12-29T15:21:59.862Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-29T15:20:23.000Z",
-    "reason": "No concrete or notable news event described.",
-    "text": "JUST IN: Google says a hacker broke into one of its Gemini AI testing environments over Christmas and copied code from two models 👀\n\nBitcoin has no central server to break into.",
-    "url": "https://x.com/BitcoinMagazine/status/2137931743852421169"
-  },
-  {
-    "id": "x-1798557724188-lfp862",
-    "source": "x",
-    "ts": "2026-12-29T15:22:04.188Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-29T15:19:00.000Z",
-    "reason": "Specific transaction with a notable number of BTC.",
-    "text": "LATEST: @Strive now holds exactly 44,444 $BTC after buying 94 more last week",
-    "url": "https://x.com/BSCNews/status/2137931396358262993",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798558345360-weji8e",
     "source": "x",
     "ts": "2026-12-29T15:32:25.360Z",
@@ -7789,5 +7760,40 @@
     "reason": "No notable move in ETH price.",
     "text": "Anthropic's Dario Amodei Says It Avoided Being Compromised by This Week's Attacks, Makes Security Its Top Priority.\n\nAmodei called for an industry-wide \"Race to the Top on security\" and said Anthropic will ramp up security investment even if it slows model development.",
     "url": "https://x.com/DecryptMedia/status/2138658185980330381"
+  },
+  {
+    "id": "x-1798731702926-xgbvbf",
+    "source": "x",
+    "ts": "2026-12-31T15:41:42.926Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-31T15:40:36.000Z",
+    "reason": "Notable government seizure of Iran-linked crypto affecting victims of Iranian attacks.",
+    "text": "🇺🇸 HUGE: The US seized nearly $475M in Iran-linked crypto in 2026, and it's now going to American victims of Iran-backed attacks.\n\nMore than 1,300 troops, contractors and Gold Star families are getting the money, over attacks in Iraq and Afghanistan from 2003 to 2019.\n\nThe crypto",
+    "url": "https://x.com/Cointelegraph/status/2138661609610362923",
+    "images": [
+      "https://pbs.twimg.com/media/Ha4NZbVWcAE_UKA.jpg",
+      "https://pbs.twimg.com/media/Ha4NZmaW4AAwtAA.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798731705117-6vhmia",
+    "source": "x",
+    "ts": "2026-12-31T15:41:45.117Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-31T15:34:00.000Z",
+    "reason": "Fed announcement about ending pause on crypto firms requests.",
+    "text": "🇺🇸TODAY: December 31 is the date the Fed gave for ending its pause on account requests from crypto firms, @Ripple ($XRP) among those waiting.",
+    "url": "https://x.com/BSCNews/status/2138659946736844921",
+    "images": [],
+    "video": null
   }
 ]
