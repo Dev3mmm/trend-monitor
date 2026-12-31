@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1798546320294-tf8hju",
-    "source": "x",
-    "ts": "2026-12-29T12:12:00.294Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-29T12:04:00.000Z",
-    "reason": "Specific announcement about a crypto project's future shutdown.",
-    "text": "🚨️JUST IN: @kasplex tells users to move their $KAS off its layer 2 before it shuts down in March 2027",
-    "url": "https://x.com/BSCNews/status/2137882323148488840",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798546917057-htfwog",
-    "source": "x",
-    "ts": "2026-12-29T12:21:57.057Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-29T12:19:00.000Z",
-    "reason": "Security firms flagging a suspected hack at a crypto exchange.",
-    "text": "🇧🇷JUST IN: Two security firms flag a suspected hack at Brazilian crypto exchange Brasil Bitcoin",
-    "url": "https://x.com/BSCNews/status/2137886097279701182",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798546921655-8tbv5o",
-    "source": "x",
-    "ts": "2026-12-29T12:22:01.655Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-29T12:14:43.000Z",
-    "reason": "Cryptocurrency-related data leak exposing personal information.",
-    "text": "🚨JUST IN: South Korea’s immigration websites HACKED, exposing 398,000 records of foreign nationals.\n\nLeaked data may include names, birth dates, contact details and passport numbers.\n\nHackers hit three government sites, with the visa portal alone accounting for about 352,000",
-    "url": "https://x.com/coinbureau/status/2137885019297452365",
-    "images": [
-      "https://pbs.twimg.com/media/HatLDHMaEAAFZRT.jpg",
-      "https://pbs.twimg.com/media/HatLE7ObcAEN4ie.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798547578248-hyeo4s",
     "source": "x",
     "ts": "2026-12-29T12:32:58.248Z",
@@ -7821,5 +7770,55 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "@amerix Week 1, Day 4 completed.\n#AmerixSQL",
     "url": "https://x.com/amerix/status/2138613267907879417"
+  },
+  {
+    "id": "x-1798722158297-xw4v9e",
+    "source": "x",
+    "ts": "2026-12-31T13:02:38.297Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-31T13:02:00.000Z",
+    "reason": "No notable move in crypto relevant to the tweet's content.",
+    "text": "🚨️LATEST: Google is rolling out quantum-resistant encryption to devices running Android 12 or newer.",
+    "url": "https://x.com/BSCNews/status/2138621695757894016"
+  },
+  {
+    "id": "x-1798722164268-gt444o",
+    "source": "x",
+    "ts": "2026-12-31T13:02:44.268Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T13:00:01.000Z",
+    "reason": "Goldman Sachs raises US core inflation forecast due to AI-driven memory price increases.",
+    "text": "🚨ALERT: The AI boom is now making Americans PAY MORE. Goldman Sachs says it's adding about 0.5 percentage points to US core inflation.\n\nAI data centers have pushed memory prices up about 300% this year, raising the cost of computers and other electronics.\n\nGoldman says 0.3",
+    "url": "https://x.com/coinbureau/status/2138621196425998675",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3m4kcXMAADgyC.png",
+      "https://pbs.twimg.com/media/Ha3m322W8AEFsdR.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798722170238-g79eym",
+    "source": "x",
+    "ts": "2026-12-31T13:02:50.238Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-31T12:48:00.000Z",
+    "reason": "Specific XRP Ledger upgrade with high validator support.",
+    "text": "XRP Ledger Set to Switch On a Bundle of Fixes Today\n\nThe @XRP Ledger upgrade, called \"fixCleanup3_5_0,\" is due at about 20:28 UTC.\n\n33 of 35 validators on the $XRP network have voted yes, above the 28 needed. Support first crossed that bar on December 17 and had to hold for two",
+    "url": "https://x.com/BSCNews/status/2138618171141824624",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3bOKTW0AAYHNG.jpg"
+    ],
+    "video": null
   }
 ]
