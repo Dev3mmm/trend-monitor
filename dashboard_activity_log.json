@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798554134162-5p7i09",
-    "source": "x",
-    "ts": "2026-12-29T14:22:14.162Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-29T14:18:00.000Z",
-    "reason": "Exploit or vulnerability in an old contract with significant value still active.",
-    "text": "🚨️DID YOU KNOW: EtherDelta's old contract from 2017 still holds 15,000 $ETH worth $23 MILLION.\n\nPeople are still withdrawing from it to this day.",
-    "url": "https://x.com/BSCNews/status/2137916044639686912",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798555301950-1j1evl",
-    "source": "x",
-    "ts": "2026-12-29T14:41:41.950Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-29T14:33:00.000Z",
-    "reason": "Notable on-chain data point with a specific, significant action.",
-    "text": "🔥️DATA: @PancakeFi burned 287,000 $CAKE in the past week, up 10%",
-    "url": "https://x.com/BSCNews/status/2137919819940798774",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798555304796-3qzq87",
     "source": "x",
     "ts": "2026-12-29T14:41:44.796Z",
@@ -7800,5 +7768,36 @@
     "url": "https://x.com/BSCNews/status/2138644595710050537",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798728734627-25ycfn",
+    "source": "x",
+    "ts": "2026-12-31T14:52:14.627Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-31T14:48:00.000Z",
+    "reason": "On-chain data point with a significant on-ramp for XRP Ledger's payment capacity.",
+    "text": "XRP Ledger Tests Hit a Peak of 14,185 Payments a Second\n\nThe @XRPLF is testing how many payments per second the $XRP Ledger's code can handle. The target is 10,000 a second with every block closing within 4 seconds.\n\nThe peak came over a 30-second stretch, with blocks about 1.6",
+    "url": "https://x.com/BSCNews/status/2138648370524921972",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3xHeeWEAAZ7TS.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798728740499-ncywic",
+    "source": "x",
+    "ts": "2026-12-31T14:52:20.499Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-31T14:45:00.000Z",
+    "reason": "No notable move in jobless claims within the 30-day range.",
+    "text": "🚨JUST OUT: US initial jobless claims rise to 188K, BELOW expectations of 190K.\n\nClaims rose from 182K last week, with the four-week average now at 186,250.\n\nDespite two Fed rate hikes this year, US layoffs remain near their lowest levels in over 50 years.\n\nWeekly jobless claims",
+    "url": "https://x.com/coinbureau/status/2138647617655763193"
   }
 ]
