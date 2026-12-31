@@ -1,18 +1,5 @@
 [
   {
-    "id": "x-1798514590309-848k9t",
-    "source": "x",
-    "ts": "2026-12-29T03:23:10.309Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 16,
-    "originTimestamp": "2026-12-29T03:06:47.000Z",
-    "reason": "Noise: No content.",
-    "text": "⛄️",
-    "url": "https://x.com/elonmusk/status/2137749518611579330"
-  },
-  {
     "id": "x-1798514595580-sjc0d7",
     "source": "x",
     "ts": "2026-12-29T03:23:15.580Z",
@@ -7790,5 +7777,18 @@
     "url": "https://x.com/BSCNews/status/2138457109939265962",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798683728171-ri4k1u",
+    "source": "x",
+    "ts": "2026-12-31T02:22:08.171Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-31T02:18:12.000Z",
+    "reason": "The tweet is a news headline but lacks a concrete price or event to verify.",
+    "text": "🚨🇺🇸🇮🇷 BREAKING: Trump is seriously weighing a new round of major military strikes on Iran, the New York Times reports.",
+    "url": "https://x.com/BSCNews/status/2138459679470592098"
   }
 ]
