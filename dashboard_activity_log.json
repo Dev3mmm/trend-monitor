@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1798538131503-wecyzv",
-    "source": "x",
-    "ts": "2026-12-29T09:55:31.503Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-29T09:45:00.000Z",
-    "reason": "The tweet appears to be a speculative or fictional scenario without verifiable facts.",
-    "text": "North Korean Hackers Stole a Record $6.95 Billion in Crypto in 2026, South Korea's Spy Agency Says.\n\nThe National Intelligence Service's annual cyber threat assessment includes October's Binance heist, which the FBI also tied to the regime's hacking groups.",
-    "url": "https://x.com/DecryptMedia/status/2137847341721809155"
-  },
-  {
-    "id": "x-1798538704979-achqp6",
-    "source": "x",
-    "ts": "2026-12-29T10:05:04.979Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-29T10:00:41.000Z",
-    "reason": "Notable regulatory move in the crypto space.",
-    "text": "🇻🇳 NEW: Vietnam grants its first crypto exchange license to SCEX, the company says.",
-    "url": "https://x.com/Cointelegraph/status/2137851289769808023",
-    "images": [
-      "https://pbs.twimg.com/media/HassamYXEAEUtue.jpg",
-      "https://pbs.twimg.com/media/HassayXWwAABLmV.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798538708427-5pq41q",
-    "source": "x",
-    "ts": "2026-12-29T10:05:08.427Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-29T10:00:07.000Z",
-    "reason": "No notable move or regulatory news, just a price surge without specific context.",
-    "text": "🚨BREAKING: Xerox stock, $XRX, surges another +18% in premarket as AI cyberattack fears drive companies back to paper.\n\nXRX is now up over +270%, adding $200 million in market cap, since its December low.",
-    "url": "https://x.com/coinbureau/status/2137851149197709479"
-  },
-  {
     "id": "x-1798538711782-7gam8o",
     "source": "x",
     "ts": "2026-12-29T10:05:11.782Z",
@@ -7790,6 +7745,59 @@
     "text": "🚨SECURITY INCIDENT: @cryptocom says a hack at one of its service providers may have affected Exchange customers' transaction data.",
     "url": "https://x.com/BSCNews/status/2138577151767028105",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798713169830-puerxf",
+    "source": "x",
+    "ts": "2026-12-31T10:32:49.830Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2026-12-31T10:29:38.000Z",
+    "reason": "Potential privacy breach involving chat data tracking.",
+    "text": "🚨 SHOCKING: A third-party tracker uncovered in Claude Desktop logged chat titles.\n\nEvidence show Sift Science, routed behind Anthropic’s subdomain, received plaintext chat titles, account IDs, chat URLs and about 75 device/browser fingerprint parameters.\n\nThe tracking beacon",
+    "url": "https://x.com/coinbureau/status/2138583352370512080",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3GCa-a4AA_ZC_.png",
+      "https://pbs.twimg.com/media/Ha3GH77akAAaWu7.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798713174558-t22115",
+    "source": "x",
+    "ts": "2026-12-31T10:32:54.558Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 12,
+    "originTimestamp": "2026-12-31T10:20:00.000Z",
+    "reason": "Notable regulatory action affecting a major crypto exchange.",
+    "text": "🇺🇸LATEST: FinCEN gives crypto exchange MEXC 30 more days before its US transfer ban takes effect.",
+    "url": "https://x.com/BSCNews/status/2138580926141530413",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798713181214-fh8tk4",
+    "source": "x",
+    "ts": "2026-12-31T10:33:01.214Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "Decrypt",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-31T10:18:07.000Z",
+    "reason": "Bitcoin price above $51,600, a notable move outside recent range.",
+    "text": "Bitcoin Climbs Above $51,600 to Its Highest Level Since Dec. 4 as US Spot ETFs Return to Net Inflows.\n\nUS spot Bitcoin ETFs drew $53.2 million in Wednesday's session and Ethereum funds added $21.9 million, while Zcash hit its highest level since Nov. 10.\n\n➡️",
+    "url": "https://x.com/DecryptMedia/status/2138580451069509707",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3DbkWX0AAT4tx.jpg"
+    ],
     "video": null
   }
 ]
