@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1798578131348-w1kcbu",
-    "source": "x",
-    "ts": "2026-12-29T21:02:11.348Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-29T21:01:47.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "NEW: Bitcoin’s Reserve Risk hit a record low in December, which has historically been a great buying opportunity. 👀\n\nBullish! 🚀",
-    "url": "https://x.com/BitcoinMagazine/status/2138017663129698359"
-  },
-  {
-    "id": "x-1798578134413-zkkqf5",
-    "source": "x",
-    "ts": "2026-12-29T21:02:14.413Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-29T21:00:38.000Z",
-    "reason": "Specific regulatory move related to Ethereum's upgrade.",
-    "text": "⚡️ NEW: Ethereum will pause automatic attester slashings on Jan. 7 to guard against potential AI-powered attacks ahead of its post-quantum upgrade.",
-    "url": "https://x.com/Cointelegraph/status/2138017372464087454",
-    "images": [
-      "https://pbs.twimg.com/media/HavDd_kXoAAwPHS.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798578137079-c7ay78",
-    "source": "x",
-    "ts": "2026-12-29T21:02:17.079Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-29T20:57:00.000Z",
-    "reason": "Notable technological advancement in blockchain security.",
-    "text": "🚨 QUANTUM: Injective (@injective) just switched on a test network built to resist quantum computers. All active $INJ validators already support it.",
-    "url": "https://x.com/BSCNews/status/2138016456067678564",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798579340094-kioyl1",
     "source": "x",
     "ts": "2026-12-29T21:22:20.094Z",
@@ -7710,5 +7663,44 @@
     "reason": "No notable crypto-related content.",
     "text": "As @GavinSBaker said, this model has barely even been RL’ed, there’s a ton of room for this base model to run\n\nAlso, it seems like this model was trained very quickly — it shows how much SpaceX has improved its training infrastructure\n\nThese are optimistic signs for 2027 🚀",
     "url": "https://x.com/elonmusk/status/2138742937915895969"
+  },
+  {
+    "id": "x-1798752131656-g351yt",
+    "source": "x",
+    "ts": "2026-12-31T21:22:11.656Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-31T21:14:25.000Z",
+    "reason": "Vague opinion with no factual claim.",
+    "text": "Bitcoin is on track to record its shallowest bear market year in history 👀\n\n2014: −57.5%\n2018: −72.3%\n2022: −64.1%\n2026: −42.9%\n\nHODL!",
+    "url": "https://x.com/BitcoinMagazine/status/2138745615165362363"
+  },
+  {
+    "id": "x-1798752136501-fcnyyt",
+    "source": "x",
+    "ts": "2026-12-31T21:22:16.501Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 10,
+    "originTimestamp": "2026-12-31T21:12:05.000Z",
+    "reason": "No notable crypto-related news or move mentioned.",
+    "text": "I was able to test Grok 5 beta extensively pre-release on @fx.\n\nBy a huge margin the best SpaceXSI model ever. It has taste, it’s good at frontend, animation, WebGPU, data analysis…\n\n(Unsurprisingly?) great at math and physics simulations. Very fast, daily-driver-class model.",
+    "url": "https://x.com/elonmusk/status/2138745588376359344"
+  },
+  {
+    "id": "x-1798752139742-fjcowr",
+    "source": "x",
+    "ts": "2026-12-31T21:22:19.742Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 18,
+    "originTimestamp": "2026-12-31T21:04:10.000Z",
+    "reason": "Noise: lacks concrete information.",
+    "text": "@theinformation 6 hours later…",
+    "url": "https://x.com/elonmusk/status/2138745050104299647"
   }
 ]
