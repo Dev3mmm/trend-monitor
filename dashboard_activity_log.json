@@ -1,61 +1,5 @@
 [
   {
-    "id": "x-1798542758302-byhqj1",
-    "source": "x",
-    "ts": "2026-12-29T11:12:38.302Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-29T11:02:33.000Z",
-    "reason": "New quantum cryptography shift insights affecting blockchain throughput.",
-    "text": "🎙️ INSIGHT: @fireblocksHQ CEO Michael Shaulov tells @itsciaranlyons that crypto's post-quantum shift has few downsides.\n\nBut new algorithms could affect throughput and block sizes across blockchains, not just Bitcoin.",
-    "url": "https://x.com/Cointelegraph/status/2137866860490035348",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2137866829594755072/vid/avc1/1280x720/b2fQsT5KdBCiPGx2.mp4?tag=16",
-      "duration": 57,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2137866829594755072/img/ZvndT-Go-VsLxInE.jpg"
-    }
-  },
-  {
-    "id": "x-1798543368119-6kg3ev",
-    "source": "x",
-    "ts": "2026-12-29T11:22:48.119Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-29T11:20:00.000Z",
-    "reason": "Unusually high fees for a small reward on a new blockchain.",
-    "text": "🚨️DATA: Bots paid 3,100 $PI in fees today to win a single unlock of 1,545 coins on @PiCoreTeam's blockchain",
-    "url": "https://x.com/BSCNews/status/2137871249963663719",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798543371228-tjniim",
-    "source": "x",
-    "ts": "2026-12-29T11:22:51.228Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-29T11:15:00.000Z",
-    "reason": "Regulatory crackdown on crypto mining.",
-    "text": "Putin Signs Law Criminalizing Illegal Crypto Mining, With Up to Five Years in Prison for Aggravated Cases.\n\nThe new Criminal Code article targets unregistered miners whose damage or income tops 3.5 million rubles, with prison reserved for organized groups or larger sums.",
-    "url": "https://x.com/DecryptMedia/status/2137869991126929530",
-    "images": [
-      "https://pbs.twimg.com/media/HascUBvXkAEpwUR.jpg",
-      "https://pbs.twimg.com/media/HascU7HWoAARGbA.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798544280064-p57rui",
     "source": "x",
     "ts": "2026-12-29T11:38:00.064Z",
@@ -7819,6 +7763,56 @@
     "url": "https://x.com/BSCNews/status/2138603323402191298",
     "images": [
       "https://pbs.twimg.com/media/Ha3O4svWsAAX1ly.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798718564225-g8rgd6",
+    "source": "x",
+    "ts": "2026-12-31T12:02:44.226Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T12:00:29.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🔥 HISTORY: 16 years ago, Hal Finney predicted Bitcoin would become a reserve currency for banks.",
+    "url": "https://x.com/Cointelegraph/status/2138606213587734663"
+  },
+  {
+    "id": "x-1798718568563-ilyxcd",
+    "source": "x",
+    "ts": "2026-12-31T12:02:48.563Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "CertiK Alert",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T12:00:05.000Z",
+    "reason": "Notable security losses with specific data provided.",
+    "text": "#CertiKStatsAlert 🚨\n\nIn December we've confirmed ~$179.6M lost to exploits and phishing.\n\nDecember's losses are ~34% lower than November's ~$272.5M loss, and the lowest monthly loss since June.\n\nMore details below 👇\n\nCertiK Report Security Dashboard 👇",
+    "url": "https://x.com/CertiKAlert/status/2138606112488210890",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3Lq-YXIAAi13E.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798718572614-hblcmt",
+    "source": "x",
+    "ts": "2026-12-31T12:02:52.614Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T12:00:04.000Z",
+    "reason": "Ethereum wallets could switch to quantum-safe keys without users' funds moving.",
+    "text": "🚨NEW: Ethereum wallets could go quantum-safe without users moving a single coin, says Vitalik Buterin.\n\nUsers won't need to move their funds to a new address. \n\nThey'll keep the same wallet and switch to new keys built to resist quantum computers, which could one day break the",
+    "url": "https://x.com/coinbureau/status/2138606110181322938",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3XcuQXoAAeko6.png",
+      "https://pbs.twimg.com/media/Ha3XbjsWkAAzrtx.png"
     ],
     "video": null
   }
