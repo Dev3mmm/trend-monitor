@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1798566148363-qcjeee",
-    "source": "x",
-    "ts": "2026-12-29T17:42:28.363Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-29T17:36:00.000Z",
-    "reason": "Specific announcement about a planned upgrade for the Zcash protocol.",
-    "text": "JUST IN: @ZakuraZcash says the planned @Zcash quantum upgrade will not require holders to move their private $ZEC coins",
-    "url": "https://x.com/BSCNews/status/2137965872803180823",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798566151507-l7344r",
-    "source": "x",
-    "ts": "2026-12-29T17:42:31.507Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Decrypt",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-29T17:35:31.000Z",
-    "reason": "Notable institutional admission of security flaw in AI assistant.",
-    "text": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
-    "url": "https://x.com/DecryptMedia/status/2137965753546502455",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798566743776-kpgmnt",
-    "source": "x",
-    "ts": "2026-12-29T17:52:23.776Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-29T17:51:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "NEAR Intents Tops $46 BILLION as NEAR AI Doubles in a Month\n\nThe all-time swap volume on @near_intents includes over $5B from the 30 days to December 19, per the @NEARProtocol ($NEAR) dashboard on Dune.\n\nThe @near_ai cloud processed 2.3 times as much in the last four weeks as in",
-    "url": "https://x.com/BSCNews/status/2137969647718936714"
-  },
-  {
     "id": "x-1798567358928-z03ro1",
     "source": "x",
     "ts": "2026-12-29T18:02:38.928Z",
@@ -7762,5 +7717,50 @@
     "reason": "No notable regulatory move or use of stablecoins is described or verified.",
     "text": "5 Stablecoin Rules That Start in the US on January 18\n\nAll five come from the GENIUS Act, the stablecoin law signed in 2025.\n\n- Freezes: every approved issuer must be able to freeze, seize, or burn coins when a legal order demands it.\n\n- No yield: issuers may not pay interest",
     "url": "https://x.com/BSCNews/status/2138694423538229485"
+  },
+  {
+    "id": "x-1798740127983-lxbjnf",
+    "source": "x",
+    "ts": "2026-12-31T18:02:07.983Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-31T18:01:34.000Z",
+    "reason": "No notable move or newsworthy event described.",
+    "text": "Rolling into 2027 with the same tabs open. Literally.",
+    "url": "https://x.com/binance/status/2138697084802842676"
+  },
+  {
+    "id": "x-1798740130869-9g9384",
+    "source": "x",
+    "ts": "2026-12-31T18:02:10.870Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-31T18:00:39.000Z",
+    "reason": "Specific institutional move with regulatory implications",
+    "text": "🇧🇹 NEW: Binance Asia secures a full license to operate in Bhutan’s Gelephu Mindfulness City as it moves to establish an Asia-Pacific hub.",
+    "url": "https://x.com/Cointelegraph/status/2138696851171803581",
+    "images": [
+      "https://pbs.twimg.com/media/Ha4tck0WQAAdKd7.jpg",
+      "https://pbs.twimg.com/media/Ha4tcxhXEAAxY2m.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798740134322-qjxb6i",
+    "source": "x",
+    "ts": "2026-12-31T18:02:14.322Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T18:00:04.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "Coinbase CSO on the Hack: Attackers Exploited Differences in How Solana and Coinbase Process On-Chain Transfers  \n\nOn December 31, 2026, Coinbase Chief Security Officer Jeff Lunglhofer @JLunglhofer addressed the Christmas security incident in an interview with CNBC @CNBC. He said",
+    "url": "https://x.com/WuBlockchain/status/2138696704987955342"
   }
 ]
