@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798557127457-ud0gdb",
-    "source": "x",
-    "ts": "2026-12-29T15:12:07.457Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 24,
-    "originTimestamp": "2026-12-29T14:48:10.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "𝕏 is growing super fast!",
-    "url": "https://x.com/elonmusk/status/2137927938163269646"
-  },
-  {
-    "id": "x-1798557129579-kt1654",
-    "source": "x",
-    "ts": "2026-12-29T15:12:09.579Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-29T15:04:00.000Z",
-    "reason": "No reliable sources for such a large and specific claim.",
-    "text": "🇰🇵LATEST: South Korea's spy agency says North Korea stole $6.9 BILLION in crypto in 2026, more than in any year before",
-    "url": "https://x.com/BSCNews/status/2137927621619175912"
-  },
-  {
     "id": "x-1798557131669-dvmb4z",
     "source": "x",
     "ts": "2026-12-29T15:12:11.669Z",
@@ -7786,5 +7760,34 @@
     "url": "https://x.com/BSCNews/status/2138652404354851316",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798730518242-dnoayr",
+    "source": "x",
+    "ts": "2026-12-31T15:21:58.242Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T15:19:00.000Z",
+    "reason": "Notable regulatory action regarding stablecoin issuance.",
+    "text": "🇺🇸GENIUS ACT: From January 18, a US stablecoin CEO who knowingly signs a false reserve report faces up to 20 years in prison.",
+    "url": "https://x.com/BSCNews/status/2138656173897265580",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798730523419-7ah6y8",
+    "source": "x",
+    "ts": "2026-12-31T15:22:03.419Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 6,
+    "originTimestamp": "2026-12-31T15:15:00.000Z",
+    "reason": "No notable move in crypto-related news.",
+    "text": "🚨ALERT: US 10-year Treasury yield jumps to 5.18%, its HIGHEST since mid-November, as President Trump reportedly weighs fresh strikes on Iran.\n\nWTI crude surges over 5% on the day, topping $80 per barrel.\n\nIf yields stay above 5%, borrowing costs stay high, which could pressure",
+    "url": "https://x.com/coinbureau/status/2138655165209309293"
   }
 ]
