@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798569747199-oxwgnk",
-    "source": "x",
-    "ts": "2026-12-29T18:42:27.199Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-29T18:33:03.000Z",
-    "reason": "Tweet is about crypto usage in the UK but no specific crypto-related event or news is mentioned.",
-    "text": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
-    "url": "https://x.com/DecryptMedia/status/2137980230815916070"
-  },
-  {
-    "id": "x-1798570332965-szx6sj",
-    "source": "x",
-    "ts": "2026-12-29T18:52:12.965Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Michael Saylor",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-29T18:37:46.000Z",
-    "reason": "Specific institutional launch of a new crypto product.",
-    "text": "$STRC continues to serve as a base layer for financial innovation. Hashdex launched STRH11 today in Brazil, a currency-hedged ETF targeting 85% STRC and 15% cash invested primarily in Brazilian government bonds.",
-    "url": "https://x.com/saylor/status/2137984312087822720",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798570337794-1xvzsn",
     "source": "x",
     "ts": "2026-12-29T18:52:17.794Z",
@@ -7745,5 +7716,34 @@
     "reason": "No notable crypto-related news.",
     "text": "🇺🇸US Government Debt is Growing by $7 BILLION Per Day...\n\nUS Government debt has grown by $2.51 TRILLION in the past year, now at $40.87 trillion.\n\nIt is currently growing at a staggering $7 billion per day.",
     "url": "https://x.com/BSCNews/status/2138704993809248602"
+  },
+  {
+    "id": "x-1798744050052-jqll7m",
+    "source": "x",
+    "ts": "2026-12-31T19:07:30.052Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-31T19:02:00.000Z",
+    "reason": "Notable bank shutdown affecting multiple institutions.",
+    "text": "🇮🇹 BANK SHUTDOWN: The IT provider for more than 200 Italian banks switched off online banking tonight until January 4, days after a Christmas cyberattack.",
+    "url": "https://x.com/BSCNews/status/2138712291847880777",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798744054255-1om2p3",
+    "source": "x",
+    "ts": "2026-12-31T19:07:34.255Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2026-12-31T19:00:34.000Z",
+    "reason": "No notable move, price is within its normal recent range.",
+    "text": "🔥 TODAY: Where $BTC spent every New Year's Eve.\n\n2020: $29,002\n2021: $46,306\n2022: $16,548\n2023: $42,265\n2024: $93,429\n2025: $87,509\n2026: $50,900\n2027: ❓",
+    "url": "https://x.com/Cointelegraph/status/2138711931292639526"
   }
 ]
