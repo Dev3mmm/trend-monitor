@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1798508522981-u1vj62",
-    "source": "x",
-    "ts": "2026-12-29T01:42:02.981Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-29T01:35:00.000Z",
-    "reason": "No relation to cryptocurrencies.",
-    "text": "🇺🇸 BREAKING: US emergency oil reserve falls to a 44 YEAR LOW, enough for just 12 DAYS of demand.\n\nThe US uses about 20.6 MILLION barrels a day, and only 255.7 MILLION are left in the reserve.\n\nIt lent nearly 160 MILLION barrels to oil companies this year to keep gas prices down",
-    "url": "https://x.com/coinbureau/status/2137724029549019356"
-  },
-  {
-    "id": "x-1798509158196-p9sbjs",
-    "source": "x",
-    "ts": "2026-12-29T01:52:38.196Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-29T01:51:00.000Z",
-    "reason": "Notified of potential critical system failure affecting widespread users.",
-    "text": "🚨JUST IN: Standard Chartered's online banking services go down in Africa and Asia.",
-    "url": "https://x.com/BSCNews/status/2137728055766360233",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798509777941-rn8xjg",
-    "source": "x",
-    "ts": "2026-12-29T02:02:57.941Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-29T02:00:31.000Z",
-    "reason": "Notable institutional activity with a geopolitical event.",
-    "text": "🚨 UPDATE: At least 61 newly created Polymarket accounts placed well-timed bets on US strikes against Cuba, per WSJ.",
-    "url": "https://x.com/Cointelegraph/status/2137730450579742830",
-    "images": [
-      "https://pbs.twimg.com/media/Haq-gs8XQAAA3NR.png",
-      "https://pbs.twimg.com/media/Haq-g4yXgAA1U1M.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798510336093-slh9cv",
     "source": "x",
     "ts": "2026-12-29T02:12:16.093Z",
@@ -7804,6 +7756,50 @@
     "images": [
       "https://pbs.twimg.com/media/Ha0-gwrawAAs4Ph.jpg",
       "https://pbs.twimg.com/media/Ha0-gvzbgAAE4J0.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798678928224-78xpbe",
+    "source": "x",
+    "ts": "2026-12-31T01:02:08.224Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-31T01:01:31.000Z",
+    "reason": "No notable move in Ethereum price, price is within its recent range.",
+    "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what",
+    "url": "https://x.com/elonmusk/status/2138440381725319215"
+  },
+  {
+    "id": "x-1798678929987-9z68gl",
+    "source": "x",
+    "ts": "2026-12-31T01:02:09.987Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T01:00:12.000Z",
+    "reason": "No notable crypto-related content.",
+    "text": "🚨 NOW: Anthropic CEO Dario Amodei says security will be the company's top priority in 2027, calling for a \"Race to the Top on security\" across the AI industry.",
+    "url": "https://x.com/Cointelegraph/status/2138440049226055771"
+  },
+  {
+    "id": "x-1798678932940-yem07q",
+    "source": "x",
+    "ts": "2026-12-31T01:02:12.940Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 2,
+    "originTimestamp": "2026-12-31T01:00:02.000Z",
+    "reason": "Ethereum Foundation claims to have re-derived a classical attack on ECC using AI models.",
+    "text": "Ethereum Foundation Cryptographers May Have Reproduced NSA’s Classical ECC Attack Using Open AI Models\n\nHaseeb Qureshi said Ethereum Foundation (EF) cryptographers claim to have rederived what they believe is the same classical attack on elliptic-curve cryptography (ECC)",
+    "url": "https://x.com/WuBlockchain/status/2138440005085528490",
+    "images": [
+      "https://pbs.twimg.com/media/Ha1DpXUawAAGy6o.jpg"
     ],
     "video": null
   }
