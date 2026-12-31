@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1798548119473-1pl653",
-    "source": "x",
-    "ts": "2026-12-29T12:41:59.473Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-29T12:37:23.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "JUST IN: 🇰🇿 Kazakhstan launches its first strategic Bitcoin mining project to fill the state reserve 👀\n\nThe government provides the electricity and takes 10% of the BTC mined.",
-    "url": "https://x.com/BitcoinMagazine/status/2137890723529699619",
-    "images": [
-      "https://pbs.twimg.com/media/HatQSHuWYAEtNWU.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798548122927-boosyd",
-    "source": "x",
-    "ts": "2026-12-29T12:42:02.927Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-29T12:34:00.000Z",
-    "reason": "One-day hacker incident affecting financial systems.",
-    "text": "🇺🇸LATEST: US financial crime agency FinCEN says the hacker who got into its systems is gone, but one portal is still offline after 41 days",
-    "url": "https://x.com/BSCNews/status/2137889872677617918",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798548126296-obu787",
-    "source": "x",
-    "ts": "2026-12-29T12:42:06.296Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 17,
-    "originTimestamp": "2026-12-29T12:25:00.000Z",
-    "reason": "A notable cybersecurity incident affecting a major healthcare provider.",
-    "text": "🇸🇬LATEST: Singapore's largest private hospital group has taken 4 hospital websites offline after a cyber breach",
-    "url": "https://x.com/BSCNews/status/2137887607241515081",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798548772406-gr589i",
     "source": "x",
     "ts": "2026-12-29T12:52:52.406Z",
@@ -7825,5 +7775,58 @@
       "gif": false,
       "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138621892974030848/img/lVH7zDOmp-MBDKTW.jpg"
     }
+  },
+  {
+    "id": "x-1798723353937-hx9le3",
+    "source": "x",
+    "ts": "2026-12-31T13:22:33.937Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 0,
+    "originTimestamp": "2026-12-31T13:22:00.000Z",
+    "reason": "Notable regulatory and institutional endorsement of cryptographic advancements.",
+    "text": "NSA and Four US Agencies Urge Faster Shift to Post-Quantum Cryptography After Frontier Lab Math Discoveries.\n\nThe joint statement from ODNI, ONCD, NSA, CISA and NIST urges accelerated migration off DSA, pairing-based cryptography and curves like P-256 and Ed25519.",
+    "url": "https://x.com/DecryptMedia/status/2138626727635025957",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3EepWWwAAXFyj.png",
+      "https://pbs.twimg.com/media/Ha3EsEKWgAAhdBp.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798723357524-gah10z",
+    "source": "x",
+    "ts": "2026-12-31T13:22:37.524Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Wu Blockchain",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-31T13:20:50.000Z",
+    "reason": "Specific crypto regulatory and technological development announcement.",
+    "text": "Polymarket Odds of a Quantum-Resistant Bitcoin Upgrade by June 2027 Rise From 19% Last Week to 35%, With Roughly Two-Thirds Odds by Year-End 2027\n\nVanEck Head of Digital Assets Research Matthew Sigel said three draft Bitcoin Improvement Proposals (BIPs) for post-quantum upgrades",
+    "url": "https://x.com/WuBlockchain/status/2138626432884703651",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3tWOBbMAAujxu.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798723360465-au3a23",
+    "source": "x",
+    "ts": "2026-12-31T13:22:40.465Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 3,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2026-12-31T13:17:00.000Z",
+    "reason": "Significant milestone in Polygon's blockchain development.",
+    "text": "🔥️JUST IN: @0xPolygon produced its 100 MILLIONTH block today and has now handled over 8.5 BILLION transactions on its $POL chain.",
+    "url": "https://x.com/BSCNews/status/2138625469348192439",
+    "images": [],
+    "video": null
   }
 ]
