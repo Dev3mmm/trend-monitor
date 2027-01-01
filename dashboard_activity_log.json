@@ -1,53 +1,5 @@
 [
   {
-    "id": "x-1798670112406-9iilv8",
-    "source": "x",
-    "ts": "2026-12-30T22:35:12.406Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Bitcoin Magazine",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-30T22:28:25.000Z",
-    "reason": "Notable security and cryptography update impacting public key cryptography.",
-    "text": "BREAKING: 🇺🇸 The NSA says new math discoveries by frontier labs \"pose a risk\" to some public key cryptography, and urges a faster move off elliptic curves like the one securing Bitcoin 👀",
-    "url": "https://x.com/BitcoinMagazine/status/2138401850827407651",
-    "images": [
-      "https://pbs.twimg.com/media/Ha0gg3nWIAAo8N-.png",
-      "https://pbs.twimg.com/media/Ha0ghzPXQAAHVQf.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798670115587-ctgxqi",
-    "source": "x",
-    "ts": "2026-12-30T22:35:15.587Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "BSCN",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-30T22:15:00.000Z",
-    "reason": "It highlights a notable omission of Ripple from a regulatory development.",
-    "text": "Only a handful of companies have actually applied for an official OCC stablecoin license ahead of the GENIUS Act going live in January.\n\nDoes it matter than @Ripple $XRP is not one of them...?",
-    "url": "https://x.com/BSCNews/status/2138398474144260231",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798670784278-xihpy3",
-    "source": "x",
-    "ts": "2026-12-30T22:46:24.278Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-30T22:45:03.000Z",
-    "reason": "No notable move in the tweet provided.",
-    "text": "🚨 BREAKING: The NSA and four other US agencies are telling companies to move off the encryption behind most crypto wallets, fast.\n\nTheir new joint statement says pairing-based cryptography is among the \"most vulnerable\" and should be mitigated immediately. Most elliptic curve",
-    "url": "https://x.com/BSCNews/status/2138406038105915542"
-  },
-  {
     "id": "x-1798670789695-w6e2s5",
     "source": "x",
     "ts": "2026-12-30T22:46:29.695Z",
@@ -7520,5 +7472,47 @@
       "https://pbs.twimg.com/media/Ha-CsvkbAAAVA0u.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798830711207-e4flm5",
+    "source": "x",
+    "ts": "2027-01-01T19:11:51.207Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T19:10:00.000Z",
+    "reason": "Ripple's announcement of locking XRP into escrow is a notable move impacting the token's supply and potential future use.",
+    "text": "🚨 $XRP UPDATE: Ripple has locked 700 MILLION XRP back into escrow until mid-2029 and kept 300 MILLION, the same split as last month.",
+    "url": "https://x.com/BSCNews/status/2139076692320931990",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798830715439-e7dzcv",
+    "source": "x",
+    "ts": "2027-01-01T19:11:55.439Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 44,
+    "originTimestamp": "2027-01-01T18:27:42.000Z",
+    "reason": "No notable move or specific, verifiable event is reported.",
+    "text": "Critics said Elon’s targets were fantasy\n\n&gt;Model Y outsold every car on Earth\n&gt;Tesla banked $721 million\n&gt;SpaceX casually launched 61 Falcons in a year\n\nOnly the beginning.",
+    "url": "https://x.com/elonmusk/status/2139076385520202030"
+  },
+  {
+    "id": "x-1798830718717-dnrip8",
+    "source": "x",
+    "ts": "2027-01-01T19:11:58.717Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 11,
+    "originTimestamp": "2027-01-01T19:00:14.000Z",
+    "reason": "No crypto-related content.",
+    "text": "American education gave up on its boys, all the way to the top\n\nIn 1970 men earned most of the degrees at every level\n\nNow women do, at every level\n\nMen went from 90% of the doctorates to 41%, law and medicine included",
+    "url": "https://x.com/elonmusk/status/2139075756441379004"
   }
 ]
