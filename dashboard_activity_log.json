@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1798635124351-3nvw0g",
-    "source": "x",
-    "ts": "2026-12-30T12:52:04.351Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-30T12:45:00.000Z",
-    "reason": "Crypto exchanges warn users about potential trading and withdrawal restrictions.",
-    "text": "🚨ALERT: Crypto exchanges warn EU users they could BLOCK trading and withdrawals over missing tax details.\n\nUnder the EU’s DAC8 rules, exchanges must collect existing users’ tax information by January 1, 2027.\n\nRestrictions vary by exchange. Here's what user could face:\n\n- Bybit",
-    "url": "https://x.com/coinbureau/status/2138255028423205038",
-    "images": [
-      "https://pbs.twimg.com/media/HayXKiea8AAdCqW.png",
-      "https://pbs.twimg.com/media/HayXuoQbgAAKK6t.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798636373616-j14ujk",
-    "source": "x",
-    "ts": "2026-12-30T13:12:53.616Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-30T13:02:00.000Z",
-    "reason": "Notable bank hack involving cryptocurrency accounts.",
-    "text": "🇮🇳BANK HACK: Hackers stole over $550,000 from 67 customer accounts at state-owned Bank of India",
-    "url": "https://x.com/BSCNews/status/2138259307062047023",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798636912977-9xv1v1",
     "source": "x",
     "ts": "2026-12-30T13:21:52.977Z",
@@ -7528,5 +7493,31 @@
     "reason": "Vague opinion with no factual claim",
     "text": "Grok 5 is legitimately insane.\nI am going to post some videos tomorrow. Best model in the world by a wide margin.",
     "url": "https://x.com/elonmusk/status/2138898781123096664"
+  },
+  {
+    "id": "x-1798789351643-g45pup",
+    "source": "x",
+    "ts": "2027-01-01T07:42:31.643Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T07:40:00.000Z",
+    "reason": "The tweet is about stock market outflows, not cryptocurrency.",
+    "text": "🇰🇷BEARISH: Foreign investors are dumping South Korean stocks.\n\n2026 net outflows reach $160 BILLION.",
+    "url": "https://x.com/BSCNews/status/2138903048118305193"
+  },
+  {
+    "id": "x-1798789354999-ka94yw",
+    "source": "x",
+    "ts": "2027-01-01T07:42:34.999Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 4,
+    "originTimestamp": "2027-01-01T07:38:22.000Z",
+    "reason": "No notable move or specific event described.",
+    "text": "Darkfost: Bitcoin Fell 67.6% From Its All-Time High in 2026, With Supply in Loss Reaching a Record 75%\n\nCryptoQuant analyst Darkfost summarized key Bitcoin metrics for 2026. Bitcoin’s maximum drawdown from its all-time high to the annual low was 67.6%, while its full-year decline",
+    "url": "https://x.com/WuBlockchain/status/2138902636451787137"
   }
 ]
