@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798643006558-sicu8x",
-    "source": "x",
-    "ts": "2026-12-30T15:03:26.558Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-30T15:01:18.000Z",
-    "reason": "Security exploit involving cryptocurrency wallet keys and personal information.",
-    "text": "🚨 ALERT: Kaspersky discovers Android malware that steals wallet keys and accesses users’ cameras, SMS and passwords.",
-    "url": "https://x.com/Cointelegraph/status/2138289332091822589",
-    "images": [
-      "https://pbs.twimg.com/media/Hay60AEXgAADQYT.png",
-      "https://pbs.twimg.com/media/Hay60KoWEAAnz_I.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798643008592-9npqvj",
-    "source": "x",
-    "ts": "2026-12-30T15:03:28.592Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-30T15:00:01.000Z",
-    "reason": "No notable move in French PM's warning.",
-    "text": "🚨JUST IN: French PM Sébastien Lecornu warns France may temporarily BLOCK some digital services amid an “unprecedented” wave of AI-powered cyberattacks, per Bloomberg.\n\n“Artificial intelligence now enables attacks on an industrial scale,” Lecornu said on X.\n\nFrance’s tax office",
-    "url": "https://x.com/coinbureau/status/2138289006509220028"
-  },
-  {
     "id": "x-1798643010527-8nv7sz",
     "source": "x",
     "ts": "2026-12-30T15:03:30.527Z",
@@ -7517,5 +7485,37 @@
     "reason": "No notable move or specific event described.",
     "text": "🚨ALERT: 75% of Bitcoin's supply is now sitting at a LOSS, a record, after a 43% drop in 2026.\n\nThe figure excludes coins that haven't moved in over 10 years.\n\nAt its December low, Bitcoin was 67.6% below its all-time high\n\n-$291B in realized losses vs $152B in profits\n-Spot",
     "url": "https://x.com/coinbureau/status/2138921030160670755"
+  },
+  {
+    "id": "x-1798794173521-se3hz2",
+    "source": "x",
+    "ts": "2027-01-01T09:02:53.521Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T09:00:40.000Z",
+    "reason": "This is a notable regulatory move regarding AI sector.",
+    "text": "🇨🇳 NEW: China unveils AI bill that would allow Beijing to retaliate against “discriminatory” foreign restrictions on its AI sector.",
+    "url": "https://x.com/Cointelegraph/status/2138923350361534655",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798794177297-z49vgu",
+    "source": "x",
+    "ts": "2027-01-01T09:02:57.297Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2027-01-01T08:59:00.000Z",
+    "reason": "Notable attribution of significant crypto theft to North Korean hackers.",
+    "text": "🇰🇵HACKS: Nearly 86% of 2026’s $10B crypto theft value attributed to North Korean hackers.",
+    "url": "https://x.com/BSCNews/status/2138922929094029383",
+    "images": [],
+    "video": null
   }
 ]
