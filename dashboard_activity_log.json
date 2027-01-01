@@ -1,40 +1,5 @@
 [
   {
-    "id": "x-1798626761101-7vtozp",
-    "source": "x",
-    "ts": "2026-12-30T10:32:41.101Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-30T10:29:22.000Z",
-    "reason": "Coinbase confirms significant financial loss due to a Solana exploit.",
-    "text": "UPDATE: Coinbase Says Christmas Day Exploit Cost It an Estimated $87.5 Million in Corporate Funds.\n\nCoinbase said attackers used a bug in how it processes Solana deposits to withdraw funds from deposits it never received, and that no customer funds were impacted.",
-    "url": "https://x.com/DecryptMedia/status/2138220896703644091",
-    "images": [
-      "https://pbs.twimg.com/media/Hax8VZlXkAA7Vcq.png",
-      "https://pbs.twimg.com/media/Hax8hsQWEAALJRI.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798626766066-t013n1",
-    "source": "x",
-    "ts": "2026-12-30T10:32:46.066Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-30T10:22:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🇯🇵LATEST: Mizuho Bank, one of Japan's 3 biggest banks, will shut online banking for 54 HOURS over New Year",
-    "url": "https://x.com/BSCNews/status/2138219041240314196",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798627342530-2tu815",
     "source": "x",
     "ts": "2026-12-30T10:42:22.530Z",
@@ -7557,6 +7522,35 @@
     "reason": "Notable regulatory move affecting crypto exchanges.",
     "text": "🚨🇺🇸 NOW IN EFFECT: US crypto exchanges must withhold 24% of sale proceeds from customers without a verified taxpayer ID, starting today.",
     "url": "https://x.com/BSCNews/status/2138862790828081260",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798780323075-jmaa4z",
+    "source": "x",
+    "ts": "2027-01-01T05:12:03.075Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2027-01-01T05:09:01.000Z",
+    "reason": "No notable move in ETH price within the recent range.",
+    "text": "🚨NEW: River AI releases River-1-Base. A 2.66 TRILLION-parameter open-weight AI model built by just 4 PEOPLE.\n\nThe company says it took about 60 DAYS from scratch, using 2,304 Nvidia chips. It estimates the training run cost roughly $7.5 MILLION.\n\nRiver was founded by xAI",
+    "url": "https://x.com/coinbureau/status/2138865053646622775"
+  },
+  {
+    "id": "x-1798780326581-jg2dw3",
+    "source": "x",
+    "ts": "2027-01-01T05:12:06.581Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2027-01-01T05:08:00.000Z",
+    "reason": "Significant service disruption by a major crypto firm before a rumored announcement.",
+    "text": "🇯🇵 UPDATE: SBI Securities is switching off ALL of its services for 48 hours from tonight, ending one day before its mystery January 4 reveal.",
+    "url": "https://x.com/BSCNews/status/2138864796300685453",
     "images": [],
     "video": null
   }
