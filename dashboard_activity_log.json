@@ -1,39 +1,5 @@
 [
   {
-    "id": "x-1798645337430-ki81gx",
-    "source": "x",
-    "ts": "2026-12-30T15:42:17.430Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-30T15:34:00.000Z",
-    "reason": "Potential disruption to a major HBAR node network",
-    "text": "LATEST: @hedera says it will retire the nodes of Google, IBM and 4 other departing council members with no disruption to the $HBAR network",
-    "url": "https://x.com/BSCNews/status/2138297559248404918",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798646010078-66dd4u",
-    "source": "x",
-    "ts": "2026-12-30T15:53:30.078Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-30T15:49:00.000Z",
-    "reason": "Notable use of cryptocurrency for governance voting.",
-    "text": "InterLink's First On-Chain Vote Passes With 99% Support\n\nThe approved proposal will burn 95% of the monthly fees collected by @BitFlipITL, a Bitcoin price prediction app on InterLink.\n\n@inter_link says 898M $ITLG took part in the vote.\n\nBitFlip has collected 19M ITLG and 7,373",
-    "url": "https://x.com/BSCNews/status/2138301334021451865",
-    "images": [
-      "https://pbs.twimg.com/media/Hay2TwgWoAAgdu0.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798646015160-mztefa",
     "source": "x",
     "ts": "2026-12-30T15:53:35.160Z",
@@ -7526,5 +7492,37 @@
     "reason": "The tweet is unrelated to cryptocurrencies and has no specific content related to crypto news.",
     "text": "🇪🇺🇬🇧BREAKING: The UK will rejoin The EU's Erasmus+ education program, starting January 1, 2027.",
     "url": "https://x.com/BSCNews/status/2138940293659717685"
+  },
+  {
+    "id": "x-1798798851549-z24lwg",
+    "source": "x",
+    "ts": "2027-01-01T10:20:51.549Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2027-01-01T10:15:00.000Z",
+    "reason": "The tweet is unrelated to cryptocurrency.",
+    "text": "🚨🇰🇷 RECORD: South Korea's exports topped $1 TRILLION for the first time in 2026, up 68% from a year earlier.",
+    "url": "https://x.com/BSCNews/status/2138942055585808707"
+  },
+  {
+    "id": "x-1798798857894-pf200c",
+    "source": "x",
+    "ts": "2027-01-01T10:20:57.894Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 5,
+    "originTimestamp": "2027-01-01T10:15:00.000Z",
+    "reason": "The tweet describes a hypothetical scenario rather than a concrete, verifiable event.",
+    "text": "🚨ALERT: A researcher typed \"hi\" into ChatGPT, and the app sent his private code and login keys to OpenAI. Privacy settings were OFF.\n\nThe keys were fake ones he planted for the test, and they reached OpenAI's servers within seconds.\n\nThe desktop app sent up to 1MB of unfinished",
+    "url": "https://x.com/coinbureau/status/2138942055292240315",
+    "images": [
+      "https://pbs.twimg.com/media/Ha8ASuJWUAAX-WZ.png",
+      "https://pbs.twimg.com/media/Ha8ASHOX0AAsTEm.png"
+    ],
+    "video": null
   }
 ]
