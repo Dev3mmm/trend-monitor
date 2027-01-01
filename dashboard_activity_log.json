@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798671606963-c2n50b",
-    "source": "x",
-    "ts": "2026-12-30T23:00:06.963Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-30T22:55:00.000Z",
-    "reason": "On-chain data point with a specific, large number of transactions.",
-    "text": "🚨DATA: @dfinity's $ICP has now processed 328 BILLION transactions. More than any other chain.",
-    "url": "https://x.com/BSCNews/status/2138408539861270975",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798671802136-e75px9",
     "source": "x",
     "ts": "2026-12-30T23:03:22.136Z",
@@ -7512,6 +7496,22 @@
     "images": [
       "https://pbs.twimg.com/media/Ha3r_PoW4AAYGmP.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798833161705-2m182u",
+    "source": "x",
+    "ts": "2027-01-01T19:52:41.705Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T19:50:00.000Z",
+    "reason": "Taiwan plans to distribute cash, potentially impacting digital assets and the economy.",
+    "text": "🚨🇹🇼 MONEY: Taiwan plans to hand every citizen NT$10,000 in cash before Lunar New Year, President Lai said in his New Year address.",
+    "url": "https://x.com/BSCNews/status/2139086758700827088",
+    "images": [],
     "video": null
   }
 ]
