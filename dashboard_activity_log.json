@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798659148318-dksggq",
-    "source": "x",
-    "ts": "2026-12-30T19:32:28.318Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-30T19:23:55.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 TODAY: December FOMC minutes deliver a HAWKISH signal heading into 2027.\n\nALL Fed officials backed a 25 bps hike to 4%–4.25%, with nearly all expecting further increases if the economy evolves as forecast.\n\n- Most officials believe progress on inflation has stalled.\n- Nearly",
-    "url": "https://x.com/coinbureau/status/2138355420796473468"
-  },
-  {
-    "id": "x-1798659771109-2jkffb",
-    "source": "x",
-    "ts": "2026-12-30T19:42:51.109Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 0,
-    "originTimestamp": "2026-12-30T19:42:00.000Z",
-    "reason": "Confirms wallet and intents unaffected, addressing a reported exploit.",
-    "text": "HACK UPDATE: @taodotcom confirms its wallet and intents are unaffected by the reported $TAO exploit.",
-    "url": "https://x.com/BSCNews/status/2138359969703764064",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798660909616-c966i5",
     "source": "x",
     "ts": "2026-12-30T20:01:49.616Z",
@@ -7518,6 +7489,38 @@
     "images": [
       "https://pbs.twimg.com/media/Ha9bjjCXwAAfW_d.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798819975249-qi6wys",
+    "source": "x",
+    "ts": "2027-01-01T16:12:55.249Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Decrypt",
+    "ageMin": 3,
+    "originTimestamp": "2027-01-01T16:09:42.000Z",
+    "reason": "Specific concern about quantum computing threat to Bitcoin.",
+    "text": "Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check",
+    "url": "https://x.com/DecryptMedia/status/2139031319724122456",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798819977427-sbxizo",
+    "source": "x",
+    "ts": "2027-01-01T16:12:57.427Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2027-01-01T16:08:00.000Z",
+    "reason": "Notable hack affecting client funds and bank refunding",
+    "text": "🚨🇨🇿 HACK UPDATE: Hackers drained about €1.3 MILLION from 51 accounts at Czech bank J&amp;T Banka, which has refunded every client.",
+    "url": "https://x.com/BSCNews/status/2139030890613453192",
+    "images": [],
     "video": null
   }
 ]
