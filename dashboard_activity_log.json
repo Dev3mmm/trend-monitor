@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798672927247-jl5x17",
-    "source": "x",
-    "ts": "2026-12-30T23:22:07.247Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-30T23:16:24.000Z",
-    "reason": "Price movement outside recent range suggests a significant event.",
-    "text": "🚨 JUST IN: Bitcoin jumps toward $50,000 after developers revise their plan to protect it from quantum attacks, with no coin freezes.",
-    "url": "https://x.com/BSCNews/status/2138413928212246854",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798672931058-iy3brj",
     "source": "x",
     "ts": "2026-12-30T23:22:11.058Z",
@@ -7502,5 +7486,18 @@
     "reason": "No notable move in ETH price.",
     "text": "𝕏 finished 2026 with a record 563B daily user active seconds, up 55% from 2025!",
     "url": "https://x.com/elonmusk/status/2139087627894603983"
+  },
+  {
+    "id": "x-1798834360310-69eke7",
+    "source": "x",
+    "ts": "2027-01-01T20:12:40.310Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 1,
+    "originTimestamp": "2027-01-01T20:11:44.000Z",
+    "reason": "No notable move, the price change is within the recent range.",
+    "text": "🚨JUST IN: Anthropic $ANT lost over $110 BILLION in market value in one day, and now Nvidia is set to launch a rival AI model.\n\nThe stock fell 5.65% to $144.70 on the last trading day of 2026, then slipped to $143.01 after hours.\n\nNvidia says its next model, Nemotron 4 Super, is",
+    "url": "https://x.com/coinbureau/status/2139092229302198550"
   }
 ]
