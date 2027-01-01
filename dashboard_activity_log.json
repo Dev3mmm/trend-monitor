@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1798649006068-49m9fe",
-    "source": "x",
-    "ts": "2026-12-30T16:43:26.068Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 3,
-    "author": "Wu Blockchain",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-30T16:24:11.000Z",
-    "reason": "Notable update to Ethereum's account upgrade proposal from a co-founder.",
-    "text": "Vitalik Significantly Updates Ethereum PQAI Account Upgrade Proposal, Supporting Existing EOA Upgrades and Multisig Flexibility\n\nEthereum co-founder Vitalik Buterin detailed the updated proposal for native PQAI-safe accounts on Ethereum’s execution layer, based on EIP-8141",
-    "url": "https://x.com/WuBlockchain/status/2138310190181261700",
-    "images": [
-      "https://pbs.twimg.com/media/HazNxsbbAAEBTiH.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798649009517-fp8xcz",
-    "source": "x",
-    "ts": "2026-12-30T16:43:29.517Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 4,
-    "author": "Cointelegraph",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-30T16:23:14.000Z",
-    "reason": "Notable regulatory change affecting stablecoin issuers.",
-    "text": "🇺🇸 REGULATION: Stablecoin issuers with $10B or less can now ditch federal oversight for a state regulator.\n\nThe catch: Washington has to approve the state's rules first.",
-    "url": "https://x.com/Cointelegraph/status/2138309947930661156",
-    "images": [
-      "https://pbs.twimg.com/media/HazNkCzWgAAnXeX.jpg",
-      "https://pbs.twimg.com/media/HazNkNNXQAAU83a.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798649568703-i6pvnb",
     "source": "x",
     "ts": "2026-12-30T16:52:48.703Z",
@@ -7526,5 +7489,37 @@
     "reason": "Vague opinion with no factual claim.",
     "text": "🚨BULLISH: Smart money is accumulating $ETH at a never-before-seen pace.",
     "url": "https://x.com/BSCNews/status/2138966717695140316"
+  },
+  {
+    "id": "x-1798805544899-nsfpwy",
+    "source": "x",
+    "ts": "2027-01-01T12:12:24.899Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T12:10:00.000Z",
+    "reason": "Notable institutional sale of Bitcoin by Blackrock and ETF issuers.",
+    "text": "🚨JUST IN: @Blackrock and ETF issuers have sold $1.51 BILLION worth of $BTC on behalf of clients in December.",
+    "url": "https://x.com/BSCNews/status/2138970996241805534",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798805548681-65id6v",
+    "source": "x",
+    "ts": "2027-01-01T12:12:28.681Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 9,
+    "originTimestamp": "2027-01-01T12:03:22.000Z",
+    "reason": "Notable ETF flows with SOL showing significant positive inflow.",
+    "text": "🇺🇸 ETF FLOWS: US spot ETF net flows in 2026:\n\nBTC: -$7.36B\nETH: -$1.75B\nSOL: +$624.16M\nXRP: +$591M",
+    "url": "https://x.com/Cointelegraph/status/2138969326770131046",
+    "images": [],
+    "video": null
   }
 ]
