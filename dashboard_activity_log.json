@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798643567720-95layg",
-    "source": "x",
-    "ts": "2026-12-30T15:12:47.720Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-30T15:00:01.000Z",
-    "reason": "No notable move or news item identified.",
-    "text": "🚨JUST IN: French PM Sébastien Lecornu warns France may temporarily BLOCK some digital services amid an “unprecedented” wave of AI-powered cyberattacks, per Bloomberg.\n\n“Artificial intelligence now enables attacks on an industrial scale,” Lecornu said on X.\n\nFrance’s tax office",
-    "url": "https://x.com/coinbureau/status/2138289006509220028"
-  },
-  {
-    "id": "x-1798643569523-wkzhwy",
-    "source": "x",
-    "ts": "2026-12-30T15:12:49.523Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-30T15:00:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Mark your calendars and join our 3rd Quantum Readiness AMA!\n\n🗓️ Jan 5 | 15:00 UTC\n📍 Binance Square &amp; X \n\nSet reminder →",
-    "url": "https://x.com/binance/status/2138289003975557270"
-  },
-  {
     "id": "x-1798644118457-39bkkt",
     "source": "x",
     "ts": "2026-12-30T15:21:58.457Z",
@@ -7511,6 +7485,41 @@
     "url": "https://x.com/BSCNews/status/2138930227074252836",
     "images": [
       "https://pbs.twimg.com/media/Ha3rRU0WoAABGD5.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798796494119-t21c4f",
+    "source": "x",
+    "ts": "2027-01-01T09:41:34.119Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2027-01-01T09:37:00.000Z",
+    "reason": "Notable regulatory action limiting crypto ATM transactions.",
+    "text": "🇺🇸 NOW IN EFFECT: North Carolina has capped crypto ATM deposits at $2,000 a day for new customers and limited fees to 12%.",
+    "url": "https://x.com/BSCNews/status/2138932492182716767",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798796496719-85t1bn",
+    "source": "x",
+    "ts": "2027-01-01T09:41:36.719Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-01T09:34:41.000Z",
+    "reason": "Hack involving $10.9 million from Relay Protocol on multiple chains.",
+    "text": "🚨 JUST IN: Cross-chain bridge Relay Protocol has HALTED on every chain after a suspected $10.9 million hack.\n\nOn-chain investigator ZachXBT says attackers drained the funds across Ethereum and other EVM chains, sending them to two flagged addresses.\n\nRelay says it's",
+    "url": "https://x.com/coinbureau/status/2138931911363863010",
+    "images": [
+      "https://pbs.twimg.com/media/Ha8C5SDWcAAOeTd.png",
+      "https://pbs.twimg.com/media/Ha8DLg9WEAAqNjH.png"
     ],
     "video": null
   }
