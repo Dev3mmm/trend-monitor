@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1798628711886-qczxz1",
-    "source": "x",
-    "ts": "2026-12-30T11:05:11.886Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-30T10:51:00.000Z",
-    "reason": "TAO exchanges are pausing transfers due to chain downtime.",
-    "text": "Exchanges Pause TAO Transfers as Bittensor Chain Stays Down\n\n229,000 $TAO left five Bittensor (@opentensor) wallets today, and the chain has made no new blocks since 06:22 UTC.\n\nTAO trading and staking are disabled on @coinbase. @Official_Upbit and @BithumbOfficial stopped",
-    "url": "https://x.com/BSCNews/status/2138226339605893344",
-    "images": [
-      "https://pbs.twimg.com/media/Hax447UW4AA5xDl.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798629101134-qah1tz",
-    "source": "x",
-    "ts": "2026-12-30T11:11:41.134Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-30T11:06:01.000Z",
-    "reason": "No notable move or specific event is reported.",
-    "text": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-    "url": "https://x.com/DecryptMedia/status/2138230120489840987"
-  },
-  {
     "id": "x-1798629103940-ye5t73",
     "source": "x",
     "ts": "2026-12-30T11:11:43.940Z",
@@ -7554,5 +7523,40 @@
     "reason": "The tweet is unrelated to cryptocurrencies or blockchain technology.",
     "text": "🚨🇫🇷 UPDATE: France has now shut its tax website and suspended driving-licence applications after cyberattacks, and the prime minister warns more state sites will go dark.",
     "url": "https://x.com/BSCNews/status/2138877899226648615"
+  },
+  {
+    "id": "x-1798783966520-tfj0eu",
+    "source": "x",
+    "ts": "2027-01-01T06:12:46.520Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 3,
+    "originTimestamp": "2027-01-01T06:10:00.000Z",
+    "reason": "Notable cyberattack event involving commercial banks",
+    "text": "🇰🇪JUST IN: Kenya suffered 21 commercial bank cyberattacks between October 1st and December 17th.",
+    "url": "https://x.com/BSCNews/status/2138880399711293544",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798783968937-njkuw9",
+    "source": "x",
+    "ts": "2027-01-01T06:12:48.937Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 3,
+    "originTimestamp": "2027-01-01T06:10:00.000Z",
+    "reason": "Price well outside the recent trading range for BTC.",
+    "text": "🚨LATEST: FCC approves Nvidia-backed Starcloud to operate up to 88,000 AI data center satellites in SPACE.\n\nStarcloud wants at least 72 Nvidia $NVDA GPUs on each full-size satellite. That's over 6.3 MILLION chips if the whole network gets built.\n\nIn November, SpaceX was cleared",
+    "url": "https://x.com/coinbureau/status/2138880399359054042",
+    "images": [
+      "https://pbs.twimg.com/media/Ha7Ry54bkAApKAh.png",
+      "https://pbs.twimg.com/media/Ha7RzbKbQAA1LQW.png"
+    ],
+    "video": null
   }
 ]
