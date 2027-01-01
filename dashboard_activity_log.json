@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798618407454-6qfb7w",
-    "source": "x",
-    "ts": "2026-12-30T08:13:27.454Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-30T08:11:47.000Z",
-    "reason": "Specific exploit involving a notable token.",
-    "text": "🚨🚨🚨EXPLOIT: Bittensor @opentensor has reportedly been hacked, the hacker dumping $TAO and $wTAO for $12.36M worth of $ETH.",
-    "url": "https://x.com/BSCNews/status/2138186271692308613",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798618410924-pswn7t",
-    "source": "x",
-    "ts": "2026-12-30T08:13:30.924Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Phyrex",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-30T08:11:39.000Z",
-    "reason": "No notable move in price, within recent range.",
-    "text": "虽然目前 Bitcoin 的价格并不是很好，但能明显看到持仓大于 10 枚 bitcoin:native 的高净值投资者，而小于 10 枚的小规模投资者这段时间都是在买入的状态。\n\n目前也许不是底部，但投资者的购买情绪还是不错的，当然就像是我昨天说过的，Bitcoin",
-    "url": "https://x.com/PhyrexNi/status/2138186239652020671"
-  },
-  {
     "id": "x-1798618414262-ljash8",
     "source": "x",
     "ts": "2026-12-30T08:13:34.262Z",
@@ -7557,5 +7528,34 @@
     "reason": "No crypto-related content or events.",
     "text": "🇺🇸🇮🇷 NOW: President Trump says no new strikes on Iran are imminent, \"but Iran is misbehaving.\"",
     "url": "https://x.com/Cointelegraph/status/2138823797050655214"
+  },
+  {
+    "id": "x-1798771412205-b8dthd",
+    "source": "x",
+    "ts": "2027-01-01T02:43:32.205Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 5,
+    "originTimestamp": "2027-01-01T02:38:00.000Z",
+    "reason": "Massive token burn from a significant stake triggers notable on-chain activity.",
+    "text": "🚨Whale unstakes 14.31 BILLION $LUNC and triggers massive token burn.\n\nHere's what we know:",
+    "url": "https://x.com/BSCNews/status/2138827047187468403",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798771417191-9kfa88",
+    "source": "x",
+    "ts": "2027-01-01T02:43:37.191Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 66,
+    "originTimestamp": "2027-01-01T01:36:45.000Z",
+    "reason": "No notable move or significant news in the tweet.",
+    "text": "Grok is back in the game.\n\nI got to play around with Grok 5 for the past 2 days and it's probably the best all-round model I have used so far and it's still improving rapidly.\n\nMade this Max Payne inspired shooter in Grok 5 in ThreeJS. \n\nMy early thoughts on Grok 5:\n- Grok 5 has",
+    "url": "https://x.com/elonmusk/status/2138826707423695221"
   }
 ]
