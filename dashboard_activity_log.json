@@ -1,47 +1,5 @@
 [
   {
-    "id": "x-1798664077128-nto7rq",
-    "source": "x",
-    "ts": "2026-12-30T20:54:37.128Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 90,
-    "originTimestamp": "2026-12-30T19:23:48.000Z",
-    "reason": "Noise: generic statement without content.",
-    "text": "Yeah",
-    "url": "https://x.com/elonmusk/status/2138377405211246993"
-  },
-  {
-    "id": "x-1798664081775-gykt69",
-    "source": "x",
-    "ts": "2026-12-30T20:54:41.775Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-30T20:51:00.000Z",
-    "reason": "Bearish news about ETF shutdown.",
-    "text": "🚨BEARISH: 21Shares will shut down its spot @Dogecoin ETF on January 28. It holds only $1.1M worth of $DOGE.",
-    "url": "https://x.com/BSCNews/status/2138377333929107871",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798664086836-dk61wo",
-    "source": "x",
-    "ts": "2026-12-30T20:54:46.836Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-30T20:42:54.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "On December 30, 2019, Elon Musk shared this animation of SpaceX’s first crewed mission to the International Space Station\n\nExactly 5 MONTHS later, SpaceX turned that animation into reality, launching NASA astronauts Bob Behnken and Doug Hurley aboard Crew Dragon\n\nAfter nearly 9",
-    "url": "https://x.com/elonmusk/status/2138377239934992497"
-  },
-  {
     "id": "x-1798664091676-5q8gwb",
     "source": "x",
     "ts": "2026-12-30T20:54:51.677Z",
@@ -7509,5 +7467,52 @@
     "reason": "No notable crypto-related event.",
     "text": "🚨🇩🇪 NOW: Germany's state pension system has switched off its websites and online services until January 4, a shutdown of more than 112 hours.",
     "url": "https://x.com/BSCNews/status/2139047751497257281"
+  },
+  {
+    "id": "x-1798824878091-uqbed1",
+    "source": "x",
+    "ts": "2027-01-01T17:34:38.091Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 1,
+    "originTimestamp": "2027-01-01T17:33:24.000Z",
+    "reason": "No notable security advisory or price move in the tweet provided.",
+    "text": "⚠️ Security Advisory | iPhone / iPad Users: Update Your System Immediately\n\nRecently, security researchers disclosed that attackers are exploiting an iOS vulnerability with a tool known as d0wnp0ur, affecting iOS / iPadOS versions 27.0 to 27.2.1. This issue is not related to any",
+    "url": "https://x.com/binance/status/2139052381476208850"
+  },
+  {
+    "id": "x-1798824882968-581h0f",
+    "source": "x",
+    "ts": "2027-01-01T17:34:42.968Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2027-01-01T17:30:00.000Z",
+    "reason": "Ripple's large XRP transfers are significant institutional activity in the crypto space.",
+    "text": "🚨 $XRP BREAKING: Ripple has just moved 1 BILLION XRP out of its escrow accounts in three transfers, four hours after outside wallets unlocked it.",
+    "url": "https://x.com/BSCNews/status/2139051526387851369",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798824888988-3deunj",
+    "source": "x",
+    "ts": "2027-01-01T17:34:48.988Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2027-01-01T17:23:00.000Z",
+    "reason": "Investors show interest with $118 million in NEAR Protocol ETF investment.",
+    "text": "🚨BULLISH: Investors Pour $118 MILLION into $NEAR ETF.\n\nSince launching in September, @Bitwise's @NEARProtocol has seen an incredible $117.65M in net inflows.\n\nIt now holds more than 1 in every 50 $NEAR tokens.",
+    "url": "https://x.com/BSCNews/status/2139049765065396441",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3r5gKWIAAuuOG.jpg"
+    ],
+    "video": null
   }
 ]
