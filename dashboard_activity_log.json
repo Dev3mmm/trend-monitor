@@ -1,58 +1,5 @@
 [
   {
-    "id": "x-1798624306355-udvk08",
-    "source": "x",
-    "ts": "2026-12-30T09:51:46.355Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-30T09:50:00.000Z",
-    "reason": "$ZRO token experiencing significant price movement with a week-over-week loss of more than 14%.",
-    "text": "MARKETS: @LayerZero_Core's $ZRO token leads market losses, down more than -14% on the week.",
-    "url": "https://x.com/BSCNews/status/2138210988008898596",
-    "images": [
-      "https://pbs.twimg.com/media/HaxhMSIXsAAVYaR.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798624928225-voruls",
-    "source": "x",
-    "ts": "2026-12-30T10:02:08.225Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-30T10:00:41.000Z",
-    "reason": "Regulatory update affecting EU crypto users.",
-    "text": "🇪🇺 ALERT: EU crypto users could face withdrawal restrictions if they fail to provide tax residency details as the Jan. 1 deadline approaches.\n\nHere’s what you need to know about DAC8. 👇",
-    "url": "https://x.com/Cointelegraph/status/2138213676402319383",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798624932121-9y9v9e",
-    "source": "x",
-    "ts": "2026-12-30T10:02:12.121Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-30T10:00:21.000Z",
-    "reason": "Coinbase confirms theft of $87.5 million from its own funds.",
-    "text": "🚨JUST IN: Coinbase reveals hackers stole an estimated $87.5 MILLION from it.\n\nIn its latest update on the Christmas Day hack, Coinbase said attackers exploited a BUG in how it processes Solana deposits.\n\nThe stolen money was the company's own, equal to about 1% of the $8.6B in",
-    "url": "https://x.com/coinbureau/status/2138213593233649745",
-    "images": [
-      "https://pbs.twimg.com/media/Hax0AaYbUAApQnD.jpg",
-      "https://pbs.twimg.com/media/Hax0KzubkAAkaPN.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798624935075-4m0we0",
     "source": "x",
     "ts": "2026-12-30T10:02:15.075Z",
@@ -7563,5 +7510,47 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "MONEY: @PiCoreTeam's $PI Ventures has announced only one investment in 2026 into @axisrobotics",
     "url": "https://x.com/BSCNews/status/2138846424901234790"
+  },
+  {
+    "id": "x-1798777066915-4s1zh8",
+    "source": "x",
+    "ts": "2027-01-01T04:17:46.915Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T04:15:00.000Z",
+    "reason": "Large scale token transfer on-chain indicates significant trading activity.",
+    "text": "🚨ONCHAIN: Whale sends 2.814 MILLION $LINK tokens to @krakenfx",
+    "url": "https://x.com/BSCNews/status/2138851458363638156",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798777070678-gcbmtu",
+    "source": "x",
+    "ts": "2027-01-01T04:17:50.678Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 12,
+    "originTimestamp": "2027-01-01T04:05:00.000Z",
+    "reason": "No notable crypto-specific event mentioned.",
+    "text": "🚨🇺🇸 HUGE: Five US states have now declared emergencies over cyberattacks in a single month, with Virginia the latest.",
+    "url": "https://x.com/BSCNews/status/2138848942007730675"
+  },
+  {
+    "id": "x-1798777075105-7cmeok",
+    "source": "x",
+    "ts": "2027-01-01T04:17:55.105Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 91,
+    "originTimestamp": "2027-01-01T02:46:44.000Z",
+    "reason": "No notable move or specific event.",
+    "text": "Best I can tell the “distilled from Claude” implication was very peculiarly timed. Makes far more sense that someone wanted or assumed that narrative made sense and ran with that story in light of increasingly clear rumors that grok would rock instead of accept the fact that",
+    "url": "https://x.com/elonmusk/status/2138848634955239790"
   }
 ]
