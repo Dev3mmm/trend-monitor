@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798665371881-rb801l",
-    "source": "x",
-    "ts": "2026-12-30T21:16:11.881Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-30T21:13:00.000Z",
-    "reason": "Notable security breach involving personal information.",
-    "text": "🇺🇸HACK: Kansas says that an AI agent breached its unemployment system and stole personal information.",
-    "url": "https://x.com/BSCNews/status/2138382870578364815",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798665375590-wyu75w",
     "source": "x",
     "ts": "2026-12-30T21:16:15.590Z",
@@ -7528,5 +7512,18 @@
       "https://pbs.twimg.com/media/Ha9w4KUbsAAMcIl.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798826558654-ah7q7v",
+    "source": "x",
+    "ts": "2027-01-01T18:02:38.654Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T18:00:29.000Z",
+    "reason": "No notable move in regulation; too vague.",
+    "text": "🇺🇸 REGULATION: Big AI just got a babysitter. New York now gives labs 72 hours to confess a critical safety incident.\n\nCalifornia gives them 15 days.",
+    "url": "https://x.com/Cointelegraph/status/2139059198990197046"
   }
 ]
