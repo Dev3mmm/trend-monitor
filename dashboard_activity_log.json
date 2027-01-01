@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1798646015160-mztefa",
-    "source": "x",
-    "ts": "2026-12-30T15:53:35.160Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-30T15:45:00.000Z",
-    "reason": "No notable move in Bitcoin's performance indicated.",
-    "text": "Bitcoin is on track for its FIRST back-to-back annual losses on record.\n\nUntil today, every red year was followed by a strong recovery:\n\n🔴 2014: −56%\n🟢 2015: +34%\n\n🔴 2018: −73.5%\n🟢 2019: +94.4%\n\n🔴 2022: −64.4%\n🟢 2023: +155%\n\n🔴 2025: −6.3%\n🔴 2026: −44% YTD\n\nBitcoin",
-    "url": "https://x.com/coinbureau/status/2138300328705442218"
-  },
-  {
-    "id": "x-1798646574459-5wcdet",
-    "source": "x",
-    "ts": "2026-12-30T16:02:54.459Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-30T16:01:14.000Z",
-    "reason": "Potential exploit vulnerability in Zcash pools.",
-    "text": "🔥 NEW: Zcash co-founder Eli Ben-Sasson says Zcash's older elliptic-curve privacy pools \"could break any minute,\" allowing infinite minting and pool draining.\n\nHis fix: migrate funds out, then shut the old pools down.\n\nIt comes a day after Zcash unveiled its quantum-resistant",
-    "url": "https://x.com/Cointelegraph/status/2138304414683205670",
-    "images": [
-      "https://pbs.twimg.com/media/HazIh6LXwAA0se3.png",
-      "https://pbs.twimg.com/media/HazIiGOXsAA6DKi.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798646578458-9acoja",
-    "source": "x",
-    "ts": "2026-12-30T16:02:58.458Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 14,
-    "originTimestamp": "2026-12-30T15:49:00.000Z",
-    "reason": "Notable on-chain governance proposal with token burn and participation.",
-    "text": "InterLink's First On-Chain Vote Passes With 99% Support\n\nThe approved proposal will burn 95% of the monthly fees collected by @BitFlipITL, a Bitcoin price prediction app on InterLink.\n\n@inter_link says 898M $ITLG took part in the vote.\n\nBitFlip has collected 19M ITLG and 7,373",
-    "url": "https://x.com/BSCNews/status/2138301334021451865",
-    "images": [
-      "https://pbs.twimg.com/media/Hay2TwgWoAAgdu0.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798646583021-bom8o8",
     "source": "x",
     "ts": "2026-12-30T16:03:03.021Z",
@@ -7517,6 +7467,56 @@
     "ageMin": 5,
     "originTimestamp": "2027-01-01T10:15:00.000Z",
     "reason": "The tweet describes a hypothetical scenario rather than a concrete, verifiable event.",
+    "text": "🚨ALERT: A researcher typed \"hi\" into ChatGPT, and the app sent his private code and login keys to OpenAI. Privacy settings were OFF.\n\nThe keys were fake ones he planted for the test, and they reached OpenAI's servers within seconds.\n\nThe desktop app sent up to 1MB of unfinished",
+    "url": "https://x.com/coinbureau/status/2138942055292240315",
+    "images": [
+      "https://pbs.twimg.com/media/Ha8ASuJWUAAX-WZ.png",
+      "https://pbs.twimg.com/media/Ha8ASHOX0AAsTEm.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798799476800-2xzpk7",
+    "source": "x",
+    "ts": "2027-01-01T10:31:16.800Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2027-01-01T10:23:00.000Z",
+    "reason": "Notable regulatory move affecting crypto industry.",
+    "text": "🇭🇰Hong Kong Exchanges to Start Sharing User Data with Tax Authorities.\n\nBeginning January 1, 2027, Hong Kong will begin forcing crypto platforms to share user transaction data with tax authorities.",
+    "url": "https://x.com/BSCNews/status/2138944068302377077",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3rVvxWwAAkvZ_.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798799479974-h956ni",
+    "source": "x",
+    "ts": "2027-01-01T10:31:19.974Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 16,
+    "originTimestamp": "2027-01-01T10:15:00.000Z",
+    "reason": "Not relevant to cryptocurrencies or financial markets.",
+    "text": "🚨🇰🇷 RECORD: South Korea's exports topped $1 TRILLION for the first time in 2026, up 68% from a year earlier.",
+    "url": "https://x.com/BSCNews/status/2138942055585808707"
+  },
+  {
+    "id": "x-1798799486226-l7p644",
+    "source": "x",
+    "ts": "2027-01-01T10:31:26.226Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 16,
+    "originTimestamp": "2027-01-01T10:15:00.000Z",
+    "reason": "The tweet describes a potential security vulnerability in a chatbot, which could be noteworthy in the context of crypto and data security.",
     "text": "🚨ALERT: A researcher typed \"hi\" into ChatGPT, and the app sent his private code and login keys to OpenAI. Privacy settings were OFF.\n\nThe keys were fake ones he planted for the test, and they reached OpenAI's servers within seconds.\n\nThe desktop app sent up to 1MB of unfinished",
     "url": "https://x.com/coinbureau/status/2138942055292240315",
     "images": [
