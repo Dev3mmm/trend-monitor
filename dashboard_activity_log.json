@@ -1,50 +1,5 @@
 [
   {
-    "id": "x-1798646583021-bom8o8",
-    "source": "x",
-    "ts": "2026-12-30T16:03:03.021Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 18,
-    "originTimestamp": "2026-12-30T15:45:00.000Z",
-    "reason": "No notable financial data or event is presented in the tweet.",
-    "text": "Bitcoin is on track for its FIRST back-to-back annual losses on record.\n\nUntil today, every red year was followed by a strong recovery:\n\n🔴 2014: −56%\n🟢 2015: +34%\n\n🔴 2018: −73.5%\n🟢 2019: +94.4%\n\n🔴 2022: −64.4%\n🟢 2023: +155%\n\n🔴 2025: −6.3%\n🔴 2026: −44% YTD\n\nBitcoin",
-    "url": "https://x.com/coinbureau/status/2138300328705442218"
-  },
-  {
-    "id": "x-1798647126571-h8c9sv",
-    "source": "x",
-    "ts": "2026-12-30T16:12:06.571Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-30T16:05:00.000Z",
-    "reason": "Exploit alert for crypto wallet security",
-    "text": "🚨WARNING: @kaspersky found a fake VPN app for Android that can steal the private keys of crypto wallets",
-    "url": "https://x.com/BSCNews/status/2138305360737841351",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798647733296-rbt6l1",
-    "source": "x",
-    "ts": "2026-12-30T16:22:13.296Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-30T16:20:00.000Z",
-    "reason": "Specific data point on XRP Ledger usage.",
-    "text": "🚨️DATA: The @XRP Ledger burned 76% less $XRP in 2026 than in 2025",
-    "url": "https://x.com/BSCNews/status/2138309135062147188",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798647738574-r9uoo4",
     "source": "x",
     "ts": "2026-12-30T16:22:18.574Z",
@@ -7522,6 +7477,61 @@
     "images": [
       "https://pbs.twimg.com/media/Ha8ASuJWUAAX-WZ.png",
       "https://pbs.twimg.com/media/Ha8ASHOX0AAsTEm.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798646574459-5wcdet",
+    "source": "x",
+    "ts": "2026-12-30T16:02:54.459Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 1,
+    "originTimestamp": "2026-12-30T16:01:14.000Z",
+    "reason": "Potential exploit vulnerability in Zcash pools.",
+    "text": "🔥 NEW: Zcash co-founder Eli Ben-Sasson says Zcash's older elliptic-curve privacy pools \"could break any minute,\" allowing infinite minting and pool draining.\n\nHis fix: migrate funds out, then shut the old pools down.\n\nIt comes a day after Zcash unveiled its quantum-resistant",
+    "url": "https://x.com/Cointelegraph/status/2138304414683205670",
+    "images": [
+      "https://pbs.twimg.com/media/HazIh6LXwAA0se3.png",
+      "https://pbs.twimg.com/media/HazIiGOXsAA6DKi.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798646578458-9acoja",
+    "source": "x",
+    "ts": "2026-12-30T16:02:58.458Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "BSCN",
+    "ageMin": 14,
+    "originTimestamp": "2026-12-30T15:49:00.000Z",
+    "reason": "Notable on-chain governance proposal with token burn and participation.",
+    "text": "InterLink's First On-Chain Vote Passes With 99% Support\n\nThe approved proposal will burn 95% of the monthly fees collected by @BitFlipITL, a Bitcoin price prediction app on InterLink.\n\n@inter_link says 898M $ITLG took part in the vote.\n\nBitFlip has collected 19M ITLG and 7,373",
+    "url": "https://x.com/BSCNews/status/2138301334021451865",
+    "images": [
+      "https://pbs.twimg.com/media/Hay2TwgWoAAgdu0.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798799672041-t6jzca",
+    "source": "x",
+    "ts": "2027-01-01T10:34:32.041Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 11,
+    "originTimestamp": "2027-01-01T10:23:00.000Z",
+    "reason": "Notable regulatory change affecting crypto industry.",
+    "text": "🇭🇰Hong Kong Exchanges to Start Sharing User Data with Tax Authorities.\n\nBeginning January 1, 2027, Hong Kong will begin forcing crypto platforms to share user transaction data with tax authorities.",
+    "url": "https://x.com/BSCNews/status/2138944068302377077",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3rVvxWwAAkvZ_.jpg"
     ],
     "video": null
   }
