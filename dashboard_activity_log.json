@@ -1,55 +1,5 @@
 [
   {
-    "id": "x-1798410717924-1zaoxr",
-    "source": "x",
-    "ts": "2026-12-27T22:31:57.924Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-27T22:26:00.000Z",
-    "reason": "JP Morgan's increased stake in MicroStrategy suggests potential bullishness towards Bitcoin.",
-    "text": "HUGE: JP Morgan Doubles Down on its Position in Michael Saylor's Strategy.\n\nBanking giant JP Morgan now 848,932 shares in Michael @Saylor's @Strategy $MSTR. \n\nIt has increased its holdings in 2026 by more than +50%.\n\nIs Wall Street quietly bullish on $BTC ...?",
-    "url": "https://x.com/BSCNews/status/2137314077982769561",
-    "images": [
-      "https://pbs.twimg.com/media/HaibGT4WsAA-jN8.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798617003521-wg74eu",
-    "source": "x",
-    "ts": "2026-12-30T07:50:03.521Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-30T07:40:00.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "Want Quickfire Updates on Crypto's Most Promising L1s...?\n\nJoin BSCN Insider:  \n\nWhether its @Injective and @Zcash' latest technical upgrades, or RWA and stablecoin growth from @StellarOrg and @Ripple $XRP, BSCN Insider has you covered.",
-    "url": "https://x.com/BSCNews/status/2138178272894886156"
-  },
-  {
-    "id": "x-1798617008734-9ugn9e",
-    "source": "x",
-    "ts": "2026-12-30T07:50:08.734Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "PeckShieldAlert",
-    "ageMin": 13,
-    "originTimestamp": "2026-12-30T07:36:25.000Z",
-    "reason": "Exploit involving stolen TAO tokens swapped for ETH.",
-    "text": "#PeckShieldAlert A wallet 0xBace...c913A has made unauthorized mints of 139,204 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 on #Ethereum, 9,517 $TAO on #Base, and 9,344 $TAO on #Robinhood. These $TAO have been swapped for 7.872K $ETH ($12.34M), held at 0x0Cbd...2fa0b and",
-    "url": "https://x.com/PeckShieldAlert/status/2138177371224301599",
-    "images": [
-      "https://pbs.twimg.com/media/HaxU81obgAAYf4q.jpg",
-      "https://pbs.twimg.com/media/HaxU-ewawAAeVLR.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798617701319-msniyz",
     "source": "x",
     "ts": "2026-12-30T08:01:41.319Z",
@@ -7563,5 +7513,52 @@
     "reason": "No notable crypto-related news.",
     "text": "🚨🇺🇸🇮🇷 BREAKING: President Trump says \"there is nothing imminent on Iran, but they are misbehaving.\"",
     "url": "https://x.com/BSCNews/status/2138818743140774124"
+  },
+  {
+    "id": "x-1798770128533-dmr1kt",
+    "source": "x",
+    "ts": "2027-01-01T02:22:08.533Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "PeckShieldAlert",
+    "ageMin": 5,
+    "originTimestamp": "2027-01-01T02:16:37.000Z",
+    "reason": "No notable or specific event or data point for crypto news.",
+    "text": "#PeckShieldAlert In December 2026, the crypto industry experienced 86 major hacks, resulting in total losses of $206.1M, a ~25% month-over-month decrease from November’s $274.9M.\n\nThe #Coinbase corporate incident (~$80M) now ranks #9 among the largest crypto hacks of 2026,",
+    "url": "https://x.com/PeckShieldAlert/status/2138821668584005720"
+  },
+  {
+    "id": "x-1798770133244-pwzwj7",
+    "source": "x",
+    "ts": "2027-01-01T02:22:13.244Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2027-01-01T02:16:00.000Z",
+    "reason": "Notable regulatory move affecting stablecoin issuers.",
+    "text": "🇺🇸LATEST: The finalised GENIUS Act rulebook, forces a two-business-day redemption window on stablecoin issuers.",
+    "url": "https://x.com/BSCNews/status/2138821510827508219",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798770138152-l5c8qf",
+    "source": "x",
+    "ts": "2027-01-01T02:22:18.153Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Cointelegraph",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-01T02:15:07.000Z",
+    "reason": "China's move towards post-quantum cryptography could impact crypto security.",
+    "text": "🇨🇳 JUST IN: China speeds up its shift to post-quantum cryptography as fears grow that AI could break current encryption, per FT.",
+    "url": "https://x.com/Cointelegraph/status/2138821290584580412",
+    "images": [
+      "https://pbs.twimg.com/media/Ha6eoQbWwAApn8n.png"
+    ],
+    "video": null
   }
 ]
