@@ -1,52 +1,5 @@
 [
   {
-    "id": "x-1798683728171-ri4k1u",
-    "source": "x",
-    "ts": "2026-12-31T02:22:08.171Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-31T02:18:12.000Z",
-    "reason": "The tweet is a news headline but lacks a concrete price or event to verify.",
-    "text": "🚨🇺🇸🇮🇷 BREAKING: Trump is seriously weighing a new round of major military strikes on Iran, the New York Times reports.",
-    "url": "https://x.com/BSCNews/status/2138459679470592098"
-  },
-  {
-    "id": "x-1798684332928-cf8ysi",
-    "source": "x",
-    "ts": "2026-12-31T02:32:12.928Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 9,
-    "originTimestamp": "2026-12-31T02:23:00.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Litecoin Just Saw its Most Active Day of 2026.\n\nPer the @LTCFoundation, the @Litecoin network recorded a staggering 493,000 active addresses on December 28.\n\nThe single busiest day $LTC has had this year.\n\nThe reason behind the surge is not clear, but The Foundation suggests",
-    "url": "https://x.com/BSCNews/status/2138460884737397023",
-    "images": [
-      "https://pbs.twimg.com/media/HayTMlGXYAAFYfP.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798684918450-b7c4m4",
-    "source": "x",
-    "ts": "2026-12-31T02:41:58.450Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-31T02:34:00.000Z",
-    "reason": "Price is well outside the recent trading range, a genuine breakout even though the tweet doesn't say so explicitly.",
-    "text": "🚨 JUST IN: Bitcoin touched $51,500 tonight, up more than 5% in a day.",
-    "url": "https://x.com/BSCNews/status/2138463653103906938",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798685543477-h2gm9h",
     "source": "x",
     "ts": "2026-12-31T02:52:23.477Z",
@@ -7453,5 +7406,44 @@
     "reason": "No notable crypto-related content.",
     "text": "🚨🇮🇱🇮🇷 BREAKING: Israel tried to assassinate Iran's Supreme Leader Mojtaba Khamenei in a strike on Mashhad, Axios reports, citing sources. His fate is not confirmed.",
     "url": "https://x.com/BSCNews/status/2139140110167814493"
+  },
+  {
+    "id": "x-1798846909718-cpwt57",
+    "source": "x",
+    "ts": "2027-01-01T23:41:49.718Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Wu Blockchain",
+    "ageMin": 3,
+    "originTimestamp": "2027-01-01T23:39:01.000Z",
+    "reason": "Noise: generic news without crypto-specific content.",
+    "text": "Just In: Trump Confirms New US Strikes on Iran, Israel Joins Operation\n\nAccording to Bloomberg, US President Donald Trump confirmed that the US launched missile and drone strikes against multiple targets in Iran, while Israel said it also participated. Trump warned that Iranian",
+    "url": "https://x.com/WuBlockchain/status/2139144392569221453"
+  },
+  {
+    "id": "x-1798846911830-85llsg",
+    "source": "x",
+    "ts": "2027-01-01T23:41:51.830Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 47,
+    "originTimestamp": "2027-01-01T22:54:10.000Z",
+    "reason": "Noise - No crypto-related content.",
+    "text": "🇮🇷🇮🇱 BREAKING: Iran has launched MISSILES at Israel, about an hour after Israel tried to ASSASSINATE its Supreme Leader, Mojtaba Khamenei, per Axios.\n\nIt's not yet known if Khamenei was hit.\n\nIsrael's military says its defenses are working to intercept the missiles, and people",
+    "url": "https://x.com/coinbureau/status/2139143745526530363"
+  },
+  {
+    "id": "x-1798846913641-l4d6fv",
+    "source": "x",
+    "ts": "2027-01-01T23:41:53.641Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2027-01-01T23:36:00.000Z",
+    "reason": "The tweet is unrelated to crypto and discusses geopolitical events.",
+    "text": "🚨🇮🇷🇮🇱 BREAKING: Iran has launched missiles at Israel, the Israeli military confirms. Sirens are sounding and air defenses are firing.",
+    "url": "https://x.com/BSCNews/status/2139143633479860688"
   }
 ]
