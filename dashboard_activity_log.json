@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1798665768876-f3k3te",
-    "source": "x",
-    "ts": "2026-12-30T21:22:48.876Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 114,
-    "originTimestamp": "2026-12-30T19:28:26.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data.\n\nUtterly immaterial.\n\nAnd quite far from actually having “copied” Anthropic.",
-    "url": "https://x.com/elonmusk/status/2138383700958064700"
-  },
-  {
-    "id": "x-1798666317183-aa9t6n",
-    "source": "x",
-    "ts": "2026-12-30T21:31:57.183Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Bitcoin Magazine",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-30T21:29:52.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "JUST IN: Bitcoin developers publish 3 new BIPs to upgrade Bitcoin's cryptography 👀\n\nThey \"strongly\" recommend every wallet switch to stronger signatures to protect coins from future attacks.",
-    "url": "https://x.com/BitcoinMagazine/status/2138387114303893780",
-    "images": [
-      "https://pbs.twimg.com/media/Ha0Tv0iWYAAA1Js.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798666324036-d88a87",
     "source": "x",
     "ts": "2026-12-30T21:32:04.036Z",
@@ -7529,5 +7498,36 @@
     "url": "https://x.com/BSCNews/status/2139060335013208260",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798665765460-lywc0b",
+    "source": "x",
+    "ts": "2026-12-30T21:22:45.460Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 4,
+    "originTimestamp": "2026-12-30T21:18:16.000Z",
+    "reason": "Bitcoin cryptographic upgrade proposal adding new signature option narrows differences with another project.",
+    "text": "Bitcoin’s Waystone Upgrade Proposal Adds Standalone secp256k1 Option, Narrowing Differences With Hashstone\n\nBitcoin developer Matt Corallo said Waystone, a proposed Bitcoin cryptographic upgrade, will allow standalone secp256k1 signatures in its new output type to build broader",
+    "url": "https://x.com/WuBlockchain/status/2138384197937156533",
+    "images": [
+      "https://pbs.twimg.com/media/Ha0RFonacAALmVq.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798827849737-1blhy9",
+    "source": "x",
+    "ts": "2027-01-01T18:24:09.737Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T18:22:10.000Z",
+    "reason": "No notable move or specific event is described.",
+    "text": "How the world’s 10 LARGEST companies performed in 2026\n\n🟢 Best performer: Apple $AAPL +24.1%\n🔴 Worst performer: Nvidia $NVDA −27.7%\n\nS&amp;P 500: +6.1%\n\nApple delivered nearly 4x the S&amp;P 500’s return, outperforming Nvidia by 51.8% points.\n\nSpaceX $SPCX and Anthropic $ANT went",
+    "url": "https://x.com/coinbureau/status/2139064655465304286"
   }
 ]
