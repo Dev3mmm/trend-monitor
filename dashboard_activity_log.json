@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798450952674-90ys3c",
-    "source": "x",
-    "ts": "2026-12-28T09:42:32.674Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-28T09:32:00.000Z",
-    "reason": "Notable action by an Ethereum stakeholder indicating potential price movement.",
-    "text": "🚨BEARISH: Whale unstakes @Ethereum after three years and sends 15,300 $ETH to @krakenfx.",
-    "url": "https://x.com/BSCNews/status/2137481682840170861",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798642479397-1tbxgn",
     "source": "x",
     "ts": "2026-12-30T14:54:39.397Z",
@@ -7520,5 +7504,23 @@
     "reason": "No notable move or specific event is described.",
     "text": "🇯🇵HACKED: Japan's banking system has not been immune to the recent pandemic of cyberattacks.\n\nCatch up now:",
     "url": "https://x.com/BSCNews/status/2138915379204202637"
+  },
+  {
+    "id": "x-1798792924889-c9tl3o",
+    "source": "x",
+    "ts": "2027-01-01T08:42:04.889Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T08:40:00.000Z",
+    "reason": "Newsworthy institutional and user adoption milestone for Stellar's stablecoin network.",
+    "text": "580,000 Wallets Hold Stablecoins on Stellar.\n\n@StellarOrg's stablecoin holder address count is up +10.13%, surging past the 580K mark.\n\nAt the same time, its stablecoin supply has grown +17.57%, making Stellar the world's 16th largest stablecoin network.",
+    "url": "https://x.com/BSCNews/status/2138918147566485559",
+    "images": [
+      "https://pbs.twimg.com/media/Ha3rMjXW4AAQhPq.jpg"
+    ],
+    "video": null
   }
 ]
