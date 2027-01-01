@@ -1,63 +1,5 @@
 [
   {
-    "id": "x-1798657931270-0obfv2",
-    "source": "x",
-    "ts": "2026-12-30T19:12:11.270Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-30T19:10:00.000Z",
-    "reason": "Notable loss of stablecoins by a major DeFi protocol network.",
-    "text": "DATA: @arbitrum $ARB has lost -$226.6 MILLION worth of stablecoins in the past week, but remains 7th largest stablecoin network.",
-    "url": "https://x.com/BSCNews/status/2138351916488757437",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798658560557-olf3f4",
-    "source": "x",
-    "ts": "2026-12-30T19:22:40.557Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 115,
-    "originTimestamp": "2026-12-30T17:27:10.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "Great companies build products that compress time and expand human possibility.\n\nGoogle: Immediate intelligence\nTesla: Immediate transport\nAmazon: Immediate commerce\nStrategy: Immediate income",
-    "url": "https://x.com/saylor/status/2138354599731843572"
-  },
-  {
-    "id": "x-1798658565893-xr1ia1",
-    "source": "x",
-    "ts": "2026-12-30T19:22:45.893Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 10,
-    "originTimestamp": "2026-12-30T19:11:58.000Z",
-    "reason": "Feds expect more rate hikes, impacting crypto market.",
-    "text": "🚨 FED MINUTES: Almost all Fed officials expect MORE rate hikes.\n\nThe December minutes say \"almost all participants\" judged further increases in the federal funds rate would likely be appropriate.\n\nThe Fed raised rates to 4-4.25% on Dec 9.",
-    "url": "https://x.com/BSCNews/status/2138352413392384223",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798659136184-03yhuu",
-    "source": "x",
-    "ts": "2026-12-30T19:32:16.184Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-30T19:30:41.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "🚨 INTERESTING: Bitcoin spent most of 2026 in a bear market. Wall Street kept building.\n\nHere are three ways crypto could deepen its ties with Wall Street in 2027. 👇",
-    "url": "https://x.com/Cointelegraph/status/2138357121955598480"
-  },
-  {
     "id": "x-1798659143023-jxka9s",
     "source": "x",
     "ts": "2026-12-30T19:32:23.023Z",
@@ -7516,5 +7458,66 @@
       "https://pbs.twimg.com/media/Ha3rwhPXwAAFtV3.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798818762409-xnn59q",
+    "source": "x",
+    "ts": "2027-01-01T15:52:42.409Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2027-01-01T15:48:00.000Z",
+    "reason": "Potential security breach involving Ripple's XRP escrow.",
+    "text": "🚨 $XRP: Ripple's 1 BILLION XRP escrow was not released by Ripple's usual accounts. Two wallets with no known link to Ripple triggered it, and one of them holds just 9 XRP.",
+    "url": "https://x.com/BSCNews/status/2139025857389953108",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798818765010-fzvwsw",
+    "source": "x",
+    "ts": "2027-01-01T15:52:45.010Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 62,
+    "originTimestamp": "2027-01-01T14:50:40.000Z",
+    "reason": "Vague opinion with no factual claim",
+    "text": "I think all things considered, Grok 5 is my favorite model right now",
+    "url": "https://x.com/elonmusk/status/2139025824615739808"
+  },
+  {
+    "id": "x-1798818768799-bwus86",
+    "source": "x",
+    "ts": "2027-01-01T15:52:48.799Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-01T15:45:00.000Z",
+    "reason": "Privacy audit highlights potential data leak.",
+    "text": "🚨JUST IN: Anthropic ($ANT) launches a PRIVACY AUDIT after accidentally sharing Claude user data with a third party, per Reuters.\n\nThe AI giant disclosed that chat, project and artifact titles were shared with fraud prevention firm Sift.\n\nSome users’ mobile location data may also",
+    "url": "https://x.com/coinbureau/status/2139025102838931731",
+    "images": [
+      "https://pbs.twimg.com/media/Ha9Sy8mbYAIAh6I.png",
+      "https://pbs.twimg.com/media/Ha9S4uyaQAEfcSw.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798818772219-7r3dkn",
+    "source": "x",
+    "ts": "2027-01-01T15:52:52.219Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 18,
+    "originTimestamp": "2027-01-01T15:34:15.000Z",
+    "reason": "No notable crypto-related news or move mentioned.",
+    "text": "The Tesla Model Y was the #1 bestselling car across all powertrains in France in December 2026.\n\nTesla just had its best month and best year ever in France, setting new sales records for both December and the full year of 2026. Tesla’s new-car registrations in France rose 608% in",
+    "url": "https://x.com/elonmusk/status/2139024243589517753"
   }
 ]
