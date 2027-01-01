@@ -1,42 +1,5 @@
 [
   {
-    "id": "x-1798610639463-5q0ki5",
-    "source": "x",
-    "ts": "2026-12-30T06:03:59.463Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Wu Blockchain",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-30T05:58:01.000Z",
-    "reason": "Significant blockchain historical discovery and impact on Bitcoin's founding.",
-    "text": "Conor Grogan Open-Sources Satoshi’s Bitcoin Ledger, Linking 1.117M BTC, Over 20,000 More Than Public Estimates\n\nCoinbase Senior Director Conor Grogan has open-sourced satoshi-bitcoin-ledger, a mining forensics-based ledger linking 1,116,702.49 BTC (~$53.6B) to Satoshi, over",
-    "url": "https://x.com/WuBlockchain/status/2138152607067853113",
-    "images": [
-      "https://pbs.twimg.com/media/Haw-bMea0AABJju.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798610643896-qe36s5",
-    "source": "x",
-    "ts": "2026-12-30T06:04:03.896Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Cointelegraph",
-    "ageMin": 20,
-    "originTimestamp": "2026-12-30T05:43:28.000Z",
-    "reason": "Notable competition regulatory action on a major cryptocurrency exchange.",
-    "text": "🇰🇷 LATEST: South Korea's antitrust regulator blocks Naver's $11.4B takeover of Upbit operator Dunamu over competition concerns.",
-    "url": "https://x.com/Cointelegraph/status/2138148945117274245",
-    "images": [
-      "https://pbs.twimg.com/media/Haw7IbqX0AAbsJR.png",
-      "https://pbs.twimg.com/media/Haw7InNXoAE7Hkk.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798611116429-kpjjza",
     "source": "x",
     "ts": "2026-12-30T06:11:56.429Z",
@@ -7585,5 +7548,31 @@
     "url": "https://x.com/BSCNews/status/2138785272053817579",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798762327747-nx5kzz",
+    "source": "x",
+    "ts": "2027-01-01T00:12:07.748Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 29,
+    "originTimestamp": "2026-12-31T23:42:23.000Z",
+    "reason": "No notable crypto-related news or use of crypto mentioned.",
+    "text": "The crazy thing is that Grok 5 is actually *smaller* than 4.7",
+    "url": "https://x.com/elonmusk/status/2138789744888664353"
+  },
+  {
+    "id": "x-1798762331865-ahcdu9",
+    "source": "x",
+    "ts": "2027-01-01T00:12:11.865Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-01T00:09:28.000Z",
+    "reason": "Not related to cryptocurrency or blockchain technology.",
+    "text": "🚨🇮🇷 BREAKING: Explosions have been reported in Bandar Abbas and on Qeshm Island in southern Iran, near the Strait of Hormuz",
+    "url": "https://x.com/BSCNews/status/2138789669643120933"
   }
 ]
