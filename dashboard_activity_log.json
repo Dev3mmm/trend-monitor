@@ -1,37 +1,5 @@
 [
   {
-    "id": "x-1798616332825-9pnbwr",
-    "source": "x",
-    "ts": "2026-12-30T07:38:52.825Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "PeckShieldAlert",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-30T07:36:25.000Z",
-    "reason": "Exploit of a TAO token on Ethereum.",
-    "text": "#PeckShieldAlert A wallet 0xBace...c913A has made unauthorized mints of 139,204 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 on #Ethereum, 9,517 $TAO on #Base, and 9,344 $TAO on #Robinhood. These $TAO have been swapped for 7.872K $ETH ($12.34M), held at 0x0Cbd...2fa0b and",
-    "url": "https://x.com/PeckShieldAlert/status/2138177371224301599",
-    "images": [
-      "https://pbs.twimg.com/media/HaxU81obgAAYf4q.jpg",
-      "https://pbs.twimg.com/media/HaxU-ewawAAeVLR.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798616334689-2rhh9o",
-    "source": "x",
-    "ts": "2026-12-30T07:38:54.690Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "BSCN",
-    "ageMin": 19,
-    "originTimestamp": "2026-12-30T07:20:00.000Z",
-    "reason": "No notable move, price is within its recent range.",
-    "text": "The Current State of $KAS Mining: 2026 Edition\n\nRead now:",
-    "url": "https://x.com/BSCNews/status/2138173239079961047"
-  },
-  {
     "id": "x-1798410717924-1zaoxr",
     "source": "x",
     "ts": "2026-12-27T22:31:57.924Z",
@@ -7563,5 +7531,37 @@
     "reason": "No notable move or specific event mentioned.",
     "text": "🚨 TODAY: Elon Musk says: \"Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so.\"",
     "url": "https://x.com/Cointelegraph/status/2138817532828029366"
+  },
+  {
+    "id": "x-1798769629816-f41d4q",
+    "source": "x",
+    "ts": "2027-01-01T02:13:49.816Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Wu Blockchain",
+    "ageMin": 3,
+    "originTimestamp": "2027-01-01T02:10:03.000Z",
+    "reason": "The tweet is vague and doesn't provide enough specific details to verify or consider newsworthy.",
+    "text": "Justin Sun Recalls Missing Anthropic Investment: Could Have Owned Approximately 13% Stake by Acquiring FTX’s Shares\n\nTRON founder Justin Sun said that shortly before FTX collapsed in November 2022, he participated in due diligence for the acquisition of FTX and came across a $500",
+    "url": "https://x.com/WuBlockchain/status/2138820015449399651",
+    "images": [
+      "https://pbs.twimg.com/media/Ha6dVNwa4AAE6Wj.png",
+      "https://pbs.twimg.com/media/Ha6dWTtbEAAx1Tv.png"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798769633537-haz16c",
+    "source": "x",
+    "ts": "2027-01-01T02:13:53.537Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 8,
+    "originTimestamp": "2027-01-01T02:05:00.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "🚨🇺🇸🇮🇷 BREAKING: President Trump says \"there is nothing imminent on Iran, but they are misbehaving.\"",
+    "url": "https://x.com/BSCNews/status/2138818743140774124"
   }
 ]
