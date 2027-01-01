@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798629103940-ye5t73",
-    "source": "x",
-    "ts": "2026-12-30T11:11:43.940Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-30T11:05:00.000Z",
-    "reason": "Crypto related news, requires verification.",
-    "text": "🚨️GOOGLE HACK: The FBI is helping investigate the theft of Gemini AI code",
-    "url": "https://x.com/BSCNews/status/2138229863870046488",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798629705999-05tmu8",
     "source": "x",
     "ts": "2026-12-30T11:21:45.999Z",
@@ -7558,5 +7542,18 @@
       "https://pbs.twimg.com/media/Ha7RzbKbQAA1LQW.png"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798785097471-4bvfoi",
+    "source": "x",
+    "ts": "2027-01-01T06:31:37.471Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 9,
+    "originTimestamp": "2027-01-01T06:22:00.000Z",
+    "reason": "No notable move in crypto-related activity.",
+    "text": "🚨🇮🇹 UPDATE: Italy's government counted 101 successful cyberattacks in six days over Christmas, against just 6 a year earlier.",
+    "url": "https://x.com/BSCNews/status/2138883418721247371"
   }
 ]
