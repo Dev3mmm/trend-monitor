@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1798719724616-5dn2e3",
-    "source": "x",
-    "ts": "2026-12-31T12:22:04.616Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Decrypt",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-31T12:21:00.000Z",
-    "reason": "Crypto com incident may have exposed customer transaction data.",
-    "text": "Crypto com Says Third-Party ScyllaDB Security Incident May Have Exposed Exchange Customers' Transaction Data.\n\nCrypto com said it has contacted all potentially affected customers and that customer funds are safe and were never at risk.",
-    "url": "https://x.com/DecryptMedia/status/2138611376482304494",
-    "images": [
-      "https://pbs.twimg.com/media/Ha3EU6EXQAAmwih.png",
-      "https://pbs.twimg.com/media/Ha3EWdwXoAAPVLM.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798719728619-t9kcri",
     "source": "x",
     "ts": "2026-12-31T12:22:08.619Z",
@@ -7351,6 +7332,22 @@
     "reason": "Notable regulatory/market event with real-world impact on crypto exchanges.",
     "text": "🚨🇰🇷 JUST IN: Six of South Korea's 11 coin-only crypto exchanges recorded ZERO trading volume on December 31, Yonhap reports. One exchange's site has been down since December 24.",
     "url": "https://x.com/BSCNews/status/2139263422944661545",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798876328327-3kj6ia",
+    "source": "x",
+    "ts": "2027-01-02T07:52:08.327Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-02T07:50:00.000Z",
+    "reason": "Potential security breach impacting customer card numbers.",
+    "text": "🚨🇰🇷 BANK ALERT: South Korea's K bank and Shinhan Card say customer card numbers leaked after a hack of a payment processor. K bank is telling customers to suspend their cards.",
+    "url": "https://x.com/BSCNews/status/2139267952511992016",
     "images": [],
     "video": null
   }
