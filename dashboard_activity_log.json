@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798729407548-xl0q6o",
-    "source": "x",
-    "ts": "2026-12-31T15:03:27.548Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Bitcoin Magazine",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-31T14:55:11.000Z",
-    "reason": "No notable move or specific event mentioned.",
-    "text": "\"Raise your hand if you were hacked in 2026\"",
-    "url": "https://x.com/BitcoinMagazine/status/2138650179712492000"
-  },
-  {
-    "id": "x-1798729987896-w7lmn4",
-    "source": "x",
-    "ts": "2026-12-31T15:13:07.896Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Michael Saylor",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-31T15:07:25.000Z",
-    "reason": "Generic hype without a clear price or move.",
-    "text": "What if every day were payday? $STRC",
-    "url": "https://x.com/saylor/status/2138653257073336432"
-  },
-  {
     "id": "x-1798729992228-nni7e0",
     "source": "x",
     "ts": "2026-12-31T15:13:12.228Z",
@@ -7329,5 +7303,36 @@
     "url": "https://x.com/BSCNews/status/2139330878933270947",
     "images": [],
     "video": null
+  },
+  {
+    "id": "x-1798892550502-3pythw",
+    "source": "x",
+    "ts": "2027-01-02T12:22:30.502Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-02T12:20:00.000Z",
+    "reason": "Notable institutional investment in Dogecoin ETF.",
+    "text": "Grayscale's Spot $DOGE ETF Just Woke Up!\n\n@Grayscale's @Dogecoin ETF has recorded its first net inflow since October, absorbing +$106.90K on December 30.\n\nDogecoin ETFs have not performed well to-date, and 21Shares has announced it will shut down its own $DOGE ETF in January.",
+    "url": "https://x.com/BSCNews/status/2139335900710470020",
+    "images": [
+      "https://pbs.twimg.com/media/HbBFGdJXAAApix3.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798892556753-wjjk9v",
+    "source": "x",
+    "ts": "2027-01-02T12:22:36.753Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 67,
+    "originTimestamp": "2027-01-02T11:15:05.000Z",
+    "reason": "The tweet is discussing a model and its capabilities in 3D stuff, not a crypto-related event.",
+    "text": "Holy mother of God. You guys are not ready for Grok 5.\nI can tell you right now, this model is something else. Just 40-50 minutes of testing, and I'm already completely blown away.\nBy far the best model for 3D stuff.\n\nElon and team wasn't joking..",
+    "url": "https://x.com/elonmusk/status/2139334493068836881"
   }
 ]
