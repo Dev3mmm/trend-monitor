@@ -1,49 +1,5 @@
 [
   {
-    "id": "x-1798711327089-mlxgk8",
-    "source": "x",
-    "ts": "2026-12-31T10:02:07.089Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-31T10:00:43.000Z",
-    "reason": "Noise: Generic hype with no real content.",
-    "text": "365 days of being chronically online.",
-    "url": "https://x.com/binance/status/2138576074170593460"
-  },
-  {
-    "id": "x-1798711331739-voi24h",
-    "source": "x",
-    "ts": "2026-12-31T10:02:11.739Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 1,
-    "originTimestamp": "2026-12-31T10:00:29.000Z",
-    "reason": "Security incident exposing customer transaction data.",
-    "text": "🚨 ALERT:  discloses a security incident at third-party provider ScyllaDB that may have exposed exchange customers’ transaction data.\n\nCustomer funds were never at risk, according to the exchange.",
-    "url": "https://x.com/Cointelegraph/status/2138576017287479798",
-    "images": [
-      "https://pbs.twimg.com/media/Ha2_jdRWcAA0Dh5.png"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798711337491-h2teqm",
-    "source": "x",
-    "ts": "2026-12-31T10:02:17.491Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-31T10:00:04.000Z",
-    "reason": "No notable move, likely a data leak or security issue news thread without a clear newsworthy element.",
-    "text": "🚨 SHOCKING: A third-party tracker uncovered in Claude Desktop logged chat titles.\n\nEvidence by David Bellamy show Sift Science, routed behind Anthropic’s subdomain, received plaintext chat titles, account IDs, chat URLs and about 75 device/browser fingerprint parameters.\n\nThe",
-    "url": "https://x.com/coinbureau/status/2138575911096381541"
-  },
-  {
     "id": "x-1798712011089-r1q529",
     "source": "x",
     "ts": "2026-12-31T10:13:31.089Z",
@@ -7393,5 +7349,44 @@
     "reason": "No notable crypto-related event mentioned.",
     "text": "🚨🇰🇷 JUST IN: South Korea is holding an emergency crude oil supply meeting today after the US strikes on Iran. The government says \"all available means\" are ready.",
     "url": "https://x.com/BSCNews/status/2139237753695220176"
+  },
+  {
+    "id": "x-1798869736153-z50jm5",
+    "source": "x",
+    "ts": "2027-01-02T06:02:16.153Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Binance",
+    "ageMin": 1,
+    "originTimestamp": "2027-01-02T06:00:31.000Z",
+    "reason": "No factual claim or move described.",
+    "text": "2/365",
+    "url": "https://x.com/binance/status/2139240400996942248"
+  },
+  {
+    "id": "x-1798869741019-mcmona",
+    "source": "x",
+    "ts": "2027-01-02T06:02:21.019Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-02T06:00:09.000Z",
+    "reason": "No notable crypto-related news or move mentioned.",
+    "text": "⚡ REKT: Digital gold had a bad 2026. So did actual gold.\n\nGold lost 17%, its worst year since 2013. It's down about 36% from January's record high.\n\nWasn't gold supposed to be safe?",
+    "url": "https://x.com/Cointelegraph/status/2139240310718730459"
+  },
+  {
+    "id": "x-1798869746404-nb3ion",
+    "source": "x",
+    "ts": "2027-01-02T06:02:26.404Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 117,
+    "originTimestamp": "2027-01-02T04:04:43.000Z",
+    "reason": "No notable crypto-related content or move mentioned.",
+    "text": "Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max offers limited intelligence gains over high\n\nKey takeaways\n\n➤ Low to max spans 12 points, with low to medium adding 9 points for $1.29 more",
+    "url": "https://x.com/elonmusk/status/2139238642644402453"
   }
 ]
