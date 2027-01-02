@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798734180165-ngc68c",
-    "source": "x",
-    "ts": "2026-12-31T16:23:00.165Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-31T16:20:00.000Z",
-    "reason": "Notable regulatory action affecting cryptocurrency payments.",
-    "text": "🇧🇷PIX SUSPENDED: Brazil's Banco de Brasília has halted Pix instant payments after a security incident in its internal systems.",
-    "url": "https://x.com/BSCNews/status/2138671523233935454",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798734182969-q7xc0q",
-    "source": "x",
-    "ts": "2026-12-31T16:23:02.969Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 11,
-    "originTimestamp": "2026-12-31T16:12:01.000Z",
-    "reason": "No notable move or specific event described.",
-    "text": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-    "url": "https://x.com/DecryptMedia/status/2138669515206504599"
-  },
-  {
     "id": "x-1798734807312-0r7o34",
     "source": "x",
     "ts": "2026-12-31T16:33:27.312Z",
@@ -7312,5 +7283,37 @@
     "reason": "No notable move or specific event is described.",
     "text": "High praise for Grok 5 from a tough judge",
     "url": "https://x.com/elonmusk/status/2139349153503199602"
+  },
+  {
+    "id": "x-1798896727037-lhc9k1",
+    "source": "x",
+    "ts": "2027-01-02T13:32:07.037Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Cointelegraph",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-02T13:29:33.000Z",
+    "reason": "Notable institutional reward for security research on Ethereum.",
+    "text": "💰 BIG: Ethereum will pay you up to $5 million to break its quantum defenses.\n\nRewards are 5x the normal rate, but only until January 7.\n\nBetter a friendly hacker now than a quantum one later.",
+    "url": "https://x.com/Cointelegraph/status/2139353405139144754",
+    "images": [
+      "https://pbs.twimg.com/media/HbCClJQWgAE3LY7.jpg",
+      "https://pbs.twimg.com/media/HbCClUoXcAAj2hR.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798896730621-la09pa",
+    "source": "x",
+    "ts": "2027-01-02T13:32:10.621Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2027-01-02T13:28:00.000Z",
+    "reason": "The tweet is a generic financial observation with no verifiable price or significant event.",
+    "text": "🚨Gold Just Saw its WORST Year Since 2013...\n\nA -17% annual collapse means that Gold has performed worse in 2026 than any year since 2013.\n\nThis is despite Gold hitting its all-time high in late January 2026.",
+    "url": "https://x.com/BSCNews/status/2139353013101723875"
   }
 ]
