@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1798728734627-25ycfn",
-    "source": "x",
-    "ts": "2026-12-31T14:52:14.627Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-31T14:48:00.000Z",
-    "reason": "On-chain data point with a significant on-ramp for XRP Ledger's payment capacity.",
-    "text": "XRP Ledger Tests Hit a Peak of 14,185 Payments a Second\n\nThe @XRPLF is testing how many payments per second the $XRP Ledger's code can handle. The target is 10,000 a second with every block closing within 4 seconds.\n\nThe peak came over a 30-second stretch, with blocks about 1.6",
-    "url": "https://x.com/BSCNews/status/2138648370524921972",
-    "images": [
-      "https://pbs.twimg.com/media/Ha3xHeeWEAAZ7TS.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798728740499-ncywic",
-    "source": "x",
-    "ts": "2026-12-31T14:52:20.499Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 7,
-    "originTimestamp": "2026-12-31T14:45:00.000Z",
-    "reason": "No notable move in jobless claims within the 30-day range.",
-    "text": "🚨JUST OUT: US initial jobless claims rise to 188K, BELOW expectations of 190K.\n\nClaims rose from 182K last week, with the four-week average now at 186,250.\n\nDespite two Fed rate hikes this year, US layoffs remain near their lowest levels in over 50 years.\n\nWeekly jobless claims",
-    "url": "https://x.com/coinbureau/status/2138647617655763193"
-  },
-  {
     "id": "x-1798729400949-m7taio",
     "source": "x",
     "ts": "2026-12-31T15:03:20.949Z",
@@ -7330,6 +7299,38 @@
     "text": "🚨🇰🇷 QUANTUM: South Korea has given crypto exchanges a deadline. They must start moving the systems that protect user funds to quantum-safe security in late 2027 and finish by 2030.",
     "url": "https://x.com/BSCNews/status/2139324576048029889",
     "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798890713336-0qpnit",
+    "source": "x",
+    "ts": "2027-01-02T11:51:53.336Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-02T11:50:00.000Z",
+    "reason": "No direct crypto-related information.",
+    "text": "🚨🇺🇸 JUST IN: The US has now used 99% of its $41.1 TRILLION debt limit. Just $405 BILLION of borrowing room is left, Treasury data shows.",
+    "url": "https://x.com/BSCNews/status/2139328350686421121"
+  },
+  {
+    "id": "x-1798890717698-0bpvpa",
+    "source": "x",
+    "ts": "2027-01-02T11:51:57.698Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-02T11:45:00.000Z",
+    "reason": "El Salvador's Bitcoin holdings have increased significantly while its value has decreased.",
+    "text": "🚨ALERT: El Salvador is still buying 1 Bitcoin a DAY, even after Bitcoin's 43% crash in 2026.\n\nThe country now holds 7,883 BTC, worth about $372 million.\n\nThat's 177 more coins than in July, yet its reserve is worth about $100 million LESS.\n\nIt has added nearly 1,800 BTC since",
+    "url": "https://x.com/coinbureau/status/2139327092621807862",
+    "images": [
+      "https://pbs.twimg.com/media/HbBpOfKWgAEV8s4.png",
+      "https://pbs.twimg.com/media/HbBpPJQWwAAFUHg.png"
+    ],
     "video": null
   }
 ]
