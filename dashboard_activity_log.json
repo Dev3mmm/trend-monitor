@@ -1,24 +1,5 @@
 [
   {
-    "id": "x-1798718572614-hblcmt",
-    "source": "x",
-    "ts": "2026-12-31T12:02:52.614Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Coin Bureau",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-31T12:00:04.000Z",
-    "reason": "Ethereum wallets could switch to quantum-safe keys without users' funds moving.",
-    "text": "🚨NEW: Ethereum wallets could go quantum-safe without users moving a single coin, says Vitalik Buterin.\n\nUsers won't need to move their funds to a new address. \n\nThey'll keep the same wallet and switch to new keys built to resist quantum computers, which could one day break the",
-    "url": "https://x.com/coinbureau/status/2138606110181322938",
-    "images": [
-      "https://pbs.twimg.com/media/Ha3XcuQXoAAeko6.png",
-      "https://pbs.twimg.com/media/Ha3XbjsWkAAzrtx.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798719141733-zm6xwd",
     "source": "x",
     "ts": "2026-12-31T12:12:21.733Z",
@@ -7352,6 +7333,22 @@
     "images": [
       "https://pbs.twimg.com/media/HbApdicW0AACD9x.jpg"
     ],
+    "video": null
+  },
+  {
+    "id": "x-1798873949584-hbil00",
+    "source": "x",
+    "ts": "2027-01-02T07:12:29.584Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 10,
+    "originTimestamp": "2027-01-02T07:02:00.000Z",
+    "reason": "Notable regulatory action involving a major stablecoin issuer.",
+    "text": "🚨 JUST IN: Tether has frozen three wallets holding $818,000 in $USDT in the past few hours.",
+    "url": "https://x.com/BSCNews/status/2139255873184661726",
+    "images": [],
     "video": null
   }
 ]
