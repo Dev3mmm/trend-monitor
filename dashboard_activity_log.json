@@ -1,56 +1,5 @@
 [
   {
-    "id": "x-1798712011089-r1q529",
-    "source": "x",
-    "ts": "2026-12-31T10:13:31.089Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 8,
-    "originTimestamp": "2026-12-31T10:05:00.000Z",
-    "reason": "Potential data breach affecting cryptocurrency exchange customers",
-    "text": "🚨SECURITY INCIDENT: @cryptocom says a hack at one of its service providers may have affected Exchange customers' transaction data.",
-    "url": "https://x.com/BSCNews/status/2138577151767028105",
-    "images": [],
-    "video": null
-  },
-  {
-    "id": "x-1798713169830-puerxf",
-    "source": "x",
-    "ts": "2026-12-31T10:32:49.830Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Coin Bureau",
-    "ageMin": 3,
-    "originTimestamp": "2026-12-31T10:29:38.000Z",
-    "reason": "Potential privacy breach involving chat data tracking.",
-    "text": "🚨 SHOCKING: A third-party tracker uncovered in Claude Desktop logged chat titles.\n\nEvidence show Sift Science, routed behind Anthropic’s subdomain, received plaintext chat titles, account IDs, chat URLs and about 75 device/browser fingerprint parameters.\n\nThe tracking beacon",
-    "url": "https://x.com/coinbureau/status/2138583352370512080",
-    "images": [
-      "https://pbs.twimg.com/media/Ha3GCa-a4AA_ZC_.png",
-      "https://pbs.twimg.com/media/Ha3GH77akAAaWu7.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798713174558-t22115",
-    "source": "x",
-    "ts": "2026-12-31T10:32:54.558Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 12,
-    "originTimestamp": "2026-12-31T10:20:00.000Z",
-    "reason": "Notable regulatory action affecting a major crypto exchange.",
-    "text": "🇺🇸LATEST: FinCEN gives crypto exchange MEXC 30 more days before its US transfer ban takes effect.",
-    "url": "https://x.com/BSCNews/status/2138580926141530413",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798713181214-fh8tk4",
     "source": "x",
     "ts": "2026-12-31T10:33:01.214Z",
@@ -7388,5 +7337,47 @@
     "reason": "No notable crypto-related content or move mentioned.",
     "text": "Grok 5's Cost per Task spans 15x between effort levels, and Grok 5 leads GPT-6.3 Astra and Gemini 4 Neon in intelligence at low effort. Max offers limited intelligence gains over high\n\nKey takeaways\n\n➤ Low to max spans 12 points, with low to medium adding 9 points for $1.29 more",
     "url": "https://x.com/elonmusk/status/2139238642644402453"
+  },
+  {
+    "id": "x-1798870344442-a824b0",
+    "source": "x",
+    "ts": "2027-01-02T06:12:24.442Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 28,
+    "originTimestamp": "2027-01-02T05:44:09.000Z",
+    "reason": "No notable move in token price or adoption.",
+    "text": "Grok 5 just shipped a major gaming update: Torment mode, End-Game content, and full mobile support, refined through extensive self-play and real player feedback.\n\nThis is a recursive self-improving ARPG that evolves with every run.\n\nPlay it here:",
+    "url": "https://x.com/elonmusk/status/2139242349758927336"
+  },
+  {
+    "id": "x-1798870347985-mqowwh",
+    "source": "x",
+    "ts": "2027-01-02T06:12:27.985Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-02T06:05:00.000Z",
+    "reason": "Potential cybersecurity threat to banks.",
+    "text": "🚨🇭🇷 BANK ALERT: Croatia's cyber agency confirms AI agents were used to attack the country's banks. Privredna banka Zagreb says client ID numbers and emails were accessed.",
+    "url": "https://x.com/BSCNews/status/2139241528836890730",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798870350818-omp0yn",
+    "source": "x",
+    "ts": "2027-01-02T06:12:30.818Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Coin Bureau",
+    "ageMin": 61,
+    "originTimestamp": "2027-01-02T05:10:42.000Z",
+    "reason": "No notable crypto-related news.",
+    "text": "🚨 UPDATE: Iran's Revolutionary Guard has BANNED oil tankers from docking at any oil terminal in the Persian Gulf and the Gulf of Oman, warning that terminals breaking the ban will be treated as \"legitimate targets.\"\n\nThe ban takes effect at 5pm Tehran time today, with no end",
+    "url": "https://x.com/coinbureau/status/2139240816749011107"
   }
 ]
