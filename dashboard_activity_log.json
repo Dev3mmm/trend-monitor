@@ -1,31 +1,5 @@
 [
   {
-    "id": "x-1798734807312-0r7o34",
-    "source": "x",
-    "ts": "2026-12-31T16:33:27.312Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Decrypt",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-31T16:28:00.000Z",
-    "reason": "No notable move in Ethereum price, price is within its recent range.",
-    "text": "Elon Musk Opens Grok 5 Beta to Select Users, Saying It Beats Public Frontier Models on Some Benchmarks.\n\nMusk said the model exceeds all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks and opened the beta for feedback.",
-    "url": "https://x.com/DecryptMedia/status/2138673535874982317"
-  },
-  {
-    "id": "x-1798735146960-07jjga",
-    "source": "x",
-    "ts": "2026-12-31T16:39:06.960Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 83,
-    "originTimestamp": "2026-12-31T15:15:47.000Z",
-    "reason": "No notable move in ETH price.",
-    "text": "“The test of friendship is who supports you when the chips are down and the times are tough and everyone’s against you. That’s a real friend, and that’s you, Ron.”\n\nThat’s @elonmusk on @RonBaronAnalyst, an early backer and one of his most important partners at @Tesla and @SpaceX.",
-    "url": "https://x.com/elonmusk/status/2138675802698912212"
-  },
-  {
     "id": "x-1798735151087-0bv7xl",
     "source": "x",
     "ts": "2026-12-31T16:39:11.087Z",
@@ -7315,5 +7289,39 @@
     "reason": "The tweet is a generic financial observation with no verifiable price or significant event.",
     "text": "🚨Gold Just Saw its WORST Year Since 2013...\n\nA -17% annual collapse means that Gold has performed worse in 2026 than any year since 2013.\n\nThis is despite Gold hitting its all-time high in late January 2026.",
     "url": "https://x.com/BSCNews/status/2139353013101723875"
+  },
+  {
+    "id": "x-1798897383028-7wspbm",
+    "source": "x",
+    "ts": "2027-01-02T13:43:03.028Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 6,
+    "originTimestamp": "2027-01-02T13:37:00.000Z",
+    "reason": "Notifiable geopolitical event impacting energy and cryptocurrency markets.",
+    "text": "🚨🇶🇦 BREAKING: QatarEnergy has suspended ALL operations at its ports and ordered every ship to leave, including at Ras Laffan, the world's largest gas export terminal.",
+    "url": "https://x.com/BSCNews/status/2139355278105842047",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798897387833-po52c3",
+    "source": "x",
+    "ts": "2027-01-02T13:43:07.833Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 2,
+    "author": "Bitcoin Magazine",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-02T13:35:43.000Z",
+    "reason": "Specific data point about developer activity on Bitcoin.",
+    "text": "NEW: 2026 was the biggest year ever for developers working on Bitcoin, according to Galaxy Research. \n\n\"1,140 people wrote 44,510 commits across the 96 open-source repos\" 👏",
+    "url": "https://x.com/BitcoinMagazine/status/2139354956427583779",
+    "images": [
+      "https://pbs.twimg.com/media/HbCC3SAXcAAT0iv.jpg"
+    ],
+    "video": null
   }
 ]
