@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1798693345672-hg9qtj",
-    "source": "x",
-    "ts": "2026-12-31T05:02:25.672Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Binance",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-31T05:00:34.000Z",
-    "reason": "Noise: Generic hype without real content.",
-    "text": "Placed with purpose.",
-    "url": "https://x.com/binance/status/2138500537561551268"
-  },
-  {
-    "id": "x-1798693349079-ffxpjr",
-    "source": "x",
-    "ts": "2026-12-31T05:02:29.079Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-31T05:00:09.000Z",
-    "reason": "Exploit involving a significant token loss and potential theft.",
-    "text": "🚨 UPDATE: The Opentensor Foundation says an attacker moved about 229,000 $TAO out of five Bittensor accounts through a post-quantum wallet migration flaw, with nearly half of the losses already repaid.",
-    "url": "https://x.com/Cointelegraph/status/2138500432368418987",
-    "images": [
-      "https://pbs.twimg.com/media/Ha16zyxWIAARZtf.png"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798693351534-n8h7g0",
     "source": "x",
     "ts": "2026-12-31T05:02:31.534Z",
@@ -7430,5 +7399,31 @@
       "https://pbs.twimg.com/media/Ha3u_C2WIAAruOz.jpg"
     ],
     "video": null
+  },
+  {
+    "id": "x-1798858328189-pvtjzk",
+    "source": "x",
+    "ts": "2027-01-02T02:52:08.189Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 2,
+    "originTimestamp": "2027-01-02T02:50:00.000Z",
+    "reason": "No notable crypto-related event or price movement mentioned.",
+    "text": "🚨🇱🇧🇺🇳 JUST IN: UN peacekeepers have begun withdrawing from Lebanon after 48 YEARS. About 7,500 troops will leave by the end of 2027.",
+    "url": "https://x.com/BSCNews/status/2139192455388152218"
+  },
+  {
+    "id": "x-1798858330097-5cl2zj",
+    "source": "x",
+    "ts": "2027-01-02T02:52:10.097Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 8,
+    "originTimestamp": "2027-01-02T02:43:54.000Z",
+    "reason": "The tweet is unrelated to cryptocurrency and blockchain technology.",
+    "text": "🇮🇷 BIG: Iran has struck Israel and the UAE in retaliatory strikes, after earlier attacks on UAE sites.",
+    "url": "https://x.com/Cointelegraph/status/2139190921023353111"
   }
 ]
