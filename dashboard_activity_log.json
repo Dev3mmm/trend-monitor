@@ -1,36 +1,5 @@
 [
   {
-    "id": "x-1798706556049-9fw5j5",
-    "source": "x",
-    "ts": "2026-12-31T08:42:36.049Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Coin Bureau",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-31T08:38:37.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨BREAKING: Elon Musk unveils GROK 5, says it BEATS every public AI model on some engineering tests.\n\nThe beta is now open to a select number of users and comes a few days after Musk was calling the next model Grok 4.8.\n\nNow he says it “makes sense to call it Grok 5.”\n\nNo scores",
-    "url": "https://x.com/coinbureau/status/2138555414719696953"
-  },
-  {
-    "id": "x-1798707154361-z2tjkh",
-    "source": "x",
-    "ts": "2026-12-31T08:52:34.361Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 4,
-    "originTimestamp": "2026-12-31T08:48:24.000Z",
-    "reason": "Large-scale asset withdrawal from a major exchange.",
-    "text": "🚨JUST IN: Whale Withdraws 333.88B $PEPE &amp; 1.5M $XRP From Binance.\n\nAn unidentified whale has withdrawn $40.48 million worth of assets from @Binance, including...\n\n- 333.88B $PEPE worth $1.3M\n- 1.5M $XRP worth $1.13M\n- 6,625 $ETH worth $10.5M",
-    "url": "https://x.com/BSCNews/status/2138557872988446728",
-    "images": [
-      "https://pbs.twimg.com/media/Ha2vCtWXgAAeIjc.jpg"
-    ],
-    "video": null
-  },
-  {
     "id": "x-1798707729300-fd7x6a",
     "source": "x",
     "ts": "2026-12-31T09:02:09.300Z",
@@ -7404,5 +7373,34 @@
     "reason": "No notable crypto-related event or news.",
     "text": "🚨🇬🇷 NOW IN EFFECT: Greece has banned social media for everyone under 15, the first EU country to do so. Platforms face fines of up to 6% of global revenue.",
     "url": "https://x.com/BSCNews/status/2139223913276051519"
+  },
+  {
+    "id": "x-1798866780958-9k2671",
+    "source": "x",
+    "ts": "2027-01-02T05:13:00.958Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Cointelegraph",
+    "ageMin": 6,
+    "originTimestamp": "2027-01-02T05:06:32.000Z",
+    "reason": "No notable crypto-related news in the tweet.",
+    "text": "🚨 BIG: US crude is up nearly 8% in weekend trading on IG after the strikes on Iran.\n\nThe main oil market is still shut, so Monday's open is the one to watch.\n\nBrent ended 2026 at $90.33, up 48% on the year.",
+    "url": "https://x.com/Cointelegraph/status/2139226815591850359"
+  },
+  {
+    "id": "x-1798866786776-q6af9f",
+    "source": "x",
+    "ts": "2027-01-02T05:13:06.776Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-02T05:05:00.000Z",
+    "reason": "Coinbase received similar letters soliciting donations from US senators.",
+    "text": "🚨 $XRP: Ripple CEO Brad Garlinghouse has until MONDAY to tell a US senator who solicited Ripple's donation to Trump's White House ballroom. Coinbase got the same letter.",
+    "url": "https://x.com/BSCNews/status/2139226429414146180",
+    "images": [],
+    "video": null
   }
 ]
