@@ -1,45 +1,5 @@
 [
   {
-    "id": "x-1798689741516-t2le90",
-    "source": "x",
-    "ts": "2026-12-31T04:02:21.516Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "Cointelegraph",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-31T04:00:10.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "🚨 TODAY: Vitalik outlines an updated plan to protect Ethereum accounts from quantum threats, built around EIP-8141.\n\nExisting users could upgrade their current accounts, with the switch handled behind the scenes in their wallet.",
-    "url": "https://x.com/Cointelegraph/status/2138485337466814826",
-    "images": [
-      "https://pbs.twimg.com/media/Ha1tE9UXoAA9Ew3.jpg",
-      "https://pbs.twimg.com/media/Ha1tFNZXQAAwqaK.jpg"
-    ],
-    "video": null
-  },
-  {
-    "id": "x-1798689747401-9yoypz",
-    "source": "x",
-    "ts": "2026-12-31T04:02:27.401Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "Wu Blockchain",
-    "ageMin": 2,
-    "originTimestamp": "2026-12-31T04:00:01.000Z",
-    "reason": "No notable move, price is within its normal recent range.",
-    "text": "Arthur Hayes: UNI Is One of the Most Direct Ways to Bet on Asset Tokenization  \n\nOn December 24, BitMEX co-founder Arthur Hayes @CryptoHayes said in an interview with When Shift Happens @KevinWSHPod that as financial assets such as stocks and bonds increasingly move on-chain,",
-    "url": "https://x.com/WuBlockchain/status/2138485298975912345",
-    "images": [],
-    "video": {
-      "url": "https://video.twimg.com/amplify_video/2138452217111928832/vid/avc1/1280x720/xNI3DJzRxz-jG_E5.mp4?tag=29",
-      "duration": 116,
-      "gif": false,
-      "thumb": "https://pbs.twimg.com/amplify_video_thumb/2138452217111928832/img/ut8mPlwshn9JsyhU.jpg"
-    }
-  },
-  {
     "id": "x-1798689751337-f1l7fl",
     "source": "x",
     "ts": "2026-12-31T04:02:31.337Z",
@@ -7431,5 +7391,37 @@
     "reason": "The tweet is a sensationalist headline with no factual claim.",
     "text": "🚨🇺🇸🇮🇷 BREAKING: The US dropped the \"Mother of All Bombs\" on Iran in tonight's opening strike",
     "url": "https://x.com/BSCNews/status/2139171434110885905"
+  },
+  {
+    "id": "x-1798854705688-blnrp7",
+    "source": "x",
+    "ts": "2027-01-02T01:51:45.688Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "BSCN",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-02T01:45:00.000Z",
+    "reason": "No notable move in ETH, price is within its recent range.",
+    "text": "PI COIN TOKENOMICS: What are @PiCoreTeam's 'lock-ups' and how do they impact $PI itself...?\n\nRead now:",
+    "url": "https://x.com/BSCNews/status/2139176097807741427"
+  },
+  {
+    "id": "x-1798854708235-7e2vy1",
+    "source": "x",
+    "ts": "2027-01-02T01:51:48.235Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 7,
+    "originTimestamp": "2027-01-02T01:45:00.000Z",
+    "reason": "Notable regulatory move concerning AI censorship.",
+    "text": "🇨🇳MASSIVE: China officially proposes a KILL SWITCH law that would let Beijing DESTROY AI that escapes or manipulates humans, with fines up to $1.49 MILLION.\n\nIt would be China's FIRST national law made just for AI.\n\nCompanies would have to stop their AI from escaping control,",
+    "url": "https://x.com/coinbureau/status/2139176097732510090",
+    "images": [
+      "https://pbs.twimg.com/media/Ha-hgqCagAEecPo.png",
+      "https://pbs.twimg.com/media/Ha-hhdsbAAAGyby.png"
+    ],
+    "video": null
   }
 ]
