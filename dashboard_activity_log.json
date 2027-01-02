@@ -1,34 +1,5 @@
 [
   {
-    "id": "x-1798690980755-b14hy7",
-    "source": "x",
-    "ts": "2026-12-31T04:23:00.755Z",
-    "userStatus": null,
-    "status": "rejected",
-    "author": "Elon Musk",
-    "ageMin": 5,
-    "originTimestamp": "2026-12-31T04:17:22.000Z",
-    "reason": "Noise: memes and commentary",
-    "text": "@TheRabbitHole NY Times is a depraved necrosis",
-    "url": "https://x.com/elonmusk/status/2138490105560023368"
-  },
-  {
-    "id": "x-1798691546911-8cfjwv",
-    "source": "x",
-    "ts": "2026-12-31T04:32:26.911Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 1,
-    "author": "BSCN",
-    "ageMin": 6,
-    "originTimestamp": "2026-12-31T04:25:54.000Z",
-    "reason": "Notable geopolitical move involving central banks.",
-    "text": "🚨🇨🇦🇨🇳 BREAKING: Canada's Prime Minister reportedly told Xi Jinping in private that China's yuan should share the US dollar's role as the world's reserve currency.",
-    "url": "https://x.com/BSCNews/status/2138491816299413522",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798692124490-odeajt",
     "source": "x",
     "ts": "2026-12-31T04:42:04.490Z",
@@ -7420,5 +7391,34 @@
     "reason": "Noise: generic meme without context or price/impact information.",
     "text": "Grok 5",
     "url": "https://x.com/elonmusk/status/2139179424780067309"
+  },
+  {
+    "id": "x-1798856526603-u21p5c",
+    "source": "x",
+    "ts": "2027-01-02T02:22:06.603Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "BSCN",
+    "ageMin": 4,
+    "originTimestamp": "2027-01-02T02:18:00.000Z",
+    "reason": "US Justice Department seizure of crypto linked to a significant theft.",
+    "text": "🚨 $XRP: The US Justice Department is moving to seize $8 MILLION in crypto tied to the $150M XRP theft of 2024. Most of it was frozen at Binance.",
+    "url": "https://x.com/BSCNews/status/2139184402047594503",
+    "images": [],
+    "video": null
+  },
+  {
+    "id": "x-1798856529585-6p2tjq",
+    "source": "x",
+    "ts": "2027-01-02T02:22:09.585Z",
+    "userStatus": null,
+    "status": "rejected",
+    "author": "Elon Musk",
+    "ageMin": 14,
+    "originTimestamp": "2027-01-02T02:07:33.000Z",
+    "reason": "No notable move in ETH price.",
+    "text": "I had Grok 5 turn my bush plane simulator into a first-person surfing game, using the same engine.\n\nIt's a custom WebGPU engine Grok 5 wrote from scratch in plain JavaScript and WGSL, with zero runtime dependencies. The renderer, sky, and lighting carried over. The wave is all",
+    "url": "https://x.com/elonmusk/status/2139184013575135607"
   }
 ]
