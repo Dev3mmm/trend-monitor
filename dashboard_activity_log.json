@@ -1,21 +1,5 @@
 [
   {
-    "id": "x-1798687581200-wztln4",
-    "source": "x",
-    "ts": "2026-12-31T03:26:21.200Z",
-    "userStatus": null,
-    "status": "caught",
-    "candidateId": 2,
-    "author": "BSCN",
-    "ageMin": 15,
-    "originTimestamp": "2026-12-31T03:11:00.000Z",
-    "reason": "On-chain RWA count of Avalanche reclaiming $800M",
-    "text": "🚨JUST IN: @Avax's onchain RWA count reclaims $800M, after adding +$5.08M in the past week.",
-    "url": "https://x.com/BSCNews/status/2138472964324749374",
-    "images": [],
-    "video": null
-  },
-  {
     "id": "x-1798687961100-6nokv1",
     "source": "x",
     "ts": "2026-12-31T03:32:41.100Z",
@@ -7438,6 +7422,24 @@
     "url": "https://x.com/BSCNews/status/2139156971345613093",
     "images": [
       "https://pbs.twimg.com/media/Ha3sYBGW8AAQUhX.jpg"
+    ],
+    "video": null
+  },
+  {
+    "id": "x-1798850523609-k66opd",
+    "source": "x",
+    "ts": "2027-01-02T00:42:03.610Z",
+    "userStatus": null,
+    "status": "caught",
+    "candidateId": 1,
+    "author": "Coin Bureau",
+    "ageMin": 108,
+    "originTimestamp": "2027-01-01T22:54:10.000Z",
+    "reason": "Notable price movements and large-scale liquidations.",
+    "text": "🚨JUST NOW: Over $114,000,000,000 wiped out of the crypto market as the US, Israel and Iran strike each other.\n\nOver $426,000,000 in leveraged positions were liquidated in 24 hours.\n\n$BTC falls below $47,000, now at $46,685 (−5.4%)\n$ETH $1,532 (−4.2%)\n$XRP $0.72 (−2.7%)\n$SOL",
+    "url": "https://x.com/coinbureau/status/2139158098501841394",
+    "images": [
+      "https://pbs.twimg.com/media/Ha_Q59DbgAALC2C.jpg"
     ],
     "video": null
   }
